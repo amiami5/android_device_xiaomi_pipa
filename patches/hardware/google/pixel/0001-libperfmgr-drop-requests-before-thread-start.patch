@@ -15,37 +15,32 @@ Content-Transfer-Encoding: 8bit
 
 Change-Id: Icccd5c34ced1b9853226738419a1b398a787099d
 ---
- power-libperfmgr/libperfmgr/NodeLooperThread.cc | 10 ++++++++++
- 1 file changed, 10 insertions(+)
+ power-libperfmgr/libperfmgr/NodeLooperThread.cc | 6 ++++++
+ 1 file changed, 6 insertions(+)
 
 diff --git a/power-libperfmgr/libperfmgr/NodeLooperThread.cc b/power-libperfmgr/libperfmgr/NodeLooperThread.cc
-index 78b23c3c..1f9c9253 100644
+index 11111111..22222222 100644
 --- a/power-libperfmgr/libperfmgr/NodeLooperThread.cc
 +++ b/power-libperfmgr/libperfmgr/NodeLooperThread.cc
-@@ -43,6 +43,11 @@ bool NodeLooperThread::Request(const std::vector<NodeAction>& actions,
-         LOG(WARNING) << "NodeLooperThread is exiting";
-         return false;
+@@ -44,6 +44,9 @@ bool NodeLooperThread::Request(const std::vector<NodeAction>& actions,
      }
-+    // Drop requests until the looper is started, otherwise jobs pile up in
-+    // the queue with nobody to consume them and exhaust the process mappings.
-+    if (!::android::Thread::isRunning()) {
+     if (!::android::Thread::isRunning()) {
+         LOG(WARNING) << "NodeLooperThread is not running, request " << hint_type;
++        // Drop requests until the looper is started, otherwise jobs pile up in
++        // the queue with nobody to consume them and exhaust the process mappings.
 +        return false;
-+    }
+     }
  
      Job *job = jobmgr_.getFreeJob();
-     job->is_cancel = false;
-@@ -68,6 +73,11 @@ bool NodeLooperThread::Cancel(const std::vector<NodeAction>& actions,
-         LOG(WARNING) << "NodeLooperThread is exiting";
-         return false;
+@@ -72,6 +75,9 @@ bool NodeLooperThread::Cancel(const std::vector<NodeAction>& actions,
      }
-+    // Drop requests until the looper is started, otherwise jobs pile up in
-+    // the queue with nobody to consume them and exhaust the process mappings.
-+    if (!::android::Thread::isRunning()) {
+     if (!::android::Thread::isRunning()) {
+         LOG(WARNING) << "NodeLooperThread is not running, cancel " << hint_type;
++        // Drop requests until the looper is started, otherwise jobs pile up in
++        // the queue with nobody to consume them and exhaust the process mappings.
 +        return false;
-+    }
+     }
  
      Job *job = jobmgr_.getFreeJob();
-     job->is_cancel = true;
 -- 
 2.53.0
-
