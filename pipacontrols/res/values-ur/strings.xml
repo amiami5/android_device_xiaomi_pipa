@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">کی بورڈ مانیٹرنگ فعال ہے۔</string>
     <string name="keyboard_status_disabled">کی بورڈ مانیٹرنگ غیر فعال ہے۔</string>
     <string name="keyboard_footer_status">حیثیت: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">سائیڈ بٹن</string>
+    <string name="stylus_button_upper_title">اوپری بٹن</string>
+    <string name="stylus_button_lower_title">نچلا بٹن</string>
+    <string name="stylus_button_action_dialog_title">بٹن کا عمل منتخب کریں</string>
+    <string name="stylus_button_select_app_title">لانچ کرنے کے لیے ایپ منتخب کریں</string>
+    <string name="stylus_button_action_none">غیر فعال</string>
+    <string name="stylus_button_action_page_up">صفحہ اوپر</string>
+    <string name="stylus_button_action_page_down">صفحہ نیچے</string>
+    <string name="stylus_button_action_volume_up">آواز بڑھائیں</string>
+    <string name="stylus_button_action_volume_down">آواز کم کریں</string>
+    <string name="stylus_button_action_media_play_pause">میڈیا چلائیں / روکیں</string>
+    <string name="stylus_button_action_media_next">اگلا میڈیا</string>
+    <string name="stylus_button_action_media_previous">پچھلا میڈیا</string>
+    <string name="stylus_button_action_back">واپس</string>
+    <string name="stylus_button_action_home">ہوم</string>
+    <string name="stylus_button_action_screenshot">اسکرین شاٹ لیں</string>
+    <string name="stylus_button_action_launch_app">ایپ لانچ کریں…</string>
+    <string name="stylus_button_action_launch_app_summary">%s لانچ کریں</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">قلم چارجنگ کی حیثیت</string>
+    <string name="pen_charge_channel_alert">قلم چارجنگ کے انتباہات</string>
+    <string name="pen_charge_channel_start">قلم کی چارجنگ شروع ہو گئی</string>
+    <string name="pen_charge_status_title">اسٹائلس چارج ہو رہا ہے</string>
+    <string name="pen_charge_started_title">اسٹائلس کی چارجنگ شروع ہو گئی</string>
+    <string name="pen_charge_level">بیٹری %d%%</string>
+    <string name="pen_charge_in_progress">چارج ہو رہا ہے</string>
+    <string name="pen_charge_not_charging_title">اسٹائلس چارج نہیں ہو رہا</string>
+    <string name="pen_charge_not_charging_text">اسٹائلس منسلک ہے لیکن چارج نہیں ہو رہا۔ اس کی پوزیشن درست کرنے کی کوشش کریں۔</string>
 
 </resources>

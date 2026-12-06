@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Tangentbordsövervakning aktiverad</string>
     <string name="keyboard_status_disabled">Tangentbordsövervakning inaktiverad</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Sidoknappar</string>
+    <string name="stylus_button_upper_title">Övre knapp</string>
+    <string name="stylus_button_lower_title">Nedre knapp</string>
+    <string name="stylus_button_action_dialog_title">Välj knappåtgärd</string>
+    <string name="stylus_button_select_app_title">Välj app att starta</string>
+    <string name="stylus_button_action_none">Inaktiverad</string>
+    <string name="stylus_button_action_page_up">Sida upp</string>
+    <string name="stylus_button_action_page_down">Sida ned</string>
+    <string name="stylus_button_action_volume_up">Höj volym</string>
+    <string name="stylus_button_action_volume_down">Sänk volym</string>
+    <string name="stylus_button_action_media_play_pause">Spela / Pausa media</string>
+    <string name="stylus_button_action_media_next">Nästa spår</string>
+    <string name="stylus_button_action_media_previous">Föregående spår</string>
+    <string name="stylus_button_action_back">Tillbaka</string>
+    <string name="stylus_button_action_home">Hem</string>
+    <string name="stylus_button_action_screenshot">Ta skärmdump</string>
+    <string name="stylus_button_action_launch_app">Starta app…</string>
+    <string name="stylus_button_action_launch_app_summary">Starta %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Laddningsstatus för penna</string>
+    <string name="pen_charge_channel_alert">Laddningsaviseringar för penna</string>
+    <string name="pen_charge_channel_start">Laddning av penna startade</string>
+    <string name="pen_charge_status_title">Laddar pekpenna</string>
+    <string name="pen_charge_started_title">Laddning av pekpenna startade</string>
+    <string name="pen_charge_level">Batteri %d%%</string>
+    <string name="pen_charge_in_progress">Laddar</string>
+    <string name="pen_charge_not_charging_title">Pekpennan laddas inte</string>
+    <string name="pen_charge_not_charging_text">Pekpennan är fäst men laddas inte. Försök att justera dess position.</string>
 
 </resources>

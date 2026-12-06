@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Пернетақтаны бақылау қосылды</string>
     <string name="keyboard_status_disabled">Пернетақтаны бақылау өшірілген</string>
     <string name="keyboard_footer_status">Күйі: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Бүйірлік түймелер</string>
+    <string name="stylus_button_upper_title">Жоғарғы түйме</string>
+    <string name="stylus_button_lower_title">Төменгі түйме</string>
+    <string name="stylus_button_action_dialog_title">Түйме әрекетін таңдау</string>
+    <string name="stylus_button_select_app_title">Іске қосылатын қолданбаны таңдау</string>
+    <string name="stylus_button_action_none">Өшірілген</string>
+    <string name="stylus_button_action_page_up">Бетті жоғары</string>
+    <string name="stylus_button_action_page_down">Бетті төмен</string>
+    <string name="stylus_button_action_volume_up">Дыбысты көтеру</string>
+    <string name="stylus_button_action_volume_down">Дыбысты азайту</string>
+    <string name="stylus_button_action_media_play_pause">Ойнату / Кідірту</string>
+    <string name="stylus_button_action_media_next">Келесі трек</string>
+    <string name="stylus_button_action_media_previous">Алдыңғы трек</string>
+    <string name="stylus_button_action_back">Артқа</string>
+    <string name="stylus_button_action_home">Басты бет</string>
+    <string name="stylus_button_action_screenshot">Скриншот түсіру</string>
+    <string name="stylus_button_action_launch_app">Қолданбаны іске қосу…</string>
+    <string name="stylus_button_action_launch_app_summary">%s іске қосу</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Қаламды зарядтау күйі</string>
+    <string name="pen_charge_channel_alert">Қаламды зарядтау ескертулері</string>
+    <string name="pen_charge_channel_start">Қаламды зарядтау басталды</string>
+    <string name="pen_charge_status_title">Стилусты зарядтау</string>
+    <string name="pen_charge_started_title">Стилусты зарядтау басталды</string>
+    <string name="pen_charge_level">Батарея %d%%</string>
+    <string name="pen_charge_in_progress">Зарядталуда</string>
+    <string name="pen_charge_not_charging_title">Стилус зарядталмай жатыр</string>
+    <string name="pen_charge_not_charging_text">Стилус бекітілген, бірақ зарядталмай жатыр. Оның орнын реттеп көріңіз.</string>
 
 </resources>

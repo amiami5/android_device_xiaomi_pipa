@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">A billentyűzet figyelése engedélyezve</string>
     <string name="keyboard_status_disabled">A billentyűzet figyelése letiltva</string>
     <string name="keyboard_footer_status">Állapot: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Oldalsó gombok</string>
+    <string name="stylus_button_upper_title">Felső gomb</string>
+    <string name="stylus_button_lower_title">Alsó gomb</string>
+    <string name="stylus_button_action_dialog_title">Gomb műveletének kiválasztása</string>
+    <string name="stylus_button_select_app_title">Indítandó alkalmazás kiválasztása</string>
+    <string name="stylus_button_action_none">Letiltva</string>
+    <string name="stylus_button_action_page_up">Oldal fel</string>
+    <string name="stylus_button_action_page_down">Oldal le</string>
+    <string name="stylus_button_action_volume_up">Hangerő fel</string>
+    <string name="stylus_button_action_volume_down">Hangerő le</string>
+    <string name="stylus_button_action_media_play_pause">Média lejátszása / szüneteltetése</string>
+    <string name="stylus_button_action_media_next">Következő szám</string>
+    <string name="stylus_button_action_media_previous">Előző szám</string>
+    <string name="stylus_button_action_back">Vissza</string>
+    <string name="stylus_button_action_home">Kezdőlap</string>
+    <string name="stylus_button_action_screenshot">Képernyőkép készítése</string>
+    <string name="stylus_button_action_launch_app">Alkalmazás indítása…</string>
+    <string name="stylus_button_action_launch_app_summary">%s indítása</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Toll töltési állapota</string>
+    <string name="pen_charge_channel_alert">Toll töltési értesítései</string>
+    <string name="pen_charge_channel_start">Toll töltése elindult</string>
+    <string name="pen_charge_status_title">Érintőtoll töltése</string>
+    <string name="pen_charge_started_title">Érintőtoll töltése elindult</string>
+    <string name="pen_charge_level">Akkumulátor %d%%</string>
+    <string name="pen_charge_in_progress">Töltés</string>
+    <string name="pen_charge_not_charging_title">Az érintőtoll nem töltődik</string>
+    <string name="pen_charge_not_charging_text">Az érintőtoll csatlakoztatva van, de nem töltődik. Próbálja meg igazítani a helyzetét.</string>
 
 </resources>

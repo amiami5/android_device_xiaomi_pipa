@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Ekran görüntüsü al</string>
     <string name="stylus_button_action_launch_app">Uygulama başlat…</string>
     <string name="stylus_button_action_launch_app_summary">%s uygulamasını başlat</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Kalem şarj durumu</string>
+    <string name="pen_charge_channel_alert">Kalem şarj uyarıları</string>
+    <string name="pen_charge_channel_start">Kalem şarjı başladı</string>
+    <string name="pen_charge_status_title">Ekran kalemi şarj ediliyor</string>
+    <string name="pen_charge_started_title">Ekran kalemi şarjı başladı</string>
+    <string name="pen_charge_level">Pil %d%%</string>
+    <string name="pen_charge_in_progress">Şarj oluyor</string>
+    <string name="pen_charge_not_charging_title">Ekran kalemi şarj olmuyor</string>
+    <string name="pen_charge_not_charging_text">Ekran kalemi takılı ancak şarj olmuyor. Konumunu ayarlamayı deneyin.</string>
 
 </resources>

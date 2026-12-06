@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">បានបើកការត្រួតពិនិត្យក្តារចុច</string>
     <string name="keyboard_status_disabled">ការត្រួតពិនិត្យក្តារចុចត្រូវបានបិទ</string>
     <string name="keyboard_footer_status">ស្ថានភាព៖ %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">ប៊ូតុងចំហៀង</string>
+    <string name="stylus_button_upper_title">ប៊ូតុងខាងលើ</string>
+    <string name="stylus_button_lower_title">ប៊ូតុងខាងក្រោម</string>
+    <string name="stylus_button_action_dialog_title">ជ្រើសរើសសកម្មភាពប៊ូតុង</string>
+    <string name="stylus_button_select_app_title">ជ្រើសរើសកម្មវិធីដើម្បីបើក</string>
+    <string name="stylus_button_action_none">បានបិទ</string>
+    <string name="stylus_button_action_page_up">ទំព័រឡើង</string>
+    <string name="stylus_button_action_page_down">ទំព័រចុះ</string>
+    <string name="stylus_button_action_volume_up">បង្កើនកម្រិតសំឡេង</string>
+    <string name="stylus_button_action_volume_down">បន្ថយកម្រិតសំឡេង</string>
+    <string name="stylus_button_action_media_play_pause">ចាក់ / ផ្អាកមេឌៀ</string>
+    <string name="stylus_button_action_media_next">មេឌៀបន្ទាប់</string>
+    <string name="stylus_button_action_media_previous">មេឌៀមុន</string>
+    <string name="stylus_button_action_back">ត្រឡប់ក្រោយ</string>
+    <string name="stylus_button_action_home">ទំព័រដើម</string>
+    <string name="stylus_button_action_screenshot">ថតរូបអេក្រង់</string>
+    <string name="stylus_button_action_launch_app">បើកកម្មវិធី…</string>
+    <string name="stylus_button_action_launch_app_summary">បើក %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">ស្ថានភាពសាកប៊ិច</string>
+    <string name="pen_charge_channel_alert">ការជូនដំណឹងអំពីការសាកប៊ិច</string>
+    <string name="pen_charge_channel_start">ការសាកប៊ិចបានចាប់ផ្តើម</string>
+    <string name="pen_charge_status_title">កំពុងសាកស្ទីលូស</string>
+    <string name="pen_charge_started_title">ការសាកស្ទីលូសបានចាប់ផ្តើម</string>
+    <string name="pen_charge_level">ថ្ម %d%%</string>
+    <string name="pen_charge_in_progress">កំពុងសាក</string>
+    <string name="pen_charge_not_charging_title">ស្ទីលូសមិនកំពុងសាកទេ</string>
+    <string name="pen_charge_not_charging_text">ស្ទីលូសត្រូវបានភ្ជាប់ ប៉ុន្តែមិនកំពុងសាកទេ។ សូមព្យាយាមកែតម្រូវទីតាំងរបស់វា។</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Ukuqapha kwekhibhodi kunikwe amandla</string>
     <string name="keyboard_status_disabled">Ukuqapha kwekhibhodi kukhutshaziwe</string>
     <string name="keyboard_footer_status">Isimo: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Izinkinobho Zaseceleni</string>
+    <string name="stylus_button_upper_title">Inkinobho ephezulu</string>
+    <string name="stylus_button_lower_title">Inkinobho engezansi</string>
+    <string name="stylus_button_action_dialog_title">Khetha isenzo senkinobho</string>
+    <string name="stylus_button_select_app_title">Khetha uhlelo lokusebenza ozoluvula</string>
+    <string name="stylus_button_action_none">Kuvaliwe</string>
+    <string name="stylus_button_action_page_up">Ikhasi phezulu</string>
+    <string name="stylus_button_action_page_down">Ikhasi phansi</string>
+    <string name="stylus_button_action_volume_up">Phakamisa ivolumu</string>
+    <string name="stylus_button_action_volume_down">Yehlisa ivolumu</string>
+    <string name="stylus_button_action_media_play_pause">Dlala / Misa imidiya</string>
+    <string name="stylus_button_action_media_next">Imidiya elandelayo</string>
+    <string name="stylus_button_action_media_previous">Imidiya yangaphambilini</string>
+    <string name="stylus_button_action_back">Emuva</string>
+    <string name="stylus_button_action_home">Ekhaya</string>
+    <string name="stylus_button_action_screenshot">Thatha isithombe-skrini</string>
+    <string name="stylus_button_action_launch_app">Vula uhlelo lokusebenza…</string>
+    <string name="stylus_button_action_launch_app_summary">Vula i-%s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Isimo sokushaja kwepeni</string>
+    <string name="pen_charge_channel_alert">Izexwayiso zokushaja kwepeni</string>
+    <string name="pen_charge_channel_start">Ukushaja kwepeni kuqalile</string>
+    <string name="pen_charge_status_title">Ishaja i-stylus</string>
+    <string name="pen_charge_started_title">Ukushaja kwe-stylus kuqalile</string>
+    <string name="pen_charge_level">Ibhethri %d%%</string>
+    <string name="pen_charge_in_progress">Iyashaja</string>
+    <string name="pen_charge_not_charging_title">I-stylus ayishaji</string>
+    <string name="pen_charge_not_charging_text">I-stylus ixhunyiwe kodwa ayishaji. Zama ukulungisa indawo yayo.</string>
 
 </resources>

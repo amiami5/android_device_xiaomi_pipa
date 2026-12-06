@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Monitorització del teclat activada</string>
     <string name="keyboard_status_disabled">Monitorització del teclat desactivada</string>
     <string name="keyboard_footer_status">Estat: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Botons laterals</string>
+    <string name="stylus_button_upper_title">Botó superior</string>
+    <string name="stylus_button_lower_title">Botó inferior</string>
+    <string name="stylus_button_action_dialog_title">Selecciona l\'acció del botó</string>
+    <string name="stylus_button_select_app_title">Selecciona l\'aplicació a iniciar</string>
+    <string name="stylus_button_action_none">Desactivat</string>
+    <string name="stylus_button_action_page_up">Pàgina amunt</string>
+    <string name="stylus_button_action_page_down">Pàgina avall</string>
+    <string name="stylus_button_action_volume_up">Apujar volum</string>
+    <string name="stylus_button_action_volume_down">Baixar volum</string>
+    <string name="stylus_button_action_media_play_pause">Reproduir / Pausa</string>
+    <string name="stylus_button_action_media_next">Pista següent</string>
+    <string name="stylus_button_action_media_previous">Pista anterior</string>
+    <string name="stylus_button_action_back">Enrere</string>
+    <string name="stylus_button_action_home">Inici</string>
+    <string name="stylus_button_action_screenshot">Fes captura de pantalla</string>
+    <string name="stylus_button_action_launch_app">Inicia l\'aplicació…</string>
+    <string name="stylus_button_action_launch_app_summary">Inicia %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Estat de càrrega del llapis</string>
+    <string name="pen_charge_channel_alert">Alertes de càrrega del llapis</string>
+    <string name="pen_charge_channel_start">S\'ha iniciat la càrrega del llapis</string>
+    <string name="pen_charge_status_title">Carregant el llapis òptic</string>
+    <string name="pen_charge_started_title">S\'ha iniciat la càrrega del llapis òptic</string>
+    <string name="pen_charge_level">Bateria %d%%</string>
+    <string name="pen_charge_in_progress">Carregant</string>
+    <string name="pen_charge_not_charging_title">El llapis òptic no s\'està carregant</string>
+    <string name="pen_charge_not_charging_text">El llapis òptic està acoblat però no es carrega. Prova d\'ajustar-ne la posició.</string>
 
 </resources>

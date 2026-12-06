@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">스크린샷 찍기</string>
     <string name="stylus_button_action_launch_app">앱 실행…</string>
     <string name="stylus_button_action_launch_app_summary">%s 실행</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">펜 충전 상태</string>
+    <string name="pen_charge_channel_alert">펜 충전 알림</string>
+    <string name="pen_charge_channel_start">펜 충전 시작됨</string>
+    <string name="pen_charge_status_title">스타일러스 충전 중</string>
+    <string name="pen_charge_started_title">스타일러스 충전이 시작됨</string>
+    <string name="pen_charge_level">배터리 %d%%</string>
+    <string name="pen_charge_in_progress">충전 중</string>
+    <string name="pen_charge_not_charging_title">스타일러스가 충전되지 않음</string>
+    <string name="pen_charge_not_charging_text">스타일러스가 부착되었지만 충전되지 않습니다. 위치를 조정해 보세요.</string>
 
 </resources>

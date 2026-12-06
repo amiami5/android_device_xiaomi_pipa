@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Ambil tangkapan layar</string>
     <string name="stylus_button_action_launch_app">Buka aplikasi…</string>
     <string name="stylus_button_action_launch_app_summary">Buka %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Status pengisian daya pena</string>
+    <string name="pen_charge_channel_alert">Peringatan pengisian daya pena</string>
+    <string name="pen_charge_channel_start">Pengisian daya pena dimulai</string>
+    <string name="pen_charge_status_title">Mengisi daya stylus</string>
+    <string name="pen_charge_started_title">Pengisian daya stylus dimulai</string>
+    <string name="pen_charge_level">Baterai %d%%</string>
+    <string name="pen_charge_in_progress">Mengisi daya</string>
+    <string name="pen_charge_not_charging_title">Stylus tidak mengisi daya</string>
+    <string name="pen_charge_not_charging_text">Stylus terpasang tetapi tidak mengisi daya. Coba sesuaikan posisinya.</string>
 
 </resources>

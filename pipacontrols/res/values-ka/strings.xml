@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">კლავიატურის მონიტორინგი ჩართულია</string>
     <string name="keyboard_status_disabled">კლავიატურის მონიტორინგი გამორთულია</string>
     <string name="keyboard_footer_status">სტატუსი: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">გვერდითი ღილაკები</string>
+    <string name="stylus_button_upper_title">ზედა ღილაკი</string>
+    <string name="stylus_button_lower_title">ქვედა ღილაკი</string>
+    <string name="stylus_button_action_dialog_title">აირჩიეთ ღილაკის მოქმედება</string>
+    <string name="stylus_button_select_app_title">აირჩიეთ გასაშვები აპი</string>
+    <string name="stylus_button_action_none">გამორთულია</string>
+    <string name="stylus_button_action_page_up">გვერდი ზევით</string>
+    <string name="stylus_button_action_page_down">გვერდი ქვევით</string>
+    <string name="stylus_button_action_volume_up">ხმის აწევა</string>
+    <string name="stylus_button_action_volume_down">ხმის დაწევა</string>
+    <string name="stylus_button_action_media_play_pause">მედიის დაკვრა / პაუზა</string>
+    <string name="stylus_button_action_media_next">შემდეგი ტრეკი</string>
+    <string name="stylus_button_action_media_previous">წინა ტრეკი</string>
+    <string name="stylus_button_action_back">უკან</string>
+    <string name="stylus_button_action_home">მთავარი</string>
+    <string name="stylus_button_action_screenshot">ეკრანის ანაბეჭდის გადაღება</string>
+    <string name="stylus_button_action_launch_app">აპის გაშვება…</string>
+    <string name="stylus_button_action_launch_app_summary">%s-ის გაშვება</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">კალმის დატენვის სტატუსი</string>
+    <string name="pen_charge_channel_alert">კალმის დატენვის შეტყობინებები</string>
+    <string name="pen_charge_channel_start">კალმის დატენვა დაიწყო</string>
+    <string name="pen_charge_status_title">სტილუსის დატენვა</string>
+    <string name="pen_charge_started_title">სტილუსის დატენვა დაიწყო</string>
+    <string name="pen_charge_level">ბატარეა %d%%</string>
+    <string name="pen_charge_in_progress">იტენება</string>
+    <string name="pen_charge_not_charging_title">სტილუსი არ იტენება</string>
+    <string name="pen_charge_not_charging_text">სტილუსი მიმაგრებულია, მაგრამ არ იტენება. სცადეთ მისი მდებარეობის გასწორება.</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Sledování klávesnice povoleno</string>
     <string name="keyboard_status_disabled">Sledování klávesnice zakázáno</string>
     <string name="keyboard_footer_status">Stav: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Boční tlačítka</string>
+    <string name="stylus_button_upper_title">Horní tlačítko</string>
+    <string name="stylus_button_lower_title">Dolní tlačítko</string>
+    <string name="stylus_button_action_dialog_title">Vybrat akci tlačítka</string>
+    <string name="stylus_button_select_app_title">Vybrat aplikaci ke spuštění</string>
+    <string name="stylus_button_action_none">Zakázáno</string>
+    <string name="stylus_button_action_page_up">Stránka nahoru</string>
+    <string name="stylus_button_action_page_down">Stránka dolů</string>
+    <string name="stylus_button_action_volume_up">Zvýšit hlasitost</string>
+    <string name="stylus_button_action_volume_down">Snížit hlasitost</string>
+    <string name="stylus_button_action_media_play_pause">Přehrát / Pozastavit</string>
+    <string name="stylus_button_action_media_next">Další skladba</string>
+    <string name="stylus_button_action_media_previous">Předchozí skladba</string>
+    <string name="stylus_button_action_back">Zpět</string>
+    <string name="stylus_button_action_home">Domů</string>
+    <string name="stylus_button_action_screenshot">Pořídit snímek obrazovky</string>
+    <string name="stylus_button_action_launch_app">Spustit aplikaci…</string>
+    <string name="stylus_button_action_launch_app_summary">Spustit %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Stav nabíjení pera</string>
+    <string name="pen_charge_channel_alert">Upozornění na nabíjení pera</string>
+    <string name="pen_charge_channel_start">Nabíjení pera zahájeno</string>
+    <string name="pen_charge_status_title">Nabíjení stylusu</string>
+    <string name="pen_charge_started_title">Nabíjení stylusu zahájeno</string>
+    <string name="pen_charge_level">Baterie %d%%</string>
+    <string name="pen_charge_in_progress">Nabíjení</string>
+    <string name="pen_charge_not_charging_title">Stylus se nenabíjí</string>
+    <string name="pen_charge_not_charging_text">Stylus je připojen, ale nenabíjí se. Zkuste upravit jeho polohu.</string>
 
 </resources>

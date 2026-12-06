@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Tomar captura de pantalla</string>
     <string name="stylus_button_action_launch_app">Abrir aplicación…</string>
     <string name="stylus_button_action_launch_app_summary">Abrir %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Estado de carga del lápiz</string>
+    <string name="pen_charge_channel_alert">Alertas de carga del lápiz</string>
+    <string name="pen_charge_channel_start">Carga del lápiz iniciada</string>
+    <string name="pen_charge_status_title">Cargando lápiz óptico</string>
+    <string name="pen_charge_started_title">Se inició la carga del lápiz óptico</string>
+    <string name="pen_charge_level">Batería %d%%</string>
+    <string name="pen_charge_in_progress">Cargando</string>
+    <string name="pen_charge_not_charging_title">El lápiz óptico no se está cargando</string>
+    <string name="pen_charge_not_charging_text">El lápiz óptico está acoplado pero no se carga. Intente ajustar su posición.</string>
 
 </resources>

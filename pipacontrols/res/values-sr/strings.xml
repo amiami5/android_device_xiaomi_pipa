@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Надзор тастатуре је омогућен</string>
     <string name="keyboard_status_disabled">Надзор тастатуре је онемогућен</string>
     <string name="keyboard_footer_status">Статус: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Бочна дугмад</string>
+    <string name="stylus_button_upper_title">Горње дугме</string>
+    <string name="stylus_button_lower_title">Доње дугме</string>
+    <string name="stylus_button_action_dialog_title">Изаберите радњу дугмета</string>
+    <string name="stylus_button_select_app_title">Изаберите апликацију за покретање</string>
+    <string name="stylus_button_action_none">Онемогућено</string>
+    <string name="stylus_button_action_page_up">Страница горе</string>
+    <string name="stylus_button_action_page_down">Страница доле</string>
+    <string name="stylus_button_action_volume_up">Појачај звук</string>
+    <string name="stylus_button_action_volume_down">Смањи звук</string>
+    <string name="stylus_button_action_media_play_pause">Пусти / Паузирај</string>
+    <string name="stylus_button_action_media_next">Следећа нумера</string>
+    <string name="stylus_button_action_media_previous">Претходна нумера</string>
+    <string name="stylus_button_action_back">Назад</string>
+    <string name="stylus_button_action_home">Почетна</string>
+    <string name="stylus_button_action_screenshot">Направи снимак екрана</string>
+    <string name="stylus_button_action_launch_app">Покрени апликацију…</string>
+    <string name="stylus_button_action_launch_app_summary">Покрени %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Статус пуњења оловке</string>
+    <string name="pen_charge_channel_alert">Обавештења о пуњењу оловке</string>
+    <string name="pen_charge_channel_start">Пуњење оловке је почело</string>
+    <string name="pen_charge_status_title">Пуњење оловке</string>
+    <string name="pen_charge_started_title">Пуњење оловке је почело</string>
+    <string name="pen_charge_level">Батерија %d%%</string>
+    <string name="pen_charge_in_progress">Пуњење</string>
+    <string name="pen_charge_not_charging_title">Оловка се не пуни</string>
+    <string name="pen_charge_not_charging_text">Оловка је причвршћена, али се не пуни. Покушајте да прилагодите њен положај.</string>
 
 </resources>

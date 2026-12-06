@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">التقاط لقطة شاشة</string>
     <string name="stylus_button_action_launch_app">تشغيل تطبيق…</string>
     <string name="stylus_button_action_launch_app_summary">تشغيل %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">حالة شحن القلم</string>
+    <string name="pen_charge_channel_alert">تنبيهات شحن القلم</string>
+    <string name="pen_charge_channel_start">بدء شحن القلم</string>
+    <string name="pen_charge_status_title">جارٍ شحن القلم</string>
+    <string name="pen_charge_started_title">بدأ شحن القلم</string>
+    <string name="pen_charge_level">البطارية %d%%</string>
+    <string name="pen_charge_in_progress">جارٍ الشحن</string>
+    <string name="pen_charge_not_charging_title">القلم لا يشحن</string>
+    <string name="pen_charge_not_charging_text">القلم متصل ولكنه لا يشحن. حاول تعديل موضعه.</string>
 
 </resources>

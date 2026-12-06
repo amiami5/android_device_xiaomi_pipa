@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Spremljanje tipkovnice omogočeno</string>
     <string name="keyboard_status_disabled">Spremljanje tipkovnice onemogočeno</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Stranski gumbi</string>
+    <string name="stylus_button_upper_title">Zgornji gumb</string>
+    <string name="stylus_button_lower_title">Spodnji gumb</string>
+    <string name="stylus_button_action_dialog_title">Izberite dejanje gumba</string>
+    <string name="stylus_button_select_app_title">Izberite aplikacijo za zagon</string>
+    <string name="stylus_button_action_none">Onemogočeno</string>
+    <string name="stylus_button_action_page_up">Stran gor</string>
+    <string name="stylus_button_action_page_down">Stran dol</string>
+    <string name="stylus_button_action_volume_up">Povečaj glasnost</string>
+    <string name="stylus_button_action_volume_down">Zmanjšaj glasnost</string>
+    <string name="stylus_button_action_media_play_pause">Predvajaj / Začasno ustavi</string>
+    <string name="stylus_button_action_media_next">Naslednja skladba</string>
+    <string name="stylus_button_action_media_previous">Prejšnja skladba</string>
+    <string name="stylus_button_action_back">Nazaj</string>
+    <string name="stylus_button_action_home">Domov</string>
+    <string name="stylus_button_action_screenshot">Posnemi zaslon</string>
+    <string name="stylus_button_action_launch_app">Zaženi aplikacijo…</string>
+    <string name="stylus_button_action_launch_app_summary">Zaženi %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Stanje polnjenja pisala</string>
+    <string name="pen_charge_channel_alert">Opozorila o polnjenju pisala</string>
+    <string name="pen_charge_channel_start">Polnjenje pisala se je začelo</string>
+    <string name="pen_charge_status_title">Polnjenje pisala</string>
+    <string name="pen_charge_started_title">Polnjenje pisala se je začelo</string>
+    <string name="pen_charge_level">Baterija %d%%</string>
+    <string name="pen_charge_in_progress">Polnjenje</string>
+    <string name="pen_charge_not_charging_title">Pisalo se ne polni</string>
+    <string name="pen_charge_not_charging_text">Pisalo je pritrjeno, vendar se ne polni. Poskusite prilagoditi njegov položaj.</string>
 
 </resources>

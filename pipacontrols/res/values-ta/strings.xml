@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">விசைப்பலகை கண்காணிப்பு இயக்கப்பட்டது</string>
     <string name="keyboard_status_disabled">விசைப்பலகை கண்காணிப்பு முடக்கப்பட்டுள்ளது</string>
     <string name="keyboard_footer_status">நிலை: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">பக்கவாட்டுப் பொத்தான்கள்</string>
+    <string name="stylus_button_upper_title">மேல் பொத்தான்</string>
+    <string name="stylus_button_lower_title">கீழ் பொத்தான்</string>
+    <string name="stylus_button_action_dialog_title">பொத்தான் செயலைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="stylus_button_select_app_title">திறக்க வேண்டிய செயலியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="stylus_button_action_none">முடக்கப்பட்டது</string>
+    <string name="stylus_button_action_page_up">பக்கம் மேல்</string>
+    <string name="stylus_button_action_page_down">பக்கம் கீழ்</string>
+    <string name="stylus_button_action_volume_up">ஒலியளவைக் கூட்டு</string>
+    <string name="stylus_button_action_volume_down">ஒலியளவைக் குறை</string>
+    <string name="stylus_button_action_media_play_pause">மீடியா இயக்கு / இடைநிறுத்து</string>
+    <string name="stylus_button_action_media_next">அடுத்த மீடியா</string>
+    <string name="stylus_button_action_media_previous">முந்தைய மீடியா</string>
+    <string name="stylus_button_action_back">பின்செல்</string>
+    <string name="stylus_button_action_home">முகப்பு</string>
+    <string name="stylus_button_action_screenshot">திரைப்படம் எடு</string>
+    <string name="stylus_button_action_launch_app">செயலியைத் திற…</string>
+    <string name="stylus_button_action_launch_app_summary">%s செயலியைத் திற</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">பேனா சார்ஜிங் நிலை</string>
+    <string name="pen_charge_channel_alert">பேனா சார்ஜிங் எச்சரிக்கைகள்</string>
+    <string name="pen_charge_channel_start">பேனா சார்ஜிங் தொடங்கியது</string>
+    <string name="pen_charge_status_title">ஸ்டைலஸ் சார்ஜ் ஆகிறது</string>
+    <string name="pen_charge_started_title">ஸ்டைலஸ் சார்ஜிங் தொடங்கியது</string>
+    <string name="pen_charge_level">பேட்டரி %d%%</string>
+    <string name="pen_charge_in_progress">சார்ஜ் ஆகிறது</string>
+    <string name="pen_charge_not_charging_title">ஸ்டைலஸ் சார்ஜ் ஆகவில்லை</string>
+    <string name="pen_charge_not_charging_text">ஸ்டைலஸ் இணைக்கப்பட்டுள்ளது ஆனால் சார்ஜ் ஆகவில்லை. அதன் நிலையைச் சரிசெய்யவும்.</string>
 
 </resources>

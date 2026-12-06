@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Acquisisci screenshot</string>
     <string name="stylus_button_action_launch_app">Avvia app…</string>
     <string name="stylus_button_action_launch_app_summary">Avvia %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Stato di ricarica della penna</string>
+    <string name="pen_charge_channel_alert">Avvisi di ricarica della penna</string>
+    <string name="pen_charge_channel_start">Ricarica della penna avviata</string>
+    <string name="pen_charge_status_title">Ricarica stilo in corso</string>
+    <string name="pen_charge_started_title">Ricarica dello stilo avviata</string>
+    <string name="pen_charge_level">Batteria %d%%</string>
+    <string name="pen_charge_in_progress">In carica</string>
+    <string name="pen_charge_not_charging_title">Lo stilo non si sta caricando</string>
+    <string name="pen_charge_not_charging_text">Lo stilo è collegato ma non si carica. Prova a regolarne la posizione.</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Klaviatūros stebėjimas įjungtas</string>
     <string name="keyboard_status_disabled">Klaviatūros stebėjimas išjungtas</string>
     <string name="keyboard_footer_status">Būsena: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Šoniniai mygtukai</string>
+    <string name="stylus_button_upper_title">Viršutinis mygtukas</string>
+    <string name="stylus_button_lower_title">Apatinis mygtukas</string>
+    <string name="stylus_button_action_dialog_title">Pasirinkti mygtuko veiksmą</string>
+    <string name="stylus_button_select_app_title">Pasirinkti paleidžiamą programą</string>
+    <string name="stylus_button_action_none">Išjungta</string>
+    <string name="stylus_button_action_page_up">Puslapis aukštyn</string>
+    <string name="stylus_button_action_page_down">Puslapis žemyn</string>
+    <string name="stylus_button_action_volume_up">Padidinti garsumą</string>
+    <string name="stylus_button_action_volume_down">Sumažinti garsumą</string>
+    <string name="stylus_button_action_media_play_pause">Leisti / Pristabdyti mediją</string>
+    <string name="stylus_button_action_media_next">Kitas takelis</string>
+    <string name="stylus_button_action_media_previous">Ankstesnis takelis</string>
+    <string name="stylus_button_action_back">Atgal</string>
+    <string name="stylus_button_action_home">Pradžia</string>
+    <string name="stylus_button_action_screenshot">Padaryti ekrano kopiją</string>
+    <string name="stylus_button_action_launch_app">Paleisti programą…</string>
+    <string name="stylus_button_action_launch_app_summary">Paleisti %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Rašiklio įkrovimo būsena</string>
+    <string name="pen_charge_channel_alert">Rašiklio įkrovimo įspėjimai</string>
+    <string name="pen_charge_channel_start">Pradėtas rašiklio įkrovimas</string>
+    <string name="pen_charge_status_title">Įkraunamas rašiklis</string>
+    <string name="pen_charge_started_title">Pradėtas rašiklio įkrovimas</string>
+    <string name="pen_charge_level">Akumuliatorius %d%%</string>
+    <string name="pen_charge_in_progress">Įkraunama</string>
+    <string name="pen_charge_not_charging_title">Rašiklis neįkraunamas</string>
+    <string name="pen_charge_not_charging_text">Rašiklis prijungtas, bet neįkraunamas. Pabandykite pakoreguoti jo padėtį.</string>
 
 </resources>

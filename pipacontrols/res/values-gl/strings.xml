@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Monitorización do teclado activada</string>
     <string name="keyboard_status_disabled">Monitorización do teclado desactivada</string>
     <string name="keyboard_footer_status">Estado: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Botóns laterais</string>
+    <string name="stylus_button_upper_title">Botón superior</string>
+    <string name="stylus_button_lower_title">Botón inferior</string>
+    <string name="stylus_button_action_dialog_title">Seleccionar acción do botón</string>
+    <string name="stylus_button_select_app_title">Seleccionar aplicación para iniciar</string>
+    <string name="stylus_button_action_none">Desactivado</string>
+    <string name="stylus_button_action_page_up">Páxina arriba</string>
+    <string name="stylus_button_action_page_down">Páxina abaixo</string>
+    <string name="stylus_button_action_volume_up">Subir volume</string>
+    <string name="stylus_button_action_volume_down">Baixar volume</string>
+    <string name="stylus_button_action_media_play_pause">Reproducir / Pausar</string>
+    <string name="stylus_button_action_media_next">Seguinte pista</string>
+    <string name="stylus_button_action_media_previous">Pista anterior</string>
+    <string name="stylus_button_action_back">Atrás</string>
+    <string name="stylus_button_action_home">Inicio</string>
+    <string name="stylus_button_action_screenshot">Facer captura de pantalla</string>
+    <string name="stylus_button_action_launch_app">Iniciar aplicación…</string>
+    <string name="stylus_button_action_launch_app_summary">Iniciar %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Estado de carga do lapis</string>
+    <string name="pen_charge_channel_alert">Alertas de carga do lapis</string>
+    <string name="pen_charge_channel_start">Iniciouse a carga do lapis</string>
+    <string name="pen_charge_status_title">Cargando o lapis óptico</string>
+    <string name="pen_charge_started_title">Iniciouse a carga do lapis óptico</string>
+    <string name="pen_charge_level">Batería %d%%</string>
+    <string name="pen_charge_in_progress">Cargando</string>
+    <string name="pen_charge_not_charging_title">O lapis óptico non está a cargar</string>
+    <string name="pen_charge_not_charging_text">O lapis óptico está acoplado pero non carga. Tenta axustar a súa posición.</string>
 
 </resources>

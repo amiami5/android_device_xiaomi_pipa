@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Lyklaborðseftirlit virkt</string>
     <string name="keyboard_status_disabled">Lyklaborðseftirlit óvirkt</string>
     <string name="keyboard_footer_status">Staða: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Hliðarhnappar</string>
+    <string name="stylus_button_upper_title">Efri hnappur</string>
+    <string name="stylus_button_lower_title">Neðri hnappur</string>
+    <string name="stylus_button_action_dialog_title">Velja aðgerð hnapps</string>
+    <string name="stylus_button_select_app_title">Velja forrit til að ræsa</string>
+    <string name="stylus_button_action_none">Óvirkt</string>
+    <string name="stylus_button_action_page_up">Síða upp</string>
+    <string name="stylus_button_action_page_down">Síða niður</string>
+    <string name="stylus_button_action_volume_up">Hækka hljóðstyrk</string>
+    <string name="stylus_button_action_volume_down">Lækka hljóðstyrk</string>
+    <string name="stylus_button_action_media_play_pause">Spila / gera hlé á miðli</string>
+    <string name="stylus_button_action_media_next">Næsta lag</string>
+    <string name="stylus_button_action_media_previous">Fyrra lag</string>
+    <string name="stylus_button_action_back">Til baka</string>
+    <string name="stylus_button_action_home">Heim</string>
+    <string name="stylus_button_action_screenshot">Taka skjámynd</string>
+    <string name="stylus_button_action_launch_app">Ræsa forrit…</string>
+    <string name="stylus_button_action_launch_app_summary">Ræsa %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Hleðslustaða penna</string>
+    <string name="pen_charge_channel_alert">Hleðsluviðvaranir penna</string>
+    <string name="pen_charge_channel_start">Hleðsla penna hófst</string>
+    <string name="pen_charge_status_title">Hleður snertipenna</string>
+    <string name="pen_charge_started_title">Hleðsla snertipenna hófst</string>
+    <string name="pen_charge_level">Rafhlaða %d%%</string>
+    <string name="pen_charge_in_progress">Hleður</string>
+    <string name="pen_charge_not_charging_title">Snertipenni hleður ekki</string>
+    <string name="pen_charge_not_charging_text">Snertipenninn er festur en hleður ekki. Reyndu að laga staðsetningu hans.</string>
 
 </resources>

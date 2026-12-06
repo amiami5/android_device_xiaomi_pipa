@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Овозможено е следење на тастатурата</string>
     <string name="keyboard_status_disabled">Следењето на тастатурата е оневозможено</string>
     <string name="keyboard_footer_status">Статус: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Странични копчиња</string>
+    <string name="stylus_button_upper_title">Горно копче</string>
+    <string name="stylus_button_lower_title">Долно копче</string>
+    <string name="stylus_button_action_dialog_title">Изберете дејство на копчето</string>
+    <string name="stylus_button_select_app_title">Изберете апликација за стартување</string>
+    <string name="stylus_button_action_none">Оневозможено</string>
+    <string name="stylus_button_action_page_up">Страница нагоре</string>
+    <string name="stylus_button_action_page_down">Страница надолу</string>
+    <string name="stylus_button_action_volume_up">Зголеми јачина</string>
+    <string name="stylus_button_action_volume_down">Намали јачина</string>
+    <string name="stylus_button_action_media_play_pause">Пушти / Паузирај</string>
+    <string name="stylus_button_action_media_next">Следна песна</string>
+    <string name="stylus_button_action_media_previous">Претходна песна</string>
+    <string name="stylus_button_action_back">Назад</string>
+    <string name="stylus_button_action_home">Почеток</string>
+    <string name="stylus_button_action_screenshot">Направи слика од екранот</string>
+    <string name="stylus_button_action_launch_app">Стартувај апликација…</string>
+    <string name="stylus_button_action_launch_app_summary">Стартувај %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Статус на полнење на пенкалото</string>
+    <string name="pen_charge_channel_alert">Известувања за полнење на пенкалото</string>
+    <string name="pen_charge_channel_start">Полнењето на пенкалото започна</string>
+    <string name="pen_charge_status_title">Се полни пенкалото</string>
+    <string name="pen_charge_started_title">Полнењето на пенкалото започна</string>
+    <string name="pen_charge_level">Батерија %d%%</string>
+    <string name="pen_charge_in_progress">Се полни</string>
+    <string name="pen_charge_not_charging_title">Пенкалото не се полни</string>
+    <string name="pen_charge_not_charging_text">Пенкалото е прикачено, но не се полни. Обидете се да ја прилагодите неговата положба.</string>
 
 </resources>

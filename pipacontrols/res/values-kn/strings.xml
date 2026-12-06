@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">ಕೀಬೋರ್ಡ್ ಮೇಲ್ವಿಚಾರಣೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</string>
     <string name="keyboard_status_disabled">ಕೀಬೋರ್ಡ್ ಮೇಲ್ವಿಚಾರಣೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</string>
     <string name="keyboard_footer_status">ಸ್ಥಿತಿ: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">ಬದಿಯ ಬಟನ್‌ಗಳು</string>
+    <string name="stylus_button_upper_title">ಮೇಲಿನ ಬಟನ್</string>
+    <string name="stylus_button_lower_title">ಕೆಳಗಿನ ಬಟನ್</string>
+    <string name="stylus_button_action_dialog_title">ಬಟನ್ ಕ್ರಿಯೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="stylus_button_select_app_title">ಪ್ರಾರಂಭಿಸಲು ಆ್ಯಪ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="stylus_button_action_none">ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="stylus_button_action_page_up">ಪುಟ ಮೇಲಕ್ಕೆ</string>
+    <string name="stylus_button_action_page_down">ಪುಟ ಕೆಳಕ್ಕೆ</string>
+    <string name="stylus_button_action_volume_up">ವಾಲ್ಯೂಮ್ ಹೆಚ್ಚಿಸಿ</string>
+    <string name="stylus_button_action_volume_down">ವಾಲ್ಯೂಮ್ ಕಡಿಮೆ ಮಾಡಿ</string>
+    <string name="stylus_button_action_media_play_pause">ಮಾಧ್ಯಮ ಪ್ಲೇ / ವಿರಾಮ</string>
+    <string name="stylus_button_action_media_next">ಮುಂದಿನ ಮಾಧ್ಯಮ</string>
+    <string name="stylus_button_action_media_previous">ಹಿಂದಿನ ಮಾಧ್ಯಮ</string>
+    <string name="stylus_button_action_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="stylus_button_action_home">ಮುಖಪುಟ</string>
+    <string name="stylus_button_action_screenshot">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆಯಿರಿ</string>
+    <string name="stylus_button_action_launch_app">ಆ್ಯಪ್ ಪ್ರಾರಂಭಿಸಿ…</string>
+    <string name="stylus_button_action_launch_app_summary">%s ಪ್ರಾರಂಭಿಸಿ</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">ಪೆನ್ ಚಾರ್ಜಿಂಗ್ ಸ್ಥಿತಿ</string>
+    <string name="pen_charge_channel_alert">ಪೆನ್ ಚಾರ್ಜಿಂಗ್ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="pen_charge_channel_start">ಪೆನ್ ಚಾರ್ಜಿಂಗ್ ಪ್ರಾರಂಭವಾಗಿದೆ</string>
+    <string name="pen_charge_status_title">ಸ್ಟೈಲಸ್ ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="pen_charge_started_title">ಸ್ಟೈಲಸ್ ಚಾರ್ಜಿಂಗ್ ಪ್ರಾರಂಭವಾಗಿದೆ</string>
+    <string name="pen_charge_level">ಬ್ಯಾಟರಿ %d%%</string>
+    <string name="pen_charge_in_progress">ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="pen_charge_not_charging_title">ಸ್ಟೈಲಸ್ ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ</string>
+    <string name="pen_charge_not_charging_text">ಸ್ಟೈಲಸ್ ಲಗತ್ತಿಸಲಾಗಿದೆ ಆದರೆ ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ. ಅದರ ಸ್ಥಾನವನ್ನು ಸರಿಹೊಂದಿಸಲು ಪ್ರಯತ್ನಿಸಿ.</string>
 
 </resources>

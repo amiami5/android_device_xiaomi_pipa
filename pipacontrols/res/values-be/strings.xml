@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Маніторынг клавіятуры ўключаны</string>
     <string name="keyboard_status_disabled">Маніторынг клавіятуры адключаны</string>
     <string name="keyboard_footer_status">Статус: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Бакавыя кнопкі</string>
+    <string name="stylus_button_upper_title">Верхняя кнопка</string>
+    <string name="stylus_button_lower_title">Ніжняя кнопка</string>
+    <string name="stylus_button_action_dialog_title">Выберыце дзеянне кнопкі</string>
+    <string name="stylus_button_select_app_title">Выберыце праграму для запуску</string>
+    <string name="stylus_button_action_none">Адключана</string>
+    <string name="stylus_button_action_page_up">Старонка ўверх</string>
+    <string name="stylus_button_action_page_down">Старонка ўніз</string>
+    <string name="stylus_button_action_volume_up">Павялічыць гучнасць</string>
+    <string name="stylus_button_action_volume_down">Паменшыць гучнасць</string>
+    <string name="stylus_button_action_media_play_pause">Прайграванне / Паўза</string>
+    <string name="stylus_button_action_media_next">Наступны трэк</string>
+    <string name="stylus_button_action_media_previous">Папярэдні трэк</string>
+    <string name="stylus_button_action_back">Назад</string>
+    <string name="stylus_button_action_home">Дадому</string>
+    <string name="stylus_button_action_screenshot">Зрабіць скрыншот</string>
+    <string name="stylus_button_action_launch_app">Запусціць праграму…</string>
+    <string name="stylus_button_action_launch_app_summary">Запусціць %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Стан зарадкі пяра</string>
+    <string name="pen_charge_channel_alert">Апавяшчэнні аб зарадцы пяра</string>
+    <string name="pen_charge_channel_start">Зарадка пяра пачата</string>
+    <string name="pen_charge_status_title">Зарадка стылуса</string>
+    <string name="pen_charge_started_title">Зарадка стылуса пачалася</string>
+    <string name="pen_charge_level">Батарэя %d%%</string>
+    <string name="pen_charge_in_progress">Зарадка</string>
+    <string name="pen_charge_not_charging_title">Стылус не зараджаецца</string>
+    <string name="pen_charge_not_charging_text">Стылус прымацаваны, але не зараджаецца. Паспрабуйце змяніць яго становішча.</string>
 
 </resources>

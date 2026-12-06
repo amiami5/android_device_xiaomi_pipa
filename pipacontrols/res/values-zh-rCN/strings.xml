@@ -60,5 +60,15 @@
     <string name="stylus_button_action_screenshot">截屏</string>
     <string name="stylus_button_action_launch_app">启动应用…</string>
     <string name="stylus_button_action_launch_app_summary">启动 %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">触控笔充电状态</string>
+    <string name="pen_charge_channel_alert">触控笔充电提醒</string>
+    <string name="pen_charge_channel_start">触控笔开始充电</string>
+    <string name="pen_charge_status_title">正在为触控笔充电</string>
+    <string name="pen_charge_started_title">触控笔已开始充电</string>
+    <string name="pen_charge_level">电量 %d%%</string>
+    <string name="pen_charge_in_progress">正在充电</string>
+    <string name="pen_charge_not_charging_title">触控笔未充电</string>
+    <string name="pen_charge_not_charging_text">触控笔已吸附但未充电。请尝试调整其位置。</string>
 
 </resources>

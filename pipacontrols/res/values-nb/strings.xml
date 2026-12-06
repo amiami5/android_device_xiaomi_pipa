@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Tastaturovervåking aktivert</string>
     <string name="keyboard_status_disabled">Tastaturovervåking deaktivert</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Sideknapper</string>
+    <string name="stylus_button_upper_title">Øvre knapp</string>
+    <string name="stylus_button_lower_title">Nedre knapp</string>
+    <string name="stylus_button_action_dialog_title">Velg knappehandling</string>
+    <string name="stylus_button_select_app_title">Velg app å åpne</string>
+    <string name="stylus_button_action_none">Deaktivert</string>
+    <string name="stylus_button_action_page_up">Side opp</string>
+    <string name="stylus_button_action_page_down">Side ned</string>
+    <string name="stylus_button_action_volume_up">Volum opp</string>
+    <string name="stylus_button_action_volume_down">Volum ned</string>
+    <string name="stylus_button_action_media_play_pause">Spill av / Sett på pause</string>
+    <string name="stylus_button_action_media_next">Neste spor</string>
+    <string name="stylus_button_action_media_previous">Forrige spor</string>
+    <string name="stylus_button_action_back">Tilbake</string>
+    <string name="stylus_button_action_home">Hjem</string>
+    <string name="stylus_button_action_screenshot">Ta skjermbilde</string>
+    <string name="stylus_button_action_launch_app">Åpne app…</string>
+    <string name="stylus_button_action_launch_app_summary">Åpne %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Ladestatus for penn</string>
+    <string name="pen_charge_channel_alert">Ladevarsler for penn</string>
+    <string name="pen_charge_channel_start">Lading av penn startet</string>
+    <string name="pen_charge_status_title">Lader pekepenn</string>
+    <string name="pen_charge_started_title">Lading av pekepenn startet</string>
+    <string name="pen_charge_level">Batteri %d%%</string>
+    <string name="pen_charge_in_progress">Lader</string>
+    <string name="pen_charge_not_charging_title">Pekepennen lader ikke</string>
+    <string name="pen_charge_not_charging_text">Pekepennen er festet, men lader ikke. Prøv å justere posisjonen.</string>
 
 </resources>

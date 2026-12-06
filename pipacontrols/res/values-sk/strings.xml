@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Monitorovanie klávesnice je povolené</string>
     <string name="keyboard_status_disabled">Monitorovanie klávesnice je vypnuté</string>
     <string name="keyboard_footer_status">Stav: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Bočné tlačidlá</string>
+    <string name="stylus_button_upper_title">Horné tlačidlo</string>
+    <string name="stylus_button_lower_title">Dolné tlačidlo</string>
+    <string name="stylus_button_action_dialog_title">Vybrať akciu tlačidla</string>
+    <string name="stylus_button_select_app_title">Vybrať aplikáciu na spustenie</string>
+    <string name="stylus_button_action_none">Vypnuté</string>
+    <string name="stylus_button_action_page_up">Stránka hore</string>
+    <string name="stylus_button_action_page_down">Stránka dole</string>
+    <string name="stylus_button_action_volume_up">Zvýšiť hlasitosť</string>
+    <string name="stylus_button_action_volume_down">Znížiť hlasitosť</string>
+    <string name="stylus_button_action_media_play_pause">Prehrať / Pozastaviť médiá</string>
+    <string name="stylus_button_action_media_next">Ďalšia skladba</string>
+    <string name="stylus_button_action_media_previous">Predchádzajúca skladba</string>
+    <string name="stylus_button_action_back">Späť</string>
+    <string name="stylus_button_action_home">Domov</string>
+    <string name="stylus_button_action_screenshot">Vytvoriť snímku obrazovky</string>
+    <string name="stylus_button_action_launch_app">Spustiť aplikáciu…</string>
+    <string name="stylus_button_action_launch_app_summary">Spustiť %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Stav nabíjania pera</string>
+    <string name="pen_charge_channel_alert">Upozornenia na nabíjanie pera</string>
+    <string name="pen_charge_channel_start">Nabíjanie pera sa začalo</string>
+    <string name="pen_charge_status_title">Nabíjanie stylusu</string>
+    <string name="pen_charge_started_title">Nabíjanie stylusu sa začalo</string>
+    <string name="pen_charge_level">Batéria %d%%</string>
+    <string name="pen_charge_in_progress">Nabíja sa</string>
+    <string name="pen_charge_not_charging_title">Stylus sa nenabíja</string>
+    <string name="pen_charge_not_charging_text">Stylus je pripojený, ale nenabíja sa. Skúste upraviť jeho polohu.</string>
 
 </resources>

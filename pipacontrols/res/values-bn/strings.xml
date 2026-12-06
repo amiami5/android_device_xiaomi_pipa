@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">কীবোর্ড পর্যবেক্ষণ সক্ষম</string>
     <string name="keyboard_status_disabled">কীবোর্ড মনিটরিং অক্ষম</string>
     <string name="keyboard_footer_status">অবস্থা: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">সাইড বোতাম</string>
+    <string name="stylus_button_upper_title">উপরের বোতাম</string>
+    <string name="stylus_button_lower_title">নিচের বোতাম</string>
+    <string name="stylus_button_action_dialog_title">বোতামের কাজ নির্বাচন করুন</string>
+    <string name="stylus_button_select_app_title">চালু করার জন্য অ্যাপ নির্বাচন করুন</string>
+    <string name="stylus_button_action_none">নিষ্ক্রিয়</string>
+    <string name="stylus_button_action_page_up">পেজ আপ</string>
+    <string name="stylus_button_action_page_down">পেজ ডাউন</string>
+    <string name="stylus_button_action_volume_up">ভলিউম বাড়ান</string>
+    <string name="stylus_button_action_volume_down">ভলিউম কমান</string>
+    <string name="stylus_button_action_media_play_pause">মিডিয়া প্লে / পজ</string>
+    <string name="stylus_button_action_media_next">পরবর্তী মিডিয়া</string>
+    <string name="stylus_button_action_media_previous">পূর্ববর্তী মিডিয়া</string>
+    <string name="stylus_button_action_back">পিছনে</string>
+    <string name="stylus_button_action_home">হোম</string>
+    <string name="stylus_button_action_screenshot">স্ক্রিনশট নিন</string>
+    <string name="stylus_button_action_launch_app">অ্যাপ চালু করুন…</string>
+    <string name="stylus_button_action_launch_app_summary">%s চালু করুন</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">পেন চার্জিং অবস্থা</string>
+    <string name="pen_charge_channel_alert">পেন চার্জিং সতর্কতা</string>
+    <string name="pen_charge_channel_start">পেন চার্জিং শুরু হয়েছে</string>
+    <string name="pen_charge_status_title">স্টাইলাস চার্জ হচ্ছে</string>
+    <string name="pen_charge_started_title">স্টাইলাস চার্জিং শুরু হয়েছে</string>
+    <string name="pen_charge_level">ব্যাটারি %d%%</string>
+    <string name="pen_charge_in_progress">চার্জ হচ্ছে</string>
+    <string name="pen_charge_not_charging_title">স্টাইলাস চার্জ হচ্ছে না</string>
+    <string name="pen_charge_not_charging_text">স্টাইলাস সংযুক্ত আছে কিন্তু চার্জ হচ্ছে না। এর অবস্থান ঠিক করার চেষ্টা করুন।</string>
 
 </resources>

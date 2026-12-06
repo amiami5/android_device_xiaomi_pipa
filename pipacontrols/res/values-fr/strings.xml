@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Prendre une capture d\'écran</string>
     <string name="stylus_button_action_launch_app">Lancer une application…</string>
     <string name="stylus_button_action_launch_app_summary">Lancer %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">État de charge du stylet</string>
+    <string name="pen_charge_channel_alert">Alertes de charge du stylet</string>
+    <string name="pen_charge_channel_start">Charge du stylet démarrée</string>
+    <string name="pen_charge_status_title">Charge du stylet en cours</string>
+    <string name="pen_charge_started_title">Charge du stylet démarrée</string>
+    <string name="pen_charge_level">Batterie %d%%</string>
+    <string name="pen_charge_in_progress">En charge</string>
+    <string name="pen_charge_not_charging_title">Le stylet ne charge pas</string>
+    <string name="pen_charge_not_charging_text">Le stylet est fixé mais ne charge pas. Essayez d\'ajuster sa position.</string>
 
 </resources>

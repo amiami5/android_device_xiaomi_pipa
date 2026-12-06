@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">કીબોર્ડ મોનિટરિંગ સક્ષમ</string>
     <string name="keyboard_status_disabled">કીબોર્ડ મોનિટરિંગ અક્ષમ છે</string>
     <string name="keyboard_footer_status">સ્થિતિ: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">સાઇડ બટનો</string>
+    <string name="stylus_button_upper_title">ઉપરનું બટન</string>
+    <string name="stylus_button_lower_title">નીચેનું બટન</string>
+    <string name="stylus_button_action_dialog_title">બટનની ક્રિયા પસંદ કરો</string>
+    <string name="stylus_button_select_app_title">લોન્ચ કરવા માટે એપ પસંદ કરો</string>
+    <string name="stylus_button_action_none">અક્ષમ</string>
+    <string name="stylus_button_action_page_up">પેજ અપ</string>
+    <string name="stylus_button_action_page_down">પેજ ડાઉન</string>
+    <string name="stylus_button_action_volume_up">વોલ્યુમ વધારો</string>
+    <string name="stylus_button_action_volume_down">વોલ્યુમ ઘટાડો</string>
+    <string name="stylus_button_action_media_play_pause">મીડિયા ચલાવો / થોભાવો</string>
+    <string name="stylus_button_action_media_next">આગળનું મીડિયા</string>
+    <string name="stylus_button_action_media_previous">પાછલું મીડિયા</string>
+    <string name="stylus_button_action_back">પાછળ</string>
+    <string name="stylus_button_action_home">હોમ</string>
+    <string name="stylus_button_action_screenshot">સ્ક્રીનશૉટ લો</string>
+    <string name="stylus_button_action_launch_app">એપ લોન્ચ કરો…</string>
+    <string name="stylus_button_action_launch_app_summary">%s લોન્ચ કરો</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">પેન ચાર્જિંગ સ્થિતિ</string>
+    <string name="pen_charge_channel_alert">પેન ચાર્જિંગ ચેતવણીઓ</string>
+    <string name="pen_charge_channel_start">પેન ચાર્જિંગ શરૂ થયું</string>
+    <string name="pen_charge_status_title">સ્ટાઇલસ ચાર્જ થઈ રહ્યું છે</string>
+    <string name="pen_charge_started_title">સ્ટાઇલસ ચાર્જિંગ શરૂ થયું</string>
+    <string name="pen_charge_level">બેટરી %d%%</string>
+    <string name="pen_charge_in_progress">ચાર્જ થઈ રહ્યું છે</string>
+    <string name="pen_charge_not_charging_title">સ્ટાઇલસ ચાર્જ થઈ રહ્યું નથી</string>
+    <string name="pen_charge_not_charging_text">સ્ટાઇલસ જોડાયેલ છે પરંતુ ચાર્જ થઈ રહ્યું નથી. તેની સ્થિતિ ગોઠવવાનો પ્રયાસ કરો.</string>
 
 </resources>

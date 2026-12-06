@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">ကီးဘုတ်စောင့်ကြည့်ခြင်းကို ဖွင့်ထားသည်။</string>
     <string name="keyboard_status_disabled">ကီးဘုတ်စောင့်ကြည့်ခြင်းကို ပိတ်ထားသည်။</string>
     <string name="keyboard_footer_status">အခြေအနေ- %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">ဘေးဘက် ခလုတ်များ</string>
+    <string name="stylus_button_upper_title">အပေါ် ခလုတ်</string>
+    <string name="stylus_button_lower_title">အောက် ခလုတ်</string>
+    <string name="stylus_button_action_dialog_title">ခလုတ် လုပ်ဆောင်ချက် ရွေးပါ</string>
+    <string name="stylus_button_select_app_title">ဖွင့်ရန် အက်ပ် ရွေးပါ</string>
+    <string name="stylus_button_action_none">ပိတ်ထားသည်</string>
+    <string name="stylus_button_action_page_up">စာမျက်နှာ အပေါ်သို့</string>
+    <string name="stylus_button_action_page_down">စာမျက်နှာ အောက်သို့</string>
+    <string name="stylus_button_action_volume_up">အသံချဲ့ရန်</string>
+    <string name="stylus_button_action_volume_down">အသံတိုးရန်</string>
+    <string name="stylus_button_action_media_play_pause">မီဒီယာ ဖွင့် / ခေတ္တရပ်</string>
+    <string name="stylus_button_action_media_next">နောက် မီဒီယာ</string>
+    <string name="stylus_button_action_media_previous">ယခင် မီဒီယာ</string>
+    <string name="stylus_button_action_back">နောက်သို့</string>
+    <string name="stylus_button_action_home">ပင်မ</string>
+    <string name="stylus_button_action_screenshot">ဖန်သားပြင် ဓာတ်ပုံရိုက်ရန်</string>
+    <string name="stylus_button_action_launch_app">အက်ပ် ဖွင့်ရန်…</string>
+    <string name="stylus_button_action_launch_app_summary">%s ကို ဖွင့်ရန်</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">ပင် အားသွင်းမှု အခြေအနေ</string>
+    <string name="pen_charge_channel_alert">ပင် အားသွင်းမှု သတိပေးချက်များ</string>
+    <string name="pen_charge_channel_start">ပင် အားသွင်းခြင်း စတင်ပါပြီ</string>
+    <string name="pen_charge_status_title">စတိုင်လပ်စ် အားသွင်းနေသည်</string>
+    <string name="pen_charge_started_title">စတိုင်လပ်စ် အားသွင်းခြင်း စတင်ပါပြီ</string>
+    <string name="pen_charge_level">ဘက်ထရီ %d%%</string>
+    <string name="pen_charge_in_progress">အားသွင်းနေသည်</string>
+    <string name="pen_charge_not_charging_title">စတိုင်လပ်စ် အားမသွင်းပါ</string>
+    <string name="pen_charge_not_charging_text">စတိုင်လပ်စ် ချိတ်ဆက်ထားသော်လည်း အားမသွင်းပါ။ ၎င်း၏ နေရာကို ချိန်ညှိကြည့်ပါ။</string>
 
 </resources>

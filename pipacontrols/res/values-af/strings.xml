@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Sleutelbordmonitering geaktiveer</string>
     <string name="keyboard_status_disabled">Sleutelbordmonitering gedeaktiveer</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Syknoppies</string>
+    <string name="stylus_button_upper_title">Boonste knoppie</string>
+    <string name="stylus_button_lower_title">Onderste knoppie</string>
+    <string name="stylus_button_action_dialog_title">Kies knoppie-aksie</string>
+    <string name="stylus_button_select_app_title">Kies program om oop te maak</string>
+    <string name="stylus_button_action_none">Gedeaktiveer</string>
+    <string name="stylus_button_action_page_up">Bladsy op</string>
+    <string name="stylus_button_action_page_down">Bladsy af</string>
+    <string name="stylus_button_action_volume_up">Volume op</string>
+    <string name="stylus_button_action_volume_down">Volume af</string>
+    <string name="stylus_button_action_media_play_pause">Media speel / pouseer</string>
+    <string name="stylus_button_action_media_next">Volgende snit</string>
+    <string name="stylus_button_action_media_previous">Vorige snit</string>
+    <string name="stylus_button_action_back">Terug</string>
+    <string name="stylus_button_action_home">Tuis</string>
+    <string name="stylus_button_action_screenshot">Neem skermkiekie</string>
+    <string name="stylus_button_action_launch_app">Maak program oop…</string>
+    <string name="stylus_button_action_launch_app_summary">Maak %s oop</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Penlaaistatus</string>
+    <string name="pen_charge_channel_alert">Penlaaiwaarskuwings</string>
+    <string name="pen_charge_channel_start">Penlaai het begin</string>
+    <string name="pen_charge_status_title">Laai stilus</string>
+    <string name="pen_charge_started_title">Stiluslaai het begin</string>
+    <string name="pen_charge_level">Battery %d%%</string>
+    <string name="pen_charge_in_progress">Laai tans</string>
+    <string name="pen_charge_not_charging_title">Stilus laai nie</string>
+    <string name="pen_charge_not_charging_text">Die stilus is geheg, maar laai nie. Probeer om sy posisie aan te pas.</string>
 
 </resources>

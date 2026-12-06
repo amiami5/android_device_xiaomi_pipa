@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">የቁልፍ ሰሌዳ ክትትል ነቅቷል።</string>
     <string name="keyboard_status_disabled">የቁልፍ ሰሌዳ ክትትል ተሰናክሏል።</string>
     <string name="keyboard_footer_status">ሁኔታ፡ %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">የጎን አዝራሮች</string>
+    <string name="stylus_button_upper_title">የላይኛው አዝራር</string>
+    <string name="stylus_button_lower_title">የታችኛው አዝራር</string>
+    <string name="stylus_button_action_dialog_title">የአዝራር እርምጃ ይምረጡ</string>
+    <string name="stylus_button_select_app_title">የሚከፈት መተግበሪያ ይምረጡ</string>
+    <string name="stylus_button_action_none">ቦዝኗል</string>
+    <string name="stylus_button_action_page_up">ገጽ ወደ ላይ</string>
+    <string name="stylus_button_action_page_down">ገጽ ወደ ታች</string>
+    <string name="stylus_button_action_volume_up">ድምጽ ጨምር</string>
+    <string name="stylus_button_action_volume_down">ድምጽ ቀንስ</string>
+    <string name="stylus_button_action_media_play_pause">ሚዲያ አጫውት / ለአፍታ አቁም</string>
+    <string name="stylus_button_action_media_next">ቀጣይ ሚዲያ</string>
+    <string name="stylus_button_action_media_previous">ቀዳሚ ሚዲያ</string>
+    <string name="stylus_button_action_back">ተመለስ</string>
+    <string name="stylus_button_action_home">መነሻ</string>
+    <string name="stylus_button_action_screenshot">ቅጽበታዊ ገጽ እይታ አንሳ</string>
+    <string name="stylus_button_action_launch_app">መተግበሪያ ክፈት…</string>
+    <string name="stylus_button_action_launch_app_summary">%s ክፈት</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">የብዕር ባትሪ መሙላት ሁኔታ</string>
+    <string name="pen_charge_channel_alert">የብዕር ባትሪ መሙላት ማንቂያዎች</string>
+    <string name="pen_charge_channel_start">የብዕር ባትሪ መሙላት ተጀምሯል</string>
+    <string name="pen_charge_status_title">ስታይለስ በመሙላት ላይ</string>
+    <string name="pen_charge_started_title">የስታይለስ ባትሪ መሙላት ተጀምሯል</string>
+    <string name="pen_charge_level">ባትሪ %d%%</string>
+    <string name="pen_charge_in_progress">በመሙላት ላይ</string>
+    <string name="pen_charge_not_charging_title">ስታይለሱ እየሞላ አይደለም</string>
+    <string name="pen_charge_not_charging_text">ስታይለሱ ተያይዟል ግን እየሞላ አይደለም። ቦታውን ለማስተካከል ይሞክሩ።</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">ਕੀਬੋਰਡ ਨਿਗਰਾਨੀ ਨੂੰ ਸਮਰੱਥ ਬਣਾਇਆ ਗਿਆ</string>
     <string name="keyboard_status_disabled">ਕੀਬੋਰਡ ਨਿਗਰਾਨੀ ਅਸਮਰਥਿਤ ਹੈ</string>
     <string name="keyboard_footer_status">ਸਥਿਤੀ: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">ਸਾਈਡ ਬਟਨ</string>
+    <string name="stylus_button_upper_title">ਉੱਪਰਲਾ ਬਟਨ</string>
+    <string name="stylus_button_lower_title">ਹੇਠਲਾ ਬਟਨ</string>
+    <string name="stylus_button_action_dialog_title">ਬਟਨ ਕਾਰਵਾਈ ਚੁਣੋ</string>
+    <string name="stylus_button_select_app_title">ਲਾਂਚ ਕਰਨ ਲਈ ਐਪ ਚੁਣੋ</string>
+    <string name="stylus_button_action_none">ਅਸਮਰੱਥ</string>
+    <string name="stylus_button_action_page_up">ਪੰਨਾ ਉੱਪਰ</string>
+    <string name="stylus_button_action_page_down">ਪੰਨਾ ਹੇਠਾਂ</string>
+    <string name="stylus_button_action_volume_up">ਆਵਾਜ਼ ਵਧਾਓ</string>
+    <string name="stylus_button_action_volume_down">ਆਵਾਜ਼ ਘਟਾਓ</string>
+    <string name="stylus_button_action_media_play_pause">ਮੀਡੀਆ ਚਲਾਓ / ਰੋਕੋ</string>
+    <string name="stylus_button_action_media_next">ਅਗਲਾ ਮੀਡੀਆ</string>
+    <string name="stylus_button_action_media_previous">ਪਿਛਲਾ ਮੀਡੀਆ</string>
+    <string name="stylus_button_action_back">ਪਿੱਛੇ</string>
+    <string name="stylus_button_action_home">ਹੋਮ</string>
+    <string name="stylus_button_action_screenshot">ਸਕ੍ਰੀਨਸ਼ਾਟ ਲਓ</string>
+    <string name="stylus_button_action_launch_app">ਐਪ ਲਾਂਚ ਕਰੋ…</string>
+    <string name="stylus_button_action_launch_app_summary">%s ਲਾਂਚ ਕਰੋ</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">ਪੈੱਨ ਚਾਰਜਿੰਗ ਸਥਿਤੀ</string>
+    <string name="pen_charge_channel_alert">ਪੈੱਨ ਚਾਰਜਿੰਗ ਅਲਰਟ</string>
+    <string name="pen_charge_channel_start">ਪੈੱਨ ਚਾਰਜਿੰਗ ਸ਼ੁਰੂ ਹੋਈ</string>
+    <string name="pen_charge_status_title">ਸਟਾਈਲਸ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="pen_charge_started_title">ਸਟਾਈਲਸ ਚਾਰਜਿੰਗ ਸ਼ੁਰੂ ਹੋਈ</string>
+    <string name="pen_charge_level">ਬੈਟਰੀ %d%%</string>
+    <string name="pen_charge_in_progress">ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="pen_charge_not_charging_title">ਸਟਾਈਲਸ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ</string>
+    <string name="pen_charge_not_charging_text">ਸਟਾਈਲਸ ਜੁੜਿਆ ਹੋਇਆ ਹੈ ਪਰ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ। ਇਸਦੀ ਸਥਿਤੀ ਨੂੰ ਠੀਕ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
 
 </resources>

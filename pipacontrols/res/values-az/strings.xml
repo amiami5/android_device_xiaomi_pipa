@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Klaviatura monitorinqi aktivləşdirildi</string>
     <string name="keyboard_status_disabled">Klaviatura monitorinqi deaktiv edilib</string>
     <string name="keyboard_footer_status">Vəziyyət: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Yan düymələr</string>
+    <string name="stylus_button_upper_title">Yuxarı düymə</string>
+    <string name="stylus_button_lower_title">Aşağı düymə</string>
+    <string name="stylus_button_action_dialog_title">Düymə əməliyyatını seçin</string>
+    <string name="stylus_button_select_app_title">Başladılacaq tətbiqi seçin</string>
+    <string name="stylus_button_action_none">Deaktiv</string>
+    <string name="stylus_button_action_page_up">Səhifə yuxarı</string>
+    <string name="stylus_button_action_page_down">Səhifə aşağı</string>
+    <string name="stylus_button_action_volume_up">Səsi artır</string>
+    <string name="stylus_button_action_volume_down">Səsi azalt</string>
+    <string name="stylus_button_action_media_play_pause">Media Oxut / Pauza</string>
+    <string name="stylus_button_action_media_next">Növbəti media</string>
+    <string name="stylus_button_action_media_previous">Əvvəlki media</string>
+    <string name="stylus_button_action_back">Geri</string>
+    <string name="stylus_button_action_home">Əsas ekran</string>
+    <string name="stylus_button_action_screenshot">Ekran görüntüsü çək</string>
+    <string name="stylus_button_action_launch_app">Tətbiqi başlat…</string>
+    <string name="stylus_button_action_launch_app_summary">%s tətbiqini başlat</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Qələmin enerji yığma vəziyyəti</string>
+    <string name="pen_charge_channel_alert">Qələmin enerji yığma bildirişləri</string>
+    <string name="pen_charge_channel_start">Qələmin enerji yığması başladı</string>
+    <string name="pen_charge_status_title">Stilus enerji yığır</string>
+    <string name="pen_charge_started_title">Stilusun enerji yığması başladı</string>
+    <string name="pen_charge_level">Batareya %d%%</string>
+    <string name="pen_charge_in_progress">Enerji yığır</string>
+    <string name="pen_charge_not_charging_title">Stilus enerji yığmır</string>
+    <string name="pen_charge_not_charging_text">Stilus qoşulub, lakin enerji yığmır. Vəziyyətini tənzimləməyə çalışın.</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Ufuatiliaji wa kibodi umewezeshwa</string>
     <string name="keyboard_status_disabled">Ufuatiliaji wa kibodi umezimwa</string>
     <string name="keyboard_footer_status">Hali: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Vitufe vya pembeni</string>
+    <string name="stylus_button_upper_title">Kitufe cha juu</string>
+    <string name="stylus_button_lower_title">Kitufe cha chini</string>
+    <string name="stylus_button_action_dialog_title">Chagua kitendo cha kitufe</string>
+    <string name="stylus_button_select_app_title">Chagua programu ya kufungua</string>
+    <string name="stylus_button_action_none">Imezimwa</string>
+    <string name="stylus_button_action_page_up">Ukurasa juu</string>
+    <string name="stylus_button_action_page_down">Ukurasa chini</string>
+    <string name="stylus_button_action_volume_up">Ongeza sauti</string>
+    <string name="stylus_button_action_volume_down">Punguza sauti</string>
+    <string name="stylus_button_action_media_play_pause">Cheza / Sitisha maudhui</string>
+    <string name="stylus_button_action_media_next">Maudhui yanayofuata</string>
+    <string name="stylus_button_action_media_previous">Maudhui yaliyotangulia</string>
+    <string name="stylus_button_action_back">Nyuma</string>
+    <string name="stylus_button_action_home">Mwanzo</string>
+    <string name="stylus_button_action_screenshot">Piga picha ya skrini</string>
+    <string name="stylus_button_action_launch_app">Fungua programu…</string>
+    <string name="stylus_button_action_launch_app_summary">Fungua %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Hali ya kuchaji kalamu</string>
+    <string name="pen_charge_channel_alert">Arifa za kuchaji kalamu</string>
+    <string name="pen_charge_channel_start">Kuchaji kalamu kumeanza</string>
+    <string name="pen_charge_status_title">Inachaji kalamu ya mguso</string>
+    <string name="pen_charge_started_title">Kuchaji kalamu ya mguso kumeanza</string>
+    <string name="pen_charge_level">Betri %d%%</string>
+    <string name="pen_charge_in_progress">Inachaji</string>
+    <string name="pen_charge_not_charging_title">Kalamu ya mguso haichaji</string>
+    <string name="pen_charge_not_charging_text">Kalamu ya mguso imeunganishwa lakini haichaji. Jaribu kurekebisha mkao wake.</string>
 
 </resources>

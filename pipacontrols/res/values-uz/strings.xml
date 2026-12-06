@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Klaviatura monitoringi yoqilgan</string>
     <string name="keyboard_status_disabled">Klaviatura monitoringi o‘chirilgan</string>
     <string name="keyboard_footer_status">Holati: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Yon tugmalar</string>
+    <string name="stylus_button_upper_title">Yuqori tugma</string>
+    <string name="stylus_button_lower_title">Pastki tugma</string>
+    <string name="stylus_button_action_dialog_title">Tugma amalini tanlang</string>
+    <string name="stylus_button_select_app_title">Ishga tushirish uchun ilovani tanlang</string>
+    <string name="stylus_button_action_none">O‘chirilgan</string>
+    <string name="stylus_button_action_page_up">Sahifani yuqoriga</string>
+    <string name="stylus_button_action_page_down">Sahifani pastga</string>
+    <string name="stylus_button_action_volume_up">Ovozni oshirish</string>
+    <string name="stylus_button_action_volume_down">Ovozni pasaytirish</string>
+    <string name="stylus_button_action_media_play_pause">Mediani ijro etish / pauza</string>
+    <string name="stylus_button_action_media_next">Keyingi media</string>
+    <string name="stylus_button_action_media_previous">Oldingi media</string>
+    <string name="stylus_button_action_back">Orqaga</string>
+    <string name="stylus_button_action_home">Bosh ekran</string>
+    <string name="stylus_button_action_screenshot">Skrinshot olish</string>
+    <string name="stylus_button_action_launch_app">Ilovani ishga tushirish…</string>
+    <string name="stylus_button_action_launch_app_summary">%s ilovasini ishga tushirish</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Qalam quvvatlanish holati</string>
+    <string name="pen_charge_channel_alert">Qalam quvvatlanish ogohlantirishlari</string>
+    <string name="pen_charge_channel_start">Qalam quvvatlanishi boshlandi</string>
+    <string name="pen_charge_status_title">Stilus quvvatlanmoqda</string>
+    <string name="pen_charge_started_title">Stilus quvvatlanishi boshlandi</string>
+    <string name="pen_charge_level">Batareya %d%%</string>
+    <string name="pen_charge_in_progress">Quvvatlanmoqda</string>
+    <string name="pen_charge_not_charging_title">Stilus quvvatlanmayapti</string>
+    <string name="pen_charge_not_charging_text">Stilus ulangan, lekin quvvatlanmayapti. Uning joylashuvini to‘g‘rilab ko‘ring.</string>
 
 </resources>

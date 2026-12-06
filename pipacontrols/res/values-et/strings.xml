@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Klaviatuuri jälgimine on lubatud</string>
     <string name="keyboard_status_disabled">Klaviatuuri jälgimine on keelatud</string>
     <string name="keyboard_footer_status">Olek: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Külgnupud</string>
+    <string name="stylus_button_upper_title">Ülemine nupp</string>
+    <string name="stylus_button_lower_title">Alumine nupp</string>
+    <string name="stylus_button_action_dialog_title">Valige nupu toiming</string>
+    <string name="stylus_button_select_app_title">Valige käivitatav rakendus</string>
+    <string name="stylus_button_action_none">Keelatud</string>
+    <string name="stylus_button_action_page_up">Lehekülg üles</string>
+    <string name="stylus_button_action_page_down">Lehekülg alla</string>
+    <string name="stylus_button_action_volume_up">Helitugevus üles</string>
+    <string name="stylus_button_action_volume_down">Helitugevus alla</string>
+    <string name="stylus_button_action_media_play_pause">Esita / Peata meedia</string>
+    <string name="stylus_button_action_media_next">Järgmine lugu</string>
+    <string name="stylus_button_action_media_previous">Eelmine lugu</string>
+    <string name="stylus_button_action_back">Tagasi</string>
+    <string name="stylus_button_action_home">Avakuva</string>
+    <string name="stylus_button_action_screenshot">Tee ekraanipilt</string>
+    <string name="stylus_button_action_launch_app">Käivita rakendus…</string>
+    <string name="stylus_button_action_launch_app_summary">Käivita %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Pliiatsi laadimise olek</string>
+    <string name="pen_charge_channel_alert">Pliiatsi laadimise märguanded</string>
+    <string name="pen_charge_channel_start">Pliiatsi laadimine algas</string>
+    <string name="pen_charge_status_title">Pliiatsi laadimine</string>
+    <string name="pen_charge_started_title">Pliiatsi laadimine algas</string>
+    <string name="pen_charge_level">Aku %d%%</string>
+    <string name="pen_charge_in_progress">Laadimine</string>
+    <string name="pen_charge_not_charging_title">Pliiats ei lae</string>
+    <string name="pen_charge_not_charging_text">Pliiats on kinnitatud, kuid ei lae. Proovige selle asendit reguleerida.</string>
 
 </resources>

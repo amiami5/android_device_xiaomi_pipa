@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Teklatuaren monitorizazioa gaituta dago</string>
     <string name="keyboard_status_disabled">Teklatuaren monitorizazioa desgaituta dago</string>
     <string name="keyboard_footer_status">Egoera: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Alboko botoiak</string>
+    <string name="stylus_button_upper_title">Goiko botoia</string>
+    <string name="stylus_button_lower_title">Beheko botoia</string>
+    <string name="stylus_button_action_dialog_title">Hautatu botoiaren ekintza</string>
+    <string name="stylus_button_select_app_title">Hautatu abiarazteko aplikazioa</string>
+    <string name="stylus_button_action_none">Desgaituta</string>
+    <string name="stylus_button_action_page_up">Orrialdea gora</string>
+    <string name="stylus_button_action_page_down">Orrialdea behera</string>
+    <string name="stylus_button_action_volume_up">Igo bolumena</string>
+    <string name="stylus_button_action_volume_down">Jaitsi bolumena</string>
+    <string name="stylus_button_action_media_play_pause">Erreproduzitu / Pausatu</string>
+    <string name="stylus_button_action_media_next">Hurrengo pista</string>
+    <string name="stylus_button_action_media_previous">Aurreko pista</string>
+    <string name="stylus_button_action_back">Atzera</string>
+    <string name="stylus_button_action_home">Hasiera</string>
+    <string name="stylus_button_action_screenshot">Egin pantaila-argazkia</string>
+    <string name="stylus_button_action_launch_app">Abiarazi aplikazioa…</string>
+    <string name="stylus_button_action_launch_app_summary">Abiarazi %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Luma kargatzeko egoera</string>
+    <string name="pen_charge_channel_alert">Luma kargatzeko alertak</string>
+    <string name="pen_charge_channel_start">Luma kargatzen hasi da</string>
+    <string name="pen_charge_status_title">Arkatza kargatzen</string>
+    <string name="pen_charge_started_title">Arkatza kargatzen hasi da</string>
+    <string name="pen_charge_level">Bateria %d%%</string>
+    <string name="pen_charge_in_progress">Kargatzen</string>
+    <string name="pen_charge_not_charging_title">Arkatza ez da kargatzen ari</string>
+    <string name="pen_charge_not_charging_text">Arkatza lotuta dago baina ez da kargatzen ari. Saiatu posizioa doitzen.</string>
 
 </resources>

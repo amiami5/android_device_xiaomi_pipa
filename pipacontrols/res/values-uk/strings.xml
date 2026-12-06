@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Зробити знімок екрана</string>
     <string name="stylus_button_action_launch_app">Запустити додаток…</string>
     <string name="stylus_button_action_launch_app_summary">Запустити %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Стан заряджання стилуса</string>
+    <string name="pen_charge_channel_alert">Сповіщення про заряджання стилуса</string>
+    <string name="pen_charge_channel_start">Заряджання стилуса розпочато</string>
+    <string name="pen_charge_status_title">Заряджання стилуса</string>
+    <string name="pen_charge_started_title">Заряджання стилуса розпочалося</string>
+    <string name="pen_charge_level">Батарея %d%%</string>
+    <string name="pen_charge_in_progress">Заряджається</string>
+    <string name="pen_charge_not_charging_title">Стилус не заряджається</string>
+    <string name="pen_charge_not_charging_text">Стилус прикріплено, але він не заряджається. Спробуйте змінити його положення.</string>
 
 </resources>

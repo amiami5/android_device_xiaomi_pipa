@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">ניטור מקלדת מופעל</string>
     <string name="keyboard_status_disabled">ניטור מקלדת מושבת</string>
     <string name="keyboard_footer_status">סטָטוּס: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">כפתורי צד</string>
+    <string name="stylus_button_upper_title">כפתור עליון</string>
+    <string name="stylus_button_lower_title">כפתור תחתון</string>
+    <string name="stylus_button_action_dialog_title">בחר פעולת כפתור</string>
+    <string name="stylus_button_select_app_title">בחר אפליקציה להפעלה</string>
+    <string name="stylus_button_action_none">מושבת</string>
+    <string name="stylus_button_action_page_up">עמוד למעלה</string>
+    <string name="stylus_button_action_page_down">עמוד למטה</string>
+    <string name="stylus_button_action_volume_up">הגברת עוצמת שמע</string>
+    <string name="stylus_button_action_volume_down">הנמכת עוצמת שמע</string>
+    <string name="stylus_button_action_media_play_pause">הפעל / השהה מדיה</string>
+    <string name="stylus_button_action_media_next">המדיה הבאה</string>
+    <string name="stylus_button_action_media_previous">המדיה הקודמת</string>
+    <string name="stylus_button_action_back">חזור</string>
+    <string name="stylus_button_action_home">דף הבית</string>
+    <string name="stylus_button_action_screenshot">צלם מסך</string>
+    <string name="stylus_button_action_launch_app">הפעל אפליקציה…</string>
+    <string name="stylus_button_action_launch_app_summary">הפעל %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">מצב טעינת עט</string>
+    <string name="pen_charge_channel_alert">התראות טעינת עט</string>
+    <string name="pen_charge_channel_start">טעינת העט החלה</string>
+    <string name="pen_charge_status_title">טוען עט מגע</string>
+    <string name="pen_charge_started_title">טעינת עט המגע החלה</string>
+    <string name="pen_charge_level">סוללה %d%%</string>
+    <string name="pen_charge_in_progress">בטעינה</string>
+    <string name="pen_charge_not_charging_title">עט המגע אינו נטען</string>
+    <string name="pen_charge_not_charging_text">עט המגע מחובר אך אינו נטען. נסה להתאים את מיקומו.</string>
 
 </resources>

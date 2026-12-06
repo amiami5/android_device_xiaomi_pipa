@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Chụp ảnh màn hình</string>
     <string name="stylus_button_action_launch_app">Mở ứng dụng…</string>
     <string name="stylus_button_action_launch_app_summary">Mở %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Trạng thái sạc bút</string>
+    <string name="pen_charge_channel_alert">Thông báo sạc bút</string>
+    <string name="pen_charge_channel_start">Đã bắt đầu sạc bút</string>
+    <string name="pen_charge_status_title">Đang sạc bút cảm ứng</string>
+    <string name="pen_charge_started_title">Đã bắt đầu sạc bút cảm ứng</string>
+    <string name="pen_charge_level">Pin %d%%</string>
+    <string name="pen_charge_in_progress">Đang sạc</string>
+    <string name="pen_charge_not_charging_title">Bút cảm ứng không sạc</string>
+    <string name="pen_charge_not_charging_text">Bút cảm ứng đã gắn nhưng không sạc. Hãy thử điều chỉnh vị trí của bút.</string>
 
 </resources>

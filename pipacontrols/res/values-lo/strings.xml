@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">ເປີດໃຊ້ການຕິດຕາມແປ້ນພິມແລ້ວ</string>
     <string name="keyboard_status_disabled">ການກວດສອບແປ້ນພິມຖືກປິດໃຊ້ງານ</string>
     <string name="keyboard_footer_status">ສະຖານະ: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">ປຸ່ມຂ້າງ</string>
+    <string name="stylus_button_upper_title">ປຸ່ມເທິງ</string>
+    <string name="stylus_button_lower_title">ປຸ່ມລຸ່ມ</string>
+    <string name="stylus_button_action_dialog_title">ເລືອກການດຳເນີນການຂອງປຸ່ມ</string>
+    <string name="stylus_button_select_app_title">ເລືອກແອັບເພື່ອເປີດ</string>
+    <string name="stylus_button_action_none">ປິດໃຊ້ງານ</string>
+    <string name="stylus_button_action_page_up">ເລື່ອນໜ້າຂຶ້ນ</string>
+    <string name="stylus_button_action_page_down">ເລື່ອນໜ້າລົງ</string>
+    <string name="stylus_button_action_volume_up">ເພີ່ມສຽງ</string>
+    <string name="stylus_button_action_volume_down">ຫຼຸດສຽງ</string>
+    <string name="stylus_button_action_media_play_pause">ຫຼິ້ນ / ຢຸດຊົ່ວຄາວ</string>
+    <string name="stylus_button_action_media_next">ເພງຕໍ່ໄປ</string>
+    <string name="stylus_button_action_media_previous">ເພງກ່ອນໜ້າ</string>
+    <string name="stylus_button_action_back">ກັບຄືນ</string>
+    <string name="stylus_button_action_home">ໜ້າຫຼັກ</string>
+    <string name="stylus_button_action_screenshot">ຖ່າຍພາບໜ້າຈໍ</string>
+    <string name="stylus_button_action_launch_app">ເປີດແອັບ…</string>
+    <string name="stylus_button_action_launch_app_summary">ເປີດ %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">ສະຖານະການສາກປາກກາ</string>
+    <string name="pen_charge_channel_alert">ການແຈ້ງເຕືອນການສາກປາກກາ</string>
+    <string name="pen_charge_channel_start">ເລີ່ມການສາກປາກກາແລ້ວ</string>
+    <string name="pen_charge_status_title">ກຳລັງສາກສະໄຕລັສ</string>
+    <string name="pen_charge_started_title">ເລີ່ມການສາກສະໄຕລັສແລ້ວ</string>
+    <string name="pen_charge_level">ແບັດເຕີຣີ %d%%</string>
+    <string name="pen_charge_in_progress">ກຳລັງສາກ</string>
+    <string name="pen_charge_not_charging_title">ສະໄຕລັສບໍ່ໄດ້ສາກ</string>
+    <string name="pen_charge_not_charging_text">ສະໄຕລັສຕິດຢູ່ແຕ່ບໍ່ໄດ້ສາກ. ລອງປັບຕຳແໜ່ງຂອງມັນ.</string>
 
 </resources>

@@ -65,5 +65,15 @@
     <string name="stylus_button_action_screenshot">Screenshot aufnehmen</string>
     <string name="stylus_button_action_launch_app">App starten…</string>
     <string name="stylus_button_action_launch_app_summary">%s starten</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Ladestatus des Eingabestifts</string>
+    <string name="pen_charge_channel_alert">Ladebenachrichtigungen des Eingabestifts</string>
+    <string name="pen_charge_channel_start">Ladevorgang des Eingabestifts gestartet</string>
+    <string name="pen_charge_status_title">Eingabestift wird geladen</string>
+    <string name="pen_charge_started_title">Laden des Eingabestifts gestartet</string>
+    <string name="pen_charge_level">Akku %d%%</string>
+    <string name="pen_charge_in_progress">Wird geladen</string>
+    <string name="pen_charge_not_charging_title">Eingabestift lädt nicht</string>
+    <string name="pen_charge_not_charging_text">Der Eingabestift ist angebracht, lädt aber nicht. Versuchen Sie, seine Position anzupassen.</string>
 
 </resources>

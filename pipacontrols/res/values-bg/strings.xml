@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Мониторингът на клавиатурата е активиран</string>
     <string name="keyboard_status_disabled">Наблюдението на клавиатурата е деактивирано</string>
     <string name="keyboard_footer_status">Статус: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Странични бутони</string>
+    <string name="stylus_button_upper_title">Горен бутон</string>
+    <string name="stylus_button_lower_title">Долен бутон</string>
+    <string name="stylus_button_action_dialog_title">Изберете действие на бутона</string>
+    <string name="stylus_button_select_app_title">Изберете приложение за стартиране</string>
+    <string name="stylus_button_action_none">Деактивирано</string>
+    <string name="stylus_button_action_page_up">Страница нагоре</string>
+    <string name="stylus_button_action_page_down">Страница надолу</string>
+    <string name="stylus_button_action_volume_up">Увеличаване на звука</string>
+    <string name="stylus_button_action_volume_down">Намаляване на звука</string>
+    <string name="stylus_button_action_media_play_pause">Възпроизвеждане / Пауза</string>
+    <string name="stylus_button_action_media_next">Следващ запис</string>
+    <string name="stylus_button_action_media_previous">Предишен запис</string>
+    <string name="stylus_button_action_back">Назад</string>
+    <string name="stylus_button_action_home">Начало</string>
+    <string name="stylus_button_action_screenshot">Екранна снимка</string>
+    <string name="stylus_button_action_launch_app">Стартиране на приложение…</string>
+    <string name="stylus_button_action_launch_app_summary">Стартиране на %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Състояние на зареждане на писалката</string>
+    <string name="pen_charge_channel_alert">Сигнали за зареждане на писалката</string>
+    <string name="pen_charge_channel_start">Зареждането на писалката започна</string>
+    <string name="pen_charge_status_title">Зареждане на стилуса</string>
+    <string name="pen_charge_started_title">Зареждането на стилуса започна</string>
+    <string name="pen_charge_level">Батерия %d%%</string>
+    <string name="pen_charge_in_progress">Зарежда се</string>
+    <string name="pen_charge_not_charging_title">Стилусът не се зарежда</string>
+    <string name="pen_charge_not_charging_text">Стилусът е прикрепен, но не се зарежда. Опитайте да коригирате позицията му.</string>
 
 </resources>

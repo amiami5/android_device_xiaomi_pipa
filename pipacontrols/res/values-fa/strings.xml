@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">نظارت بر صفحه کلید فعال شد</string>
     <string name="keyboard_status_disabled">نظارت بر صفحه کلید غیرفعال است</string>
     <string name="keyboard_footer_status">وضعیت: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">دکمه‌های کناری</string>
+    <string name="stylus_button_upper_title">دکمه بالایی</string>
+    <string name="stylus_button_lower_title">دکمه پایینی</string>
+    <string name="stylus_button_action_dialog_title">انتخاب عملکرد دکمه</string>
+    <string name="stylus_button_select_app_title">انتخاب برنامه برای اجرا</string>
+    <string name="stylus_button_action_none">غیرفعال</string>
+    <string name="stylus_button_action_page_up">صفحه به بالا</string>
+    <string name="stylus_button_action_page_down">صفحه به پایین</string>
+    <string name="stylus_button_action_volume_up">افزایش صدا</string>
+    <string name="stylus_button_action_volume_down">کاهش صدا</string>
+    <string name="stylus_button_action_media_play_pause">پخش / توقف رسانه</string>
+    <string name="stylus_button_action_media_next">رسانه بعدی</string>
+    <string name="stylus_button_action_media_previous">رسانه قبلی</string>
+    <string name="stylus_button_action_back">بازگشت</string>
+    <string name="stylus_button_action_home">خانه</string>
+    <string name="stylus_button_action_screenshot">گرفتن اسکرین‌شات</string>
+    <string name="stylus_button_action_launch_app">اجرای برنامه…</string>
+    <string name="stylus_button_action_launch_app_summary">اجرای %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">وضعیت شارژ قلم</string>
+    <string name="pen_charge_channel_alert">هشدارهای شارژ قلم</string>
+    <string name="pen_charge_channel_start">شارژ قلم شروع شد</string>
+    <string name="pen_charge_status_title">در حال شارژ قلم</string>
+    <string name="pen_charge_started_title">شارژ قلم شروع شد</string>
+    <string name="pen_charge_level">باتری %d%%</string>
+    <string name="pen_charge_in_progress">در حال شارژ</string>
+    <string name="pen_charge_not_charging_title">قلم شارژ نمی‌شود</string>
+    <string name="pen_charge_not_charging_text">قلم متصل است اما شارژ نمی‌شود. سعی کنید موقعیت آن را تنظیم کنید.</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">కీబోర్డ్ పర్యవేక్షణ ప్రారంభించబడింది</string>
     <string name="keyboard_status_disabled">కీబోర్డ్ పర్యవేక్షణ నిలిపివేయబడింది</string>
     <string name="keyboard_footer_status">స్థితి: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">సైడ్ బటన్లు</string>
+    <string name="stylus_button_upper_title">పై బటన్</string>
+    <string name="stylus_button_lower_title">క్రింది బటన్</string>
+    <string name="stylus_button_action_dialog_title">బటన్ చర్యను ఎంచుకోండి</string>
+    <string name="stylus_button_select_app_title">ప్రారంభించడానికి యాప్‌ని ఎంచుకోండి</string>
+    <string name="stylus_button_action_none">నిలిపివేయబడింది</string>
+    <string name="stylus_button_action_page_up">పేజీ పైకి</string>
+    <string name="stylus_button_action_page_down">పేజీ క్రిందికి</string>
+    <string name="stylus_button_action_volume_up">వాల్యూమ్ పెంచు</string>
+    <string name="stylus_button_action_volume_down">వాల్యూమ్ తగ్గించు</string>
+    <string name="stylus_button_action_media_play_pause">మీడియా ప్లే / పాజ్</string>
+    <string name="stylus_button_action_media_next">తదుపరి మీడియా</string>
+    <string name="stylus_button_action_media_previous">మునుపటి మీడియా</string>
+    <string name="stylus_button_action_back">వెనుకకు</string>
+    <string name="stylus_button_action_home">హోమ్</string>
+    <string name="stylus_button_action_screenshot">స్క్రీన్‌షాట్ తీసుకోండి</string>
+    <string name="stylus_button_action_launch_app">యాప్ ప్రారంభించు…</string>
+    <string name="stylus_button_action_launch_app_summary">%s ప్రారంభించు</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">పెన్ ఛార్జింగ్ స్థితి</string>
+    <string name="pen_charge_channel_alert">పెన్ ఛార్జింగ్ హెచ్చరికలు</string>
+    <string name="pen_charge_channel_start">పెన్ ఛార్జింగ్ ప్రారంభమైంది</string>
+    <string name="pen_charge_status_title">స్టైలస్ ఛార్జ్ అవుతోంది</string>
+    <string name="pen_charge_started_title">స్టైలస్ ఛార్జింగ్ ప్రారంభమైంది</string>
+    <string name="pen_charge_level">బ్యాటరీ %d%%</string>
+    <string name="pen_charge_in_progress">ఛార్జ్ అవుతోంది</string>
+    <string name="pen_charge_not_charging_title">స్టైలస్ ఛార్జ్ కావడం లేదు</string>
+    <string name="pen_charge_not_charging_text">స్టైలస్ జతచేయబడింది కానీ ఛార్జ్ కావడం లేదు. దాని స్థానాన్ని సర్దుబాటు చేయడానికి ప్రయత్నించండి.</string>
 
 </resources>

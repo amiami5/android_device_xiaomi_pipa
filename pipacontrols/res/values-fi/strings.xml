@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Näppäimistön valvonta käytössä</string>
     <string name="keyboard_status_disabled">Näppäimistön valvonta pois käytöstä</string>
     <string name="keyboard_footer_status">Tila: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Sivupainikkeet</string>
+    <string name="stylus_button_upper_title">Ylempi painike</string>
+    <string name="stylus_button_lower_title">Alempi painike</string>
+    <string name="stylus_button_action_dialog_title">Valitse painikkeen toiminto</string>
+    <string name="stylus_button_select_app_title">Valitse käynnistettävä sovellus</string>
+    <string name="stylus_button_action_none">Pois käytöstä</string>
+    <string name="stylus_button_action_page_up">Sivu ylös</string>
+    <string name="stylus_button_action_page_down">Sivu alas</string>
+    <string name="stylus_button_action_volume_up">Äänenvoimakkuus ylös</string>
+    <string name="stylus_button_action_volume_down">Äänenvoimakkuus alas</string>
+    <string name="stylus_button_action_media_play_pause">Toista / Keskeytä media</string>
+    <string name="stylus_button_action_media_next">Seuraava kappale</string>
+    <string name="stylus_button_action_media_previous">Edellinen kappale</string>
+    <string name="stylus_button_action_back">Takaisin</string>
+    <string name="stylus_button_action_home">Koti</string>
+    <string name="stylus_button_action_screenshot">Ota kuvakaappaus</string>
+    <string name="stylus_button_action_launch_app">Käynnistä sovellus…</string>
+    <string name="stylus_button_action_launch_app_summary">Käynnistä %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Kynän lataustila</string>
+    <string name="pen_charge_channel_alert">Kynän lataushälytykset</string>
+    <string name="pen_charge_channel_start">Kynän lataus aloitettu</string>
+    <string name="pen_charge_status_title">Ladataan kosketuskynää</string>
+    <string name="pen_charge_started_title">Kosketuskynän lataus aloitettu</string>
+    <string name="pen_charge_level">Akku %d%%</string>
+    <string name="pen_charge_in_progress">Ladataan</string>
+    <string name="pen_charge_not_charging_title">Kosketuskynä ei lataudu</string>
+    <string name="pen_charge_not_charging_text">Kosketuskynä on kiinnitetty, mutta se ei lataudu. Yritä säätää sen asentoa.</string>
 
 </resources>

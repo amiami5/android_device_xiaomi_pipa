@@ -60,5 +60,15 @@
     <string name="stylus_button_action_screenshot">Capturar tela</string>
     <string name="stylus_button_action_launch_app">Abrir aplicativo…</string>
     <string name="stylus_button_action_launch_app_summary">Abrir %s</string>
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Status de carregamento da caneta</string>
+    <string name="pen_charge_channel_alert">Alertas de carregamento da caneta</string>
+    <string name="pen_charge_channel_start">Carregamento da caneta iniciado</string>
+    <string name="pen_charge_status_title">Carregando caneta stylus</string>
+    <string name="pen_charge_started_title">Carregamento da caneta stylus iniciado</string>
+    <string name="pen_charge_level">Bateria %d%%</string>
+    <string name="pen_charge_in_progress">Carregando</string>
+    <string name="pen_charge_not_charging_title">A caneta stylus não está carregando</string>
+    <string name="pen_charge_not_charging_text">A caneta stylus está acoplada, mas não está carregando. Tente ajustar a posição.</string>
 
 </resources>

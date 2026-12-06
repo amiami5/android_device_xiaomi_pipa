@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Tastatūras uzraudzība ir iespējota</string>
     <string name="keyboard_status_disabled">Tastatūras uzraudzība ir atspējota</string>
     <string name="keyboard_footer_status">Statuss: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Sānu pogas</string>
+    <string name="stylus_button_upper_title">Augšējā poga</string>
+    <string name="stylus_button_lower_title">Apakšējā poga</string>
+    <string name="stylus_button_action_dialog_title">Izvēlēties pogas darbību</string>
+    <string name="stylus_button_select_app_title">Izvēlēties palaižamo lietotni</string>
+    <string name="stylus_button_action_none">Atspējots</string>
+    <string name="stylus_button_action_page_up">Lappuse uz augšu</string>
+    <string name="stylus_button_action_page_down">Lappuse uz leju</string>
+    <string name="stylus_button_action_volume_up">Palielināt skaļumu</string>
+    <string name="stylus_button_action_volume_down">Samazināt skaļumu</string>
+    <string name="stylus_button_action_media_play_pause">Atskaņot / Pauzēt multividi</string>
+    <string name="stylus_button_action_media_next">Nākamais ieraksts</string>
+    <string name="stylus_button_action_media_previous">Iepriekšējais ieraksts</string>
+    <string name="stylus_button_action_back">Atpakaļ</string>
+    <string name="stylus_button_action_home">Sākums</string>
+    <string name="stylus_button_action_screenshot">Uzņemt ekrānuzņēmumu</string>
+    <string name="stylus_button_action_launch_app">Palaist lietotni…</string>
+    <string name="stylus_button_action_launch_app_summary">Palaist %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Irbuļa uzlādes statuss</string>
+    <string name="pen_charge_channel_alert">Irbuļa uzlādes brīdinājumi</string>
+    <string name="pen_charge_channel_start">Irbuļa uzlāde sākta</string>
+    <string name="pen_charge_status_title">Notiek irbuļa uzlāde</string>
+    <string name="pen_charge_started_title">Irbuļa uzlāde sākta</string>
+    <string name="pen_charge_level">Akumulators %d%%</string>
+    <string name="pen_charge_in_progress">Notiek uzlāde</string>
+    <string name="pen_charge_not_charging_title">Irbulis netiek uzlādēts</string>
+    <string name="pen_charge_not_charging_text">Irbulis ir pievienots, bet netiek uzlādēts. Mēģiniet pielāgot tā novietojumu.</string>
 
 </resources>

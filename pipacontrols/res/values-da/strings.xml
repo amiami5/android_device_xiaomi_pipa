@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Tastaturovervågning aktiveret</string>
     <string name="keyboard_status_disabled">Tastaturovervågning deaktiveret</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Sideknapper</string>
+    <string name="stylus_button_upper_title">Øverste knap</string>
+    <string name="stylus_button_lower_title">Nederste knap</string>
+    <string name="stylus_button_action_dialog_title">Vælg knaphandling</string>
+    <string name="stylus_button_select_app_title">Vælg app, der skal åbnes</string>
+    <string name="stylus_button_action_none">Deaktiveret</string>
+    <string name="stylus_button_action_page_up">Side op</string>
+    <string name="stylus_button_action_page_down">Side ned</string>
+    <string name="stylus_button_action_volume_up">Lydstyrke op</string>
+    <string name="stylus_button_action_volume_down">Lydstyrke ned</string>
+    <string name="stylus_button_action_media_play_pause">Afspil / Pause</string>
+    <string name="stylus_button_action_media_next">Næste nummer</string>
+    <string name="stylus_button_action_media_previous">Forrige nummer</string>
+    <string name="stylus_button_action_back">Tilbage</string>
+    <string name="stylus_button_action_home">Hjem</string>
+    <string name="stylus_button_action_screenshot">Tag skærmbillede</string>
+    <string name="stylus_button_action_launch_app">Åbn app…</string>
+    <string name="stylus_button_action_launch_app_summary">Åbn %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Opladningsstatus for pen</string>
+    <string name="pen_charge_channel_alert">Opladningsadvarsler for pen</string>
+    <string name="pen_charge_channel_start">Opladning af pen startet</string>
+    <string name="pen_charge_status_title">Oplader stylus</string>
+    <string name="pen_charge_started_title">Opladning af stylus startet</string>
+    <string name="pen_charge_level">Batteri %d%%</string>
+    <string name="pen_charge_in_progress">Oplader</string>
+    <string name="pen_charge_not_charging_title">Stylus oplader ikke</string>
+    <string name="pen_charge_not_charging_text">Stylus er sat fast, men oplader ikke. Prøv at justere dens placering.</string>
 
 </resources>

@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Η παρακολούθηση πληκτρολογίου ενεργοποιήθηκε</string>
     <string name="keyboard_status_disabled">Η παρακολούθηση πληκτρολογίου είναι απενεργοποιημένη</string>
     <string name="keyboard_footer_status">Κατάσταση: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Πλαϊνά κουμπιά</string>
+    <string name="stylus_button_upper_title">Επάνω κουμπί</string>
+    <string name="stylus_button_lower_title">Κάτω κουμπί</string>
+    <string name="stylus_button_action_dialog_title">Επιλογή ενέργειας κουμπιού</string>
+    <string name="stylus_button_select_app_title">Επιλογή εφαρμογής για εκκίνηση</string>
+    <string name="stylus_button_action_none">Απενεργοποιημένο</string>
+    <string name="stylus_button_action_page_up">Σελίδα επάνω</string>
+    <string name="stylus_button_action_page_down">Σελίδα κάτω</string>
+    <string name="stylus_button_action_volume_up">Αύξηση έντασης</string>
+    <string name="stylus_button_action_volume_down">Μείωση έντασης</string>
+    <string name="stylus_button_action_media_play_pause">Αναπαραγωγή / Παύση</string>
+    <string name="stylus_button_action_media_next">Επόμενο κομμάτι</string>
+    <string name="stylus_button_action_media_previous">Προηγούμενο κομμάτι</string>
+    <string name="stylus_button_action_back">Πίσω</string>
+    <string name="stylus_button_action_home">Αρχική</string>
+    <string name="stylus_button_action_screenshot">Λήψη στιγμιότυπου οθόνης</string>
+    <string name="stylus_button_action_launch_app">Εκκίνηση εφαρμογής…</string>
+    <string name="stylus_button_action_launch_app_summary">Εκκίνηση %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Κατάσταση φόρτισης γραφίδας</string>
+    <string name="pen_charge_channel_alert">Ειδοποιήσεις φόρτισης γραφίδας</string>
+    <string name="pen_charge_channel_start">Η φόρτιση της γραφίδας ξεκίνησε</string>
+    <string name="pen_charge_status_title">Φόρτιση γραφίδας</string>
+    <string name="pen_charge_started_title">Η φόρτιση της γραφίδας ξεκίνησε</string>
+    <string name="pen_charge_level">Μπαταρία %d%%</string>
+    <string name="pen_charge_in_progress">Φόρτιση</string>
+    <string name="pen_charge_not_charging_title">Η γραφίδα δεν φορτίζει</string>
+    <string name="pen_charge_not_charging_text">Η γραφίδα είναι συνδεδεμένη αλλά δεν φορτίζει. Δοκιμάστε να προσαρμόσετε τη θέση της.</string>
 
 </resources>

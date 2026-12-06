@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Monitorizarea tastaturii este activată</string>
     <string name="keyboard_status_disabled">Monitorizarea tastaturii este dezactivată</string>
     <string name="keyboard_footer_status">Stare: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Butoane laterale</string>
+    <string name="stylus_button_upper_title">Butonul superior</string>
+    <string name="stylus_button_lower_title">Butonul inferior</string>
+    <string name="stylus_button_action_dialog_title">Selectați acțiunea butonului</string>
+    <string name="stylus_button_select_app_title">Selectați aplicația de lansat</string>
+    <string name="stylus_button_action_none">Dezactivat</string>
+    <string name="stylus_button_action_page_up">Pagină sus</string>
+    <string name="stylus_button_action_page_down">Pagină jos</string>
+    <string name="stylus_button_action_volume_up">Creștere volum</string>
+    <string name="stylus_button_action_volume_down">Reducere volum</string>
+    <string name="stylus_button_action_media_play_pause">Redare / Pauză media</string>
+    <string name="stylus_button_action_media_next">Piesa următoare</string>
+    <string name="stylus_button_action_media_previous">Piesa anterioară</string>
+    <string name="stylus_button_action_back">Înapoi</string>
+    <string name="stylus_button_action_home">Acasă</string>
+    <string name="stylus_button_action_screenshot">Captură de ecran</string>
+    <string name="stylus_button_action_launch_app">Lansare aplicație…</string>
+    <string name="stylus_button_action_launch_app_summary">Lansare %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Stare încărcare creion</string>
+    <string name="pen_charge_channel_alert">Alerte încărcare creion</string>
+    <string name="pen_charge_channel_start">Încărcarea creionului a început</string>
+    <string name="pen_charge_status_title">Se încarcă stylusul</string>
+    <string name="pen_charge_started_title">Încărcarea stylusului a început</string>
+    <string name="pen_charge_level">Baterie %d%%</string>
+    <string name="pen_charge_in_progress">Se încarcă</string>
+    <string name="pen_charge_not_charging_title">Stylusul nu se încarcă</string>
+    <string name="pen_charge_not_charging_text">Stylusul este atașat, dar nu se încarcă. Încercați să îi ajustați poziția.</string>
 
 </resources>

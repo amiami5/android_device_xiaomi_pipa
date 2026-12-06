@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Nadzor tastature je omogućen</string>
     <string name="keyboard_status_disabled">Nadzor tastature je onemogućen</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Bočna dugmad</string>
+    <string name="stylus_button_upper_title">Gornje dugme</string>
+    <string name="stylus_button_lower_title">Donje dugme</string>
+    <string name="stylus_button_action_dialog_title">Odaberi radnju dugmeta</string>
+    <string name="stylus_button_select_app_title">Odaberi aplikaciju za pokretanje</string>
+    <string name="stylus_button_action_none">Onemogućeno</string>
+    <string name="stylus_button_action_page_up">Stranica gore</string>
+    <string name="stylus_button_action_page_down">Stranica dolje</string>
+    <string name="stylus_button_action_volume_up">Pojačaj zvuk</string>
+    <string name="stylus_button_action_volume_down">Smanji zvuk</string>
+    <string name="stylus_button_action_media_play_pause">Reprodukcija / Pauza</string>
+    <string name="stylus_button_action_media_next">Sljedeća numera</string>
+    <string name="stylus_button_action_media_previous">Prethodna numera</string>
+    <string name="stylus_button_action_back">Nazad</string>
+    <string name="stylus_button_action_home">Početna</string>
+    <string name="stylus_button_action_screenshot">Snimi ekran</string>
+    <string name="stylus_button_action_launch_app">Pokreni aplikaciju…</string>
+    <string name="stylus_button_action_launch_app_summary">Pokreni %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Status punjenja olovke</string>
+    <string name="pen_charge_channel_alert">Upozorenja o punjenju olovke</string>
+    <string name="pen_charge_channel_start">Punjenje olovke je počelo</string>
+    <string name="pen_charge_status_title">Punjenje olovke</string>
+    <string name="pen_charge_started_title">Punjenje olovke je počelo</string>
+    <string name="pen_charge_level">Baterija %d%%</string>
+    <string name="pen_charge_in_progress">Punjenje</string>
+    <string name="pen_charge_not_charging_title">Olovka se ne puni</string>
+    <string name="pen_charge_not_charging_text">Olovka je pričvršćena, ali se ne puni. Pokušajte prilagoditi njen položaj.</string>
 
 </resources>

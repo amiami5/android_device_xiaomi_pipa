@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Ստեղնաշարի մոնիտորինգը միացված է</string>
     <string name="keyboard_status_disabled">Ստեղնաշարի մոնիտորինգն անջատված է</string>
     <string name="keyboard_footer_status">Կարգավիճակը: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Կողային կոճակներ</string>
+    <string name="stylus_button_upper_title">Վերին կոճակ</string>
+    <string name="stylus_button_lower_title">Ստորին կոճակ</string>
+    <string name="stylus_button_action_dialog_title">Ընտրել կոճակի գործողությունը</string>
+    <string name="stylus_button_select_app_title">Ընտրել գործարկվող հավելվածը</string>
+    <string name="stylus_button_action_none">Անջատված է</string>
+    <string name="stylus_button_action_page_up">Էջը վերև</string>
+    <string name="stylus_button_action_page_down">Էջը ներքև</string>
+    <string name="stylus_button_action_volume_up">Բարձրացնել ձայնը</string>
+    <string name="stylus_button_action_volume_down">Իջեցնել ձայնը</string>
+    <string name="stylus_button_action_media_play_pause">Նվագարկել / Դադարեցնել</string>
+    <string name="stylus_button_action_media_next">Հաջորդ մեդիան</string>
+    <string name="stylus_button_action_media_previous">Նախորդ մեդիան</string>
+    <string name="stylus_button_action_back">Հետ</string>
+    <string name="stylus_button_action_home">Գլխավոր էջ</string>
+    <string name="stylus_button_action_screenshot">Անել էկրանի նկար</string>
+    <string name="stylus_button_action_launch_app">Գործարկել հավելված…</string>
+    <string name="stylus_button_action_launch_app_summary">Գործարկել %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Գրչի լիցքավորման կարգավիճակ</string>
+    <string name="pen_charge_channel_alert">Գրչի լիցքավորման ծանուցումներ</string>
+    <string name="pen_charge_channel_start">Գրչի լիցքավորումը սկսվել է</string>
+    <string name="pen_charge_status_title">Ստիլուսի լիցքավորում</string>
+    <string name="pen_charge_started_title">Ստիլուսի լիցքավորումը սկսվել է</string>
+    <string name="pen_charge_level">Մարտկոց %d%%</string>
+    <string name="pen_charge_in_progress">Լիցքավորվում է</string>
+    <string name="pen_charge_not_charging_title">Ստիլուսը չի լիցքավորվում</string>
+    <string name="pen_charge_not_charging_text">Ստիլուսը միացված է, բայց չի լիցքավորվում։ Փորձեք կարգավորել դրա դիրքը։</string>
 
 </resources>

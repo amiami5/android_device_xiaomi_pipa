@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Pemantauan papan kekunci didayakan</string>
     <string name="keyboard_status_disabled">Pemantauan papan kekunci dilumpuhkan</string>
     <string name="keyboard_footer_status">Status: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Butang Sisi</string>
+    <string name="stylus_button_upper_title">Butang atas</string>
+    <string name="stylus_button_lower_title">Butang bawah</string>
+    <string name="stylus_button_action_dialog_title">Pilih tindakan butang</string>
+    <string name="stylus_button_select_app_title">Pilih apl untuk dilancarkan</string>
+    <string name="stylus_button_action_none">Dilumpuhkan</string>
+    <string name="stylus_button_action_page_up">Halaman Atas</string>
+    <string name="stylus_button_action_page_down">Halaman Bawah</string>
+    <string name="stylus_button_action_volume_up">Naikkan Kelantangan</string>
+    <string name="stylus_button_action_volume_down">Turunkan Kelantangan</string>
+    <string name="stylus_button_action_media_play_pause">Main / Jeda Media</string>
+    <string name="stylus_button_action_media_next">Media Seterusnya</string>
+    <string name="stylus_button_action_media_previous">Media Sebelumnya</string>
+    <string name="stylus_button_action_back">Kembali</string>
+    <string name="stylus_button_action_home">Utama</string>
+    <string name="stylus_button_action_screenshot">Ambil tangkapan skrin</string>
+    <string name="stylus_button_action_launch_app">Lancar apl…</string>
+    <string name="stylus_button_action_launch_app_summary">Lancar %s</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Status pengecasan pen</string>
+    <string name="pen_charge_channel_alert">Makluman pengecasan pen</string>
+    <string name="pen_charge_channel_start">Pengecasan pen dimulakan</string>
+    <string name="pen_charge_status_title">Mengecas stilus</string>
+    <string name="pen_charge_started_title">Pengecasan stilus dimulakan</string>
+    <string name="pen_charge_level">Bateri %d%%</string>
+    <string name="pen_charge_in_progress">Mengecas</string>
+    <string name="pen_charge_not_charging_title">Stilus tidak mengecas</string>
+    <string name="pen_charge_not_charging_text">Stilus dilekatkan tetapi tidak mengecas. Cuba laraskan kedudukannya.</string>
 
 </resources>

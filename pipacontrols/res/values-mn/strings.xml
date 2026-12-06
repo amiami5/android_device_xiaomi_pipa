@@ -44,5 +44,35 @@
     <string name="keyboard_status_enabled">Гарын хяналтыг идэвхжүүлсэн</string>
     <string name="keyboard_status_disabled">Гарын хяналтыг идэвхгүй болгосон</string>
     <string name="keyboard_footer_status">Статус: %s</string>
+    <!-- Stylus side buttons -->
+    <string name="stylus_buttons_category">Хажуугийн товчнууд</string>
+    <string name="stylus_button_upper_title">Дээд товч</string>
+    <string name="stylus_button_lower_title">Доод товч</string>
+    <string name="stylus_button_action_dialog_title">Товчны үйлдлийг сонгох</string>
+    <string name="stylus_button_select_app_title">Нээх аппыг сонгох</string>
+    <string name="stylus_button_action_none">Идэвхгүй</string>
+    <string name="stylus_button_action_page_up">Хуудас дээш</string>
+    <string name="stylus_button_action_page_down">Хуудас доош</string>
+    <string name="stylus_button_action_volume_up">Дууг нэмэх</string>
+    <string name="stylus_button_action_volume_down">Дууг хасах</string>
+    <string name="stylus_button_action_media_play_pause">Тоглуулах / Түр зогсоох</string>
+    <string name="stylus_button_action_media_next">Дараагийнх</string>
+    <string name="stylus_button_action_media_previous">Өмнөх</string>
+    <string name="stylus_button_action_back">Буцах</string>
+    <string name="stylus_button_action_home">Нүүр</string>
+    <string name="stylus_button_action_screenshot">Дэлгэцийн зураг авах</string>
+    <string name="stylus_button_action_launch_app">Апп нээх…</string>
+    <string name="stylus_button_action_launch_app_summary">%s нээх</string>
+
+    <!-- Pen charging -->
+    <string name="pen_charge_channel_status">Үзэгний цэнэглэлтийн төлөв</string>
+    <string name="pen_charge_channel_alert">Үзэгний цэнэглэлтийн сэрэмжлүүлэг</string>
+    <string name="pen_charge_channel_start">Үзгийг цэнэглэж эхэллээ</string>
+    <string name="pen_charge_status_title">Стилусыг цэнэглэж байна</string>
+    <string name="pen_charge_started_title">Стилусыг цэнэглэж эхэллээ</string>
+    <string name="pen_charge_level">Зай %d%%</string>
+    <string name="pen_charge_in_progress">Цэнэглэж байна</string>
+    <string name="pen_charge_not_charging_title">Стилус цэнэглэхгүй байна</string>
+    <string name="pen_charge_not_charging_text">Стилус бэхлэгдсэн боловч цэнэглэхгүй байна. Байрлалыг нь тааруулж үзнэ үү.</string>
 
 </resources>
