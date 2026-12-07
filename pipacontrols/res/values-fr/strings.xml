@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">Le stylet ne charge pas</string>
     <string name="pen_charge_not_charging_text">Le stylet est fixé mais ne charge pas. Essayez d\'ajuster sa position.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Paramètres spécifiques à l\'appareil</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Accessoires</string>
+    <string name="pipa_category_display">Affichage</string>
+    <string name="pipa_category_performance">Performances</string>
+    <string name="pipa_category_touch">Tactile et saisie</string>
+    <string name="pipa_category_battery">Batterie</string>
+    <string name="pipa_category_reset">Réinitialisation</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Contournement de la charge</string>
+    <string name="bypass_charging_summary">Suspendre l\'alimentation de la batterie pour fonctionner directement sur le chargeur</string>
+    <string name="bypass_charging_status_on">Statut : Actif &#8212; Alimentation de la batterie suspendue</string>
+    <string name="bypass_charging_status_off">Statut : Inactif &#8212; Charge normale</string>
+    <string name="bypass_charging_not_supported">Le contournement de la charge n\'est pas pris en charge par le noyau actuel</string>
+    <string name="bypass_charging_footer">Lorsque cette option est activée, l\'énergie passe directement du chargeur à l\'appareil, en contournant la batterie. La batterie ne se chargera pas tant que cette option est active.\n\nCette fonctionnalité est automatiquement réinitialisée au redémarrage.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Taux de rafraîchissement par application</string>
+    <string name="refresh_summary">Définir le taux de rafraîchissement maximal pour une application spécifique</string>
+    <string name="refresh_default">Par défaut</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturation de l\'affichage</string>
+    <string name="saturation_summary">Contrôler le niveau de saturation de l\'affichage</string>
+    <string name="saturation_footer_summary">Modifier le mode couleur dans les paramètres d\'affichage annulera le niveau de saturation, nécessitant de le réappliquer.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Priorité de l\'application au premier plan</string>
+    <string name="app_priority_summary">Accélérer la planification CPU pour l\'application active</string>
+    <string name="app_priority_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="app_priority_high_warning_inline">peut augmenter la fréquence de fermeture des applications en arrière-plan</string>
+    <string name="app_priority_footer">Augmente la priorité de planification CPU de l\'application actuellement à l\'écran et, aux niveaux supérieurs, de la pile d\'applications au premier plan.\n\n<b>Désactivé</b> — aucune accélération appliquée (par défaut du système).\n<b>Faible</b> — légère accélération pour l\'application principale uniquement.\n<b>Moyen</b> — accélération modérée pour l\'application principale et les applications au premier plan.\n<b>Élevé</b> — forte accélération. À ce niveau, le noyau peut récupérer la mémoire des applications en arrière-plan plus rapidement, ce qui peut entraîner le rechargement des applications lorsque vous y revenez.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Gouverneur CPU</string>
+    <string name="cpu_governor_summary">Contrôle la façon dont le CPU ajuste sa fréquence</string>
+    <string name="cpu_governor_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="cpu_governor_schedutil">Intelligent — schedutil (Recommandé)</string>
+    <string name="cpu_governor_performance">Performances — toujours à fréquence maximale</string>
+    <string name="cpu_governor_powersave">Économie d\'énergie — toujours à fréquence minimale</string>
+    <string name="cpu_governor_footer"><b>Intelligent (schedutil)</b> — Ajuste la fréquence du CPU selon la charge réelle du planificateur. Meilleur équilibre entre performances et batterie pour un usage quotidien.\n\n<b>Performances</b> — Verrouille tous les cœurs du CPU à la fréquence maximale en permanence. Performances les plus constantes, mais décharge la batterie plus rapidement et chauffe davantage. Recommandé pour les sessions de jeu soutenues.\n\n<b>Économie d\'énergie</b> — Verrouille tous les cœurs à la fréquence minimale. Réduit considérablement la consommation de la batterie mais rend l\'appareil lent. Utile uniquement pour des tâches très légères.\n\nRemarque : Le gouverneur peut être temporairement outrepassé par le système lors du lancement d\'applications ou d\'événements tactiles. Ceci est normal.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Limite de fréquence CPU</string>
+    <string name="cpu_freq_cap_summary">Limiter la vitesse maximale du cœur CPU principal</string>
+    <string name="cpu_freq_cap_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="cpu_freq_cap_none">Aucune limite (Par défaut)</string>
+    <string name="cpu_freq_cap_high">Élevée — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Moyenne — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Faible — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Limite la fréquence d\'horloge maximale du cœur CPU PRIME (cpu7). Seul le cœur principal est limité — les cœurs LITTLE et BIG ne sont pas affectés.\n\nUtile pour réduire la température de l\'appareil et la consommation de la batterie lors de longues sessions de jeu ou de vidéo où les performances de pointe ne sont pas nécessaires.\n\n<b>Avertissement :</b> Régler cette limite trop bas entraînera des baisses de performances notables dans les applications et jeux exigeants. Si l\'appareil semble lent, augmentez la limite ou supprimez-la complètement.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Gouverneur GPU</string>
+    <string name="gpu_governor_summary">Contrôle la façon dont le GPU Adreno ajuste sa fréquence</string>
+    <string name="gpu_governor_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="gpu_governor_adreno_tz">Intelligent — msm-adreno-tz (Recommandé)</string>
+    <string name="gpu_governor_performance">Performances — toujours à fréquence maximale</string>
+    <string name="gpu_governor_powersave">Économie d\'énergie — toujours à fréquence minimale</string>
+    <string name="gpu_governor_simple_ondemand">À la demande — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Intelligent (msm-adreno-tz)</b> — Gouverneur GPU de Qualcomm tenant compte de la température. Ajuste intelligemment la fréquence du GPU selon la charge et la température. Idéal pour l\'usage quotidien et les jeux.\n\n<b>Performances</b> — Verrouille le GPU à la fréquence maximale (670 MHz) en permanence. Offre la fréquence d\'images la plus constante mais augmente la chauffe et la consommation de la batterie. Idéal pour les jeux exigeants où la stabilité du GPU prime sur la température.\n\n<b>Économie d\'énergie</b> — Verrouille le GPU à la fréquence minimale (305 MHz). Réduit considérablement la consommation de la batterie mais ralentit toute tâche sollicitant le GPU. Convient uniquement aux tâches 2D simples.\n\n<b>À la demande</b> — Un gouverneur générique d\'ajustement de fréquence. Augmente rapidement la fréquence du GPU en charge mais sans la gestion thermique de msm-adreno-tz.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Limite de fréquence GPU</string>
+    <string name="gpu_freq_cap_summary">Limiter la fréquence d\'horloge maximale du GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="gpu_freq_cap_none">Aucune limite — 670 MHz (Par défaut)</string>
+    <string name="gpu_freq_cap_high">Élevée — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Moyenne — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Équilibrée — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Faible — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimale — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Limite la fréquence d\'horloge maximale du GPU Adreno. Utile pour réduire la chauffe et stabiliser la fréquence d\'images lors de longues sessions de jeu — un GPU plafonné fonctionnant de manière constante à une fréquence plus basse paraît souvent plus fluide qu\'un GPU qui se bride de façon imprévisible sous la contrainte thermique.\n\n<b>Astuce pour le jeu :</b> Essayez 490 MHz ou 525 MHz pour un bon équilibre entre fluidité stable et températures maîtrisées.\n\n<b>Avertissement :</b> Régler cette limite trop bas provoquera des chutes d\'images visibles et des saccades dans les jeux et applications gourmands en GPU. Si les graphismes semblent lents ou saccadés, augmentez la limite.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Privilégier les grands cœurs</string>
+    <string name="prefer_big_cores_summary">Orienter les tâches vers les plus grands cœurs CPU</string>
+    <string name="prefer_big_cores_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="prefer_big_cores_footer">Lorsque cette option est activée, le planificateur du noyau oriente activement les tâches vers les plus grands cœurs CPU BIG et PRIME au lieu de les laisser s\'exécuter sur les cœurs LITTLE.\n\nCela améliore les performances soutenues et réduit le risque que l\'application active semble lente, mais augmente la consommation d\'énergie car les plus grands cœurs consomment davantage.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Vitesse de migration des cœurs</string>
+    <string name="core_migration_summary">Contrôle la rapidité avec laquelle les tâches passent d\'un cluster CPU à un autre</string>
+    <string name="core_migration_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="core_migration_conservative">Conservatrice</string>
+    <string name="core_migration_default">Par défaut (Recommandé)</string>
+    <string name="core_migration_aggressive">Agressive</string>
+    <string name="core_migration_footer"><b>Conservatrice</b> — Les tâches restent plus longtemps sur les cœurs LITTLE. Économise la batterie mais peut sembler légèrement plus lent lors des pics de charge.\n\n<b>Par défaut</b> — Seuils équilibrés. Convient à un usage quotidien.\n\n<b>Agressive</b> — Les tâches migrent plus facilement vers les cœurs BIG et PRIME. Améliore la réactivité et réduit les micro-saccades mais augmente la consommation de la batterie, en particulier pour les applications en arrière-plan.\n\n<b>Avertissement :</b> Une migration agressive peut augmenter sensiblement la consommation de la batterie en arrière-plan.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Vitesse de montée du CPU</string>
+    <string name="cpu_ramp_speed_summary">Rapidité de réponse du CPU aux pics de charge soudains</string>
+    <string name="cpu_ramp_speed_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="cpu_ramp_speed_battery">Batterie</string>
+    <string name="cpu_ramp_speed_default">Par défaut (Recommandé)</string>
+    <string name="cpu_ramp_speed_responsive">Réactif</string>
+    <string name="cpu_ramp_speed_footer"><b>Batterie</b> — Cibles haute fréquence plus basses. Le CPU monte en fréquence plus lentement et économise l\'énergie. Peut sembler légèrement lent lors de courts pics comme l\'ouverture d\'applications.\n\n<b>Par défaut</b> — Paramètres haute fréquence équilibrés. Fonctionne bien pour un usage général.\n\n<b>Réactif</b> — Cibles haute fréquence plus élevées et descente plus lente. Le CPU monte plus vite et reste à fréquence élevée plus longtemps après un pic. Réduit les saccades lors des interactions rapides et du jeu au prix d\'une consommation légèrement supérieure.\n\nNe prend effet que lorsque le gouverneur CPU est réglé sur Intelligent (schedutil).\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Boost tactile</string>
+    <string name="touch_boost_summary">Augmenter brièvement la vitesse du CPU lors des contacts sur l\'écran</string>
+    <string name="touch_boost_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="touch_boost_footer">Lorsque cette option est activée, le CPU monte brièvement à une fréquence plus élevée à chaque contact sur l\'écran. Cela rend les appuis, balayages et défilements plus réactifs en garantissant que le CPU est prêt à traiter les entrées immédiatement.\n\nL\'accélération dure pendant la durée définie dans Durée du boost, puis le CPU revient à une gestion normale.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioriser les grands cœurs au toucher</string>
+    <string name="big_cores_touch_summary">Déplacer les tâches vers les plus grands cœurs lors des événements tactiles</string>
+    <string name="big_cores_touch_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="big_cores_touch_footer">Lorsque cette option est activée, le planificateur migre également les tâches en cours vers les cœurs CPU BIG et PRIME lors des événements tactiles, en plus de toute augmentation de fréquence.\n\nFonctionne de façon optimale avec le Boost tactile. Améliore la réactivité tactile dans les applications ayant des tâches en file d\'attente au moment où vous interagissez avec l\'écran.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Durée du boost</string>
+    <string name="boost_duration_summary">Durée pendant laquelle le CPU reste accéléré après un toucher</string>
+    <string name="boost_duration_not_supported">Non pris en charge par le noyau actuel</string>
+    <string name="boost_duration_short">Courte — 40ms</string>
+    <string name="boost_duration_normal">Normale — 80ms</string>
+    <string name="boost_duration_default">Par défaut — 120ms (Recommandé)</string>
+    <string name="boost_duration_long">Longue — 200ms</string>
+    <string name="boost_duration_footer">Contrôle le nombre de millisecondes pendant lesquelles le CPU reste à fréquence accélérée après un événement tactile.\n\n<b>Courte (40ms)</b> — Boost minimal. Économise la batterie mais peut ne pas couvrir l\'ensemble du cycle de réponse pour les applications plus lourdes.\n\n<b>Normale (80ms)</b> — Une option plus légère qui couvre néanmoins la plupart des interactions d\'interface.\n\n<b>Par défaut (120ms)</b> — Valeur par défaut du noyau. Couvre l\'ensemble du cycle de réponse d\'interface pour la plupart des applications.\n\n<b>Longue (200ms)</b> — Boost prolongé. Utile pour les applications ayant un rendu d\'image lent, mais augmente sensiblement la consommation de la batterie lors d\'interactions tactiles fréquentes.\n\nCe paramètre ne prend effet que lorsque le Boost tactile est activé.\n\nRéappliqué automatiquement après le redémarrage.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Rétablir les paramètres par défaut</string>
+    <string name="reset_all_summary">Restaurer tous les paramètres de Performances et Tactile à leurs valeurs par défaut</string>
+    <string name="reset_all_dialog_title">Réinitialiser tous les paramètres ?</string>
+    <string name="reset_all_dialog_message">Tous les paramètres de Performances et Tactile et saisie seront restaurés aux valeurs par défaut. Les paramètres d\'Accessoires, Affichage et Batterie ne sont pas affectés.</string>
+    <string name="reset_all_confirm">Réinitialiser</string>
+    <string name="reset_all_done">Paramètres restaurés aux valeurs par défaut</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Aperçu</string>
+    <string name="image_preview_next_page_content_description">Suivant</string>
+    <string name="image_preview_previous_page_content_description">Précédent</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Valeur : %s</string>
+    <string name="custom_seekbar_default_value">par défaut</string>
+    <string name="custom_seekbar_default_value_to_set">Valeur par défaut : %s\nAppui long pour définir</string>
+    <string name="custom_seekbar_default_value_is_set">La valeur par défaut est définie</string>
+
 </resources>

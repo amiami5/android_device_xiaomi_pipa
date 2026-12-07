@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">עט המגע אינו נטען</string>
     <string name="pen_charge_not_charging_text">עט המגע מחובר אך אינו נטען. נסה להתאים את מיקומו.</string>
 
+    <string name="pipa_controls_title">בקרות Pipa</string>
+    <string name="pipa_controls_summary">הגדרות ספציפיות למכשיר</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">אביזרים</string>
+    <string name="pipa_category_display">תצוגה</string>
+    <string name="pipa_category_performance">ביצועים</string>
+    <string name="pipa_category_touch">מגע וקלט</string>
+    <string name="pipa_category_battery">סוללה</string>
+    <string name="pipa_category_reset">איפוס</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">טעינה עוקפת</string>
+    <string name="bypass_charging_summary">השהיית קלט הסוללה כדי לפעול ישירות מהמטען</string>
+    <string name="bypass_charging_status_on">סטטוס: פעיל &#8212; קלט הסוללה מושהה</string>
+    <string name="bypass_charging_status_off">סטטוס: לא פעיל &#8212; טעינה רגילה</string>
+    <string name="bypass_charging_not_supported">טעינה עוקפת אינה נתמכת על ידי הקרנל הנוכחי</string>
+    <string name="bypass_charging_footer">כאשר מופעל, המתח זורם ישירות מהמטען למכשיר, תוך עקיפת הסוללה. הסוללה לא תיטען בזמן שתכונה זו פעילה.\n\nהתכונה מתאפסת אוטומטית בהפעלה מחדש.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">קצב רענון לכל אפליקציה</string>
+    <string name="refresh_summary">הגדר את קצב הרענון המרבי עבור אפליקציה ספציפית</string>
+    <string name="refresh_default">ברירת מחדל</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">רוויית תצוגה</string>
+    <string name="saturation_summary">שליטה ברמת הרוויה של התצוגה</string>
+    <string name="saturation_footer_summary">שינוי מצב הצבע בהגדרות התצוגה יעקוף את רמת הרוויה, וידרוש החלה מחדש שלה.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">עדיפות אפליקציה בחזית</string>
+    <string name="app_priority_summary">האץ את תזמון ה-CPU עבור האפליקציה הפעילה</string>
+    <string name="app_priority_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="app_priority_high_warning_inline">עלול להגביר את קצב סגירת אפליקציות הרקע</string>
+    <string name="app_priority_footer">מעלה את עדיפות תזמון ה-CPU של האפליקציה המוצגת כעת על המסך, וברמות גבוהות יותר, של מחסנית האפליקציות בחזית.\n\n<b>כבוי</b> — ללא האצה (ברירת המחדל של המערכת).\n<b>נמוך</b> — האצה קלה לאפליקציה העליונה בלבד.\n<b>בינוני</b> — האצה בינונית הן לאפליקציה העליונה והן לאפליקציות בחזית.\n<b>גבוה</b> — האצה חזקה. ברמה זו הקרנל עשוי לפנות זיכרון מאפליקציות רקע מוקדם יותר, מה שעלול לגרום לאפליקציות להיטען מחדש כאשר תחזור אליהן.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">מושל CPU</string>
+    <string name="cpu_governor_summary">שולט באופן שבו ה-CPU משנה את התדר שלו</string>
+    <string name="cpu_governor_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="cpu_governor_schedutil">חכם — schedutil (מומלץ)</string>
+    <string name="cpu_governor_performance">ביצועים — תמיד תדר מרבי</string>
+    <string name="cpu_governor_powersave">חיסכון בסוללה — תמיד תדר מזערי</string>
+    <string name="cpu_governor_footer"><b>חכם (schedutil)</b> — מתאים את תדר ה-CPU בהתאם לעומס המתזמן בפועל. האיזון הטוב ביותר בין ביצועים לסוללה לשימוש יומיומי.\n\n<b>ביצועים</b> — נועל את כל ליבות ה-CPU לתדר המרבי בכל עת. מספק את הביצועים העקביים ביותר אך מרוקן את הסוללה מהר יותר ומחמם את המכשיר. מומלץ למשחקים ממושכים.\n\n<b>חיסכון בסוללה</b> — נועל את כל הליבות לתדר המזערי. מפחית משמעותית את צריכת הסוללה אך גורם למכשיר להרגיש איטי. שימושי רק למשימות קלות מאוד.\n\nהערה: המערכת עשויה לעקוף זמנית את המושל בזמן הפעלת אפליקציות או אירועי מגע. זהו מצב תקין.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">מגבלת תדר CPU</string>
+    <string name="cpu_freq_cap_summary">הגבל את המהירות המרבית של ליבת ה-CPU הראשית</string>
+    <string name="cpu_freq_cap_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="cpu_freq_cap_none">ללא הגבלה (ברירת מחדל)</string>
+    <string name="cpu_freq_cap_high">גבוהה — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">בינונית — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">נמוכה — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">מגביל את מהירות השעון המרבית של ליבת ה-CPU מסוג PRIME‏ (cpu7). רק הליבה העליונה מוגבלת — ליבות LITTLE ו-BIG אינן מושפעות.\n\nשימושי להפחתת טמפרטורת המכשיר וצריכת הסוללה במהלך הפעלות ממושכות של משחקים או וידאו שבהן אין צורך בביצועי שיא.\n\n<b>אזהרה:</b> הגדרה נמוכה מדי תגרום לירידה מורגשת בביצועים באפליקציות ובמשחקים תובעניים. אם המכשיר מרגיש איטי, העלה את המגבלה או הסר אותה לחלוטין.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">מושל GPU</string>
+    <string name="gpu_governor_summary">שולט באופן שבו ה-GPU מסוג Adreno משנה את התדר שלו</string>
+    <string name="gpu_governor_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="gpu_governor_adreno_tz">חכם — msm-adreno-tz (מומלץ)</string>
+    <string name="gpu_governor_performance">ביצועים — תמיד תדר מרבי</string>
+    <string name="gpu_governor_powersave">חיסכון בסוללה — תמיד תדר מזערי</string>
+    <string name="gpu_governor_simple_ondemand">לפי דרישה — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>חכם (msm-adreno-tz)</b> — מושל ה-GPU בעל המודעות התרמית של Qualcomm. מתאים את תדר ה-GPU בחוכמה בהתאם לעומס ולטמפרטורה. הטוב ביותר לשימוש יומיומי ולמשחקים.\n\n<b>ביצועים</b> — נועל את ה-GPU בתדר המרבי (670 MHz) בכל עת. מספק את קצב הפריימים העקבי ביותר אך מגביר את החום ואת צריכת הסוללה. מתאים ביותר למשחקים תובעניים שבהם ביצועי GPU יציבים חשובים יותר מטמפרטורה.\n\n<b>חיסכון בסוללה</b> — נועל את ה-GPU בתדר המזערי (305 MHz). מפחית דרסטית את צריכת הסוללה אך גורם לכל משימה עתירת GPU להרגיש איטית. מתאים רק למשימות דו-ממדיות פשוטות.\n\n<b>לפי דרישה</b> — מושל גנרי לשינוי תדר. מעלה את תדר ה-GPU במהירות בעומס אך ללא המודעות התרמית של msm-adreno-tz.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">מגבלת תדר GPU</string>
+    <string name="gpu_freq_cap_summary">הגבל את מהירות השעון המרבית של ה-GPU מסוג Adreno</string>
+    <string name="gpu_freq_cap_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="gpu_freq_cap_none">ללא הגבלה — 670 MHz (ברירת מחדל)</string>
+    <string name="gpu_freq_cap_high">גבוהה — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">בינונית — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">מאוזנת — 490 MHz</string>
+    <string name="gpu_freq_cap_low">נמוכה — 400 MHz</string>
+    <string name="gpu_freq_cap_min">מזערית — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">מגביל את מהירות השעון המרבית של ה-GPU מסוג Adreno. שימושי להפחתת חום וייצוב קצב הפריימים במהלך הפעלות משחק ממושכות — GPU מוגבל הפועל בעקביות בתדר נמוך יותר מרגיש לעיתים קרובות חלק יותר מאשר כזה המואט באופן בלתי צפוי תחת עומס תרמי.\n\n<b>טיפ למשחקים:</b> נסה 490 MHz או 525 MHz לאיזון טוב בין קצב פריימים יציב לטמפרטורות סבירות.\n\n<b>אזהרה:</b> הגדרה נמוכה מדי תגרום לירידות פריימים נראות לעין ולגמגומים במשחקים ובאפליקציות עתירי GPU. אם הגרפיקה מרגישה איטית או מקוטעת, העלה את המגבלה.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">העדף ליבות גדולות</string>
+    <string name="prefer_big_cores_summary">דחוף משימות אל ליבות ה-CPU הגדולות יותר</string>
+    <string name="prefer_big_cores_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="prefer_big_cores_footer">כאשר מופעל, מתזמן הקרנל דוחף באופן פעיל משימות אל ליבות ה-CPU הגדולות יותר מסוג BIG ו-PRIME במקום לאפשר להן לרוץ על ליבות LITTLE.\n\nדבר זה משפר את הביצועים המתמשכים ומפחית את הסיכוי שהאפליקציה הפעילה תרגיש איטית, אך מגדיל את צריכת החשמל מאחר שהליבות הגדולות יותר צורכות יותר אנרגיה.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">מהירות מעבר בין ליבות</string>
+    <string name="core_migration_summary">שולט במידת הנחישות שבה משימות עוברות בין אשכולות CPU</string>
+    <string name="core_migration_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="core_migration_conservative">שמרני</string>
+    <string name="core_migration_default">ברירת מחדל (מומלץ)</string>
+    <string name="core_migration_aggressive">אגרסיבי</string>
+    <string name="core_migration_footer"><b>שמרני</b> — משימות נשארות על ליבות LITTLE זמן רב יותר. חוסך בסוללה אך עשוי להרגיש מעט איטי יותר בזמן פרצי עומס.\n\n<b>ברירת מחדל</b> — ערכי סף מאוזנים. מתאים לשימוש יומיומי.\n\n<b>אגרסיבי</b> — משימות עוברות לליבות BIG ו-PRIME בקלות רבה יותר. משפר את התגובתיות ומפחית גמגומים קלים אך מגביר את צריכת הסוללה, במיוחד מאפליקציות רקע.\n\n<b>אזהרה:</b> מעבר אגרסיבי עלול להגביר משמעותית את צריכת הסוללה ברקע.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">מהירות עליית תדר CPU</string>
+    <string name="cpu_ramp_speed_summary">באיזו מהירות ה-CPU מגיב לקפיצות עומס פתאומיות</string>
+    <string name="cpu_ramp_speed_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="cpu_ramp_speed_battery">סוללה</string>
+    <string name="cpu_ramp_speed_default">ברירת מחדל (מומלץ)</string>
+    <string name="cpu_ramp_speed_responsive">תגובתי</string>
+    <string name="cpu_ramp_speed_footer"><b>סוללה</b> — יעדי hispeed נמוכים יותר. תדר ה-CPU עולה לאט יותר וחוסך בחשמל. עשוי להרגיש מעט איטי בזמן פרצי עומס קצרים כמו פתיחת אפליקציות.\n\n<b>ברירת מחדל</b> — הגדרות hispeed מאוזנות. מתאים היטב לשימוש כללי.\n\n<b>תגובתי</b> — יעדי hispeed גבוהים יותר וקצב ירידה איטי יותר. תדר ה-CPU עולה מהר יותר ונשאר גבוה זמן רב יותר לאחר קפיצת עומס. מפחית גמגומים בזמן אינטראקציות מהירות ומשחקים על חשבון צריכת חשמל מעט גבוהה יותר.\n\nנכנס לתוקף רק כאשר מושל ה-CPU מוגדר לחכם (schedutil).\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">האצת מגע</string>
+    <string name="touch_boost_summary">העלה בקצרה את מהירות ה-CPU בעת נגיעות במסך</string>
+    <string name="touch_boost_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="touch_boost_footer">כאשר מופעל, ה-CPU עולה בקצרה לתדר גבוה יותר בכל פעם שנוגעים במסך. הדבר גורם להקשות, החלקות וגלילה להרגיש מהירות יותר על ידי כך שה-CPU מוכן לטפל בקלט באופן מיידי.\n\nההאצה נמשכת למשך הזמן שנקבע בהגדרת משך ההאצה, ולאחר מכן ה-CPU חוזר לשינוי תדר רגיל.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">תעדף ליבות גדולות במגע</string>
+    <string name="big_cores_touch_summary">העבר משימות לליבות גדולות יותר בזמן אירועי מגע</string>
+    <string name="big_cores_touch_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="big_cores_touch_footer">כאשר מופעל, המתזמן גם מעביר משימות רצות אל ליבות ה-CPU מסוג BIG ו-PRIME בזמן אירועי מגע, בנוסף לכל האצת תדר.\n\nפועל בצורה הטובה ביותר בשילוב עם האצת מגע. משפר את תגובתיות המגע באפליקציות שבהן יש עבודה הממתינה בתור ברגע האינטראקציה עם המסך.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">משך ההאצה</string>
+    <string name="boost_duration_summary">כמה זמן ה-CPU נשאר בהאצה לאחר מגע</string>
+    <string name="boost_duration_not_supported">לא נתמך על ידי הקרנל הנוכחי</string>
+    <string name="boost_duration_short">קצר — 40ms</string>
+    <string name="boost_duration_normal">רגיל — 80ms</string>
+    <string name="boost_duration_default">ברירת מחדל — 120ms (מומלץ)</string>
+    <string name="boost_duration_long">ארוך — 200ms</string>
+    <string name="boost_duration_footer">קובע למשך כמה אלפיות השנייה ה-CPU נשאר בתדר מואץ לאחר אירוע מגע.\n\n<b>קצר (40ms)</b> — האצה מזערית. חוסך בסוללה אך עשוי שלא לכסות את כל מחזור התגובה באפליקציות כבדות יותר.\n\n<b>רגיל (80ms)</b> — אפשרות קלה יותר שעדיין מכסה את רוב האינטראקציות בממשק המשתמש.\n\n<b>ברירת מחדל (120ms)</b> — ברירת המחדל של הקרנל. מכסה את כל מחזור התגובה של ממשק המשתמש ברוב האפליקציות.\n\n<b>ארוך (200ms)</b> — האצה ממושכת. שימושי לאפליקציות עם רינדור פריימים איטי, אך מגביר משמעותית את צריכת הסוללה בקלט מגע תכוף.\n\nהגדרה זו נכנסת לתוקף רק כאשר האצת מגע מופעלת.\n\nמוחל מחדש אוטומטית לאחר הפעלה מחדש.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">איפוס לברירות המחדל</string>
+    <string name="reset_all_summary">שחזר את כל הגדרות הביצועים והמגע לערכי ברירת המחדל שלהן</string>
+    <string name="reset_all_dialog_title">לאפס את כל ההגדרות?</string>
+    <string name="reset_all_dialog_message">כל הגדרות הביצועים, המגע והקלט ישוחזרו לברירות המחדל. הגדרות האביזרים, התצוגה והסוללה אינן מושפעות.</string>
+    <string name="reset_all_confirm">אפס</string>
+    <string name="reset_all_done">ההגדרות שוחזרו לברירות המחדל</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">תצוגה מקדימה</string>
+    <string name="image_preview_next_page_content_description">הבא</string>
+    <string name="image_preview_previous_page_content_description">הקודם</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">ערך: %s</string>
+    <string name="custom_seekbar_default_value">כברירת מחדל</string>
+    <string name="custom_seekbar_default_value_to_set">ערך ברירת מחדל: %s\nהקשה ארוכה להגדרה</string>
+    <string name="custom_seekbar_default_value_is_set">ערך ברירת המחדל מוגדר</string>
+
 </resources>

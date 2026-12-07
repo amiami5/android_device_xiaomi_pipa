@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Kalamu ya mguso haichaji</string>
     <string name="pen_charge_not_charging_text">Kalamu ya mguso imeunganishwa lakini haichaji. Jaribu kurekebisha mkao wake.</string>
 
+    <string name="pipa_controls_title">Vidhibiti vya Pipa</string>
+    <string name="pipa_controls_summary">Mipangilio mahususi ya kifaa</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Vifaa vya ziada</string>
+    <string name="pipa_category_display">Onyesho</string>
+    <string name="pipa_category_performance">Utendakazi</string>
+    <string name="pipa_category_touch">Mguso &amp; Uingizaji</string>
+    <string name="pipa_category_battery">Betri</string>
+    <string name="pipa_category_reset">Weka upya</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Kuchaji kwa Kupitisha Betri</string>
+    <string name="bypass_charging_summary">Sitisha uingizaji wa betri ili kuendesha moja kwa moja kutoka kwa chaja</string>
+    <string name="bypass_charging_status_on">Hali: Inatumika &#8212; Uingizaji wa betri umesitishwa</string>
+    <string name="bypass_charging_status_off">Hali: Isiyotumika &#8212; Inachaji kawaida</string>
+    <string name="bypass_charging_not_supported">Kuchaji kwa kupitisha betri hakutumiki na kernel ya sasa</string>
+    <string name="bypass_charging_footer">Ikiwashwa, nishati hutiririka moja kwa moja kutoka kwenye chaja kwenda kwenye kifaa, ikipitisha betri. Betri haitachaji wakati kipengele hiki kinatumika.\n\nKipengele hiki huwekwa upya kiotomatiki kifaa kinapowashwa upya.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Kiwango cha Kuonyesha Upya kwa Kila Programu</string>
+    <string name="refresh_summary">Weka kiwango cha juu cha kuonyesha upya kwa programu mahususi</string>
+    <string name="refresh_default">Chaguo-msingi</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Ushibaji wa Rangi wa Onyesho</string>
+    <string name="saturation_summary">Dhibiti kiwango cha ushibaji wa rangi cha onyesho</string>
+    <string name="saturation_footer_summary">Kubadilisha hali ya rangi katika mipangilio ya onyesho kutabatilisha kiwango cha ushibaji wa rangi, na kuhitaji kitekelezwe tena.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Kipaumbele cha Programu ya Mbele</string>
+    <string name="app_priority_summary">Ongeza upangaji wa CPU kwa programu inayotumika</string>
+    <string name="app_priority_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="app_priority_high_warning_inline">inaweza kuongeza kiwango cha kufungwa kwa programu za chinichini</string>
+    <string name="app_priority_footer">Huongeza kipaumbele cha upangaji wa CPU cha programu iliyo kwenye skrini kwa sasa na, katika viwango vya juu, rundo la programu za mbele.\n\n<b>Imezimwa</b> — hakuna ongezeko linalotumika (chaguo-msingi la mfumo).\n<b>Chini</b> — ongezeko dogo kwa programu ya juu pekee.\n<b>Wastani</b> — ongezeko la wastani kwa programu ya juu na programu za mbele.\n<b>Juu</b> — ongezeko kubwa. Katika kiwango hiki kernel inaweza kurejesha kumbukumbu kutoka kwa programu za chinichini mapema zaidi, jambo linaloweza kusababisha programu kupakia tena unaporudi kwake.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Kidhibiti cha CPU</string>
+    <string name="cpu_governor_summary">Hudhibiti jinsi CPU inavyorekebisha masafa yake</string>
+    <string name="cpu_governor_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="cpu_governor_schedutil">Mahiri — schedutil (Inapendekezwa)</string>
+    <string name="cpu_governor_performance">Utendakazi — masafa ya juu kila wakati</string>
+    <string name="cpu_governor_powersave">Kuokoa Nishati — masafa ya chini kila wakati</string>
+    <string name="cpu_governor_footer"><b>Mahiri (schedutil)</b> — Hurekebisha masafa ya CPU kulingana na mzigo halisi wa mpangilio. Uwiano bora wa utendakazi na betri kwa matumizi ya kila siku.\n\n<b>Utendakazi</b> — Hufunga viini vyote vya CPU kwenye masafa ya juu zaidi wakati wote. Utendakazi thabiti zaidi lakini humaliza betri haraka na kuongeza joto. Inapendekezwa kwa michezo ya muda mrefu.\n\n<b>Kuokoa Nishati</b> — Hufunga viini vyote kwenye masafa ya chini zaidi. Hupunguza matumizi ya betri kwa kiasi kikubwa lakini hufanya kifaa kihisi kizito. Inafaa tu kwa kazi nyepesi sana.\n\nKumbuka: Kidhibiti kinaweza kubatilishwa kwa muda na mfumo wakati wa kufungua programu au matukio ya mguso. Hii ni kawaida.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Kikomo cha Masafa ya CPU</string>
+    <string name="cpu_freq_cap_summary">Weka kikomo cha kasi ya juu ya kiini kikuu cha CPU</string>
+    <string name="cpu_freq_cap_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="cpu_freq_cap_none">Hakuna Kikomo (Chaguo-msingi)</string>
+    <string name="cpu_freq_cap_high">Juu — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Wastani — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Chini — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Huweka kikomo cha kasi ya juu ya saa ya kiini cha PRIME CPU (cpu7). Kiini cha juu pekee ndicho kinachowekewa kikomo — viini vya LITTLE na BIG haviathiriwi.\n\nInafaa kwa kupunguza joto la kifaa na matumizi ya betri wakati wa vipindi virefu vya michezo au video ambapo utendakazi wa kilele hauhitajiki.\n\n<b>Onyo:</b> Kuweka hii chini sana kutasababisha kushuka kwa dhahiri kwa utendakazi katika programu na michezo mizito. Ikiwa kifaa kinahisi kizito, ongeza kikomo au kiondoe kabisa.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Kidhibiti cha GPU</string>
+    <string name="gpu_governor_summary">Hudhibiti jinsi Adreno GPU inavyorekebisha masafa yake</string>
+    <string name="gpu_governor_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="gpu_governor_adreno_tz">Mahiri — msm-adreno-tz (Inapendekezwa)</string>
+    <string name="gpu_governor_performance">Utendakazi — masafa ya juu kila wakati</string>
+    <string name="gpu_governor_powersave">Kuokoa Nishati — masafa ya chini kila wakati</string>
+    <string name="gpu_governor_simple_ondemand">Kwa Mahitaji — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Mahiri (msm-adreno-tz)</b> — Kidhibiti cha GPU cha Qualcomm kinachozingatia joto. Hurekebisha masafa ya GPU kwa akili kulingana na mzigo na joto. Bora kwa matumizi ya kila siku na michezo.\n\n<b>Utendakazi</b> — Hufunga GPU kwenye masafa ya juu zaidi (670 MHz) wakati wote. Hutoa viwango vya fremu vilivyo thabiti zaidi lakini huongeza joto na matumizi ya betri. Bora kwa michezo mizito ambapo utendakazi thabiti wa GPU ni muhimu zaidi kuliko joto.\n\n<b>Kuokoa Nishati</b> — Hufunga GPU kwenye masafa ya chini zaidi (305 MHz). Hupunguza matumizi ya betri kwa kiasi kikubwa lakini hufanya kazi zozote zinazohitaji GPU nyingi ziwe polepole. Inafaa tu kwa kazi rahisi za 2D.\n\n<b>Kwa Mahitaji</b> — Kidhibiti cha kawaida cha kurekebisha masafa. Huongeza masafa ya GPU haraka kwenye mzigo lakini bila ufahamu wa joto wa msm-adreno-tz.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Kikomo cha Masafa ya GPU</string>
+    <string name="gpu_freq_cap_summary">Weka kikomo cha kasi ya juu ya saa ya Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="gpu_freq_cap_none">Hakuna Kikomo — 670 MHz (Chaguo-msingi)</string>
+    <string name="gpu_freq_cap_high">Juu — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Wastani — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Sawia — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Chini — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Kiwango cha Chini — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Huweka kikomo cha kasi ya juu ya saa ya Adreno GPU. Inafaa kwa kupunguza joto na kuimarisha viwango vya fremu wakati wa vipindi virefu vya michezo — GPU yenye kikomo inayofanya kazi kwa uthabiti katika masafa ya chini mara nyingi huhisi laini zaidi kuliko ile inayopunguzwa kasi bila kutabirika chini ya shinikizo la joto.\n\n<b>Kidokezo cha michezo:</b> Jaribu 490 MHz au 525 MHz kwa uwiano mzuri wa viwango vya fremu thabiti na halijoto zinazoweza kudhibitiwa.\n\n<b>Onyo:</b> Kuweka hii chini sana kutasababisha kushuka kwa fremu kunakoonekana na kukwama katika michezo na programu zinazotumia GPU nyingi. Ikiwa michoro inahisi polepole au ya kukwama, ongeza kikomo.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Pendelea Viini Vikubwa</string>
+    <string name="prefer_big_cores_summary">Sukuma kazi kuelekea viini vikubwa zaidi vya CPU</string>
+    <string name="prefer_big_cores_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="prefer_big_cores_footer">Ikiwashwa, mpangilio wa kernel husukuma kazi kwa bidii kuelekea viini vikubwa vya BIG na PRIME CPU badala ya kuziacha zifanye kazi kwenye viini vya LITTLE.\n\nHii huboresha utendakazi endelevu na kupunguza uwezekano wa programu inayotumika kuhisi nzito, lakini huongeza matumizi ya nishati kwa kuwa viini vikubwa hutumia nishati zaidi.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Kasi ya Uhamishaji wa Viini</string>
+    <string name="core_migration_summary">Hudhibiti jinsi kazi zinavyohama haraka kati ya makundi ya CPU</string>
+    <string name="core_migration_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="core_migration_conservative">Kwa Tahadhari</string>
+    <string name="core_migration_default">Chaguo-msingi (Inapendekezwa)</string>
+    <string name="core_migration_aggressive">Kwa Nguvu</string>
+    <string name="core_migration_footer"><b>Kwa Tahadhari</b> — Kazi hubaki kwenye viini vya LITTLE kwa muda mrefu zaidi. Huokoa betri lakini huenda ikahisi polepole kidogo wakati wa mzigo wa ghafla.\n\n<b>Chaguo-msingi</b> — Viwango vilivyosawazishwa. Nzuri kwa matumizi ya kila siku.\n\n<b>Kwa Nguvu</b> — Kazi huhamia kwenye viini vya BIG na PRIME kwa urahisi zaidi. Huboresha mwitikio na kupunguza mikwamo midogo lakini huongeza matumizi ya betri, hasa kutoka kwa programu za chinichini.\n\n<b>Onyo:</b> Uhamishaji wa kwa nguvu unaweza kuongeza matumizi ya betri ya chinichini kwa dhahiri.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Kasi ya Kupanda kwa CPU</string>
+    <string name="cpu_ramp_speed_summary">Jinsi CPU inavyojibu haraka ongezeko la ghafla la mzigo</string>
+    <string name="cpu_ramp_speed_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="cpu_ramp_speed_battery">Betri</string>
+    <string name="cpu_ramp_speed_default">Chaguo-msingi (Inapendekezwa)</string>
+    <string name="cpu_ramp_speed_responsive">Mwitikio wa Haraka</string>
+    <string name="cpu_ramp_speed_footer"><b>Betri</b> — Malengo ya chini ya hispeed. CPU hupanda polepole zaidi na kuokoa nishati. Huenda ikahisi nzito kidogo wakati wa kazi fupi za ghafla kama kufungua programu.\n\n<b>Chaguo-msingi</b> — Mipangilio iliyosawazishwa ya hispeed. Hufanya kazi vizuri kwa matumizi ya jumla.\n\n<b>Mwitikio wa Haraka</b> — Malengo ya juu ya hispeed na kasi ndogo ya kushuka. CPU hupanda haraka zaidi na kubaki juu kwa muda mrefu zaidi baada ya ongezeko la ghafla. Hupunguza kukwama wakati wa mwingiliano wa haraka na michezo kwa gharama ya matumizi ya nishati zaidi kidogo.\n\nHutekelezwa tu wakati Kidhibiti cha CPU kimewekwa kuwa Mahiri (schedutil).\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Kuongeza Kasi kwa Mguso</string>
+    <string name="touch_boost_summary">Ongeza kasi ya CPU kwa muda mfupi skrini inapoguswa</string>
+    <string name="touch_boost_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="touch_boost_footer">Ikiwashwa, CPU hupanda kwa muda mfupi hadi masafa ya juu kila wakati skrini inapoguswa. Hii hufanya miguso, kutelezesha na kusogeza kuhisi haraka zaidi kwa kuhakikisha CPU iko tayari kushughulikia uingizaji mara moja.\n\nOngezeko hudumu kwa muda uliowekwa katika Muda wa Kuongeza Kasi, kisha CPU hurudi kwenye urekebishaji wa kawaida.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Tanguliza Viini Vikubwa Kwenye Mguso</string>
+    <string name="big_cores_touch_summary">Hamisha kazi kwenda kwenye viini vikubwa zaidi wakati wa matukio ya mguso</string>
+    <string name="big_cores_touch_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="big_cores_touch_footer">Ikiwashwa, mpangilio pia huhamisha kazi zinazoendelea kuelekea viini vya BIG na PRIME CPU wakati wa matukio ya mguso, juu ya ongezeko lolote la masafa.\n\nHufanya kazi bora zaidi inapounganishwa na Kuongeza Kasi kwa Mguso. Huboresha mwitikio wa mguso katika programu zilizo na kazi kwenye foleni wakati unaposhirikiana na skrini.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Muda wa Kuongeza Kasi</string>
+    <string name="boost_duration_summary">Muda ambao CPU hubaki imeongezwa kasi baada ya mguso</string>
+    <string name="boost_duration_not_supported">Haitumiki na kernel ya sasa</string>
+    <string name="boost_duration_short">Mfupi — 40ms</string>
+    <string name="boost_duration_normal">Kawaida — 80ms</string>
+    <string name="boost_duration_default">Chaguo-msingi — 120ms (Inapendekezwa)</string>
+    <string name="boost_duration_long">Mrefu — 200ms</string>
+    <string name="boost_duration_footer">Hudhibiti ni milisekunde ngapi CPU hubaki kwenye masafa yaliyoongezwa baada ya tukio la mguso.\n\n<b>Mfupi (40ms)</b> — Ongezeko dogo. Huokoa betri lakini huenda lisifunike mzunguko mzima wa mwitikio kwa programu nzito.\n\n<b>Kawaida (80ms)</b> — Chaguo jepesi zaidi ambalo bado linafunika mwingiliano mwingi wa kiolesura.\n\n<b>Chaguo-msingi (120ms)</b> — Chaguo-msingi la kernel. Hufunika mzunguko mzima wa mwitikio wa kiolesura kwa programu nyingi.\n\n<b>Mrefu (200ms)</b> — Ongezeko refu. Inafaa kwa programu zenye uonyeshaji wa fremu wa polepole, lakini huongeza matumizi ya betri kwa dhahiri na mguso wa mara kwa mara.\n\nMpangilio huu hutekelezwa tu wakati Kuongeza Kasi kwa Mguso kumewezeshwa.\n\nHutumika tena kiotomatiki baada ya kuwasha upya.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Weka upya kwa chaguo-msingi</string>
+    <string name="reset_all_summary">Rejesha mipangilio yote ya Utendakazi na Mguso kwenye thamani zake za chaguo-msingi</string>
+    <string name="reset_all_dialog_title">Weka upya mipangilio yote?</string>
+    <string name="reset_all_dialog_message">Mipangilio yote ya Utendakazi na Mguso &amp; Uingizaji itarejeshwa kwenye chaguo-msingi. Mipangilio ya Vifaa vya ziada, Onyesho na Betri haijaathiriwa.</string>
+    <string name="reset_all_confirm">Weka upya</string>
+    <string name="reset_all_done">Mipangilio imerejeshwa kwenye chaguo-msingi</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Hakiki</string>
+    <string name="image_preview_next_page_content_description">Inayofuata</string>
+    <string name="image_preview_previous_page_content_description">Iliyotangulia</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Thamani: %s</string>
+    <string name="custom_seekbar_default_value">kwa chaguo-msingi</string>
+    <string name="custom_seekbar_default_value_to_set">Thamani ya chaguo-msingi: %s\nBonyeza kwa muda mrefu ili kuweka</string>
+    <string name="custom_seekbar_default_value_is_set">Thamani ya chaguo-msingi imewekwa</string>
+
 </resources>

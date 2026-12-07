@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Irbulis netiek uzlādēts</string>
     <string name="pen_charge_not_charging_text">Irbulis ir pievienots, bet netiek uzlādēts. Mēģiniet pielāgot tā novietojumu.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Ierīcei specifiski iestatījumi</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Piederumi</string>
+    <string name="pipa_category_display">Displejs</string>
+    <string name="pipa_category_performance">Veiktspēja</string>
+    <string name="pipa_category_touch">Skāriens un ievade</string>
+    <string name="pipa_category_battery">Akumulators</string>
+    <string name="pipa_category_reset">Atiestatīšana</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Tiešā barošana</string>
+    <string name="bypass_charging_summary">Apturēt akumulatora uzlādi, lai darbotos tieši no lādētāja</string>
+    <string name="bypass_charging_status_on">Statuss: Aktīvs &#8212; Akumulatora barošana ir apturēta</string>
+    <string name="bypass_charging_status_off">Statuss: Neaktīvs &#8212; Notiek parasta uzlāde</string>
+    <string name="bypass_charging_not_supported">Pašreizējais kodols neatbalsta tiešo barošanu</string>
+    <string name="bypass_charging_footer">Kad šī funkcija ir iespējota, strāva plūst tieši no lādētāja uz ierīci, apejot akumulatoru. Kamēr tā ir aktīva, akumulators netiks uzlādēts.\n\nPēc ierīces restartēšanas šī funkcija tiek automātiski atiestatīta.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Atsvaidzes intensitāte lietotnēm</string>
+    <string name="refresh_summary">Iestatīt maksimālo atsvaidzes intensitāti noteiktai lietotnei</string>
+    <string name="refresh_default">Noklusējuma</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Displeja piesātinājums</string>
+    <string name="saturation_summary">Pārvaldīt displeja krāsu piesātinājuma līmeni</string>
+    <string name="saturation_footer_summary">Krāsu režīma maiņa displeja iestatījumos pārrakstīs piesātinājuma līmeni, tāpēc tas būs jāpiemēro atkārtoti.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Priekšplāna lietotnes prioritāte</string>
+    <string name="app_priority_summary">Paaugstināt CPU plānošanas prioritāti aktīvajai lietotnei</string>
+    <string name="app_priority_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="app_priority_high_warning_inline">var palielināt fona lietotņu aizvēršanas biežumu</string>
+    <string name="app_priority_footer">Paaugstina pašlaik ekrānā redzamās lietotnes un augstākos līmeņos arī priekšplāna lietotņu steka CPU plānošanas prioritāti.\n\n<b>Izslēgts</b> — paātrinājums netiek piemērots (sistēmas noklusējums).\n<b>Zems</b> — neliels paātrinājums tikai aktīvajai lietotnei.\n<b>Vidējs</b> — mērens paātrinājums gan aktīvajai, gan priekšplāna lietotnēm.\n<b>Augsts</b> — spēcīgs paātrinājums. Šajā līmenī kodols var ātrāk atbrīvot atmiņu no fona lietotnēm, kā rezultātā lietotnes var pārlādēties, kad uz tām pārslēdzaties atpakaļ.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU regulators</string>
+    <string name="cpu_governor_summary">Nosaka, kā CPU pielāgo savu frekvenci</string>
+    <string name="cpu_governor_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="cpu_governor_schedutil">Viedais — schedutil (Ieteicams)</string>
+    <string name="cpu_governor_performance">Veiktspēja — vienmēr maksimālā frekvence</string>
+    <string name="cpu_governor_powersave">Enerģijas taupīšana — vienmēr minimālā frekvence</string>
+    <string name="cpu_governor_footer"><b>Viedais (schedutil)</b> — Pielāgo CPU frekvenci atbilstoši faktiskajai plānotāja slodzei. Labākais veiktspējas un akumulatora darbības līdzsvars ikdienas lietošanai.\n\n<b>Veiktspēja</b> — Visu laiku bloķē visus CPU kodolus maksimālajā frekvencē. Nodrošina visvienmērīgāko veiktspēju, taču ātrāk izlādē akumulatoru un vairāk uzsilst. Ieteicams ilgstošām spēļu sesijām.\n\n<b>Enerģijas taupīšana</b> — Bloķē visus kodolus minimālajā frekvencē. Būtiski samazina akumulatora patēriņu, bet ierīce var darboties gausi. Piemērots tikai ļoti viegliem uzdevumiem.\n\nPiezīme: sistēma lietotņu palaišanas vai pieskārienu laikā var īslaicīgi ignorēt šo regulatoru. Tas ir normāli.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU frekvences ierobežojums</string>
+    <string name="cpu_freq_cap_summary">Ierobežot galvenā CPU kodola maksimālo ātrumu</string>
+    <string name="cpu_freq_cap_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="cpu_freq_cap_none">Bez ierobežojuma (Noklusējuma)</string>
+    <string name="cpu_freq_cap_high">Augsts — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Vidējs — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Zems — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Ierobežo PRIME CPU kodola (cpu7) maksimālo takts frekvenci. Tiek ierobežots tikai galvenais kodols — LITTLE un BIG kodoli netiek ietekmēti.\n\nNoderīgi ierīces temperatūras un akumulatora patēriņa samazināšanai garās spēļu vai video sesijās, kur maksimālā veiktspēja nav nepieciešama.\n\n<b>Brīdinājums:</b> pārāk zems ierobežojums izraisīs manāmu veiktspējas kritumu prasīgās lietotnēs un spēlēs. Ja ierīce šķiet gausa, palieliniet ierobežojumu vai noņemiet to pilnībā.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU regulators</string>
+    <string name="gpu_governor_summary">Nosaka, kā Adreno GPU pielāgo savu frekvenci</string>
+    <string name="gpu_governor_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="gpu_governor_adreno_tz">Viedais — msm-adreno-tz (Ieteicams)</string>
+    <string name="gpu_governor_performance">Veiktspēja — vienmēr maksimālā frekvence</string>
+    <string name="gpu_governor_powersave">Enerģijas taupīšana — vienmēr minimālā frekvence</string>
+    <string name="gpu_governor_simple_ondemand">Pēc pieprasījuma — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Viedais (msm-adreno-tz)</b> — Qualcomm GPU regulators ar temperatūras kontroli. Gudri pielāgo GPU frekvenci atbilstoši slodzei un temperatūrai. Vislabāk piemērots ikdienas lietošanai un spēlēm.\n\n<b>Veiktspēja</b> — Visu laiku bloķē GPU maksimālajā frekvencē (670 MHz). Nodrošina visstabilāko kadru ātrumu, bet palielina karstumu un akumulatora patēriņu. Vislabāk piemērots prasīgām spēlēm, kur stabila GPU veiktspēja ir svarīgāka par temperatūru.\n\n<b>Enerģijas taupīšana</b> — Bloķē GPU minimālajā frekvencē (305 MHz). Krasi samazina akumulatora patēriņu, bet padara lēnus jebkurus GPU prasīgus uzdevumus. Piemērots tikai vienkāršiem 2D uzdevumiem.\n\n<b>Pēc pieprasījuma</b> — Vispārīgs frekvences regulēšanas algoritms. Slodzes gadījumā ātri paaugstina GPU frekvenci, bet bez msm-adreno-tz temperatūras uzraudzības.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU frekvences ierobežojums</string>
+    <string name="gpu_freq_cap_summary">Ierobežot Adreno GPU maksimālo takts frekvenci</string>
+    <string name="gpu_freq_cap_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="gpu_freq_cap_none">Bez ierobežojuma — 670 MHz (Noklusējuma)</string>
+    <string name="gpu_freq_cap_high">Augsts — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Vidējs — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Līdzsvarots — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Zems — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimāls — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Ierobežo Adreno GPU maksimālo takts frekvenci. Noderīgi karstuma samazināšanai un kadru ātruma stabilizēšanai garās spēļu sesijās — ierobežots GPU, kas vienmērīgi darbojas zemākā frekvencē, bieži šķiet plūdenāks nekā tāds, kas neparedzami samazina jaudu pārkaršanas dēļ.\n\n<b>Padoms spēlēm:</b> izmēģiniet 490 MHz vai 525 MHz, lai panāktu labu līdzsvaru starp stabilu kadru ātrumu un kontrolējamu temperatūru.\n\n<b>Brīdinājums:</b> pārāk zems ierobežojums izraisīs pamanāmus kadru kritumus un raustīšanos GPU prasīgās spēlēs un lietotnēs. Ja grafika šķiet lēna vai saraustīta, paaugstiniet ierobežojumu.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Dod priekšroku lielajiem kodoliem</string>
+    <string name="prefer_big_cores_summary">Novirzīt uzdevumus uz lielākajiem CPU kodoliem</string>
+    <string name="prefer_big_cores_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="prefer_big_cores_footer">Kad šī opcija ir iespējota, kodola plānotājs aktīvi novirza uzdevumus uz lielākajiem BIG un PRIME CPU kodoliem, nevis ļauj tiem darboties uz LITTLE kodoliem.\n\nTas uzlabo ilgstošu veiktspēju un samazina iespēju, ka aktīvā lietotne šķitīs gausa, taču palielina enerģijas patēriņu, jo lielākie kodoli patērē vairāk enerģijas.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Kodolu migrācijas ātrums</string>
+    <string name="core_migration_summary">Nosaka, cik ātri uzdevumi pārvietojas starp CPU klasteriem</string>
+    <string name="core_migration_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="core_migration_conservative">Konservatīvs</string>
+    <string name="core_migration_default">Noklusējuma (Ieteicams)</string>
+    <string name="core_migration_aggressive">Agresīvs</string>
+    <string name="core_migration_footer"><b>Konservatīvs</b> — Uzdevumi ilgāk paliek uz LITTLE kodoliem. Taupa akumulatoru, bet strauju slodzes kāpumu laikā var šķist nedaudz lēnāks.\n\n<b>Noklusējuma</b> — Līdzsvaroti sliekšņi. Piemērots ikdienas lietošanai.\n\n<b>Agresīvs</b> — Uzdevumi vieglāk pārvietojas uz BIG un PRIME kodoliem. Uzlabo atsaucību un samazina sīkus aizķeršanās brīžus, taču palielina akumulatora patēriņu, īpaši no fona lietotnēm.\n\n<b>Brīdinājums:</b> agresīva migrācija var ievērojami palielināt akumulatora patēriņu fonā.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU frekvences kāpuma ātrums</string>
+    <string name="cpu_ramp_speed_summary">Cik ātri CPU reaģē uz pēkšņiem slodzes lēcieniem</string>
+    <string name="cpu_ramp_speed_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="cpu_ramp_speed_battery">Akumulators</string>
+    <string name="cpu_ramp_speed_default">Noklusējuma (Ieteicams)</string>
+    <string name="cpu_ramp_speed_responsive">Atsaucīgs</string>
+    <string name="cpu_ramp_speed_footer"><b>Akumulators</b> — Zemāki hispeed mērķi. CPU palielina frekvenci lēnāk un taupa enerģiju. Īsu slodzes kāpumu laikā, piemēram, atverot lietotnes, var šķist nedaudz gausāks.\n\n<b>Noklusējuma</b> — Līdzsvaroti hispeed iestatījumi. Labi darbojas vispārējai lietošanai.\n\n<b>Atsaucīgs</b> — Augstāki hispeed mērķi un lēnāka frekvences samazināšana. CPU paātrinās ātrāk un pēc slodzes lēciena ilgāk saglabā augstu frekvenci. Samazina raustīšanos ātras mijiedarbības un spēļu laikā uz nedaudz lielāka enerģijas patēriņa rēķina.\n\nDarbojas tikai tad, kad CPU regulators ir iestatīts uz Viedais (schedutil).\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Pieskāriena paātrinājums</string>
+    <string name="touch_boost_summary">Īslaicīgi palielināt CPU ātrumu, pieskaroties ekrānam</string>
+    <string name="touch_boost_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="touch_boost_footer">Kad šī opcija ir iespējota, CPU īslaicīgi paaugstina frekvenci katru reizi, kad tiek skarts ekrāns. Tas padara pieskārienus, vilkšanu un ritināšanu atsaucīgāku, nodrošinot, ka CPU ir gatavs nekavējoties apstrādāt ievadi.\n\nPaātrinājums ilgst tik ilgi, cik norādīts iestatījumā Paātrinājuma ilgums, un pēc tam CPU atgriežas pie parastās frekvences regulēšanas.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Dod priekšroku lielajiem kodoliem pieskārienā</string>
+    <string name="big_cores_touch_summary">Pārvietot uzdevumus uz lielākajiem kodoliem pieskāriena laikā</string>
+    <string name="big_cores_touch_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="big_cores_touch_footer">Kad šī opcija ir iespējota, plānotājs pieskāriena laikā papildus frekvences paātrinājumam arī pārvieto darbojošos uzdevumus uz BIG un PRIME CPU kodoliem.\n\nVislabāk darbojas kopā ar Pieskāriena paātrinājumu. Uzlabo pieskārienu atsaucību lietotnēs, kurām brīdī, kad mijiedarbojaties ar ekrānu, rindā gaida uzdevumi.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Paātrinājuma ilgums</string>
+    <string name="boost_duration_summary">Cik ilgi CPU saglabā paātrinājumu pēc pieskāriena</string>
+    <string name="boost_duration_not_supported">Pašreizējais kodols neatbalsta</string>
+    <string name="boost_duration_short">Īss — 40ms</string>
+    <string name="boost_duration_normal">Parasts — 80ms</string>
+    <string name="boost_duration_default">Noklusējuma — 120ms (Ieteicams)</string>
+    <string name="boost_duration_long">Ilgs — 200ms</string>
+    <string name="boost_duration_footer">Nosaka, cik milisekundes CPU paliek paaugstinātā frekvencē pēc pieskāriena notikuma.\n\n<b>Īss (40ms)</b> — Minimāls paātrinājums. Taupa akumulatoru, bet smagākām lietotnēm var nenosegt visu reakcijas ciklu.\n\n<b>Parasts (80ms)</b> — Vieglāka opcija, kas joprojām nosedz lielāko daļu lietotāja saskarnes mijiedarbību.\n\n<b>Noklusējuma (120ms)</b> — Kodola noklusējums. Nosedz pilnu lietotāja saskarnes reakcijas ciklu lielākajai daļai lietotņu.\n\n<b>Ilgs (200ms)</b> — Pagarināts paātrinājums. Noderīgs lietotnēm ar lēnu kadru renderēšanu, taču biežas pieskārienu ievades gadījumā manāmi palielina akumulatora patēriņu.\n\nŠis iestatījums stājas spēkā tikai tad, kad ir iespējots Pieskāriena paātrinājums.\n\nAutomātiski piemērots atkārtoti pēc restartēšanas.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Atiestatīt uz noklusējumu</string>
+    <string name="reset_all_summary">Atjaunot visus veiktspējas un skāriena iestatījumus uz noklusējuma vērtībām</string>
+    <string name="reset_all_dialog_title">Atiestatīt visus iestatījumus?</string>
+    <string name="reset_all_dialog_message">Visi veiktspējas un skāriena un ievades iestatījumi tiks atjaunoti uz noklusējumu. Piederumu, displeja un akumulatora iestatījumi netiks ietekmēti.</string>
+    <string name="reset_all_confirm">Atiestatīt</string>
+    <string name="reset_all_done">Iestatījumi atjaunoti uz noklusējumu</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Priekšskatījums</string>
+    <string name="image_preview_next_page_content_description">Nākamais</string>
+    <string name="image_preview_previous_page_content_description">Iepriekšējais</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Vērtība: %s</string>
+    <string name="custom_seekbar_default_value">pēc noklusējuma</string>
+    <string name="custom_seekbar_default_value_to_set">Noklusējuma vērtība: %s\nTuriet piespiestu, lai iestatītu</string>
+    <string name="custom_seekbar_default_value_is_set">Ir iestatīta noklusējuma vērtība</string>
+
 </resources>

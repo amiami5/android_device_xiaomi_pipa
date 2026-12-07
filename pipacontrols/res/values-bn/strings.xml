@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">স্টাইলাস চার্জ হচ্ছে না</string>
     <string name="pen_charge_not_charging_text">স্টাইলাস সংযুক্ত আছে কিন্তু চার্জ হচ্ছে না। এর অবস্থান ঠিক করার চেষ্টা করুন।</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">ডিভাইস-নির্দিষ্ট সেটিংস</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">অ্যাক্সেসরিজ</string>
+    <string name="pipa_category_display">ডিসপ্লে</string>
+    <string name="pipa_category_performance">পারফরম্যান্স</string>
+    <string name="pipa_category_touch">স্পর্শ ও ইনপুট</string>
+    <string name="pipa_category_battery">ব্যাটারি</string>
+    <string name="pipa_category_reset">রিসেট</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">বাইপাস চার্জিং</string>
+    <string name="bypass_charging_summary">সরাসরি চার্জার থেকে চালাতে ব্যাটারি ইনপুট স্থগিত করুন</string>
+    <string name="bypass_charging_status_on">অবস্থা: সক্রিয় &#8212; ব্যাটারি ইনপুট স্থগিত আছে</string>
+    <string name="bypass_charging_status_off">অবস্থা: নিষ্ক্রিয় &#8212; স্বাভাবিকভাবে চার্জ হচ্ছে</string>
+    <string name="bypass_charging_not_supported">বর্তমান কার্নেল দ্বারা বাইপাস চার্জিং সমর্থিত নয়</string>
+    <string name="bypass_charging_footer">সক্রিয় করা হলে, ব্যাটারি এড়িয়ে চার্জার থেকে সরাসরি ডিভাইসে পাওয়ার প্রবাহিত হয়। এটি সক্রিয় থাকা অবস্থায় ব্যাটারি চার্জ হবে না।\n\nরিবুট করলে এই বৈশিষ্ট্যটি স্বয়ংক্রিয়ভাবে রিসেট হয়।</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">প্রতি-অ্যাপ রিফ্রেশ হার</string>
+    <string name="refresh_summary">নির্দিষ্ট অ্যাপ্লিকেশনের জন্য সর্বোচ্চ রিফ্রেশ হার নির্ধারণ করুন</string>
+    <string name="refresh_default">ডিফল্ট</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ডিসপ্লে স্যাচুরেশন</string>
+    <string name="saturation_summary">ডিসপ্লের স্যাচুরেশন স্তর নিয়ন্ত্রণ করুন</string>
+    <string name="saturation_footer_summary">ডিসপ্লে সেটিংসে রঙের মোড পরিবর্তন করলে স্যাচুরেশন স্তরটি ওভাররাইড হয়ে যাবে, ফলে এটি পুনরায় প্রয়োগ করতে হবে।</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ফোরগ্রাউন্ড অ্যাপ অগ্রাধিকার</string>
+    <string name="app_priority_summary">সক্রিয় অ্যাপের জন্য CPU শিডিউলিং বুস্ট করুন</string>
+    <string name="app_priority_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="app_priority_high_warning_inline">ব্যাকগ্রাউন্ড অ্যাপ বন্ধ হওয়ার হার বাড়াতে পারে</string>
+    <string name="app_priority_footer">বর্তমানে স্ক্রিনে থাকা অ্যাপের এবং উচ্চতর স্তরে ফোরগ্রাউন্ড অ্যাপ স্ট্যাকের CPU শিডিউলিং অগ্রাধিকার বাড়ায়।\n\n<b>বন্ধ</b> — কোনো বুস্ট প্রয়োগ করা হয়নি (সিস্টেম ডিফল্ট)।\n<b>কম</b> — শুধুমাত্র শীর্ষ অ্যাপে হালকা বুস্ট।\n<b>মাঝারি</b> — শীর্ষ অ্যাপ এবং ফোরগ্রাউন্ড অ্যাপ উভয়েই মাঝারি বুস্ট।\n<b>বেশি</b> — শক্তিশালী বুস্ট। এই স্তরে কার্নেল ব্যাকগ্রাউন্ড অ্যাপ থেকে দ্রুত মেমরি পুনরুদ্ধার করতে পারে, যার ফলে আপনি সেগুলোতে ফিরে গেলে অ্যাপগুলো পুনরায় লোড হতে পারে।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU গভর্নর</string>
+    <string name="cpu_governor_summary">CPU কীভাবে তার ফ্রিকোয়েন্সি স্কেল করে তা নিয়ন্ত্রণ করে</string>
+    <string name="cpu_governor_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="cpu_governor_schedutil">স্মার্ট — schedutil (প্রস্তাবিত)</string>
+    <string name="cpu_governor_performance">পারফরম্যান্স — সর্বদা সর্বোচ্চ ফ্রিকোয়েন্সি</string>
+    <string name="cpu_governor_powersave">পাওয়ার সেভ — সর্বদা সর্বনিম্ন ফ্রিকোয়েন্সি</string>
+    <string name="cpu_governor_footer"><b>স্মার্ট (schedutil)</b> — প্রকৃত শিডিউলার লোডের ওপর ভিত্তি করে CPU ফ্রিকোয়েন্সি স্কেল করে। দৈনন্দিন ব্যবহারের জন্য পারফরম্যান্স এবং ব্যাটারির সেরা ভারসাম্য।\n\n<b>পারফরম্যান্স</b> — সব CPU কোরকে সর্বদা সর্বোচ্চ ফ্রিকোয়েন্সিতে লক করে রাখে। সবচেয়ে ধারাবাহিক পারফরম্যান্স দেয় কিন্তু ব্যাটারি দ্রুত খরচ হয় এবং ডিভাইস বেশি গরম হয়। দীর্ঘ সময় গেমিংয়ের জন্য প্রস্তাবিত।\n\n<b>পাওয়ার সেভ</b> — সব কোরকে সর্বনিম্ন ফ্রিকোয়েন্সিতে লক করে রাখে। ব্যাটারি খরচ উল্লেখযোগ্যভাবে কমায় কিন্তু ডিভাইসটি ধীরগতির মনে হয়। শুধুমাত্র খুব হালকা কাজের জন্য উপযোগী।\n\nদ্রষ্টব্য: অ্যাপ চালু হওয়ার সময় বা স্পর্শের সময় সিস্টেম দ্বারা গভর্নরটি সাময়িকভাবে ওভাররাইড হতে পারে। এটি স্বাভাবিক।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU ফ্রিকোয়েন্সি সীমা</string>
+    <string name="cpu_freq_cap_summary">প্রধান CPU কোরের সর্বোচ্চ গতি সীমাবদ্ধ করুন</string>
+    <string name="cpu_freq_cap_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="cpu_freq_cap_none">সীমা নেই (ডিফল্ট)</string>
+    <string name="cpu_freq_cap_high">উচ্চ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">মাঝারি — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">নিম্ন — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU কোর (cpu7)-এর সর্বোচ্চ ক্লক স্পিড সীমাবদ্ধ করে। শুধুমাত্র শীর্ষ কোরটি সীমাবদ্ধ করা হয় — LITTLE এবং BIG কোর প্রভাবিত হয় না।\n\nদীর্ঘ গেমিং বা ভিডিও সেশনের সময় যেখানে সর্বোচ্চ পারফরম্যান্সের প্রয়োজন নেই, সেখানে ডিভাইসের তাপমাত্রা এবং ব্যাটারি খরচ কমাতে এটি উপযোগী।\n\n<b>সতর্কতা:</b> এটি খুব কম সেট করলে ভারী অ্যাপ এবং গেমগুলোতে পারফরম্যান্স উল্লেখযোগ্যভাবে কমে যাবে। ডিভাইসটি ধীর মনে হলে সীমা বাড়ান বা সম্পূর্ণভাবে সরিয়ে দিন।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU গভর্নর</string>
+    <string name="gpu_governor_summary">Adreno GPU কীভাবে তার ফ্রিকোয়েন্সি স্কেল করে তা নিয়ন্ত্রণ করে</string>
+    <string name="gpu_governor_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="gpu_governor_adreno_tz">স্মার্ট — msm-adreno-tz (প্রস্তাবিত)</string>
+    <string name="gpu_governor_performance">পারফরম্যান্স — সর্বদা সর্বোচ্চ ফ্রিকোয়েন্সি</string>
+    <string name="gpu_governor_powersave">পাওয়ার সেভ — সর্বদা সর্বনিম্ন ফ্রিকোয়েন্সি</string>
+    <string name="gpu_governor_simple_ondemand">অন ডিমান্ড — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>স্মার্ট (msm-adreno-tz)</b> — Qualcomm-এর থার্মাল-সচেতন GPU গভর্নর। লোড এবং তাপমাত্রার ওপর ভিত্তি করে বুদ্ধিমত্তার সাথে GPU ফ্রিকোয়েন্সি স্কেল করে। দৈনন্দিন ব্যবহার এবং গেমিংয়ের জন্য সেরা।\n\n<b>পারফরম্যান্স</b> — GPU-কে সর্বদা সর্বোচ্চ ফ্রিকোয়েন্সিতে (670 MHz) লক করে রাখে। সবচেয়ে ধারাবাহিক ফ্রেম রেট দেয় কিন্তু তাপ এবং ব্যাটারি খরচ বাড়ায়। ভারী গেমগুলোর জন্য সেরা যেখানে তাপমাত্রার চেয়ে স্থিতিশীল GPU পারফরম্যান্স বেশি গুরুত্বপূর্ণ।\n\n<b>পাওয়ার সেভ</b> — GPU-কে সর্বনিম্ন ফ্রিকোয়েন্সিতে (305 MHz) লক করে রাখে। ব্যাটারি খরচ ব্যাপকভাবে কমায় কিন্তু যেকোনো GPU-ভারী কাজ ধীর মনে হয়। শুধুমাত্র সাধারণ 2D কাজের জন্য উপযোগী।\n\n<b>অন ডিমান্ড</b> — একটি সাধারণ ফ্রিকোয়েন্সি স্কেলিং গভর্নর। লোড পড়লে দ্রুত GPU ফ্রিকোয়েন্সি বাড়ায় কিন্তু msm-adreno-tz-এর মতো থার্মাল সচেতনতা ছাড়া।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU ফ্রিকোয়েন্সি সীমা</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU-এর সর্বোচ্চ ক্লক স্পিড সীমাবদ্ধ করুন</string>
+    <string name="gpu_freq_cap_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="gpu_freq_cap_none">সীমা নেই — 670 MHz (ডিফল্ট)</string>
+    <string name="gpu_freq_cap_high">উচ্চ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">মাঝারি — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">ভারসাম্যপূর্ণ — 490 MHz</string>
+    <string name="gpu_freq_cap_low">নিম্ন — 400 MHz</string>
+    <string name="gpu_freq_cap_min">সর্বনিম্ন — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU-এর সর্বোচ্চ ক্লক স্পিড সীমাবদ্ধ করে। দীর্ঘ গেমিং সেশনের সময় তাপ কমাতে এবং ফ্রেম রেট স্থিতিশীল রাখতে এটি উপযোগী — তাপীয় চাপে অপ্রত্যাশিতভাবে থ্রটল হওয়ার চেয়ে কম ফ্রিকোয়েন্সিতে ধারাবাহিকভাবে চলা সীমাবদ্ধ GPU প্রায়ই বেশি মসৃণ মনে হয়।\n\n<b>গেমিংয়ের জন্য পরামর্শ:</b> স্থিতিশীল ফ্রেম রেট এবং নিয়ন্ত্রণযোগ্য তাপমাত্রার ভালো ভারসাম্যের জন্য 490 MHz বা 525 MHz ব্যবহার করে দেখুন।\n\n<b>সতর্কতা:</b> এটি খুব কম সেট করলে GPU-ভারী গেম এবং অ্যাপগুলোতে স্পষ্ট ফ্রেম ড্রপ এবং স্টাটারিং দেখা দেবে। গ্রাফিক্স ধীর বা আটকে যাচ্ছে মনে হলে সীমা বাড়ান।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">বড় কোরগুলোকে অগ্রাধিকার দিন</string>
+    <string name="prefer_big_cores_summary">কাজগুলোকে বড় CPU কোরের দিকে পাঠান</string>
+    <string name="prefer_big_cores_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="prefer_big_cores_footer">সক্রিয় করা হলে, কার্নেল শিডিউলার LITTLE কোরে চালানোর পরিবর্তে সক্রিয়ভাবে কাজগুলোকে বড় BIG এবং PRIME CPU কোরের দিকে পাঠায়।\n\nএটি ধারাবাহিক পারফরম্যান্স উন্নত করে এবং সক্রিয় অ্যাপটি ধীরগতির মনে হওয়ার সম্ভাবনা কমায়, তবে বড় কোরগুলো বেশি শক্তি খরচ করায় পাওয়ার ব্যবহার বৃদ্ধি পায়।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">কোর মাইগ্রেশন গতি</string>
+    <string name="core_migration_summary">CPU ক্লাস্টারগুলোর মধ্যে কাজগুলো কতটা দ্রুত স্থানান্তরিত হয় তা নিয়ন্ত্রণ করে</string>
+    <string name="core_migration_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="core_migration_conservative">রক্ষণশীল</string>
+    <string name="core_migration_default">ডিফল্ট (প্রস্তাবিত)</string>
+    <string name="core_migration_aggressive">আগ্রাসী</string>
+    <string name="core_migration_footer"><b>রক্ষণশীল</b> — কাজগুলো দীর্ঘ সময় LITTLE কোরে থাকে। ব্যাটারি সাশ্রয় করে তবে হঠাৎ ভারী কাজের সময় কিছুটা ধীর মনে হতে পারে।\n\n<b>ডিফল্ট</b> — ভারসাম্যপূর্ণ সীমা। দৈনন্দিন ব্যবহারের জন্য ভালো।\n\n<b>আগ্রাসী</b> — কাজগুলো আরও সহজে BIG এবং PRIME কোরে স্থানান্তরিত হয়। প্রতিক্রিয়াশীলতা বাড়ায় এবং মাইক্রো-স্টাটার কমায় কিন্তু বিশেষ করে ব্যাকগ্রাউন্ড অ্যাপের কারণে ব্যাটারি খরচ বাড়ায়।\n\n<b>সতর্কতা:</b> আগ্রাসী মাইগ্রেশন ব্যাকগ্রাউন্ড ব্যাটারি খরচ উল্লেখযোগ্যভাবে বাড়াতে পারে।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU র‌্যাম্প গতি</string>
+    <string name="cpu_ramp_speed_summary">হঠাৎ লোড বৃদ্ধিতে CPU কত দ্রুত সাড়া দেয়</string>
+    <string name="cpu_ramp_speed_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="cpu_ramp_speed_battery">ব্যাটারি</string>
+    <string name="cpu_ramp_speed_default">ডিফল্ট (প্রস্তাবিত)</string>
+    <string name="cpu_ramp_speed_responsive">প্রতিক্রিয়াশীল</string>
+    <string name="cpu_ramp_speed_footer"><b>ব্যাটারি</b> — নিম্ন hispeed লক্ষ্যমাত্রা। CPU আরও ধীরে গতি বাড়ায় এবং শক্তি সাশ্রয় করে। অ্যাপ খোলার মতো সংক্ষিপ্ত কাজের সময় কিছুটা ধীর মনে হতে পারে।\n\n<b>ডিফল্ট</b> — ভারসাম্যপূর্ণ hispeed সেটিংস। সাধারণ ব্যবহারের জন্য ভালো কাজ করে।\n\n<b>প্রতিক্রিয়াশীল</b> — উচ্চতর hispeed লক্ষ্যমাত্রা এবং ধীর ডাউনস্কেল হার। লোড বৃদ্ধির পর CPU দ্রুত গতি বাড়ায় এবং দীর্ঘ সময় উচ্চ গতিতে থাকে। সামান্য বেশি পাওয়ার খরচের বিনিময়ে দ্রুত ইন্টারঅ্যাকশন এবং গেমিংয়ের সময় স্টাটার কমায়।\n\nশুধুমাত্র CPU গভর্নর স্মার্ট (schedutil)-এ সেট থাকলেই এটি কার্যকর হয়।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">টাচ বুস্ট</string>
+    <string name="touch_boost_summary">স্ক্রিন স্পর্শ করলে সংক্ষিপ্ত সময়ের জন্য CPU গতি বাড়ান</string>
+    <string name="touch_boost_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="touch_boost_footer">সক্রিয় করা হলে, প্রতিবার স্ক্রিন স্পর্শ করার সময় CPU সংক্ষিপ্ত সময়ের জন্য উচ্চতর ফ্রিকোয়েন্সিতে ওঠে। এটি CPU-কে তাৎক্ষণিকভাবে ইনপুট পরিচালনা করতে প্রস্তুত রেখে ট্যাপ, সোয়াইপ এবং স্ক্রলিংকে আরও দ্রুত ও মসৃণ করে তোলে।\n\nবুস্ট সময়কালে নির্ধারিত সময় পর্যন্ত বুস্ট স্থায়ী হয়, তারপর CPU স্বাভাবিক স্কেলিংয়ে ফিরে আসে।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">স্পর্শের সময় বড় কোরকে অগ্রাধিকার দিন</string>
+    <string name="big_cores_touch_summary">স্পর্শের সময় কাজগুলোকে বড় কোরে স্থানান্তর করুন</string>
+    <string name="big_cores_touch_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="big_cores_touch_footer">সক্রিয় করা হলে, যেকোনো ফ্রিকোয়েন্সি বুস্টের পাশাপাশি স্পর্শের সময় শিডিউলার চলমান কাজগুলোকে BIG এবং PRIME CPU কোরের দিকেও স্থানান্তর করে।\n\nটাচ বুস্টের সাথে একত্রে ব্যবহার করলে এটি সবচেয়ে ভালো কাজ করে। আপনি স্ক্রিনের সাথে ইন্টারঅ্যাক্ট করার মুহূর্তে যে অ্যাপগুলোতে কাজ জমে থাকে, সেগুলোর স্পর্শ প্রতিক্রিয়াশীলতা উন্নত করে।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">বুস্ট সময়কাল</string>
+    <string name="boost_duration_summary">স্পর্শের পর CPU কতক্ষণ বুস্ট অবস্থায় থাকে</string>
+    <string name="boost_duration_not_supported">বর্তমান কার্নেল দ্বারা সমর্থিত নয়</string>
+    <string name="boost_duration_short">সংক্ষিপ্ত — 40ms</string>
+    <string name="boost_duration_normal">স্বাভাবিক — 80ms</string>
+    <string name="boost_duration_default">ডিফল্ট — 120ms (প্রস্তাবিত)</string>
+    <string name="boost_duration_long">দীর্ঘ — 200ms</string>
+    <string name="boost_duration_footer">স্পর্শের পর CPU কত মিলিসেকেন্ড বুস্ট করা ফ্রিকোয়েন্সিতে থাকে তা নিয়ন্ত্রণ করে।\n\n<b>সংক্ষিপ্ত (40ms)</b> — ন্যূনতম বুস্ট। ব্যাটারি সাশ্রয় করে তবে ভারী অ্যাপের সম্পূর্ণ প্রতিক্রিয়া চক্র কভার নাও করতে পারে।\n\n<b>স্বাভাবিক (80ms)</b> — একটি হালকা বিকল্প যা এখনও বেশিরভাগ UI ইন্টারঅ্যাকশন কভার করে।\n\n<b>ডিফল্ট (120ms)</b> — কার্নেল ডিফল্ট। বেশিরভাগ অ্যাপের সম্পূর্ণ UI প্রতিক্রিয়া চক্র কভার করে।\n\n<b>দীর্ঘ (200ms)</b> — বর্ধিত বুস্ট। ধীর ফ্রেম রেন্ডারিংযুক্ত অ্যাপের জন্য উপযোগী, তবে ঘন ঘন স্পর্শ ইনপুটের সাথে ব্যাটারি খরচ উল্লেখযোগ্যভাবে বাড়ায়।\n\nএই সেটিংটি শুধুমাত্র টাচ বুস্ট সক্রিয় থাকলেই কার্যকর হয়।\n\nরিবুটের পরে স্বয়ংক্রিয়ভাবে পুনরায় প্রয়োগ করা হয়।</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ডিফল্টে রিসেট করুন</string>
+    <string name="reset_all_summary">সব পারফরম্যান্স এবং স্পর্শ সেটিংস তাদের ডিফল্ট মানে পুনরুদ্ধার করুন</string>
+    <string name="reset_all_dialog_title">সব সেটিংস রিসেট করবেন?</string>
+    <string name="reset_all_dialog_message">সব পারফরম্যান্স এবং স্পর্শ ও ইনপুট সেটিংস ডিফল্টে পুনরুদ্ধার করা হবে। অ্যাক্সেসরিজ, ডিসপ্লে এবং ব্যাটারি সেটিংস প্রভাবিত হবে না।</string>
+    <string name="reset_all_confirm">রিসেট</string>
+    <string name="reset_all_done">সেটিংস ডিফল্টে পুনরুদ্ধার করা হয়েছে</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">পূর্বরূপ</string>
+    <string name="image_preview_next_page_content_description">পরবর্তী</string>
+    <string name="image_preview_previous_page_content_description">পূর্ববর্তী</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">মান: %s</string>
+    <string name="custom_seekbar_default_value">ডিফল্টভাবে</string>
+    <string name="custom_seekbar_default_value_to_set">ডিফল্ট মান: %s\nসেট করতে দীর্ঘক্ষণ ট্যাপ করুন</string>
+    <string name="custom_seekbar_default_value_is_set">ডিফল্ট মান সেট করা হয়েছে</string>
+
 </resources>

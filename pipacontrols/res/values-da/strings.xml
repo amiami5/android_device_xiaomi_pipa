@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stylus oplader ikke</string>
     <string name="pen_charge_not_charging_text">Stylus er sat fast, men oplader ikke. Prøv at justere dens placering.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Enhedsspecifikke indstillinger</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Tilbehør</string>
+    <string name="pipa_category_display">Skærm</string>
+    <string name="pipa_category_performance">Ydeevne</string>
+    <string name="pipa_category_touch">Berøring &amp; input</string>
+    <string name="pipa_category_battery">Batteri</string>
+    <string name="pipa_category_reset">Nulstil</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass-opladning</string>
+    <string name="bypass_charging_summary">Afbryd batteriindgang for at køre direkte fra opladeren</string>
+    <string name="bypass_charging_status_on">Status: Aktiv &#8212; Batteriindgang er afbrudt</string>
+    <string name="bypass_charging_status_off">Status: Inaktiv &#8212; Oplader normalt</string>
+    <string name="bypass_charging_not_supported">Bypass-opladning understøttes ikke af den aktuelle kerne</string>
+    <string name="bypass_charging_footer">Når dette er aktiveret, strømmer strømmen direkte fra opladeren til enheden og omgår batteriet. Batteriet oplades ikke, mens dette er aktivt.\n\nFunktionen nulstilles automatisk ved genstart.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Opdateringshastighed pr. app</string>
+    <string name="refresh_summary">Angiv den maksimale opdateringshastighed for en bestemt app</string>
+    <string name="refresh_default">Standard</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Skærmmætning</string>
+    <string name="saturation_summary">Styr skærmens mætningsniveau</string>
+    <string name="saturation_footer_summary">Ændring af farvetilstand i skærmindstillingerne vil tilsidesætte mætningsniveauet, så det skal anvendes igen.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioritet for forgrundsapp</string>
+    <string name="app_priority_summary">Forøg CPU-planlægningen for den aktive app</string>
+    <string name="app_priority_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="app_priority_high_warning_inline">kan øge hyppigheden af lukkede baggrundsapps</string>
+    <string name="app_priority_footer">Øger CPU-planlægningsprioriteten for den app, der aktuelt er på skærmen, og på højere niveauer for stakken af forgrundsapps.\n\n<b>Fra</b> — intet boost anvendt (systemstandard).\n<b>Lav</b> — mildt boost kun til den øverste app.\n<b>Mellem</b> — moderat boost til både den øverste app og forgrundsapps.\n<b>Høj</b> — kraftigt boost. På dette niveau kan kernen frigøre hukommelse fra baggrundsapps tidligere, hvilket kan få apps til at genindlæse, når du skifter tilbage til dem.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-guvernør</string>
+    <string name="cpu_governor_summary">Styrer, hvordan CPU\'en skalerer sin frekvens</string>
+    <string name="cpu_governor_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="cpu_governor_schedutil">Smart — schedutil (Anbefalet)</string>
+    <string name="cpu_governor_performance">Ydeevne — altid maks. frekvens</string>
+    <string name="cpu_governor_powersave">Strømsparetilstand — altid min. frekvens</string>
+    <string name="cpu_governor_footer"><b>Smart (schedutil)</b> — Skalerer CPU-frekvensen baseret på den faktiske belastning i planlæggeren. Bedste balance mellem ydeevne og batteri til hverdagsbrug.\n\n<b>Ydeevne</b> — Låser alle CPU-kerner til maksimal frekvens hele tiden. Mest ensartet ydeevne, men bruger batteriet hurtigere og bliver varmere. Anbefales til længerevarende spil.\n\n<b>Strømsparetilstand</b> — Låser alle kerner til minimumfrekvens. Reducerer batteriforbruget markant, men får enheden til at føles langsom. Kun nyttig til meget lette opgaver.\n\nBemærk: Guvernøren kan midlertidigt tilsidesættes af systemet under app-start eller berøringshændelser. Dette er normalt.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-frekvensgrænse</string>
+    <string name="cpu_freq_cap_summary">Begræns den maksimale hastighed for hoved-CPU-kernen</string>
+    <string name="cpu_freq_cap_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="cpu_freq_cap_none">Ingen grænse (Standard)</string>
+    <string name="cpu_freq_cap_high">Høj — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Mellem — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Lav — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Begrænser den maksimale clockhastighed for PRIME CPU-kernen (cpu7). Kun topkernen begrænses — LITTLE- og BIG-kerner påvirkes ikke.\n\nNyttigt til at reducere enhedens temperatur og batteriforbrug under lange spil- eller videosessioner, hvor topydelse ikke er nødvendig.\n\n<b>Advarsel:</b> Hvis denne sættes for lavt, vil det medføre mærkbare fald i ydeevnen i krævende apps og spil. Hvis enheden føles langsom, skal du hæve grænsen eller fjerne den helt.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-guvernør</string>
+    <string name="gpu_governor_summary">Styrer, hvordan Adreno GPU\'en skalerer sin frekvens</string>
+    <string name="gpu_governor_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="gpu_governor_adreno_tz">Smart — msm-adreno-tz (Anbefalet)</string>
+    <string name="gpu_governor_performance">Ydeevne — altid maks. frekvens</string>
+    <string name="gpu_governor_powersave">Strømsparetilstand — altid min. frekvens</string>
+    <string name="gpu_governor_simple_ondemand">Efter behov — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Smart (msm-adreno-tz)</b> — Qualcomm\'s temperaturbevidste GPU-guvernør. Skalerer GPU-frekvensen intelligent baseret på belastning og temperatur. Bedst til hverdagsbrug og spil.\n\n<b>Ydeevne</b> — Låser GPU\'en ved maksimal frekvens (670 MHz) hele tiden. Giver de mest stabile billedhastigheder, men øger varme og batteriforbrug. Bedst til krævende spil, hvor stabil GPU-ydeevne betyder mere end temperatur.\n\n<b>Strømsparetilstand</b> — Låser GPU\'en ved minimumfrekvens (305 MHz). Reducerer batteriforbruget drastisk, men får alle GPU-tunge opgaver til at føles langsomme. Kun egnet til enkle 2D-opgaver.\n\n<b>Efter behov</b> — En generisk frekvensskalerende guvernør. Øger GPU-frekvensen hurtigt ved belastning, men uden temperaturstyringen fra msm-adreno-tz.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-frekvensgrænse</string>
+    <string name="gpu_freq_cap_summary">Begræns den maksimale clockhastighed for Adreno GPU\'en</string>
+    <string name="gpu_freq_cap_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="gpu_freq_cap_none">Ingen grænse — 670 MHz (Standard)</string>
+    <string name="gpu_freq_cap_high">Høj — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Mellem — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Balanceret — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Lav — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Begrænser den maksimale clockhastighed for Adreno GPU\'en. Nyttigt til at reducere varme og stabilisere billedhastigheden under lange spilsessioner — en begrænset GPU, der kører stabilt ved en lavere frekvens, føles ofte mere jævn end en, der drosler uforudsigeligt under termisk belastning.\n\n<b>Tip til spil:</b> Prøv 490 MHz eller 525 MHz for en god balance mellem stabile billedhastigheder og håndterbare temperaturer.\n\n<b>Advarsel:</b> Hvis denne sættes for lavt, vil det medføre synlige fald i billedhastighed og hakken i GPU-tunge spil og apps. Hvis grafikken føles langsom eller hakkende, skal du hæve grænsen.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Foretræk store kerner</string>
+    <string name="prefer_big_cores_summary">Flyt opgaver mod større CPU-kerner</string>
+    <string name="prefer_big_cores_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="prefer_big_cores_footer">Når dette er aktiveret, flytter kernens planlægger aktivt opgaver mod de større BIG- og PRIME-CPU-kerner i stedet for at lade dem køre på LITTLE-kernerne.\n\nDette forbedrer den vedvarende ydeevne og mindsker risikoen for, at den aktive app føles langsom, men øger strømforbruget, da de større kerner bruger mere energi.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Hastighed for kerneflytning</string>
+    <string name="core_migration_summary">Styrer, hvor hurtigt opgaver flyttes mellem CPU-klynger</string>
+    <string name="core_migration_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="core_migration_conservative">Konservativ</string>
+    <string name="core_migration_default">Standard (Anbefalet)</string>
+    <string name="core_migration_aggressive">Aggressiv</string>
+    <string name="core_migration_footer"><b>Konservativ</b> — Opgaver forbliver længere på LITTLE-kerner. Sparer batteri, men kan føles en smule langsommere ved spidsbelastninger.\n\n<b>Standard</b> — Balancerede tærskler. God til hverdagsbrug.\n\n<b>Aggressiv</b> — Opgaver flyttes lettere til BIG- og PRIME-kerner. Forbedrer reaktionsevnen og reducerer mikrohakken, men øger batteriforbruget, især fra baggrundsapps.\n\n<b>Advarsel:</b> Aggressiv flytning kan øge batteriforbruget i baggrunden mærkbart.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU-optrapningshastighed</string>
+    <string name="cpu_ramp_speed_summary">Hvor hurtigt CPU\'en reagerer på pludselige belastningstoppe</string>
+    <string name="cpu_ramp_speed_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="cpu_ramp_speed_battery">Batteri</string>
+    <string name="cpu_ramp_speed_default">Standard (Anbefalet)</string>
+    <string name="cpu_ramp_speed_responsive">Responsiv</string>
+    <string name="cpu_ramp_speed_footer"><b>Batteri</b> — Lavere hispeed-mål. CPU\'en øger hastigheden langsommere og sparer strøm. Kan føles en smule langsom ved korte spidsbelastninger som f.eks. åbning af apps.\n\n<b>Standard</b> — Balancerede hispeed-indstillinger. Fungerer godt til almindelig brug.\n\n<b>Responsiv</b> — Højere hispeed-mål og en langsommere nedskalering. CPU\'en øger hastigheden hurtigere og forbliver højere i længere tid efter en belastningstop. Reducerer hakken under hurtige interaktioner og spil på bekostning af et lidt højere strømforbrug.\n\nTræder kun i kraft, når CPU-guvernør er sat til Smart (schedutil).\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Berøringsboost</string>
+    <string name="touch_boost_summary">Forøg kortvarigt CPU-hastigheden ved berøring af skærmen</string>
+    <string name="touch_boost_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="touch_boost_footer">Når dette er aktiveret, øger CPU\'en kortvarigt frekvensen, hver gang skærmen berøres. Dette får tryk, strygninger og rulning til at føles hurtigere ved at sikre, at CPU\'en er klar til at håndtere input med det samme.\n\nBoostet varer i den tid, der er angivet under Boost-varighed, hvorefter CPU\'en vender tilbage til normal skalering.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritér store kerner ved berøring</string>
+    <string name="big_cores_touch_summary">Flyt opgaver til større kerner under berøringshændelser</string>
+    <string name="big_cores_touch_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="big_cores_touch_footer">Når dette er aktiveret, flytter planlæggeren også kørende opgaver mod BIG- og PRIME-CPU-kernerne under berøringshændelser, oven i et eventuelt frekvensboost.\n\nFungerer bedst sammen med Berøringsboost. Forbedrer berøringsresponsen i apps, der har arbejde i kø i det øjeblik, du interagerer med skærmen.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Boost-varighed</string>
+    <string name="boost_duration_summary">Hvor længe CPU\'en forbliver boostet efter en berøring</string>
+    <string name="boost_duration_not_supported">Ikke understøttet af den aktuelle kerne</string>
+    <string name="boost_duration_short">Kort — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Standard — 120ms (Anbefalet)</string>
+    <string name="boost_duration_long">Lang — 200ms</string>
+    <string name="boost_duration_footer">Styrer, hvor mange millisekunder CPU\'en forbliver ved boostet frekvens efter en berøringshændelse.\n\n<b>Kort (40ms)</b> — Minimalt boost. Sparer batteri, men dækker muligvis ikke hele responscyklussen for tungere apps.\n\n<b>Normal (80ms)</b> — En lettere indstilling, der stadig dækker de fleste brugerfladeinteraktioner.\n\n<b>Standard (120ms)</b> — Kernens standard. Dækker hele brugerfladens responscyklus for de fleste apps.\n\n<b>Lang (200ms)</b> — Udvidet boost. Nyttigt til apps med langsom billedgengivelse, men øger batteriforbruget mærkbart ved hyppig berøringsinput.\n\nDenne indstilling træder kun i kraft, når Berøringsboost er aktiveret.\n\nAnvendes automatisk igen efter genstart.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Nulstil til standardindstillinger</string>
+    <string name="reset_all_summary">Gendan alle indstillinger for Ydeevne og Berøring til deres standardværdier</string>
+    <string name="reset_all_dialog_title">Nulstil alle indstillinger?</string>
+    <string name="reset_all_dialog_message">Alle indstillinger for Ydeevne og Berøring &amp; input gendannes til standard. Indstillinger for Tilbehør, Skærm og Batteri påvirkes ikke.</string>
+    <string name="reset_all_confirm">Nulstil</string>
+    <string name="reset_all_done">Indstillinger gendannet til standard</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Forhåndsvisning</string>
+    <string name="image_preview_next_page_content_description">Næste</string>
+    <string name="image_preview_previous_page_content_description">Forrige</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Værdi: %s</string>
+    <string name="custom_seekbar_default_value">som standard</string>
+    <string name="custom_seekbar_default_value_to_set">Standardværdi: %s\nTryk og hold for at angive</string>
+    <string name="custom_seekbar_default_value_is_set">Standardværdi er angivet</string>
+
 </resources>

@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">Ekran kalemi şarj olmuyor</string>
     <string name="pen_charge_not_charging_text">Ekran kalemi takılı ancak şarj olmuyor. Konumunu ayarlamayı deneyin.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Cihaza özel ayarlar</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Aksesuarlar</string>
+    <string name="pipa_category_display">Ekran</string>
+    <string name="pipa_category_performance">Performans</string>
+    <string name="pipa_category_touch">Dokunma ve Giriş</string>
+    <string name="pipa_category_battery">Pil</string>
+    <string name="pipa_category_reset">Sıfırla</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass Şarj</string>
+    <string name="bypass_charging_summary">Doğrudan şarj cihazından çalışmak için pil girişini askıya al</string>
+    <string name="bypass_charging_status_on">Durum: Aktif &#8212; Pil girişi askıya alındı</string>
+    <string name="bypass_charging_status_off">Durum: Etkin değil &#8212; Normal şarj ediliyor</string>
+    <string name="bypass_charging_not_supported">Bypass şarj mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="bypass_charging_footer">Etkinleştirildiğinde güç, pili atlayarak doğrudan şarj cihazından cihaza aktarılır. Bu özellik aktifken pil şarj olmaz.\n\nÖzellik yeniden başlatmada otomatik olarak sıfırlanır.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Uygulama Başına Yenileme Hızı</string>
+    <string name="refresh_summary">Belirli bir uygulama için maksimum yenileme hızını ayarlayın</string>
+    <string name="refresh_default">Varsayılan</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Ekran Doygunluğu</string>
+    <string name="saturation_summary">Ekranın doygunluk düzeyini kontrol edin</string>
+    <string name="saturation_footer_summary">Ekran ayarlarında renk modunu değiştirmek doygunluk düzeyini geçersiz kılar ve yeniden uygulanmasını gerektirir.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Ön Plan Uygulama Önceliği</string>
+    <string name="app_priority_summary">Etkin uygulama için CPU zamanlamasını hızlandır</string>
+    <string name="app_priority_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="app_priority_high_warning_inline">arka plan uygulamalarının kapatılma oranını artırabilir</string>
+    <string name="app_priority_footer">Ekrandaki uygulamanın ve daha yüksek seviyelerde ön plan uygulama yığınının CPU zamanlama önceliğini artırır.\n\n<b>Kapalı</b> — hızlandırma uygulanmaz (sistem varsayılanı).\n<b>Düşük</b> — yalnızca en üstteki uygulamaya hafif hızlandırma.\n<b>Orta</b> — hem en üstteki uygulamaya hem de ön plan uygulamalarına orta düzeyde hızlandırma.\n<b>Yüksek</b> — güçlü hızlandırma. Bu seviyede çekirdek, arka plan uygulamalarından belleği daha erken geri alabilir; bu da geri döndüğünüzde uygulamaların yeniden yüklenmesine neden olabilir.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU Yöneticisi</string>
+    <string name="cpu_governor_summary">CPU\'nun frekansını nasıl ölçeklendirdiğini kontrol eder</string>
+    <string name="cpu_governor_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="cpu_governor_schedutil">Akıllı — schedutil (Önerilen)</string>
+    <string name="cpu_governor_performance">Performans — her zaman maksimum frekans</string>
+    <string name="cpu_governor_powersave">Güç Tasarrufu — her zaman minimum frekans</string>
+    <string name="cpu_governor_footer"><b>Akıllı (schedutil)</b> — CPU frekansını gerçek zamanlayıcı yüküne göre ölçeklendirir. Günlük kullanım için performans ve pil arasında en iyi dengeyi sunar.\n\n<b>Performans</b> — Tüm CPU çekirdeklerini her zaman maksimum frekansta kilitler. En tutarlı performansı verir ancak pili daha hızlı tüketir ve daha fazla ısınır. Uzun süreli oyunlar için önerilir.\n\n<b>Güç Tasarrufu</b> — Tüm çekirdekleri minimum frekansta kilitler. Pil tüketimini önemli ölçüde azaltır ancak cihazın yavaş hissettirmesine neden olur. Yalnızca çok hafif görevler için uygundur.\n\nNot: Yönetici, uygulama başlatma veya dokunma olayları sırasında sistem tarafından geçici olarak geçersiz kılınabilir. Bu normaldir.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU Frekans Sınırı</string>
+    <string name="cpu_freq_cap_summary">Ana CPU çekirdeğinin maksimum hızını sınırla</string>
+    <string name="cpu_freq_cap_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="cpu_freq_cap_none">Sınır Yok (Varsayılan)</string>
+    <string name="cpu_freq_cap_high">Yüksek — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Orta — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Düşük — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU çekirdeğinin (cpu7) maksimum saat hızını sınırlar. Yalnızca en üst çekirdek sınırlandırılır — LITTLE ve BIG çekirdekler etkilenmez.\n\nEn yüksek performansın gerekmediği uzun oyun veya video oturumlarında cihaz sıcaklığını ve pil tüketimini azaltmak için kullanışlıdır.\n\n<b>Uyarı:</b> Bunu çok düşük ayarlamak zorlu uygulamalarda ve oyunlarda belirgin performans düşüşlerine neden olur. Cihaz yavaş hissettirirse sınırı yükseltin veya tamamen kaldırın.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU Yöneticisi</string>
+    <string name="gpu_governor_summary">Adreno GPU\'nun frekansını nasıl ölçeklendirdiğini kontrol eder</string>
+    <string name="gpu_governor_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="gpu_governor_adreno_tz">Akıllı — msm-adreno-tz (Önerilen)</string>
+    <string name="gpu_governor_performance">Performans — her zaman maksimum frekans</string>
+    <string name="gpu_governor_powersave">Güç Tasarrufu — her zaman minimum frekans</string>
+    <string name="gpu_governor_simple_ondemand">İsteğe Bağlı — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Akıllı (msm-adreno-tz)</b> — Qualcomm\'un termal duyarlı GPU yöneticisi. GPU frekansını yüke ve sıcaklığa göre akıllıca ölçeklendirir. Günlük kullanım ve oyunlar için en iyisidir.\n\n<b>Performans</b> — GPU\'yu her zaman maksimum frekansta (670 MHz) kilitler. En tutarlı kare hızlarını sunar ancak ısıyı ve pil tüketimini artırır. Sıcaklıktan ziyade kararlı GPU performansının önemli olduğu zorlu oyunlar için en iyisidir.\n\n<b>Güç Tasarrufu</b> — GPU\'yu minimum frekansta (305 MHz) kilitler. Pil tüketimini büyük ölçüde azaltır ancak GPU yoğun görevlerin yavaş hissettirmesine neden olur. Yalnızca basit 2D görevler için uygundur.\n\n<b>İsteğe Bağlı</b> — Genel amaçlı bir frekans ölçeklendirme yöneticisi. Yük altında GPU frekansını hızla artırır ancak msm-adreno-tz\'nin termal duyarlılığına sahip değildir.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU Frekans Sınırı</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU\'nun maksimum saat hızını sınırla</string>
+    <string name="gpu_freq_cap_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="gpu_freq_cap_none">Sınır Yok — 670 MHz (Varsayılan)</string>
+    <string name="gpu_freq_cap_high">Yüksek — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Orta — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Dengeli — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Düşük — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU\'nun maksimum saat hızını sınırlar. Uzun oyun oturumlarında ısıyı azaltmak ve kare hızlarını sabitlemek için kullanışlıdır — daha düşük bir frekansta tutarlı şekilde çalışan sınırlandırılmış bir GPU, termal baskı altında öngörülemez biçimde hız düşüren bir GPU\'ya kıyasla genellikle daha akıcı hissettirir.\n\n<b>Oyun için ipucu:</b> Kararlı kare hızları ve yönetilebilir sıcaklıklar arasında iyi bir denge için 490 MHz veya 525 MHz deneyin.\n\n<b>Uyarı:</b> Bunu çok düşük ayarlamak GPU yoğun oyunlarda ve uygulamalarda görünür kare düşüşlerine ve takılmalara neden olur. Grafikler yavaş veya kesintili hissedilirse sınırı yükseltin.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Büyük Çekirdekleri Tercih Et</string>
+    <string name="prefer_big_cores_summary">Görevleri daha büyük CPU çekirdeklerine yönlendir</string>
+    <string name="prefer_big_cores_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="prefer_big_cores_footer">Etkinleştirildiğinde çekirdek zamanlayıcısı, görevlerin LITTLE çekirdeklerde çalışmasına izin vermek yerine onları aktif olarak daha büyük BIG ve PRIME CPU çekirdeklerine yönlendirir.\n\nBu, sürekli performansı artırır ve etkin uygulamanın yavaş hissettirme olasılığını azaltır; ancak daha büyük çekirdekler daha fazla enerji tükettiği için güç tüketimini artırır.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Çekirdek Geçiş Hızı</string>
+    <string name="core_migration_summary">Görevlerin CPU kümeleri arasında ne kadar istekli taşındığını kontrol eder</string>
+    <string name="core_migration_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="core_migration_conservative">Temkinli</string>
+    <string name="core_migration_default">Varsayılan (Önerilen)</string>
+    <string name="core_migration_aggressive">Agresif</string>
+    <string name="core_migration_footer"><b>Temkinli</b> — Görevler LITTLE çekirdeklerde daha uzun süre kalır. Pil tasarrufu sağlar ancak ani yüklerde biraz daha yavaş hissedilebilir.\n\n<b>Varsayılan</b> — Dengeli eşikler. Günlük kullanım için uygundur.\n\n<b>Agresif</b> — Görevler BIG ve PRIME çekirdeklere daha kolay taşınır. Tepki süresini iyileştirir ve mikro takılmaları azaltır ancak özellikle arka plan uygulamalarından kaynaklı pil tüketimini artırır.\n\n<b>Uyarı:</b> Agresif geçiş, arka plan pil tüketimini belirgin şekilde artırabilir.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU Yükselme Hızı</string>
+    <string name="cpu_ramp_speed_summary">CPU\'nun ani yük artışlarına ne kadar hızlı tepki verdiğini belirler</string>
+    <string name="cpu_ramp_speed_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="cpu_ramp_speed_battery">Pil</string>
+    <string name="cpu_ramp_speed_default">Varsayılan (Önerilen)</string>
+    <string name="cpu_ramp_speed_responsive">Duyarlı</string>
+    <string name="cpu_ramp_speed_footer"><b>Pil</b> — Daha düşük hispeed hedefleri. CPU daha yavaş yükselir ve güç tasarrufu sağlar. Uygulama açma gibi kısa süreli yüklerde biraz yavaş hissedilebilir.\n\n<b>Varsayılan</b> — Dengeli hispeed ayarları. Genel kullanım için iyi çalışır.\n\n<b>Duyarlı</b> — Daha yüksek hispeed hedefleri ve daha yavaş düşüş hızı. CPU daha hızlı yükselir ve ani bir yükten sonra daha uzun süre yüksek frekansta kalır. Biraz daha fazla güç tüketimi pahasına hızlı etkileşimler ve oyunlar sırasında takılmaları azaltır.\n\nYalnızca CPU Yöneticisi Akıllı (schedutil) olarak ayarlandığında geçerli olur.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Dokunma Hızlandırması</string>
+    <string name="touch_boost_summary">Ekrana dokunulduğunda CPU hızını kısaca artır</string>
+    <string name="touch_boost_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="touch_boost_footer">Etkinleştirildiğinde, ekrana her dokunulduğunda CPU kısa süreliğine daha yüksek bir frekansa çıkar. Bu, CPU\'nun girişi hemen işlemeye hazır olmasını sağlayarak dokunma, kaydırma ve gezinme işlemlerinin daha akıcı hissedilmesini sağlar.\n\nHızlandırma, Hızlandırma Süresi ayarında belirlenen süre boyunca sürer ve ardından CPU normal ölçeklendirmeye döner.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Dokunmada Büyük Çekirdeklere Öncelik Ver</string>
+    <string name="big_cores_touch_summary">Dokunma olayları sırasında görevleri daha büyük çekirdeklere taşı</string>
+    <string name="big_cores_touch_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="big_cores_touch_footer">Etkinleştirildiğinde zamanlayıcı, dokunma olayları sırasında herhangi bir frekans artışına ek olarak çalışan görevleri BIG ve PRIME CPU çekirdeklerine de taşır.\n\nDokunma Hızlandırması ile birlikte kullanıldığında en iyi sonucu verir. Ekrana dokunduğunuz anda bekleyen işi olan uygulamalarda dokunma tepkiselliğini artırır.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Hızlandırma Süresi</string>
+    <string name="boost_duration_summary">Dokunmadan sonra CPU\'nun ne kadar süre hızlandırılmış kalacağı</string>
+    <string name="boost_duration_not_supported">Mevcut çekirdek tarafından desteklenmiyor</string>
+    <string name="boost_duration_short">Kısa — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Varsayılan — 120ms (Önerilen)</string>
+    <string name="boost_duration_long">Uzun — 200ms</string>
+    <string name="boost_duration_footer">Bir dokunma olayından sonra CPU\'nun kaç milisaniye boyunca artırılmış frekansta kalacağını kontrol eder.\n\n<b>Kısa (40ms)</b> — En düşük hızlandırma. Pil tasarrufu sağlar ancak daha ağır uygulamalar için tam yanıt döngüsünü kapsamayabilir.\n\n<b>Normal (80ms)</b> — Çoğu kullanıcı arayüzü etkileşimini yine de kapsayan daha hafif bir seçenek.\n\n<b>Varsayılan (120ms)</b> — Çekirdek varsayılanı. Çoğu uygulama için tam kullanıcı arayüzü yanıt döngüsünü kapsar.\n\n<b>Uzun (200ms)</b> — Uzatılmış hızlandırma. Kare oluşturma hızı yavaş olan uygulamalar için kullanışlıdır ancak sık dokunma girişinde pil tüketimini belirgin şekilde artırır.\n\nBu ayar yalnızca Dokunma Hızlandırması etkinleştirildiğinde geçerli olur.\n\nYeniden başlatmadan sonra otomatik olarak yeniden uygulanır.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Varsayılanlara sıfırla</string>
+    <string name="reset_all_summary">Tüm Performans ve Dokunma ayarlarını varsayılan değerlerine geri yükle</string>
+    <string name="reset_all_dialog_title">Tüm ayarlar sıfırlansın mı?</string>
+    <string name="reset_all_dialog_message">Tüm Performans ve Dokunma ve Giriş ayarları varsayılanlara geri yüklenecektir. Aksesuarlar, Ekran ve Pil ayarları etkilenmez.</string>
+    <string name="reset_all_confirm">Sıfırla</string>
+    <string name="reset_all_done">Ayarlar varsayılanlara geri yüklendi</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Önizleme</string>
+    <string name="image_preview_next_page_content_description">Sonraki</string>
+    <string name="image_preview_previous_page_content_description">Önceki</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Değer: %s</string>
+    <string name="custom_seekbar_default_value">varsayılan olarak</string>
+    <string name="custom_seekbar_default_value_to_set">Varsayılan değer: %s\nAyarlamak için uzun dokunun</string>
+    <string name="custom_seekbar_default_value_is_set">Varsayılan değer ayarlandı</string>
+
 </resources>

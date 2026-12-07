@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Snertipenni hleður ekki</string>
     <string name="pen_charge_not_charging_text">Snertipenninn er festur en hleður ekki. Reyndu að laga staðsetningu hans.</string>
 
+    <string name="pipa_controls_title">Pipa stjórnun</string>
+    <string name="pipa_controls_summary">Tækjasértækar stillingar</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Aukahlutir</string>
+    <string name="pipa_category_display">Skjár</string>
+    <string name="pipa_category_performance">Afköst</string>
+    <string name="pipa_category_touch">Snerting og inntak</string>
+    <string name="pipa_category_battery">Rafhlaða</string>
+    <string name="pipa_category_reset">Endurstilla</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Hjáhlaupshleðsla</string>
+    <string name="bypass_charging_summary">Stöðva straum í rafhlöðu til að keyra beint af hleðslutæki</string>
+    <string name="bypass_charging_status_on">Staða: Virk &#8212; Straumur í rafhlöðu er stöðvaður</string>
+    <string name="bypass_charging_status_off">Staða: Óvirk &#8212; Hleður venjulega</string>
+    <string name="bypass_charging_not_supported">Hjáhlaupshleðsla er ekki studd af núverandi kjarna</string>
+    <string name="bypass_charging_footer">Þegar þetta er virkt fer orka beint frá hleðslutækinu í tækið og framhjá rafhlöðunni. Rafhlaðan hleðst ekki á meðan þetta er virkt.\n\nEiginleikinn endurstillist sjálfkrafa við endurræsingu.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Endurnýjunartíðni fyrir hvert forrit</string>
+    <string name="refresh_summary">Stilla hámarksendurnýjunartíðni fyrir ákveðið forrit</string>
+    <string name="refresh_default">Sjálfgefið</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Litamettun skjás</string>
+    <string name="saturation_summary">Stjórna litamettun skjásins</string>
+    <string name="saturation_footer_summary">Að breyta litastillingu í skjástillingum mun skrifa yfir litamettunina og þarf þá að beita henni aftur.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Forgangur forgrunnsforrita</string>
+    <string name="app_priority_summary">Auka forgang CPU fyrir virka forritið</string>
+    <string name="app_priority_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="app_priority_high_warning_inline">getur aukið líkur á að bakgrunnsforritum sé lokað</string>
+    <string name="app_priority_footer">Hækkar forgang CPU-tímaáætlunar fyrir forritið sem er á skjánum og, á hærri stigum, fyrir forgrunnsforritin.\n\n<b>Af</b> — engin aukning notuð (sjálfgefið í kerfi).\n<b>Lágur</b> — væg aukning aðeins fyrir efsta forritið.\n<b>Miðlungs</b> — hófleg aukning bæði fyrir efsta forritið og forgrunnsforrit.\n<b>Hár</b> — mikil aukning. Á þessu stigi gæti kjarninn losað minni frá bakgrunnsforritum fyrr, sem getur valdið því að forrit endurhlaðist þegar þú skiptir aftur yfir í þau.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-stjórnandi</string>
+    <string name="cpu_governor_summary">Stýrir því hvernig CPU stillir tíðni sína</string>
+    <string name="cpu_governor_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="cpu_governor_schedutil">Snjall — schedutil (Mælt með)</string>
+    <string name="cpu_governor_performance">Afköst — alltaf hámarkstíðni</string>
+    <string name="cpu_governor_powersave">Orkusparnaður — alltaf lágmarkstíðni</string>
+    <string name="cpu_governor_footer"><b>Snjall (schedutil)</b> — Stillir CPU-tíðni út frá raunverulegu álagi tímaáætlunar. Besta jafnvægi afkasta og rafhlöðuendingar fyrir daglega notkun.\n\n<b>Afköst</b> — Læsir öllum CPU-kjörnum á hámarkstíðni öllum stundum. Jöfnustu afköstin en tæmir rafhlöðuna hraðar og hitnar meira. Mælt með fyrir langa leikjaspilun.\n\n<b>Orkusparnaður</b> — Læsir öllum kjörnum á lágmarkstíðni. Dregur verulega úr rafhlöðunotkun en lætur tækið virka hægara. Aðeins gagnlegt fyrir mjög létt verkefni.\n\nAthugið: Kerfið getur tímabundið hnekkt stjórnandanum þegar forrit eru ræst eða við snertingu. Þetta er eðlilegt.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Hámarkstíðni CPU</string>
+    <string name="cpu_freq_cap_summary">Takmarka hámarkshraða aðalkjarna CPU</string>
+    <string name="cpu_freq_cap_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="cpu_freq_cap_none">Ekkert hámark (Sjálfgefið)</string>
+    <string name="cpu_freq_cap_high">Hátt — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Miðlungs — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Lágt — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Takmarkar hámarksklukkuhraða PRIME CPU-kjarnans (cpu7). Aðeins efsti kjarninn er takmarkaður — LITTLE og BIG kjarnarnir verða fyrir engum áhrifum.\n\nGagnlegt til að draga úr hita tækisins og rafhlöðunotkun við langa leikjaspilun eða myndbandsáhorf þar sem hámarksafköst eru ekki nauðsynleg.\n\n<b>Viðvörun:</b> Ef þetta er stillt of lágt mun það valda áberandi lækkun á afköstum í kröfuhörðum forritum og leikjum. Ef tækið virðist hægt skaltu hækka hámarkið eða fjarlægja það alveg.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-stjórnandi</string>
+    <string name="gpu_governor_summary">Stýrir því hvernig Adreno GPU stillir tíðni sína</string>
+    <string name="gpu_governor_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="gpu_governor_adreno_tz">Snjall — msm-adreno-tz (Mælt með)</string>
+    <string name="gpu_governor_performance">Afköst — alltaf hámarkstíðni</string>
+    <string name="gpu_governor_powersave">Orkusparnaður — alltaf lágmarkstíðni</string>
+    <string name="gpu_governor_simple_ondemand">Eftir þörfum — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Snjall (msm-adreno-tz)</b> — Hitaskynjandi GPU-stjórnandi frá Qualcomm. Stillir GPU-tíðni skynsamlega út frá álagi og hitastigi. Best fyrir daglega notkun og leiki.\n\n<b>Afköst</b> — Læsir GPU á hámarkstíðni (670 MHz) öllum stundum. Skilar jöfnustum rammatíðnum en eykur hita og rafhlöðunotkun. Best fyrir kröfuharða leiki þar sem stöðug GPU-afköst skipta meira máli en hitastig.\n\n<b>Orkusparnaður</b> — Læsir GPU á lágmarkstíðni (305 MHz). Dregur verulega úr rafhlöðunotkun en lætur öll þung GPU-verkefni virka hæg. Hentar aðeins fyrir einföld 2D verkefni.\n\n<b>Eftir þörfum</b> — Almennur tíðnistjórnandi. Hækkar GPU-tíðni hratt við álag en án hitaskynjunar msm-adreno-tz.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Hámarkstíðni GPU</string>
+    <string name="gpu_freq_cap_summary">Takmarka hámarksklukkuhraða Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="gpu_freq_cap_none">Ekkert hámark — 670 MHz (Sjálfgefið)</string>
+    <string name="gpu_freq_cap_high">Hátt — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Miðlungs — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Jafnvægi — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Lágt — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Lágmark — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Takmarkar hámarksklukkuhraða Adreno GPU. Gagnlegt til að draga úr hita og gera rammatíðni stöðugri í löngum leikjalotum — GPU með hámark sem keyrir stöðugt á lægri tíðni virkar oft mýkri en sá sem dregur úr hraða ófyrirsjáanlega vegna hitaálags.\n\n<b>Ráð fyrir leiki:</b> Prófaðu 490 MHz eða 525 MHz fyrir gott jafnvægi milli stöðugrar rammatíðni og viðráðanlegs hitastigs.\n\n<b>Viðvörun:</b> Ef þetta er stillt of lágt veldur það sýnilegu rammatapi og hökti í GPU-þungum leikjum og forritum. Ef myndvinnsla virkar hæg eða höktandi skaltu hækka hámarkið.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Forgangsraða stórum kjörnum</string>
+    <string name="prefer_big_cores_summary">Ýta verkefnum á stærri CPU-kjarna</string>
+    <string name="prefer_big_cores_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="prefer_big_cores_footer">Þegar þetta er virkt ýtir kjarnatímaáætlunin verkefnum virkt á stærri BIG og PRIME CPU-kjarnana í stað þess að láta þau keyra á LITTLE-kjörnunum.\n\nÞetta bætir viðvarandi afköst og dregur úr líkum á að virka forritið virki hægt, en eykur orkunotkun þar sem stærri kjarnarnir nota meiri orku.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Hraði kjarnaflutnings</string>
+    <string name="core_migration_summary">Stýrir því hversu gjarnan verkefni færast á milli CPU-klasa</string>
+    <string name="core_migration_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="core_migration_conservative">Íhaldssamur</string>
+    <string name="core_migration_default">Sjálfgefið (Mælt með)</string>
+    <string name="core_migration_aggressive">Árásargjarn</string>
+    <string name="core_migration_footer"><b>Íhaldssamur</b> — Verkefni haldast lengur á LITTLE-kjörnum. Sparar rafhlöðu en getur virkað örlítið hægar í snöggum álagstoppum.\n\n<b>Sjálfgefið</b> — Jafnvægisþröskuldar. Gott fyrir daglega notkun.\n\n<b>Árásargjarn</b> — Verkefni færast auðveldar yfir á BIG og PRIME kjarna. Bætir viðbragð og dregur úr smáhökti en eykur rafhlöðunotkun, sérstaklega frá bakgrunnsforritum.\n\n<b>Viðvörun:</b> Árásargjarn flutningur getur aukið rafhlöðunotkun í bakgrunni verulega.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Hröðunarhraði CPU</string>
+    <string name="cpu_ramp_speed_summary">Hversu hratt CPU bregst við skyndilegum álagstoppum</string>
+    <string name="cpu_ramp_speed_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="cpu_ramp_speed_battery">Rafhlaða</string>
+    <string name="cpu_ramp_speed_default">Sjálfgefið (Mælt með)</string>
+    <string name="cpu_ramp_speed_responsive">Viðbragðsfljótt</string>
+    <string name="cpu_ramp_speed_footer"><b>Rafhlaða</b> — Lægri hispeed-markmið. CPU hækkar hraðann hægar og sparar orku. Getur virkað örlítið hægar við stutt álag eins og þegar forrit eru opnuð.\n\n<b>Sjálfgefið</b> — Jafnvægis hispeed-stillingar. Virkar vel fyrir almenna notkun.\n\n<b>Viðbragðsfljótt</b> — Hærri hispeed-markmið og hægari niðurstilling. CPU hækkar hraðann hraðar og helst lengur á hærri tíðni eftir álagstopp. Dregur úr hökti við hröð samskipti og leiki á kostnað örlítið meiri orkunotkunar.\n\nTekur aðeins gildi þegar CPU-stjórnandi er stilltur á Snjall (schedutil).\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Snertiaukning</string>
+    <string name="touch_boost_summary">Auka CPU-hraða stuttlega við snertingu á skjá</string>
+    <string name="touch_boost_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="touch_boost_footer">Þegar þetta er virkt eykur CPU stuttlega tíðni sína í hvert skipti sem snert er á skjáinn. Þetta gerir snertingar, strokur og skrun snarpari með því að tryggja að CPU sé tilbúinn að vinna úr inntaki strax.\n\nAukningin varir þann tíma sem stilltur er í Lengd aukningar, síðan fer CPU aftur í venjulega tíðnistýringu.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Forgangsraða stórum kjörnum við snertingu</string>
+    <string name="big_cores_touch_summary">Færa verkefni á stærri kjarna við snertingu</string>
+    <string name="big_cores_touch_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="big_cores_touch_footer">Þegar þetta er virkt flytur tímaáætlunin einnig keyrandi verkefni í átt að BIG og PRIME CPU-kjörnunum við snertingu, ofan á alla tíðniaukningu.\n\nVirkar best með Snertiaukningu. Bætir snertiviðbragð í forritum sem eru með verkefni í biðröð á augnablikinu sem þú átt samskipti við skjáinn.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Lengd aukningar</string>
+    <string name="boost_duration_summary">Hversu lengi CPU helst á auknum hraða eftir snertingu</string>
+    <string name="boost_duration_not_supported">Ekki stutt af núverandi kjarna</string>
+    <string name="boost_duration_short">Stutt — 40ms</string>
+    <string name="boost_duration_normal">Venjuleg — 80ms</string>
+    <string name="boost_duration_default">Sjálfgefin — 120ms (Mælt með)</string>
+    <string name="boost_duration_long">Löng — 200ms</string>
+    <string name="boost_duration_footer">Stýrir því hversu margar millisekúndur CPU helst á aukinni tíðni eftir snertingu.\n\n<b>Stutt (40ms)</b> — Lágmarksaukning. Sparar rafhlöðu en nær hugsanlega ekki yfir allan viðbragðsferil þyngri forrita.\n\n<b>Venjuleg (80ms)</b> — Léttari valkostur sem nær samt yfir flest samskipti í viðmóti.\n\n<b>Sjálfgefin (120ms)</b> — Sjálfgefið gildi kjarna. Nær yfir allan viðbragðsferil viðmóts fyrir flest forrit.\n\n<b>Löng (200ms)</b> — Framlengd aukning. Gagnleg fyrir forrit með hæga rammamyndun, en eykur rafhlöðunotkun áberandi við tíða snertingu.\n\nÞessi stilling tekur aðeins gildi þegar Snertiaukning er virk.\n\nBeitt aftur sjálfkrafa eftir endurræsingu.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Endurstilla á sjálfgefið</string>
+    <string name="reset_all_summary">Endurheimta allar stillingar fyrir afköst og snertingu í sjálfgefin gildi</string>
+    <string name="reset_all_dialog_title">Endurstilla allar stillingar?</string>
+    <string name="reset_all_dialog_message">Allar stillingar fyrir Afköst og Snerting og inntak verða endurheimtar í sjálfgefin gildi. Stillingar fyrir Aukahluti, Skjá og Rafhlöðu verða ekki fyrir áhrifum.</string>
+    <string name="reset_all_confirm">Endurstilla</string>
+    <string name="reset_all_done">Stillingar endurheimtar í sjálfgefin gildi</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Forskoðun</string>
+    <string name="image_preview_next_page_content_description">Næsta</string>
+    <string name="image_preview_previous_page_content_description">Fyrri</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Gildi: %s</string>
+    <string name="custom_seekbar_default_value">sjálfgefið</string>
+    <string name="custom_seekbar_default_value_to_set">Sjálfgefið gildi: %s\nHaltu inni til að stilla</string>
+    <string name="custom_seekbar_default_value_is_set">Sjálfgefið gildi er stillt</string>
+
 </resources>

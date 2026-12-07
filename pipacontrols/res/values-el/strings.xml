@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Η γραφίδα δεν φορτίζει</string>
     <string name="pen_charge_not_charging_text">Η γραφίδα είναι συνδεδεμένη αλλά δεν φορτίζει. Δοκιμάστε να προσαρμόσετε τη θέση της.</string>
 
+    <string name="pipa_controls_title">Χειριστήρια Pipa</string>
+    <string name="pipa_controls_summary">Ρυθμίσεις ειδικές για τη συσκευή</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Αξεσουάρ</string>
+    <string name="pipa_category_display">Οθόνη</string>
+    <string name="pipa_category_performance">Απόδοση</string>
+    <string name="pipa_category_touch">Αφή &amp; Είσοδος</string>
+    <string name="pipa_category_battery">Μπαταρία</string>
+    <string name="pipa_category_reset">Επαναφορά</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Παράκαμψη φόρτισης</string>
+    <string name="bypass_charging_summary">Αναστολή εισόδου μπαταρίας για απευθείας λειτουργία από τον φορτιστή</string>
+    <string name="bypass_charging_status_on">Κατάσταση: Ενεργή &#8212; Η είσοδος μπαταρίας έχει ανασταλεί</string>
+    <string name="bypass_charging_status_off">Κατάσταση: Ανενεργή &#8212; Κανονική φόρτιση</string>
+    <string name="bypass_charging_not_supported">Η παράκαμψη φόρτισης δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="bypass_charging_footer">Όταν είναι ενεργοποιημένη, η ενέργεια ρέει απευθείας από τον φορτιστή στη συσκευή, παρακάμπτοντας την μπαταρία. Η μπαταρία δεν θα φορτίζει όσο αυτή η λειτουργία είναι ενεργή.\n\nΗ λειτουργία επαναφέρεται αυτόματα κατά την επανεκκίνηση.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Ρυθμός ανανέωσης ανά εφαρμογή</string>
+    <string name="refresh_summary">Ορίστε τον μέγιστο ρυθμό ανανέωσης για μια συγκεκριμένη εφαρμογή</string>
+    <string name="refresh_default">Προεπιλογή</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Κορεσμός οθόνης</string>
+    <string name="saturation_summary">Ελέγξτε το επίπεδο κορεσμού της οθόνης</string>
+    <string name="saturation_footer_summary">Η αλλαγή της λειτουργίας χρώματος στις ρυθμίσεις οθόνης θα παρακάμψει το επίπεδο κορεσμού, απαιτώντας εκ νέου εφαρμογή του.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Προτεραιότητα εφαρμογής προσκηνίου</string>
+    <string name="app_priority_summary">Ενίσχυση χρονοπρογραμματισμού CPU για την ενεργή εφαρμογή</string>
+    <string name="app_priority_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="app_priority_high_warning_inline">μπορεί να αυξήσει τον ρυθμό τερματισμού εφαρμογών παρασκηνίου</string>
+    <string name="app_priority_footer">Αυξάνει την προτεραιότητα χρονοπρογραμματισμού CPU της εφαρμογής που βρίσκεται στην οθόνη και, σε υψηλότερα επίπεδα, της στοίβας εφαρμογών προσκηνίου.\n\n<b>Ανενεργό</b> — δεν εφαρμόζεται ενίσχυση (προεπιλογή συστήματος).\n<b>Χαμηλό</b> — ήπια ενίσχυση μόνο στην κορυφαία εφαρμογή.\n<b>Μεσαίο</b> — μέτρια ενίσχυση τόσο στην κορυφαία εφαρμογή όσο και στις εφαρμογές προσκηνίου.\n<b>Υψηλό</b> — ισχυρή ενίσχυση. Σε αυτό το επίπεδο ο πυρήνας μπορεί να ανακτήσει μνήμη από εφαρμογές παρασκηνίου νωρίτερα, κάτι που μπορεί να προκαλέσει επαναφόρτωση των εφαρμογών όταν επιστρέφετε σε αυτές.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Κυβερνήτης CPU</string>
+    <string name="cpu_governor_summary">Ελέγχει τον τρόπο με τον οποίο η CPU κλιμακώνει τη συχνότητά της</string>
+    <string name="cpu_governor_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="cpu_governor_schedutil">Έξυπνος — schedutil (Συνιστάται)</string>
+    <string name="cpu_governor_performance">Απόδοση — πάντα μέγιστη συχνότητα</string>
+    <string name="cpu_governor_powersave">Εξοικονόμηση ενέργειας — πάντα ελάχιστη συχνότητα</string>
+    <string name="cpu_governor_footer"><b>Έξυπνος (schedutil)</b> — Κλιμακώνει τη συχνότητα CPU με βάση το πραγματικό φορτίο του χρονοπρογραμματιστή. Η καλύτερη ισορροπία απόδοσης και μπαταρίας για καθημερινή χρήση.\n\n<b>Απόδοση</b> — Κλειδώνει όλους τους πυρήνες CPU στη μέγιστη συχνότητα ανά πάσα στιγμή. Πιο σταθερή απόδοση, αλλά καταναλώνει την μπαταρία ταχύτερα και ανεβάζει περισσότερη θερμοκρασία. Συνιστάται για πολύωρο gaming.\n\n<b>Εξοικονόμηση ενέργειας</b> — Κλειδώνει όλους τους πυρήνες στην ελάχιστη συχνότητα. Μειώνει σημαντικά την κατανάλωση μπαταρίας, αλλά κάνει τη συσκευή να φαίνεται αργή. Χρήσιμο μόνο για πολύ ελαφριές εργασίες.\n\nΣημείωση: Ο κυβερνήτης ενδέχεται να παρακαμφθεί προσωρινά από το σύστημα κατά την εκκίνηση εφαρμογών ή συμβάντα αφής. Αυτό είναι φυσιολογικό.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Όριο συχνότητας CPU</string>
+    <string name="cpu_freq_cap_summary">Περιορισμός της μέγιστης ταχύτητας του κύριου πυρήνα CPU</string>
+    <string name="cpu_freq_cap_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="cpu_freq_cap_none">Χωρίς όριο (Προεπιλογή)</string>
+    <string name="cpu_freq_cap_high">Υψηλό — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Μεσαίο — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Χαμηλό — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Περιορίζει τη μέγιστη ταχύτητα ρολογιού του πυρήνα CPU PRIME (cpu7). Περιορίζεται μόνο ο κορυφαίος πυρήνας — οι πυρήνες LITTLE και BIG δεν επηρεάζονται.\n\nΧρήσιμο για τη μείωση της θερμοκρασίας της συσκευής και της κατανάλωσης μπαταρίας κατά τη διάρκεια μεγάλων συνεδριών παιχνιδιών ή βίντεο όπου δεν απαιτείται μέγιστη απόδοση.\n\n<b>Προειδοποίηση:</b> Η υπερβολικά χαμηλή ρύθμιση θα προκαλέσει αισθητές πτώσεις απόδοσης σε απαιτητικές εφαρμογές και παιχνίδια. Εάν η συσκευή φαίνεται αργή, αυξήστε το όριο ή αφαιρέστε το εντελώς.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Κυβερνήτης GPU</string>
+    <string name="gpu_governor_summary">Ελέγχει τον τρόπο με τον οποίο η Adreno GPU κλιμακώνει τη συχνότητά της</string>
+    <string name="gpu_governor_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="gpu_governor_adreno_tz">Έξυπνος — msm-adreno-tz (Συνιστάται)</string>
+    <string name="gpu_governor_performance">Απόδοση — πάντα μέγιστη συχνότητα</string>
+    <string name="gpu_governor_powersave">Εξοικονόμηση ενέργειας — πάντα ελάχιστη συχνότητα</string>
+    <string name="gpu_governor_simple_ondemand">Κατ\' απαίτηση — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Έξυπνος (msm-adreno-tz)</b> — Ο κυβερνήτης GPU της Qualcomm με επίγνωση θερμοκρασίας. Κλιμακώνει έξυπνα τη συχνότητα GPU με βάση το φορτίο και τη θερμοκρασία. Ιδανικός για καθημερινή χρήση και παιχνίδια.\n\n<b>Απόδοση</b> — Κλειδώνει τη GPU στη μέγιστη συχνότητα (670 MHz) ανά πάσα στιγμή. Παρέχει τους πιο σταθερούς ρυθμούς καρέ, αλλά αυξάνει τη θερμότητα και την κατανάλωση μπαταρίας. Ιδανικό για απαιτητικά παιχνίδια όπου η σταθερή απόδοση GPU έχει μεγαλύτερη σημασία από τη θερμοκρασία.\n\n<b>Εξοικονόμηση ενέργειας</b> — Κλειδώνει τη GPU στην ελάχιστη συχνότητα (305 MHz). Μειώνει δραστικά την κατανάλωση μπαταρίας, αλλά κάνει τυχόν βαριές εργασίες GPU να φαίνονται αργές. Κατάλληλο μόνο για απλές εργασίες 2D.\n\n<b>Κατ\' απαίτηση</b> — Ένας γενικός κυβερνήτης κλιμάκωσης συχνότητας. Αυξάνει γρήγορα τη συχνότητα GPU υπό φορτίο, αλλά χωρίς την επίγνωση θερμοκρασίας του msm-adreno-tz.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Όριο συχνότητας GPU</string>
+    <string name="gpu_freq_cap_summary">Περιορισμός της μέγιστης ταχύτητας ρολογιού της Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="gpu_freq_cap_none">Χωρίς όριο — 670 MHz (Προεπιλογή)</string>
+    <string name="gpu_freq_cap_high">Υψηλό — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Μεσαίο — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Ισορροπημένο — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Χαμηλό — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Ελάχιστο — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Περιορίζει τη μέγιστη ταχύτητα ρολογιού της Adreno GPU. Χρήσιμο για τη μείωση της θερμότητας και τη σταθεροποίηση των ρυθμών καρέ κατά τη διάρκεια μεγάλων συνεδριών παιχνιδιών — μια GPU με όριο που λειτουργεί σταθερά σε χαμηλότερη συχνότητα συχνά φαίνεται πιο ομαλή από μια που μειώνει απρόβλεπτα την απόδοση λόγω θερμικής πίεσης.\n\n<b>Συμβουλή για παιχνίδια:</b> Δοκιμάστε 490 MHz ή 525 MHz για καλή ισορροπία σταθερών ρυθμών καρέ και διαχειρίσιμων θερμοκρασιών.\n\n<b>Προειδοποίηση:</b> Η υπερβολικά χαμηλή ρύθμιση θα προκαλέσει ορατές πτώσεις καρέ και κολλήματα σε βαριά παιχνίδια και εφαρμογές GPU. Εάν τα γραφικά φαίνονται αργά ή διακεκομμένα, αυξήστε το όριο.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Προτίμηση μεγάλων πυρήνων</string>
+    <string name="prefer_big_cores_summary">Προώθηση εργασιών προς μεγαλύτερους πυρήνες CPU</string>
+    <string name="prefer_big_cores_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="prefer_big_cores_footer">Όταν είναι ενεργοποιημένο, ο χρονοπρογραμματιστής του πυρήνα προωθεί ενεργά τις εργασίες προς τους μεγαλύτερους πυρήνες CPU BIG και PRIME αντί να τις αφήνει να εκτελούνται στους πυρήνες LITTLE.\n\nΑυτό βελτιώνει τη διαρκή απόδοση και μειώνει την πιθανότητα η ενεργή εφαρμογή να φαίνεται αργή, αλλά αυξάνει την κατανάλωση ενέργειας, καθώς οι μεγαλύτεροι πυρήνες καταναλώνουν περισσότερη ενέργεια.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Ταχύτητα μετανάστευσης πυρήνων</string>
+    <string name="core_migration_summary">Ελέγχει πόσο γρήγορα μετακινούνται οι εργασίες μεταξύ των συστάδων CPU</string>
+    <string name="core_migration_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="core_migration_conservative">Συντηρητική</string>
+    <string name="core_migration_default">Προεπιλογή (Συνιστάται)</string>
+    <string name="core_migration_aggressive">Επιθετική</string>
+    <string name="core_migration_footer"><b>Συντηρητική</b> — Οι εργασίες παραμένουν στους πυρήνες LITTLE περισσότερο χρόνο. Εξοικονομεί μπαταρία, αλλά μπορεί να φαίνεται ελαφρώς πιο αργό κατά τις εξάρσεις φορτίου.\n\n<b>Προεπιλογή</b> — Ισορροπημένα όρια. Καλή επιλογή για καθημερινή χρήση.\n\n<b>Επιθετική</b> — Οι εργασίες μετακινούνται πιο εύκολα στους πυρήνες BIG και PRIME. Βελτιώνει την απόκριση και μειώνει τα μικρο-κολλήματα, αλλά αυξάνει την κατανάλωση μπαταρίας, ειδικά από εφαρμογές παρασκηνίου.\n\n<b>Προειδοποίηση:</b> Η επιθετική μετανάστευση ενδέχεται να αυξήσει αισθητά την κατανάλωση μπαταρίας στο παρασκήνιο.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Ταχύτητα ανόδου CPU</string>
+    <string name="cpu_ramp_speed_summary">Πόσο γρήγορα ανταποκρίνεται η CPU σε ξαφνικές αιχμές φορτίου</string>
+    <string name="cpu_ramp_speed_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="cpu_ramp_speed_battery">Μπαταρία</string>
+    <string name="cpu_ramp_speed_default">Προεπιλογή (Συνιστάται)</string>
+    <string name="cpu_ramp_speed_responsive">Άμεση απόκριση</string>
+    <string name="cpu_ramp_speed_footer"><b>Μπαταρία</b> — Χαμηλότεροι στόχοι υψηλής ταχύτητας. Η CPU ανεβάζει συχνότητα πιο αργά και εξοικονομεί ενέργεια. Μπορεί να φαίνεται ελαφρώς αργή κατά τη διάρκεια σύντομων εξάρσεων, όπως το άνοιγμα εφαρμογών.\n\n<b>Προεπιλογή</b> — Ισορροπημένες ρυθμίσεις υψηλής ταχύτητας. Λειτουργεί καλά για γενική χρήση.\n\n<b>Άμεση απόκριση</b> — Υψηλότεροι στόχοι υψηλής ταχύτητας και πιο αργός ρυθμός μείωσης. Η CPU ανεβάζει συχνότητα ταχύτερα και παραμένει σε υψηλά επίπεδα περισσότερο μετά από μια αιχμή. Μειώνει τα κολλήματα κατά τις γρήγορες αλληλεπιδράσεις και τα παιχνίδια με κόστος ελαφρώς μεγαλύτερη κατανάλωση ενέργειας.\n\nΙσχύει μόνο όταν ο Κυβερνήτης CPU έχει οριστεί σε Έξυπνος (schedutil).\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Ενίσχυση αφής</string>
+    <string name="touch_boost_summary">Σύντομη ενίσχυση της ταχύτητας CPU κατά το άγγιγμα της οθόνης</string>
+    <string name="touch_boost_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="touch_boost_footer">Όταν είναι ενεργοποιημένη, η CPU ανεβαίνει στιγμιαία σε υψηλότερη συχνότητα κάθε φορά που αγγίζετε την οθόνη. Αυτό κάνει τα πατήματα, τις σαρώσεις και την κύλιση να φαίνονται πιο άμεσα, διασφαλίζοντας ότι η CPU είναι έτοιμη να διαχειριστεί την είσοδο αμέσως.\n\nΗ ενίσχυση διαρκεί για τη διάρκεια που έχει οριστεί στη Διάρκεια ενίσχυσης και στη συνέχεια η CPU επιστρέφει στην κανονική κλιμάκωση.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Προτεραιότητα μεγάλων πυρήνων στην αφή</string>
+    <string name="big_cores_touch_summary">Μεταφορά εργασιών σε μεγαλύτερους πυρήνες κατά τα συμβάντα αφής</string>
+    <string name="big_cores_touch_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="big_cores_touch_footer">Όταν είναι ενεργοποιημένο, ο χρονοπρογραμματιστής μεταφέρει επίσης τις εκτελούμενες εργασίες προς τους πυρήνες CPU BIG και PRIME κατά τα συμβάντα αφής, επιπλέον της οποιασδήποτε ενίσχυσης συχνότητας.\n\nΛειτουργεί καλύτερα όταν συνδυάζεται με την Ενίσχυση αφής. Βελτιώνει την απόκριση αφής σε εφαρμογές που έχουν εργασίες σε αναμονή τη στιγμή που αλληλεπιδράτε με την οθόνη.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Διάρκεια ενίσχυσης</string>
+    <string name="boost_duration_summary">Πόσο χρόνο παραμένει ενισχυμένη η CPU μετά από ένα άγγιγμα</string>
+    <string name="boost_duration_not_supported">Δεν υποστηρίζεται από τον τρέχοντα πυρήνα</string>
+    <string name="boost_duration_short">Σύντομη — 40ms</string>
+    <string name="boost_duration_normal">Κανονική — 80ms</string>
+    <string name="boost_duration_default">Προεπιλογή — 120ms (Συνιστάται)</string>
+    <string name="boost_duration_long">Μεγάλη — 200ms</string>
+    <string name="boost_duration_footer">Ελέγχει πόσα milliseconds παραμένει η CPU σε ενισχυμένη συχνότητα μετά από ένα συμβάν αφής.\n\n<b>Σύντομη (40ms)</b> — Ελάχιστη ενίσχυση. Εξοικονομεί μπαταρία, αλλά ενδέχεται να μην καλύπτει τον πλήρη κύκλο απόκρισης για πιο βαριές εφαρμογές.\n\n<b>Κανονική (80ms)</b> — Μια πιο ελαφριά επιλογή που καλύπτει τις περισσότερες αλληλεπιδράσεις διεπαφής χρήστη.\n\n<b>Προεπιλογή (120ms)</b> — Η προεπιλογή του πυρήνα. Καλύπτει τον πλήρη κύκλο απόκρισης διεπαφής για τις περισσότερες εφαρμογές.\n\n<b>Μεγάλη (200ms)</b> — Εκτεταμένη ενίσχυση. Χρήσιμη για εφαρμογές με αργή απόδοση καρέ, αλλά αυξάνει αισθητά την κατανάλωση μπαταρίας με συχνή είσοδο αφής.\n\nΑυτή η ρύθμιση ισχύει μόνο όταν είναι ενεργοποιημένη η Ενίσχυση αφής.\n\nΕφαρμόζεται ξανά αυτόματα μετά την επανεκκίνηση.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Επαναφορά προεπιλογών</string>
+    <string name="reset_all_summary">Επαναφορά όλων των ρυθμίσεων Απόδοσης και Αφής στις προεπιλεγμένες τιμές τους</string>
+    <string name="reset_all_dialog_title">Επαναφορά όλων των ρυθμίσεων;</string>
+    <string name="reset_all_dialog_message">Όλες οι ρυθμίσεις Απόδοσης και Αφής &amp; Εισόδου θα επαναφερθούν στις προεπιλογές. Οι ρυθμίσεις Αξεσουάρ, Οθόνης και Μπαταρίας δεν επηρεάζονται.</string>
+    <string name="reset_all_confirm">Επαναφορά</string>
+    <string name="reset_all_done">Οι ρυθμίσεις επαναφέρθηκαν στις προεπιλογές</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Προεπισκόπηση</string>
+    <string name="image_preview_next_page_content_description">Επόμενο</string>
+    <string name="image_preview_previous_page_content_description">Προηγούμενο</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Τιμή: %s</string>
+    <string name="custom_seekbar_default_value">από προεπιλογή</string>
+    <string name="custom_seekbar_default_value_to_set">Προεπιλεγμένη τιμή: %s\nΠαρατεταμένο πάτημα για ορισμό</string>
+    <string name="custom_seekbar_default_value_is_set">Έχει οριστεί η προεπιλεγμένη τιμή</string>
+
 </resources>

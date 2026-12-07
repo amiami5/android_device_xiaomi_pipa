@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Az érintőtoll nem töltődik</string>
     <string name="pen_charge_not_charging_text">Az érintőtoll csatlakoztatva van, de nem töltődik. Próbálja meg igazítani a helyzetét.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Eszközspecifikus beállítások</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Tartozékok</string>
+    <string name="pipa_category_display">Kijelző</string>
+    <string name="pipa_category_performance">Teljesítmény</string>
+    <string name="pipa_category_touch">Érintés és bevitel</string>
+    <string name="pipa_category_battery">Akkumulátor</string>
+    <string name="pipa_category_reset">Visszaállítás</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass töltés</string>
+    <string name="bypass_charging_summary">Az akkumulátor töltésének szüneteltetése a közvetlen töltőről történő működéshez</string>
+    <string name="bypass_charging_status_on">Állapot: Aktív &#8212; Az akkumulátor töltése szüneteltetve</string>
+    <string name="bypass_charging_status_off">Állapot: Inaktív &#8212; Normál töltés</string>
+    <string name="bypass_charging_not_supported">A bypass töltést a jelenlegi kernel nem támogatja</string>
+    <string name="bypass_charging_footer">Engedélyezéskor az áram közvetlenül a töltőről az eszközbe jut, megkerülve az akkumulátort. Amíg aktív, az akkumulátor nem töltődik.\n\nA funkció újraindításkor automatikusan visszaáll alaphelyzetbe.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Alkalmazásonkénti frissítési gyakoriság</string>
+    <string name="refresh_summary">Maximális frissítési gyakoriság beállítása egy adott alkalmazáshoz</string>
+    <string name="refresh_default">Alapértelmezett</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Kijelző telítettsége</string>
+    <string name="saturation_summary">A kijelző színtelítettségi szintjének szabályozása</string>
+    <string name="saturation_footer_summary">A színmód módosítása a kijelzőbeállításokban felülírja a telítettségi szintet, ezért azt újra kell alkalmazni.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Előtérben lévő alkalmazás prioritása</string>
+    <string name="app_priority_summary">CPU-ütemezés gyorsítása az aktív alkalmazás számára</string>
+    <string name="app_priority_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="app_priority_high_warning_inline">növelheti a háttéralkalmazások bezárásának gyakoriságát</string>
+    <string name="app_priority_footer">Megemeli a képernyőn lévő alkalmazás és magasabb szinteken az előtérben futó alkalmazások veremének CPU-ütemezési prioritását.\n\n<b>Ki</b> — nincs gyorsítás (rendszer alapértelmezése).\n<b>Alacsony</b> — enyhe gyorsítás csak a legfelső alkalmazásnak.\n<b>Közepes</b> — mérsékelt gyorsítás a legfelső és az előtérben lévő alkalmazásoknak is.\n<b>Magas</b> — erős gyorsítás. Ezen a szinten a kernel hamarabb visszaszerezheti a memóriát a háttéralkalmazásoktól, ami miatt az alkalmazások újratöltődhetnek, amikor visszavált rájuk.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-szabályozó</string>
+    <string name="cpu_governor_summary">Szabályozza, hogyan skálázza a CPU az órajelét</string>
+    <string name="cpu_governor_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="cpu_governor_schedutil">Intelligens — schedutil (Ajánlott)</string>
+    <string name="cpu_governor_performance">Teljesítmény — mindig maximális frekvencia</string>
+    <string name="cpu_governor_powersave">Energiatakarékos — mindig minimális frekvencia</string>
+    <string name="cpu_governor_footer"><b>Intelligens (schedutil)</b> — A tényleges ütemezőterhelés alapján skálázza a CPU-frekvenciát. A teljesítmény és az akkumulátor legjobb egyensúlya a mindennapi használathoz.\n\n<b>Teljesítmény</b> — Minden CPU-magot állandóan a maximális frekvenciára rögzít. A legegyenletesebb teljesítményt nyújtja, de gyorsabban meríti az akkumulátort és jobban melegszik. Hosszabb játékhoz ajánlott.\n\n<b>Energiatakarékos</b> — Minden magot a minimális frekvenciára rögzít. Jelentősen csökkenti az akkumulátor merülését, de az eszköz lassúnak érződhet. Csak nagyon könnyű feladatokhoz hasznos.\n\nMegjegyzés: Alkalmazások indításakor vagy érintési események során a rendszer ideiglenesen felülbírálhatja a szabályozót. Ez normális.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-frekvencia korlát</string>
+    <string name="cpu_freq_cap_summary">A fő CPU-mag maximális sebességének korlátozása</string>
+    <string name="cpu_freq_cap_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="cpu_freq_cap_none">Nincs korlát (Alapértelmezett)</string>
+    <string name="cpu_freq_cap_high">Magas — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Közepes — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Alacsony — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Korlátozza a PRIME CPU-mag (cpu7) maximális órajelét. Csak a csúcsmag van korlátozva — a LITTLE és BIG magok érintetlenek maradnak.\n\nHasznos az eszköz hőmérsékletének és az akkumulátor merülésének csökkentésére hosszú játék vagy videózás közben, amikor nincs szükség csúcsteljesítményre.\n\n<b>Figyelem:</b> A túl alacsony érték észrevehető teljesítménycsökkenést okoz az igényes alkalmazásokban és játékokban. Ha az eszköz lassúnak érződik, emelje meg a korlátot vagy szüntesse meg teljesen.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-szabályozó</string>
+    <string name="gpu_governor_summary">Szabályozza, hogyan skálázza az Adreno GPU az órajelét</string>
+    <string name="gpu_governor_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="gpu_governor_adreno_tz">Intelligens — msm-adreno-tz (Ajánlott)</string>
+    <string name="gpu_governor_performance">Teljesítmény — mindig maximális frekvencia</string>
+    <string name="gpu_governor_powersave">Energiatakarékos — mindig minimális frekvencia</string>
+    <string name="gpu_governor_simple_ondemand">Igény szerint — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Intelligens (msm-adreno-tz)</b> — A Qualcomm hőmérséklet-figyelő GPU-szabályozója. Intelligensen skálázza a GPU frekvenciáját a terhelés és a hőmérséklet alapján. Legjobb mindennapi használatra és játékra.\n\n<b>Teljesítmény</b> — Állandóan maximális frekvenciára (670 MHz) rögzíti a GPU-t. A legegyenletesebb képkockasebességet biztosítja, de növeli a melegedést és az akkumulátor merülését. Legjobb igényes játékokhoz, ahol a stabil GPU-teljesítmény fontosabb a hőmérsékletnél.\n\n<b>Energiatakarékos</b> — Minimális frekvenciára (305 MHz) rögzíti a GPU-t. Jelentősen csökkenti az akkumulátor merülését, de minden GPU-igényes feladat lassúnak érződik. Csak egyszerű 2D feladatokhoz alkalmas.\n\n<b>Igény szerint</b> — Általános frekvenciaskálázó szabályozó. Terheléskor gyorsan felpörgeti a GPU frekvenciáját, de az msm-adreno-tz hőmérséklet-figyelése nélkül.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-frekvencia korlát</string>
+    <string name="gpu_freq_cap_summary">Az Adreno GPU maximális órajelének korlátozása</string>
+    <string name="gpu_freq_cap_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="gpu_freq_cap_none">Nincs korlát — 670 MHz (Alapértelmezett)</string>
+    <string name="gpu_freq_cap_high">Magas — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Közepes — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Kiegyensúlyozott — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Alacsony — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Korlátozza az Adreno GPU maximális órajelét. Hasznos a hőtermelés csökkentésére és a képkockasebesség stabilizálására hosszú játékmenetek során — az alacsonyabb frekvencián egyenletesen futó, korlátozott GPU gyakran folyamatosabbnak érződik, mint egy hőhatár miatt kiszámíthatatlanul visszavett GPU.\n\n<b>Tipp játékhoz:</b> Próbálja ki a 490 MHz vagy az 525 MHz értéket a stabil képkockasebesség és a kezelhető hőmérséklet jó egyensúlyához.\n\n<b>Figyelem:</b> A túl alacsony érték látható képkockavesztést és akadozást okoz a GPU-igényes játékokban és alkalmazásokban. Ha a grafika lassúnak vagy szaggatottnak tűnik, emelje meg a korlátot.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Nagy magok előnyben részesítése</string>
+    <string name="prefer_big_cores_summary">Feladatok irányítása a nagyobb CPU-magok felé</string>
+    <string name="prefer_big_cores_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="prefer_big_cores_footer">Engedélyezéskor a kernel ütemezője aktívan a nagyobb BIG és PRIME CPU-magok felé irányítja a feladatokat ahelyett, hogy a LITTLE magokon futtatná őket.\n\nEz javítja a tartós teljesítményt és csökkenti annak esélyét, hogy az aktív alkalmazás lassúnak érződjön, de növeli az energiafogyasztást, mivel a nagyobb magok több energiát igényelnek.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Magok közötti áthelyezés sebessége</string>
+    <string name="core_migration_summary">Szabályozza, milyen gyorsan mozognak a feladatok a CPU-fürtök között</string>
+    <string name="core_migration_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="core_migration_conservative">Visszafogott</string>
+    <string name="core_migration_default">Alapértelmezett (Ajánlott)</string>
+    <string name="core_migration_aggressive">Agresszív</string>
+    <string name="core_migration_footer"><b>Visszafogott</b> — A feladatok tovább maradnak a LITTLE magokon. Kíméli az akkumulátort, de terhelési csúcsokkor kissé lassabbnak érződhet.\n\n<b>Alapértelmezett</b> — Kiegyensúlyozott küszöbértékek. Jó a mindennapi használathoz.\n\n<b>Agresszív</b> — A feladatok könnyebben átkerülnek a BIG és PRIME magokra. Javítja a reakcióidőt és csökkenti a mikroakadásokat, de növeli az akkumulátor merülését, különösen a háttéralkalmazások miatt.\n\n<b>Figyelem:</b> Az agresszív áthelyezés észrevehetően növelheti a háttérben történő akkumulátor-merülést.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU felfutási sebesség</string>
+    <string name="cpu_ramp_speed_summary">Milyen gyorsan reagál a CPU a hirtelen terhelésugrásokra</string>
+    <string name="cpu_ramp_speed_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="cpu_ramp_speed_battery">Akkumulátor</string>
+    <string name="cpu_ramp_speed_default">Alapértelmezett (Ajánlott)</string>
+    <string name="cpu_ramp_speed_responsive">Gyors reagálású</string>
+    <string name="cpu_ramp_speed_footer"><b>Akkumulátor</b> — Alacsonyabb célfrekvenciák (hispeed). A CPU lassabban pörög fel és energiát takarít meg. Rövid terheléseknél, például alkalmazások megnyitásakor kissé lassúnak érződhet.\n\n<b>Alapértelmezett</b> — Kiegyensúlyozott hispeed beállítások. Általános használatra jól működik.\n\n<b>Gyors reagálású</b> — Magasabb hispeed célok és lassabb visszaskálázás. A CPU gyorsabban felpörög és hosszabb ideig marad magasabb frekvencián egy terheléscsúcs után. Csökkenti az akadozást gyors interakciók és játék közben, kissé nagyobb energiafogyasztás mellett.\n\nCsak akkor lép érvénybe, ha a CPU-szabályozó Intelligens (schedutil) módra van állítva.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Érintési gyorsítás</string>
+    <string name="touch_boost_summary">A CPU sebességének rövid növelése képernyőérintéskor</string>
+    <string name="touch_boost_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="touch_boost_footer">Engedélyezéskor a CPU rövid időre magasabb frekvenciára kapcsol, valahányszor megérinti a képernyőt. Ez gyorsabbá teszi a koppintásokat, csúsztatásokat és a görgetést azáltal, hogy a CPU azonnal készen áll a bevitel kezelésére.\n\nA gyorsítás a Gyorsítás időtartama beállításban megadott ideig tart, majd a CPU visszatér a normál skálázáshoz.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Nagy magok előnyben részesítése érintéskor</string>
+    <string name="big_cores_touch_summary">Feladatok áthelyezése a nagyobb magokra érintési események során</string>
+    <string name="big_cores_touch_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="big_cores_touch_footer">Engedélyezéskor az ütemező az esetleges frekvencianövelés mellett a futó feladatokat is a BIG és PRIME CPU-magok felé helyezi át az érintési események során.\n\nAz Érintési gyorsítással kombinálva működik a legjobban. Javítja az érintési reakcióidőt azokban az alkalmazásokban, amelyeknél a képernyővel való interakció pillanatában feladatok várakoznak.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Gyorsítás időtartama</string>
+    <string name="boost_duration_summary">Mennyi ideig marad gyorsítva a CPU érintés után</string>
+    <string name="boost_duration_not_supported">A jelenlegi kernel nem támogatja</string>
+    <string name="boost_duration_short">Rövid — 40ms</string>
+    <string name="boost_duration_normal">Normál — 80ms</string>
+    <string name="boost_duration_default">Alapértelmezett — 120ms (Ajánlott)</string>
+    <string name="boost_duration_long">Hosszú — 200ms</string>
+    <string name="boost_duration_footer">Szabályozza, hogy a CPU hány milliszekundumig maradjon megemelt frekvencián egy érintési esemény után.\n\n<b>Rövid (40ms)</b> — Minimális gyorsítás. Kíméli az akkumulátort, de nehezebb alkalmazásoknál nem biztos, hogy lefedi a teljes válaszidő-ciklust.\n\n<b>Normál (80ms)</b> — Könnyedebb opció, amely még így is lefedi a legtöbb felületi interakciót.\n\n<b>Alapértelmezett (120ms)</b> — A kernel alapértelmezése. A legtöbb alkalmazás teljes felületi válaszidő-ciklusát lefedi.\n\n<b>Hosszú (200ms)</b> — Meghosszabbított gyorsítás. Lassabb képkockarenderelésű alkalmazásokhoz hasznos, de gyakori érintési bevitel mellett észrevehetően növeli az akkumulátor merülését.\n\nEz a beállítás csak akkor lép érvénybe, ha az Érintési gyorsítás engedélyezve van.\n\nÚjraindítás után automatikusan újra alkalmazva.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Alapértelmezések visszaállítása</string>
+    <string name="reset_all_summary">Az összes Teljesítmény és Érintés beállítás visszaállítása az alapértelmezett értékekre</string>
+    <string name="reset_all_dialog_title">Visszaállítja az összes beállítást?</string>
+    <string name="reset_all_dialog_message">Az összes Teljesítmény és Érintés és bevitel beállítás visszaáll az alapértelmezett értékekre. A Tartozékok, Kijelző és Akkumulátor beállítások változatlanok maradnak.</string>
+    <string name="reset_all_confirm">Visszaállítás</string>
+    <string name="reset_all_done">A beállítások visszaállítva az alapértelmezett értékekre</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Előnézet</string>
+    <string name="image_preview_next_page_content_description">Következő</string>
+    <string name="image_preview_previous_page_content_description">Előző</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Érték: %s</string>
+    <string name="custom_seekbar_default_value">alapértelmezés szerint</string>
+    <string name="custom_seekbar_default_value_to_set">Alapértelmezett érték: %s\nHosszan nyomva beállítható</string>
+    <string name="custom_seekbar_default_value_is_set">Az alapértelmezett érték be van állítva</string>
+
 </resources>

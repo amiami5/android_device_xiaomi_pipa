@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Arkatza ez da kargatzen ari</string>
     <string name="pen_charge_not_charging_text">Arkatza lotuta dago baina ez da kargatzen ari. Saiatu posizioa doitzen.</string>
 
+    <string name="pipa_controls_title">Pipa kontrolak</string>
+    <string name="pipa_controls_summary">Gailuaren berariazko ezarpenak</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Osagarriak</string>
+    <string name="pipa_category_display">Pantaila</string>
+    <string name="pipa_category_performance">Errendimendua</string>
+    <string name="pipa_category_touch">Ukipena eta sarrera</string>
+    <string name="pipa_category_battery">Bateria</string>
+    <string name="pipa_category_reset">Berrezarri</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass karga</string>
+    <string name="bypass_charging_summary">Eten bateriaren sarrera zuzenean kargagailutik elikatzeko</string>
+    <string name="bypass_charging_status_on">Egoera: Aktiboa &#8212; Bateriaren sarrera etenda dago</string>
+    <string name="bypass_charging_status_off">Egoera: Inaktibo &#8212; Normal kargatzen</string>
+    <string name="bypass_charging_not_supported">Uneko kernelak ez du bypass karga onartzen</string>
+    <string name="bypass_charging_footer">Gaituta dagoenean, energia zuzenean kargagailutik gailura doa, bateria saihestuz. Bateria ez da kargatuko hau aktibo dagoen bitartean.\n\nEginbide hau automatikoki berrezartzen da berrabiaraztean.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Aplikazio bakoitzeko freskatze-tasa</string>
+    <string name="refresh_summary">Ezarri gehieneko freskatze-tasa aplikazio zehatz baterako</string>
+    <string name="refresh_default">Lehenetsia</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Pantailaren saturazioa</string>
+    <string name="saturation_summary">Kontrolatu pantailaren saturazio-maila</string>
+    <string name="saturation_footer_summary">Pantaila-ezarpenetan kolore-modua aldatzeak saturazio-maila gainidatziko du, eta berriro aplikatu beharko da.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Aurreko planoko aplikazioaren lehentasuna</string>
+    <string name="app_priority_summary">Indartu CPUaren programazioa aplikazio aktiboarentzat</string>
+    <string name="app_priority_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="app_priority_high_warning_inline">atzeko planoko aplikazioak ixteko tasa handitu dezake</string>
+    <string name="app_priority_footer">Pantailan dagoen aplikazioaren CPUaren programazio-lehentasuna igotzen du, eta maila altuagoetan, aurreko planoko aplikazio-pilarena.\n\n<b>Desaktibatuta</b> — ez da bultzadarik aplikatzen (sistemaren lehenetsia).\n<b>Baxua</b> — bultzada arina goiko aplikazioari soilik.\n<b>Ertaina</b> — bultzada neurritsua bai goiko aplikazioari bai aurreko planoko aplikazioei.\n<b>Altua</b> — bultzada handia. Maila honetan kernelak lehenago berreskura dezake memoria atzeko planoko aplikazioetatik, eta horrek aplikazioak berriro kargatzea eragin dezake haietara itzultzean.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU gobernadorea</string>
+    <string name="cpu_governor_summary">CPUak bere maiztasuna nola eskalatzen duen kontrolatzen du</string>
+    <string name="cpu_governor_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="cpu_governor_schedutil">Adimenduna — schedutil (Gomendatua)</string>
+    <string name="cpu_governor_performance">Errendimendua — beti gehieneko maiztasuna</string>
+    <string name="cpu_governor_powersave">Energia aurreztea — beti gutxieneko maiztasuna</string>
+    <string name="cpu_governor_footer"><b>Adimenduna (schedutil)</b> — CPUaren maiztasuna eskalatzen du programatzailearen benetako kargaren arabera. Errendimenduaren eta bateriaren arteko orekarik onena eguneroko erabilerarako.\n\n<b>Errendimendua</b> — CPU nukleo guztiak gehieneko maiztasunean blokeatzen ditu uneoro. Errendimendurik egonkorrena eskaintzen du, baina bateria azkarrago agortzen du eta gehiago berotzen da. Joko jarraituetarako gomendatua.\n\n<b>Energia aurreztea</b> — Nukleo guztiak gutxieneko maiztasunean blokeatzen ditu. Bateriaren kontsumoa nabarmen murrizten du, baina gailua motelago sentiarazten du. Lan oso arinetarako soilik erabilgarria.\n\nOharra: sistemak aldi baterako gainidatz dezake gobernadorea aplikazioak abiaraztean edo ukipen-gertaeretan. Hori normala da.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU maiztasun-muga</string>
+    <string name="cpu_freq_cap_summary">Mugatu CPU nukleo nagusiaren gehieneko abiadura</string>
+    <string name="cpu_freq_cap_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="cpu_freq_cap_none">Mugarik gabe (Lehenetsia)</string>
+    <string name="cpu_freq_cap_high">Altua — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Ertaina — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Baxua — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU nukleoaren (cpu7) gehieneko erloju-abiadura mugatzen du. Goiko nukleoa soilik mugatzen da — LITTLE eta BIG nukleoak ez dira aldatzen.\n\nErabilgarria gailuaren tenperatura eta bateriaren kontsumoa murrizteko gehieneko errendimendua behar ez den joko edo bideo saio luzeetan.\n\n<b>Abisua:</b> Hau baxuegi ezartzeak errendimendu-jaitsiera nabarmena eragingo du aplikazio eta joko zorrotzetan. Gailua motel sentitzen bada, igo muga edo kendu erabat.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU gobernadorea</string>
+    <string name="gpu_governor_summary">Adreno GPUak bere maiztasuna nola eskalatzen duen kontrolatzen du</string>
+    <string name="gpu_governor_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="gpu_governor_adreno_tz">Adimenduna — msm-adreno-tz (Gomendatua)</string>
+    <string name="gpu_governor_performance">Errendimendua — beti gehieneko maiztasuna</string>
+    <string name="gpu_governor_powersave">Energia aurreztea — beti gutxieneko maiztasuna</string>
+    <string name="gpu_governor_simple_ondemand">Eskaripean — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Adimenduna (msm-adreno-tz)</b> — Qualcomm-en tenperatura kontuan hartzen duen GPU gobernadorea. GPUaren maiztasuna adimenduki eskalatzen du kargaren eta tenperaturaren arabera. Onena eguneroko erabilerarako eta jokoetarako.\n\n<b>Errendimendua</b> — GPUa gehieneko maiztasunean (670 MHz) blokeatzen du uneoro. Fotograma-tasa egonkorrenak eskaintzen ditu, baina beroa eta bateriaren kontsumoa handitzen ditu. Onena GPUaren errendimendu egonkorrak tenperaturak baino garrantzi handiagoa duen joko zorrotzetarako.\n\n<b>Energia aurreztea</b> — GPUa gutxieneko maiztasunean (305 MHz) blokeatzen du. Bateriaren kontsumoa izugarri murrizten du, baina GPU lan astunak motel sentiarazten ditu. 2D lan sinpleetarako soilik egokia.\n\n<b>Eskaripean</b> — Maiztasuna eskalatzeko gobernadore generikoa. GPUaren maiztasuna azkar igotzen du kargapean, baina msm-adreno-tz-ren tenperatura-kontrolik gabe.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU maiztasun-muga</string>
+    <string name="gpu_freq_cap_summary">Mugatu Adreno GPUaren gehieneko erloju-abiadura</string>
+    <string name="gpu_freq_cap_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="gpu_freq_cap_none">Mugarik gabe — 670 MHz (Lehenetsia)</string>
+    <string name="gpu_freq_cap_high">Altua — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Ertaina — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Orekatua — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Baxua — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Gutxienekoa — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPUaren gehieneko erloju-abiadura mugatzen du. Erabilgarria beroa murrizteko eta fotograma-tasak egonkortzeko joko-saio luzeetan — maiztasun baxuagoan etengabe dabilen GPU mugatu bat askotan leunago sentitzen da tenperatura-presiopean aurreikusi ezinik moteltzen den bat baino.\n\n<b>Jokoetarako aholkua:</b> Probatu 490 MHz edo 525 MHz fotograma-tasa egonkorren eta tenperatura kontrolagarrien arteko oreka ona lortzeko.\n\n<b>Abisua:</b> Hau baxuegi ezartzeak fotograma-galera eta etenaldi nabarmenak eragingo ditu GPU astuneko joko eta aplikazioetan. Grafikoak motel edo etenekin badaude, igo muga.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Lehenetsi nukleo handiak</string>
+    <string name="prefer_big_cores_summary">Bideratu atazak CPU nukleo handiagoetara</string>
+    <string name="prefer_big_cores_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="prefer_big_cores_footer">Gaituta dagoenean, kernelaren programatzaileak aktiboki bultzatzen ditu atazak BIG eta PRIME CPU nukleo handiagoetara, LITTLE nukleoetan exekutatzen utzi beharrean.\n\nHonek etengabeko errendimendua hobetzen du eta aplikazio aktiboa motel sentitzeko aukera murrizten du, baina energia-kontsumoa handitzen du nukleo handiagoek energia gehiago kontsumitzen baitute.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Nukleo-migrazioaren abiadura</string>
+    <string name="core_migration_summary">Atazak CPU klusterren artean zein azkar mugitzen diren kontrolatzen du</string>
+    <string name="core_migration_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="core_migration_conservative">Kontserbadorea</string>
+    <string name="core_migration_default">Lehenetsia (Gomendatua)</string>
+    <string name="core_migration_aggressive">Oldarkorra</string>
+    <string name="core_migration_footer"><b>Kontserbadorea</b> — Atazak denbora gehiagoz geratzen dira LITTLE nukleoetan. Bateria aurrezten du, baina apur bat motelago senti daiteke karga-punta uneetan.\n\n<b>Lehenetsia</b> — Atalase orekatuak. Ona eguneroko erabilerarako.\n\n<b>Oldarkorra</b> — Atazak errazago mugitzen dira BIG eta PRIME nukleoetara. Erantzun-denbora hobetzen du eta mikro-etenaldiak murrizten ditu, baina bateriaren kontsumoa handitzen du, batez ere atzeko planoko aplikazioena.\n\n<b>Abisua:</b> Migrazio oldarkorrak atzeko planoko bateriaren kontsumoa nabarmen handi dezake.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU azelerazio-abiadura</string>
+    <string name="cpu_ramp_speed_summary">CPUak bat-bateko karga-igoerei zein azkar erantzuten dien</string>
+    <string name="cpu_ramp_speed_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="cpu_ramp_speed_battery">Bateria</string>
+    <string name="cpu_ramp_speed_default">Lehenetsia (Gomendatua)</string>
+    <string name="cpu_ramp_speed_responsive">Bizkorra</string>
+    <string name="cpu_ramp_speed_footer"><b>Bateria</b> — hispeed helburu baxuagoak. CPUa motelago igotzen da eta energia aurrezten du. Apur bat motel senti daiteke tarte laburretan, esaterako aplikazioak irekitzean.\n\n<b>Lehenetsia</b> — hispeed ezarpen orekatuak. Ondo funtzionatzen du erabilera orokorrerako.\n\n<b>Bizkorra</b> — hispeed helburu altuagoak eta jaitsiera-tasa motelagoa. CPUa azkarrago igotzen da eta denbora gehiagoz mantentzen da goian karga-punta baten ondoren. Etenaldiak murrizten ditu elkarrekintza azkarretan eta jokoetan, energia gehiago kontsumitzearen truke.\n\nCPU gobernadorea Adimenduna (schedutil) gisa ezarrita dagoenean soilik du eragina.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Ukipen-bultzada</string>
+    <string name="touch_boost_summary">Laburki handitu CPUaren abiadura pantaila ukitzean</string>
+    <string name="touch_boost_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="touch_boost_footer">Gaituta dagoenean, CPUa maiztasun altuago batera igotzen da laburki pantaila ukitzen den bakoitzean. Honek ukituak, irristatzeak eta korritzeak bizkorrago sentiarazten ditu, CPUa sarrera berehala kudeatzeko prest dagoela ziurtatuz.\n\nBultzadak Bultzadaren iraupena atalean ezarritako denboran irauten du, eta gero CPUa ohiko eskalatzera itzultzen da.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Lehenetsi nukleo handiak ukitzean</string>
+    <string name="big_cores_touch_summary">Mugitu atazak nukleo handiagoetara ukipen-gertaeretan</string>
+    <string name="big_cores_touch_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="big_cores_touch_footer">Gaituta dagoenean, programatzaileak exekutatzen ari diren atazak BIG eta PRIME CPU nukleoetara ere migratzen ditu ukipen-gertaeretan, maiztasun-bultzadaz gain.\n\nUkipen-bultzadarekin konbinatuta funtzionatzen du ondoen. Ukipen-erantzuna hobetzen du pantailarekin elkarreragiten duzun unean lana pilatuta duten aplikazioetan.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Bultzadaren iraupena</string>
+    <string name="boost_duration_summary">Ukipen baten ondoren CPUa zenbat denboraz mantentzen den bultzatuta</string>
+    <string name="boost_duration_not_supported">Uneko kernelak ez du onartzen</string>
+    <string name="boost_duration_short">Laburra — 40ms</string>
+    <string name="boost_duration_normal">Normala — 80ms</string>
+    <string name="boost_duration_default">Lehenetsia — 120ms (Gomendatua)</string>
+    <string name="boost_duration_long">Luzea — 200ms</string>
+    <string name="boost_duration_footer">Ukipen-gertaera baten ondoren CPUa bultzatutako maiztasunean zenbat milisegundoz mantentzen den kontrolatzen du.\n\n<b>Laburra (40ms)</b> — Gutxieneko bultzada. Bateria aurrezten du, baina baliteke aplikazio astunagoen erantzun-ziklo osoa ez estaltzea.\n\n<b>Normala (80ms)</b> — Aukera arinagoa, hala ere UI elkarrekintza gehienak estaltzen dituena.\n\n<b>Lehenetsia (120ms)</b> — Kernelaren lehenetsia. Aplikazio gehienen UI erantzun-ziklo osoa estaltzen du.\n\n<b>Luzea (200ms)</b> — Bultzada luzatua. Erabilgarria fotograma-errendatze motela duten aplikazioetarako, baina bateriaren kontsumoa nabarmen handitzen du ukipen-sarrera maiz erabiltzean.\n\nEzarpen honek Ukipen-bultzada gaituta dagoenean soilik du eragina.\n\nAutomatikoki berriro aplikatzen da berrabiarazi ondoren.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Berrezarri lehenetsietara</string>
+    <string name="reset_all_summary">Leheneratu Errendimendua eta Ukipena ezarpen guztiak lehenetsitako balioetara</string>
+    <string name="reset_all_dialog_title">Berrezarri ezarpen guztiak?</string>
+    <string name="reset_all_dialog_message">Errendimendua eta Ukipena eta sarrera ezarpen guztiak lehenetsietara leheneratuko dira. Osagarriak, Pantaila eta Bateria ezarpenek ez dute aldaketarik jasango.</string>
+    <string name="reset_all_confirm">Berrezarri</string>
+    <string name="reset_all_done">Ezarpenak lehenetsietara leheneratu dira</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Aurrebista</string>
+    <string name="image_preview_next_page_content_description">Hurrengoa</string>
+    <string name="image_preview_previous_page_content_description">Aurrekoa</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Balioa: %s</string>
+    <string name="custom_seekbar_default_value">lehenetsita</string>
+    <string name="custom_seekbar_default_value_to_set">Balio lehenetsia: %s\nSakatu luze ezartzeko</string>
+    <string name="custom_seekbar_default_value_is_set">Balio lehenetsia ezarrita dago</string>
+
 </resources>

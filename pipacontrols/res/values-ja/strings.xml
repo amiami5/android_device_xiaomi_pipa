@@ -76,4 +76,150 @@
     <string name="keyboard_status_disabled">キーボードモニタリングが無効になっています</string>
     <string name="keyboard_footer_status">状態： %s</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">デバイス固有の設定</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">アクセサリ</string>
+    <string name="pipa_category_display">ディスプレイ</string>
+    <string name="pipa_category_performance">パフォーマンス</string>
+    <string name="pipa_category_touch">タッチ &amp; 入力</string>
+    <string name="pipa_category_battery">バッテリー</string>
+    <string name="pipa_category_reset">リセット</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">バイパス充電</string>
+    <string name="bypass_charging_summary">バッテリーへの充電を停止し、充電器から直接給電して動作させます</string>
+    <string name="bypass_charging_status_on">状態: アクティブ &#8212; バッテリーへの充電が停止中</string>
+    <string name="bypass_charging_status_off">状態: 非アクティブ &#8212; 通常充電中</string>
+    <string name="bypass_charging_not_supported">現在のカーネルはバイパス充電に対応していません</string>
+    <string name="bypass_charging_footer">有効にすると、電力はバッテリーを経由せず充電器からデバイスへ直接供給されます。有効な間はバッテリーは充電されません。\n\nこの機能は再起動時に自動的にリセットされます。</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">アプリごとのリフレッシュレート</string>
+    <string name="refresh_summary">特定のアプリケーションの最大リフレッシュレートを設定します</string>
+    <string name="refresh_default">デフォルト</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ディスプレイの彩度</string>
+    <string name="saturation_summary">ディスプレイの彩度レベルを調整します</string>
+    <string name="saturation_footer_summary">ディスプレイ設定でカラーモードを変更すると彩度レベルが上書きされるため、再適用が必要になります。</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">フォアグラウンドアプリの優先度</string>
+    <string name="app_priority_summary">アクティブなアプリの CPU スケジューリングを強化します</string>
+    <string name="app_priority_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="app_priority_high_warning_inline">バックグラウンドアプリの終了率が上がる可能性があります</string>
+    <string name="app_priority_footer">現在画面に表示されているアプリ、および高いレベルではフォアグラウンドアプリスタックの CPU スケジューリング優先度を上げます。\n\n<b>オフ</b> — ブーストを適用しません (システムデフォルト)。\n<b>低</b> — 最前面のアプリのみに軽度のブーストを適用します。\n<b>中</b> — 最前面のアプリとフォアグラウンドアプリの両方に中程度のブーストを適用します。\n<b>高</b> — 強力なブーストを適用します。このレベルでは、カーネルがバックグラウンドアプリからより早くメモリを回収する場合があり、アプリを切り替えて戻った際に再読み込みが発生することがあります。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU ガバナー</string>
+    <string name="cpu_governor_summary">CPU の周波数スケーリング方法を制御します</string>
+    <string name="cpu_governor_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="cpu_governor_schedutil">スマート — schedutil (推奨)</string>
+    <string name="cpu_governor_performance">パフォーマンス — 常に最大周波数</string>
+    <string name="cpu_governor_powersave">省電力 — 常に最小周波数</string>
+    <string name="cpu_governor_footer"><b>スマート (schedutil)</b> — 実際のスケジューラ負荷に基づいて CPU 周波数を調整します。日常使用においてパフォーマンスとバッテリーのバランスが最適です。\n\n<b>パフォーマンス</b> — すべての CPU コアを常に最大周波数に固定します。最も安定したパフォーマンスが得られますが、バッテリー消費が増え発熱しやすくなります。長時間のゲームプレイに推奨されます。\n\n<b>省電力</b> — すべてのコアを最小周波数に固定します。バッテリー消費を大幅に抑えますが、デバイスの動作が重く感じられることがあります。ごく軽い作業にのみ適しています。\n\n注: アプリの起動時やタッチ操作時に、システムによってガバナーが一時的に上書きされることがありますが、これは正常な動作です。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU 周波数上限</string>
+    <string name="cpu_freq_cap_summary">メイン CPU コアの最大クロック速度を制限します</string>
+    <string name="cpu_freq_cap_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="cpu_freq_cap_none">制限なし (デフォルト)</string>
+    <string name="cpu_freq_cap_high">高 — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">中 — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">低 — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU コア (cpu7) の最大クロック速度を制限します。制限されるのは最上位コアのみで、LITTLE コアと BIG コアには影響しません。\n\nピーク性能を必要としない長時間のゲームや動画再生時に、デバイスの発熱とバッテリー消費を抑えるのに役立ちます。\n\n<b>警告:</b> 低く設定しすぎると、負荷の高いアプリやゲームで顕著なパフォーマンス低下を引き起こします。動作が重く感じる場合は、上限を上げるか制限を解除してください。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU ガバナー</string>
+    <string name="gpu_governor_summary">Adreno GPU の周波数スケーリング方法を制御します</string>
+    <string name="gpu_governor_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="gpu_governor_adreno_tz">スマート — msm-adreno-tz (推奨)</string>
+    <string name="gpu_governor_performance">パフォーマンス — 常に最大周波数</string>
+    <string name="gpu_governor_powersave">省電力 — 常に最小周波数</string>
+    <string name="gpu_governor_simple_ondemand">オンデマンド — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>スマート (msm-adreno-tz)</b> — Qualcomm の温度認識型 GPU ガバナーです。負荷と温度に基づいて GPU 周波数を賢く調整します。日常使用およびゲームに最適です。\n\n<b>パフォーマンス</b> — GPU を常に最大周波数 (670 MHz) に固定します。最も安定したフレームレートが得られますが、発熱とバッテリー消費が増加します。温度よりも安定した GPU パフォーマンスが重要な高負荷ゲームに最適です。\n\n<b>省電力</b> — GPU を最小周波数 (305 MHz) に固定します。バッテリー消費を大幅に削減しますが、GPU 負荷の高い処理は遅くなります。単純な 2D 処理にのみ適しています。\n\n<b>オンデマンド</b> — 汎用的な周波数スケーリングガバナーです。負荷に応じて GPU 周波数を素早く引き上げますが、msm-adreno-tz のような温度認識機能はありません。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU 周波数上限</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU の最大クロック速度を制限します</string>
+    <string name="gpu_freq_cap_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="gpu_freq_cap_none">制限なし — 670 MHz (デフォルト)</string>
+    <string name="gpu_freq_cap_high">高 — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">中 — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">バランス — 490 MHz</string>
+    <string name="gpu_freq_cap_low">低 — 400 MHz</string>
+    <string name="gpu_freq_cap_min">最小 — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU の最大クロック速度を制限します。長時間のゲームプレイ中に発熱を抑えフレームレートを安定させるのに役立ちます。熱による予測不能なスロットリングが起きるよりも、低い周波数に上限を設けて一定に動作させた方が滑らかに感じられることがよくあります。\n\n<b>ゲームのヒント:</b> 安定したフレームレートと管理しやすい温度のバランスが良い 490 MHz または 525 MHz をお試しください。\n\n<b>警告:</b> 低く設定しすぎると、GPU 負荷の高いゲームやアプリで目に見えるフレーム落ちやカクつきが発生します。描画が遅く感じたり途切れたりする場合は、上限を上げてください。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">BIG コアを優先</string>
+    <string name="prefer_big_cores_summary">タスクをより大きな CPU コアへ割り当てます</string>
+    <string name="prefer_big_cores_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="prefer_big_cores_footer">有効にすると、カーネルスケジューラがタスクを LITTLE コアで実行する代わりに、より大きな BIG および PRIME CPU コアへ積極的に割り当てます。\n\nこれにより持続的なパフォーマンスが向上し、アクティブなアプリが重く感じる可能性を減らしますが、大型コアは消費電力が大きいためバッテリー消費が増加します。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">コア移行速度</string>
+    <string name="core_migration_summary">CPU クラスタ間でのタスク移動の積極性を制御します</string>
+    <string name="core_migration_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="core_migration_conservative">控えめ</string>
+    <string name="core_migration_default">デフォルト (推奨)</string>
+    <string name="core_migration_aggressive">積極的</string>
+    <string name="core_migration_footer"><b>控えめ</b> — タスクが LITTLE コアに長く留まります。バッテリーを節約できますが、瞬間的な負荷時にやや遅く感じられる場合があります。\n\n<b>デフォルト</b> — バランスの取れたしきい値です。日常使用に適しています。\n\n<b>積極的</b> — タスクがより素早く BIG および PRIME コアへ移行します。応答性が向上し細かなカクつきが減りますが、特にバックグラウンドアプリによるバッテリー消費が増加します。\n\n<b>警告:</b> 「積極的」に設定するとバックグラウンドでのバッテリー消費が顕著に増加する場合があります。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU 昇圧速度</string>
+    <string name="cpu_ramp_speed_summary">急激な負荷上昇に対する CPU の応答速度を制御します</string>
+    <string name="cpu_ramp_speed_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="cpu_ramp_speed_battery">バッテリー重視</string>
+    <string name="cpu_ramp_speed_default">デフォルト (推奨)</string>
+    <string name="cpu_ramp_speed_responsive">高応答</string>
+    <string name="cpu_ramp_speed_footer"><b>バッテリー重視</b> — ハイスピード目標値を低くします。CPU 周波数の上昇が緩やかになり電力を節約します。アプリを開く際などの短時間の負荷時にやや重く感じられる場合があります。\n\n<b>デフォルト</b> — バランスの取れたハイスピード設定です。一般的な用途に適しています。\n\n<b>高応答</b> — ハイスピード目標値を高くし、周波数低下を緩やかにします。負荷スパイク後に CPU 周波数が素早く上がり、高い状態を長く維持します。わずかな消費電力増加と引き換えに、素早い操作やゲーム中のカクつきを軽減します。\n\nCPU ガバナーが「スマート (schedutil)」に設定されている場合のみ有効です。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">タッチブースト</string>
+    <string name="touch_boost_summary">画面タッチ時に一時的に CPU 速度を引き上げます</string>
+    <string name="touch_boost_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="touch_boost_footer">有効にすると、画面に触れるたびに CPU が一時的に高い周波数へ引き上げられます。これにより CPU が即座に入力を処理できる状態になり、タップ、スワイプ、スクロールがより機敏になります。\n\nブーストは「ブースト持続時間」で設定した時間だけ継続し、その後 CPU は通常のスケーリングに戻ります。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">タッチ時に BIG コアを優先</string>
+    <string name="big_cores_touch_summary">タッチ操作時にタスクを大きなコアへ移行します</string>
+    <string name="big_cores_touch_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="big_cores_touch_footer">有効にすると、タッチ操作時に周波数ブーストに加えて、スケジューラが実行中のタスクを BIG および PRIME CPU コアへ移行します。\n\n「タッチブースト」と併用すると最も効果的です。画面を操作した瞬間に処理待ちのタスクがあるアプリで、タッチの応答性が向上します。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ブースト持続時間</string>
+    <string name="boost_duration_summary">タッチ後に CPU のブーストを維持する時間</string>
+    <string name="boost_duration_not_supported">現在のカーネルではサポートされていません</string>
+    <string name="boost_duration_short">短 — 40ms</string>
+    <string name="boost_duration_normal">標準 — 80ms</string>
+    <string name="boost_duration_default">デフォルト — 120ms (推奨)</string>
+    <string name="boost_duration_long">長 — 200ms</string>
+    <string name="boost_duration_footer">タッチ操作後に CPU がブーストされた周波数を維持する時間 (ms) を制御します。\n\n<b>短 (40ms)</b> — 最小限のブーストです。バッテリーを節約しますが、負荷の重いアプリでは応答サイクル全体をカバーできない場合があります。\n\n<b>標準 (80ms)</b> — ほとんどの UI 操作をカバーしつつ負荷を抑えた設定です。\n\n<b>デフォルト (120ms)</b> — カーネルのデフォルト設定です。ほとんどのアプリで UI 応答サイクル全体をカバーします。\n\n<b>長 (200ms)</b> — 延長されたブーストです。フレーム描画が遅いアプリに有効ですが、タッチ入力が頻繁な場合にバッテリー消費が顕著に増加します。\n\nこの設定は「タッチブースト」が有効な場合のみ機能します。\n\n再起動後に自動的に再適用されます。</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">デフォルトにリセット</string>
+    <string name="reset_all_summary">すべてのパフォーマンスおよびタッチ設定をデフォルト値に戻します</string>
+    <string name="reset_all_dialog_title">すべての設定をリセットしますか？</string>
+    <string name="reset_all_dialog_message">パフォーマンスとタッチ &amp; 入力の設定がすべてデフォルトに戻ります。アクセサリ、ディスプレイ、バッテリーの設定には影響しません。</string>
+    <string name="reset_all_confirm">リセット</string>
+    <string name="reset_all_done">設定をデフォルトに戻しました</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">プレビュー</string>
+    <string name="image_preview_next_page_content_description">次へ</string>
+    <string name="image_preview_previous_page_content_description">前へ</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">値: %s</string>
+    <string name="custom_seekbar_default_value">デフォルト</string>
+    <string name="custom_seekbar_default_value_to_set">デフォルト値: %s\n長押しで設定</string>
+    <string name="custom_seekbar_default_value_is_set">デフォルト値が設定されています</string>
+
 </resources>

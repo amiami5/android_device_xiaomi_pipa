@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">اسٹائلس چارج نہیں ہو رہا</string>
     <string name="pen_charge_not_charging_text">اسٹائلس منسلک ہے لیکن چارج نہیں ہو رہا۔ اس کی پوزیشن درست کرنے کی کوشش کریں۔</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">ڈیوائس سے مخصوص ترتیبات</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">لوازمات</string>
+    <string name="pipa_category_display">ڈسپلے</string>
+    <string name="pipa_category_performance">کارکردگی</string>
+    <string name="pipa_category_touch">ٹچ اور ان پٹ</string>
+    <string name="pipa_category_battery">بیٹری</string>
+    <string name="pipa_category_reset">ری سیٹ</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">بائی پاس چارجنگ</string>
+    <string name="bypass_charging_summary">براہِ راست چارجر سے چلانے کے لیے بیٹری ان پٹ معطل کریں</string>
+    <string name="bypass_charging_status_on">حیثیت: فعال &#8212; بیٹری ان پٹ معطل ہے</string>
+    <string name="bypass_charging_status_off">حیثیت: غیر فعال &#8212; معمول کے مطابق چارج ہو رہا ہے</string>
+    <string name="bypass_charging_not_supported">موجودہ کرنل بائی پاس چارجنگ کو سپورٹ نہیں کرتا</string>
+    <string name="bypass_charging_footer">فعال ہونے پر، بجلی بیٹری کو بائی پاس کرتے ہوئے براہِ راست چارجر سے ڈیوائس کو ملتی ہے۔ اس کے فعال رہنے تک بیٹری چارج نہیں ہوگی۔\n\nریبوٹ کرنے پر یہ خصوصیت خود بخود ری سیٹ ہو جاتی ہے۔</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">فی ایپ ریفریش ریٹ</string>
+    <string name="refresh_summary">کسی مخصوص ایپلیکیشن کے لیے زیادہ سے زیادہ ریفریش ریٹ سیٹ کریں</string>
+    <string name="refresh_default">ڈیفالٹ</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ڈسپلے سیچوریشن</string>
+    <string name="saturation_summary">ڈسپلے کی سیچوریشن کی سطح کو کنٹرول کریں</string>
+    <string name="saturation_footer_summary">ڈسپلے کی ترتیبات میں کلر موڈ تبدیل کرنے سے سیچوریشن کی سطح اوور رائیڈ ہو جائے گی، جس کے بعد اسے دوبارہ لاگو کرنا ضروری ہوگا۔</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">فورگراؤنڈ ایپ ترجیح</string>
+    <string name="app_priority_summary">فعال ایپ کے لیے CPU شیڈولنگ کو فروغ دیں</string>
+    <string name="app_priority_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="app_priority_high_warning_inline">بیک گراؤنڈ ایپس بند ہونے کی شرح میں اضافہ ہو سکتا ہے</string>
+    <string name="app_priority_footer">اس وقت اسکرین پر موجود ایپ اور بلند سطحوں پر فورگراؤنڈ ایپ اسٹیک کی CPU شیڈولنگ ترجیح کو بڑھاتا ہے۔\n\n<b>بند</b> — کوئی فروغ لاگو نہیں (سسٹم ڈیفالٹ)۔\n<b>کم</b> — صرف اوپر والی ایپ کو ہلکا فروغ۔\n<b>درمیانہ</b> — اوپر والی ایپ اور فورگراؤنڈ ایپس دونوں کو معتدل فروغ۔\n<b>زیادہ</b> — مضبوط فروغ۔ اس سطح پر کرنل بیک گراؤنڈ ایپس سے میموری جلد واپس لے سکتا ہے، جس کی وجہ سے ان پر واپس سوئچ کرنے پر ایپس دوبارہ لوڈ ہو سکتی ہیں۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU گورنر</string>
+    <string name="cpu_governor_summary">کنٹرول کرتا ہے کہ CPU اپنی فریکوئنسی کو کس طرح اسکیل کرتا ہے</string>
+    <string name="cpu_governor_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="cpu_governor_schedutil">اسمارٹ — schedutil (تجویز کردہ)</string>
+    <string name="cpu_governor_performance">کارکردگی — ہمیشہ زیادہ سے زیادہ فریکوئنسی</string>
+    <string name="cpu_governor_powersave">پاور سیو — ہمیشہ کم سے کم فریکوئنسی</string>
+    <string name="cpu_governor_footer"><b>اسمارٹ (schedutil)</b> — اصل شیڈولر لوڈ کی بنیاد پر CPU فریکوئنسی کو اسکیل کرتا ہے۔ روزمرہ کے استعمال کے لیے کارکردگی اور بیٹری کا بہترین توازن۔\n\n<b>کارکردگی</b> — تمام CPU کورز کو ہر وقت زیادہ سے زیادہ فریکوئنسی پر لاک کر دیتا ہے۔ سب سے زیادہ مستقل کارکردگی دیتا ہے لیکن بیٹری تیزی سے خرچ ہوتی ہے اور ڈیوائس زیادہ گرم ہوتی ہے۔ مسلسل گیمنگ کے لیے تجویز کردہ۔\n\n<b>پاور سیو</b> — تمام کورز کو کم سے کم فریکوئنسی پر لاک کر دیتا ہے۔ بیٹری کے خرچ کو نمایاں طور پر کم کرتا ہے لیکن ڈیوائس سست محسوس ہوتی ہے۔ صرف بہت ہلکے کاموں کے لیے مفید ہے۔\n\nنوٹ: ایپ لانچ یا ٹچ ایونٹس کے دوران سسٹم عارضی طور پر گورنر کو اوور رائیڈ کر سکتا ہے۔ یہ معمول کی بات ہے۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU فریکوئنسی کی حد</string>
+    <string name="cpu_freq_cap_summary">مرکزی CPU کور کی زیادہ سے زیادہ رفتار کو محدود کریں</string>
+    <string name="cpu_freq_cap_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="cpu_freq_cap_none">کوئی حد نہیں (ڈیفالٹ)</string>
+    <string name="cpu_freq_cap_high">زیادہ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">درمیانہ — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">کم — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU کور (cpu7) کی زیادہ سے زیادہ کلاک اسپیڈ کو محدود کرتا ہے۔ صرف سب سے بڑے کور پر حد لگائی جاتی ہے — LITTLE اور BIG کورز متاثر نہیں ہوتے۔\n\nطویل گیمنگ یا ویڈیو سیشنز کے دوران جہاں انتہائی کارکردگی درکار نہ ہو، ڈیوائس کا درجہ حرارت اور بیٹری کا خرچ کم کرنے کے لیے مفید ہے۔\n\n<b>انتباہ:</b> اسے بہت کم سیٹ کرنے سے بھاری ایپس اور گیمز میں کارکردگی میں واضح کمی آ سکتی ہے۔ اگر ڈیوائس سست محسوس ہو تو حد بڑھائیں یا اسے مکمل طور پر ہٹا دیں۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU گورنر</string>
+    <string name="gpu_governor_summary">کنٹرول کرتا ہے کہ Adreno GPU اپنی فریکوئنسی کو کس طرح اسکیل کرتا ہے</string>
+    <string name="gpu_governor_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="gpu_governor_adreno_tz">اسمارٹ — msm-adreno-tz (تجویز کردہ)</string>
+    <string name="gpu_governor_performance">کارکردگی — ہمیشہ زیادہ سے زیادہ فریکوئنسی</string>
+    <string name="gpu_governor_powersave">پاور سیو — ہمیشہ کم سے کم فریکوئنسی</string>
+    <string name="gpu_governor_simple_ondemand">آن ڈیمانڈ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>اسمارٹ (msm-adreno-tz)</b> — Qualcomm کا تھرمل سے باخبر GPU گورنر۔ لوڈ اور درجہ حرارت کی بنیاد پر GPU فریکوئنسی کو ذہانت سے اسکیل کرتا ہے۔ روزمرہ کے استعمال اور گیمنگ کے لیے بہترین۔\n\n<b>کارکردگی</b> — GPU کو ہر وقت زیادہ سے زیادہ فریکوئنسی (670 MHz) پر لاک کر دیتا ہے۔ سب سے زیادہ مستقل فریم ریٹس فراہم کرتا ہے لیکن حرارت اور بیٹری کا خرچ بڑھاتا ہے۔ ان بھاری گیمز کے لیے بہترین جہاں درجہ حرارت کے مقابلے میں مستحکم GPU کارکردگی زیادہ اہم ہو۔\n\n<b>پاور سیو</b> — GPU کو کم سے کم فریکوئنسی (305 MHz) پر لاک کر دیتا ہے۔ بیٹری کے خرچ کو بہت کم کرتا ہے لیکن GPU پر منحصر کوئی بھی کام سست محسوس ہوتا ہے۔ صرف سادہ 2D کاموں کے لیے موزوں ہے۔\n\n<b>آن ڈیمانڈ</b> — ایک عمومی فریکوئنسی اسکیلنگ گورنر۔ لوڈ پر GPU فریکوئنسی کو تیزی سے بڑھاتا ہے لیکن msm-adreno-tz جیسی تھرمل آگاہی کے بغیر۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU فریکوئنسی کی حد</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU کی زیادہ سے زیادہ کلاک اسپیڈ کو محدود کریں</string>
+    <string name="gpu_freq_cap_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="gpu_freq_cap_none">کوئی حد نہیں — 670 MHz (ڈیفالٹ)</string>
+    <string name="gpu_freq_cap_high">زیادہ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">درمیانہ — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">متوازن — 490 MHz</string>
+    <string name="gpu_freq_cap_low">کم — 400 MHz</string>
+    <string name="gpu_freq_cap_min">کم از کم — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU کی زیادہ سے زیادہ کلاک اسپیڈ کو محدود کرتا ہے۔ طویل گیمنگ سیشنز کے دوران حرارت کم کرنے اور فریم ریٹس کو مستحکم رکھنے کے لیے مفید ہے — کم فریکوئنسی پر مسلسل چلنے والا محدود GPU اکثر اس GPU سے زیادہ ہموار محسوس ہوتا ہے جو تھرمل دباؤ میں غیر متوقع طور پر تھروٹل ہو۔\n\n<b>گیمنگ کے لیے مشورہ:</b> مستحکم فریم ریٹس اور قابلِ کنٹرول درجہ حرارت کے اچھے توازن کے لیے 490 MHz یا 525 MHz آزمائیں۔\n\n<b>انتباہ:</b> اسے بہت کم سیٹ کرنے سے GPU پر منحصر گیمز اور ایپس میں واضح فریم ڈراپس اور اٹکنے کا مسئلہ پیدا ہوگا۔ اگر گرافکس سست یا رک رک کر چلیں تو حد بڑھائیں۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">بڑے کورز کو ترجیح دیں</string>
+    <string name="prefer_big_cores_summary">کاموں کو بڑے CPU کورز کی طرف منتقل کریں</string>
+    <string name="prefer_big_cores_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="prefer_big_cores_footer">فعال ہونے پر، کرنل شیڈولر کاموں کو LITTLE کورز پر چلانے کے بجائے فعال طور پر بڑے BIG اور PRIME CPU کورز کی طرف دھکیلتا ہے۔\n\nیہ مسلسل کارکردگی کو بہتر بناتا ہے اور فعال ایپ کے سست محسوس ہونے کے امکان کو کم کرتا ہے، لیکن بجلی کی کھپت بڑھاتا ہے کیونکہ بڑے کورز زیادہ توانائی استعمال کرتے ہیں۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">کور منتقلی کی رفتار</string>
+    <string name="core_migration_summary">کنٹرول کرتا ہے کہ کام CPU کلسٹرز کے درمیان کتنی تیزی سے منتقل ہوتے ہیں</string>
+    <string name="core_migration_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="core_migration_conservative">محتاط</string>
+    <string name="core_migration_default">ڈیفالٹ (تجویز کردہ)</string>
+    <string name="core_migration_aggressive">تیز رفتار</string>
+    <string name="core_migration_footer"><b>محتاط</b> — کام LITTLE کورز پر زیادہ دیر رہتے ہیں۔ بیٹری بچاتا ہے لیکن اچانک لوڈ کے دوران قدرے سست محسوس ہو سکتا ہے۔\n\n<b>ڈیفالٹ</b> — متوازن حدیں۔ روزمرہ کے استعمال کے لیے اچھا۔\n\n<b>تیز رفتار</b> — کام BIG اور PRIME کورز پر زیادہ آسانی سے منتقل ہو جاتے ہیں۔ ردِعمل کی رفتار بہتر بناتا ہے اور معمولی رکاوٹیں کم کرتا ہے لیکن بیٹری کا خرچ بڑھاتا ہے، خاص طور پر بیک گراؤنڈ ایپس سے۔\n\n<b>انتباہ:</b> تیز رفتار منتقلی بیک گراؤنڈ بیٹری کے خرچ کو نمایاں طور پر بڑھا سکتی ہے۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU ریمپ اسپیڈ</string>
+    <string name="cpu_ramp_speed_summary">اچانک لوڈ بڑھنے پر CPU کتنی تیزی سے ردِعمل دیتا ہے</string>
+    <string name="cpu_ramp_speed_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="cpu_ramp_speed_battery">بیٹری</string>
+    <string name="cpu_ramp_speed_default">ڈیفالٹ (تجویز کردہ)</string>
+    <string name="cpu_ramp_speed_responsive">تیز ردِعمل</string>
+    <string name="cpu_ramp_speed_footer"><b>بیٹری</b> — کم hispeed اہداف۔ CPU زیادہ آہستہ اوپر جاتا ہے اور بجلی بچاتا ہے۔ ایپس کھولنے جیسے مختصر لوڈ کے دوران قدرے سست محسوس ہو سکتا ہے۔\n\n<b>ڈیفالٹ</b> — متوازن hispeed ترتیبات۔ عام استعمال کے لیے اچھی طرح کام کرتا ہے۔\n\n<b>تیز ردِعمل</b> — زیادہ hispeed اہداف اور کم ہونے کی سست رفتار۔ CPU تیزی سے اوپر جاتا ہے اور لوڈ بڑھنے کے بعد زیادہ دیر تک بلند رہتا ہے۔ قدرے زیادہ بجلی کے استعمال کے بدلے تیز تعاملات اور گیمنگ کے دوران اٹکنے کو کم کرتا ہے۔\n\nصرف اس وقت مؤثر ہوتا ہے جب CPU گورنر اسمارٹ (schedutil) پر سیٹ ہو۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ٹچ بوسٹ</string>
+    <string name="touch_boost_summary">اسکرین چھونے پر CPU کی رفتار کو مختصر وقت کے لیے بڑھائیں</string>
+    <string name="touch_boost_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="touch_boost_footer">فعال ہونے پر، جب بھی اسکرین کو چھوا جاتا ہے تو CPU مختصر وقت کے لیے زیادہ فریکوئنسی پر چلا جاتا ہے۔ یہ اس بات کو یقینی بنا کر کہ CPU فوری طور پر ان پٹ سنبھالنے کے لیے تیار ہے، ٹیپس، سوائپس اور اسکرولنگ کو تیز تر بناتا ہے۔\n\nیہ بوسٹ بوسٹ کے دورانیے میں مقرر کردہ مدت تک رہتا ہے، پھر CPU معمول کی اسکیلنگ پر واپس آ جاتا ہے۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ٹچ پر بڑے کورز کو ترجیح دیں</string>
+    <string name="big_cores_touch_summary">ٹچ ایونٹس کے دوران کاموں کو بڑے کورز پر منتقل کریں</string>
+    <string name="big_cores_touch_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="big_cores_touch_footer">فعال ہونے پر، شیڈولر کسی بھی فریکوئنسی بوسٹ کے علاوہ ٹچ ایونٹس کے دوران چلنے والے کاموں کو بھی BIG اور PRIME CPU کورز کی طرف منتقل کرتا ہے۔\n\nٹچ بوسٹ کے ساتھ ملا کر استعمال کرنے پر بہترین کام کرتا ہے۔ ان ایپس میں ٹچ کے ردِعمل کو بہتر بناتا ہے جن میں اسکرین سے تعامل کے وقت کام قطار میں موجود ہوں۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">بوسٹ کا دورانیہ</string>
+    <string name="boost_duration_summary">ٹچ کے بعد CPU کتنی دیر تک بوسٹ رہتا ہے</string>
+    <string name="boost_duration_not_supported">موجودہ کرنل کے ذریعے سپورٹ یافتہ نہیں ہے</string>
+    <string name="boost_duration_short">مختصر — 40ms</string>
+    <string name="boost_duration_normal">عام — 80ms</string>
+    <string name="boost_duration_default">ڈیفالٹ — 120ms (تجویز کردہ)</string>
+    <string name="boost_duration_long">طویل — 200ms</string>
+    <string name="boost_duration_footer">کنٹرول کرتا ہے کہ ٹچ ایونٹ کے بعد CPU کتنے ملی سیکنڈز تک بوسٹ شدہ فریکوئنسی پر رہتا ہے۔\n\n<b>مختصر (40ms)</b> — کم سے کم بوسٹ۔ بیٹری بچاتا ہے لیکن بھاری ایپس کے لیے مکمل ردِعمل کے چکر کو شاید پورا نہ کر سکے۔\n\n<b>عام (80ms)</b> — ایک ہلکا آپشن جو پھر بھی زیادہ تر UI تعاملات کو پورا کرتا ہے۔\n\n<b>ڈیفالٹ (120ms)</b> — کرنل کا ڈیفالٹ۔ زیادہ تر ایپس کے لیے مکمل UI ردِعمل کے چکر کو پورا کرتا ہے۔\n\n<b>طویل (200ms)</b> — توسیع شدہ بوسٹ۔ سست فریم رینڈرنگ والی ایپس کے لیے مفید ہے، لیکن بار بار ٹچ ان پٹ کے ساتھ بیٹری کا خرچ نمایاں طور پر بڑھاتا ہے۔\n\nیہ ترتیب صرف اس وقت مؤثر ہوتی ہے جب ٹچ بوسٹ فعال ہو۔\n\nریبوٹ کے بعد خود بخود دوبارہ لاگو ہو جاتا ہے۔</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ڈیفالٹس پر ری سیٹ کریں</string>
+    <string name="reset_all_summary">کارکردگی اور ٹچ کی تمام ترتیبات کو ان کی ڈیفالٹ اقدار پر بحال کریں</string>
+    <string name="reset_all_dialog_title">تمام ترتیبات ری سیٹ کریں؟</string>
+    <string name="reset_all_dialog_message">کارکردگی اور ٹچ اور ان پٹ کی تمام ترتیبات ڈیفالٹ پر بحال کر دی جائیں گی۔ لوازمات، ڈسپلے اور بیٹری کی ترتیبات متاثر نہیں ہوں گی۔</string>
+    <string name="reset_all_confirm">ری سیٹ کریں</string>
+    <string name="reset_all_done">ترتیبات ڈیفالٹ پر بحال ہو گئیں</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">پیش نظارہ</string>
+    <string name="image_preview_next_page_content_description">اگلا</string>
+    <string name="image_preview_previous_page_content_description">پچھلا</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">قدر: %s</string>
+    <string name="custom_seekbar_default_value">ڈیفالٹ کے طور پر</string>
+    <string name="custom_seekbar_default_value_to_set">ڈیفالٹ قدر: %s\nسیٹ کرنے کے لیے دیر تک دبائیں</string>
+    <string name="custom_seekbar_default_value_is_set">ڈیفالٹ قدر سیٹ ہے</string>
+
 </resources>

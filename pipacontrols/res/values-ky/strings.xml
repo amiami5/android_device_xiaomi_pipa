@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Стилус кубатталбай жатат</string>
     <string name="pen_charge_not_charging_text">Стилус туташтырылган, бирок кубатталбай жатат. Анын абалын тууралап көрүңүз.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Түзмөккө тиешелүү орнотуулар</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Аксессуарлар</string>
+    <string name="pipa_category_display">Дисплей</string>
+    <string name="pipa_category_performance">Өндүрүмдүүлүк</string>
+    <string name="pipa_category_touch">Тийүү &amp; Киргизүү</string>
+    <string name="pipa_category_battery">Батарея</string>
+    <string name="pipa_category_reset">Баштапкы абалга келтирүү</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Батареяны айланып кубаттоо</string>
+    <string name="bypass_charging_summary">Кубаттагычтан түз иштөө үчүн батареяны кубаттоону убактылуу токтотуу</string>
+    <string name="bypass_charging_status_on">Статусу: Активдүү &#8212; Батареяга кубат берүү токтотулду</string>
+    <string name="bypass_charging_status_off">Статусу: Жигерсиз &#8212; Кадимки режимде кубатталууда</string>
+    <string name="bypass_charging_not_supported">Батареяны айланып кубаттоо учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="bypass_charging_footer">Иштетилгенде, кубат батареяны айланып өтүп, кубаттагычтан түздөн-түз түзмөккө берилет. Бул режим активдүү болуп турганда батарея кубатталбайт.\n\nТүзмөк кайра жүктөлгөндө функция автоматтык түрдө баштапкы абалга келет.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Ар бир колдонмо үчүн жаңыртуу ылдамдыгы</string>
+    <string name="refresh_summary">Белгилүү бир колдонмо үчүн максималдуу жаңыртуу ылдамдыгын коюу</string>
+    <string name="refresh_default">Демейки</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Дисплейдин каныккандыгы</string>
+    <string name="saturation_summary">Дисплейдин түс каныккандык деңгээлин башкаруу</string>
+    <string name="saturation_footer_summary">Дисплей орнотууларында түс режимин өзгөртүү каныккандык деңгээлин жокко чыгарат, андыктан аны кайра колдонуу талап кылынат.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Алдыңкы пландагы колдонмонун артыкчылыгы</string>
+    <string name="app_priority_summary">Активдүү колдонмо үчүн CPU пландоосун тездетүү</string>
+    <string name="app_priority_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="app_priority_high_warning_inline">фондук колдонмолордун жабылуу ыктымалдыгын жогорулатышы мүмкүн</string>
+    <string name="app_priority_footer">Учурда экранда турган колдонмонун CPU пландоо артыкчылыгын, ал эми жогорку деңгээлдерде алдыңкы пландагы колдонмолор тобунун артыкчылыгын жогорулатат.\n\n<b>Өчүрүлгөн</b> — ылдамдатуу колдонулбайт (системанын демейки мааниси).\n<b>Төмөн</b> — жогорку колдонмого гана жеңил ылдамдатуу.\n<b>Орточо</b> — жогорку колдонмого да, алдыңкы пландагы колдонмолорго да орточо ылдамдатуу.\n<b>Жогорку</b> — күчтүү ылдамдатуу. Бул деңгээлде ядро фондук колдонмолордон эстутумду эртерээк бошотушу мүмкүн, бул аларды кайра ачканда колдонмолордун кайра жүктөлүшүнө алып келиши мүмкүн.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU башкаргычы</string>
+    <string name="cpu_governor_summary">CPU жыштыгын кантип өзгөртөрүн башкарат</string>
+    <string name="cpu_governor_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="cpu_governor_schedutil">Акылдуу — schedutil (Сунушталат)</string>
+    <string name="cpu_governor_performance">Өндүрүмдүүлүк — ар дайым максималдуу жыштык</string>
+    <string name="cpu_governor_powersave">Энергия үнөмдөө — ар дайым минималдуу жыштык</string>
+    <string name="cpu_governor_footer"><b>Акылдуу (schedutil)</b> — Пландоочунун реалдуу жүктөмүнө жараша CPU жыштыгын жөнгө салат. Күнүмдүк колдонуу үчүн өндүрүмдүүлүк менен батареянын эң мыкты балансы.\n\n<b>Өндүрүмдүүлүк</b> — Бардык CPU өзөктөрүн ар дайым максималдуу жыштыкта бекитет. Эң туруктуу өндүрүмдүүлүктү берет, бирок батареяны тезирээк түгөтүп, көбүрөөк ысытат. Узак оюндар үчүн сунушталат.\n\n<b>Энергия үнөмдөө</b> — Бардык өзөктөрдү минималдуу жыштыкта бекитет. Батареянын сарпталышын кыйла азайтат, бирок түзмөктүн иштешин жайлатат. Өтө жеңил тапшырмалар үчүн гана ылайыктуу.\n\nЭскертүү: Колдонмолорду ачууда же экранга тийгенде система башкаргычты убактылуу өзгөртүшү мүмкүн. Бул кадимки көрүнүш.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU жыштык чеги</string>
+    <string name="cpu_freq_cap_summary">Негизги CPU өзөгүнүн максималдуу ылдамдыгын чектөө</string>
+    <string name="cpu_freq_cap_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="cpu_freq_cap_none">Чексиз (Демейки)</string>
+    <string name="cpu_freq_cap_high">Жогорку — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Орточо — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Төмөн — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU өзөгүнүн (cpu7) максималдуу такт жыштыгын чектейт. Жогорку өзөк гана чектелет — LITTLE жана BIG өзөктөрүнө таасир этпейт.\n\nЭң жогорку өндүрүмдүүлүк талап кылынбаган узак оюн же видео көрүү учурунда түзмөктүн ысышын жана батареянын сарпталышын азайтуу үчүн пайдалуу.\n\n<b>Эскертүү:</b> Муну өтө төмөн коюу оор колдонмолордо жана оюндарда өндүрүмдүүлүктүн байкаларлык төмөндөшүнө алып келет. Эгер түзмөк жайлап калса, чекти жогорулатыңыз же такыр алып салыңыз.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU башкаргычы</string>
+    <string name="gpu_governor_summary">Adreno GPU жыштыгын кантип өзгөртөрүн башкарат</string>
+    <string name="gpu_governor_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="gpu_governor_adreno_tz">Акылдуу — msm-adreno-tz (Сунушталат)</string>
+    <string name="gpu_governor_performance">Өндүрүмдүүлүк — ар дайым максималдуу жыштык</string>
+    <string name="gpu_governor_powersave">Энергия үнөмдөө — ар дайым минималдуу жыштык</string>
+    <string name="gpu_governor_simple_ondemand">Талап боюнча — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Акылдуу (msm-adreno-tz)</b> — Qualcomm\'дын температураны эске алган GPU башкаргычы. Жүктөмгө жана температурага жараша GPU жыштыгын акылдуу жөнгө салат. Күнүмдүк колдонуу жана оюндар үчүн эң жакшы.\n\n<b>Өндүрүмдүүлүк</b> — GPUну ар дайым максималдуу жыштыкта (670 MHz) бекитет. Эң туруктуу кадр жыштыгын берет, бирок ысыкты жана батарея сарпталышын жогорулатат. Температурага караганда туруктуу GPU өндүрүмдүүлүгү маанилүү болгон оор оюндар үчүн эң ылайыктуу.\n\n<b>Энергия үнөмдөө</b> — GPUну минималдуу жыштыкта (305 MHz) бекитет. Батареянын сарпталышын кескин азайтат, бирок GPUга оор тапшырмаларды жайлатат. Жөнөкөй 2D тапшырмалар үчүн гана ылайыктуу.\n\n<b>Талап боюнча</b> — Жалпы жыштык жөндөөчү башкаргыч. Жүктөм түшкөндө GPU жыштыгын тез көтөрөт, бирок msm-adreno-tz сыяктуу температураны эске албайт.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU жыштык чеги</string>
+    <string name="gpu_freq_cap_summary">Adreno GPUнун максималдуу такт жыштыгын чектөө</string>
+    <string name="gpu_freq_cap_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="gpu_freq_cap_none">Чексиз — 670 MHz (Демейки)</string>
+    <string name="gpu_freq_cap_high">Жогорку — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Орточо — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Балансталган — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Төмөн — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Минималдуу — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPUнун максималдуу такт жыштыгын чектейт. Узак оюн сеанстарында ысыкты азайтуу жана кадр жыштыгын турукташтыруу үчүн пайдалуу — төмөнүрөөк жыштыкта туруктуу иштеген чектелген GPU ысыктан улам күтүүсүз троттлингге кабылган GPUга караганда жылмакай сезилет.\n\n<b>Оюндар үчүн кеңеш:</b> Туруктуу кадр жыштыгы менен көзөмөлдөнүүчү температуранын жакшы балансы үчүн 490 MHz же 525 MHz тандап көрүңүз.\n\n<b>Эскертүү:</b> Муну өтө төмөн коюу GPUга оор оюндарда жана колдонмолордо кадрлардын түшүп кетишине жана үзүлүүлөргө алып келет. Эгер графика жай же үзгүлтүктүү көрүнсө, чекти жогорулатыңыз.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Чоң өзөктөргө артыкчылык берүү</string>
+    <string name="prefer_big_cores_summary">Тапшырмаларды чоңураак CPU өзөктөрүнө багыттоо</string>
+    <string name="prefer_big_cores_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="prefer_big_cores_footer">Иштетилгенде, ядро пландоочусу тапшырмаларды LITTLE өзөктөрүндө аткаруунун ордуна чоңураак BIG жана PRIME CPU өзөктөрүнө жигердүү багыттайт.\n\nБул туруктуу өндүрүмдүүлүктү жакшыртып, активдүү колдонмонун жайлап калуу ыктымалдыгын азайтат, бирок чоңураак өзөктөр көбүрөөк энергия сарптагандыктан кубат керектөөнү жогорулатат.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Өзөктөр арасында өтүү ылдамдыгы</string>
+    <string name="core_migration_summary">Тапшырмалар CPU кластерлеринин ортосунда канчалык тез өтөрүн башкарат</string>
+    <string name="core_migration_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="core_migration_conservative">Сактык менен</string>
+    <string name="core_migration_default">Демейки (Сунушталат)</string>
+    <string name="core_migration_aggressive">Агрессивдүү</string>
+    <string name="core_migration_footer"><b>Сактык менен</b> — Тапшырмалар LITTLE өзөктөрүндө узагыраак калат. Батареяны үнөмдөйт, бирок кыска жүктөмдөр учурунда бир аз жайыраак сезилиши мүмкүн.\n\n<b>Демейки</b> — Балансталган босоголор. Күнүмдүк колдонуу үчүн жакшы.\n\n<b>Агрессивдүү</b> — Тапшырмалар BIG жана PRIME өзөктөрүнө тезирээк өтөт. Жооп кайтарууну жакшыртат жана майда токтоолорду азайтат, бирок өзгөчө фондук колдонмолордон улам батареянын сарпталышын көбөйтөт.\n\n<b>Эскертүү:</b> Агрессивдүү өтүү фондо батареянын сарпталышын байкаларлык жогорулатышы мүмкүн.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU ылдамдануу тездиги</string>
+    <string name="cpu_ramp_speed_summary">CPU күтүлбөгөн жүктөмдүн өсүшүнө канчалык тез жооп берери</string>
+    <string name="cpu_ramp_speed_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="cpu_ramp_speed_battery">Батарея</string>
+    <string name="cpu_ramp_speed_default">Демейки (Сунушталат)</string>
+    <string name="cpu_ramp_speed_responsive">Тез жооп кайтаруу</string>
+    <string name="cpu_ramp_speed_footer"><b>Батарея</b> — Жогорку ылдамдыктын төмөнкү максаттары. CPU жайыраак ылдамдайт жана энергияны үнөмдөйт. Колдонмолорду ачуу сыяктуу кыска жүктөмдөрдө бир аз жайыраак сезилиши мүмкүн.\n\n<b>Демейки</b> — Балансталган жогорку ылдамдык орнотуулары. Жалпы колдонуу үчүн жакшы иштейт.\n\n<b>Тез жооп кайтаруу</b> — Жогорку ылдамдык максаттары жана жыштыкты жайыраак түшүрүү. CPU тезирээк ылдамдап, жүктөмдөн кийин жогорураак деңгээлде узагыраак кармалат. Энергия сарптоону бир аз көбөйтүү эсебинен тез аракеттерде жана оюндарда токтоолорду азайтат.\n\nCPU башкаргычы Акылдуу (schedutil) болуп коюлганда гана таасир этет.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Тийүүдө ылдамдатуу</string>
+    <string name="touch_boost_summary">Экранга тийгенде CPU ылдамдыгын кыска убакытка көтөрүү</string>
+    <string name="touch_boost_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="touch_boost_footer">Иштетилгенде, экранга тийген сайын CPU кыска убакытка жогорку жыштыкка көтөрүлөт. Бул CPU киргизүүнү дароо иштетүүгө даяр турушун камсыз кылып, басууларды, серпүүлөрдү жана сыдырууну тездетет.\n\nЫлдамдатуу «Ылдамдатуунун узактыгы» бөлүмүндө коюлган убакытка чейин созулат, андан кийин CPU кадимки жөндөөгө кайтат.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Тийүүдө чоң өзөктөргө артыкчылык берүү</string>
+    <string name="big_cores_touch_summary">Тийүү учурунда тапшырмаларды чоңураак өзөктөргө жылдыруу</string>
+    <string name="big_cores_touch_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="big_cores_touch_footer">Иштетилгенде, пландоочу тийүү учурунда жыштыкты көтөрүүдөн тышкары, аткарылып жаткан тапшырмаларды BIG жана PRIME CPU өзөктөрүнө да жылдырат.\n\n«Тийүүдө ылдамдатуу» менен бирге колдонулганда эң жакшы натыйжа берет. Экран менен өз ара аракеттенген учурда кезекте турган тапшырмалары бар колдонмолордо тийүүгө жооп кайтарууну жакшыртат.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Ылдамдатуунун узактыгы</string>
+    <string name="boost_duration_summary">Тийүүдөн кийин CPU канча убакыт ылдамдатылган абалда калары</string>
+    <string name="boost_duration_not_supported">Учурдагы ядро тарабынан колдоого алынбайт</string>
+    <string name="boost_duration_short">Кыска — 40ms</string>
+    <string name="boost_duration_normal">Орточо — 80ms</string>
+    <string name="boost_duration_default">Демейки — 120ms (Сунушталат)</string>
+    <string name="boost_duration_long">Узак — 200ms</string>
+    <string name="boost_duration_footer">Тийүүдөн кийин CPU канча миллисекунд жогорулатылган жыштыкта каларын башкарат.\n\n<b>Кыска (40ms)</b> — Минималдуу ылдамдатуу. Батареяны үнөмдөйт, бирок оор колдонмолор үчүн толук жооп кайтаруу циклин камтыбашы мүмкүн.\n\n<b>Орточо (80ms)</b> — Көпчүлүк интерфейс аракеттерин камтыган жеңилирээк вариант.\n\n<b>Демейки (120ms)</b> — Ядронун демейки мааниси. Көпчүлүк колдонмолор үчүн толук интерфейс жооп циклин камтыйт.\n\n<b>Узак (200ms)</b> — Узартылган ылдамдатуу. Кадрларды жай рендер кылган колдонмолор үчүн пайдалуу, бирок тез-тез тийүүдө батареянын сарпталышын байкаларлык жогорулатат.\n\nБул орнотуу «Тийүүдө ылдамдатуу» иштетилгенде гана таасир этет.\n\nКайра жүктөлгөндөн кийин автоматтык түрдө кайра колдонулат.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Демейки абалга келтирүү</string>
+    <string name="reset_all_summary">Өндүрүмдүүлүк жана Тийүү орнотууларынын баарын демейки маанилерине кайтаруу</string>
+    <string name="reset_all_dialog_title">Бардык орнотуулар баштапкы абалга келтирилсинби?</string>
+    <string name="reset_all_dialog_message">Өндүрүмдүүлүк жана Тийүү &amp; Киргизүү орнотууларынын баары демейки абалга кайтарылат. Аксессуарлар, Дисплей жана Батарея орнотуулары өзгөрбөйт.</string>
+    <string name="reset_all_confirm">Кайтаруу</string>
+    <string name="reset_all_done">Орнотуулар демейки абалга келтирилди</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Алдын ала көрүү</string>
+    <string name="image_preview_next_page_content_description">Кийинки</string>
+    <string name="image_preview_previous_page_content_description">Мурунку</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Мааниси: %s</string>
+    <string name="custom_seekbar_default_value">демейки боюнча</string>
+    <string name="custom_seekbar_default_value_to_set">Демейки маани: %s\nОрнотуу үчүн узак басыңыз</string>
+    <string name="custom_seekbar_default_value_is_set">Демейки маани коюлду</string>
+
 </resources>

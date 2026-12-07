@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Стилус цэнэглэхгүй байна</string>
     <string name="pen_charge_not_charging_text">Стилус бэхлэгдсэн боловч цэнэглэхгүй байна. Байрлалыг нь тааруулж үзнэ үү.</string>
 
+    <string name="pipa_controls_title">Pipa удирдлага</string>
+    <string name="pipa_controls_summary">Төхөөрөмжийн тусгай тохиргоо</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Дагалдах хэрэгсэл</string>
+    <string name="pipa_category_display">Дэлгэц</string>
+    <string name="pipa_category_performance">Гүйцэтгэл</string>
+    <string name="pipa_category_touch">Хүрэлт ба оролт</string>
+    <string name="pipa_category_battery">Батарей</string>
+    <string name="pipa_category_reset">Дахин тохируулах</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Шууд тэжээл</string>
+    <string name="bypass_charging_summary">Батарейн оролтыг зогсоож, цэнэглэгчээс шууд ажиллуулах</string>
+    <string name="bypass_charging_status_on">Статус: Идэвхтэй &#8212; Батарейн оролтыг зогсоосон</string>
+    <string name="bypass_charging_status_off">Статус: Идэвхгүй &#8212; Энгийнээр цэнэглэж байна</string>
+    <string name="bypass_charging_not_supported">Одоогийн цөм шууд цэнэглэлтийг дэмжихгүй байна</string>
+    <string name="bypass_charging_footer">Идэвхжүүлсэн үед цахилгаан батарейг алгасан цэнэглэгчээс төхөөрөмжид шууд дамжина. Энэ горим идэвхтэй байх үед батарей цэнэглэгдэхгүй.\n\nДахин ачаалсны дараа энэ функц автоматаар цуцлагдана.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Апп тус бүрийн сэргээх хурд</string>
+    <string name="refresh_summary">Тодорхой аппын дээд сэргээх хурдыг тохируулах</string>
+    <string name="refresh_default">Анхдагч</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Дэлгэцийн өнгөний ханалт</string>
+    <string name="saturation_summary">Дэлгэцийн өнгөний ханалтын түвшинг тохируулах</string>
+    <string name="saturation_footer_summary">Дэлгэцийн тохиргоонд өнгөний горимыг өөрчилбөл ханалтын түвшин хүчингүй болж, дахин тохируулах шаардлагатай болно.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Идэвхтэй аппын эрэмбэ</string>
+    <string name="app_priority_summary">Идэвхтэй аппын CPU хуваарилалтыг нэмэгдүүлэх</string>
+    <string name="app_priority_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="app_priority_high_warning_inline">арын аппууд хаагдах магадлалыг нэмэгдүүлж болзошгүй</string>
+    <string name="app_priority_footer">Дэлгэц дээр нээлттэй байгаа аппын CPU хуваарилалтын эрэмбийг, мөн өндөр түвшинд урд талын аппуудын дарааллыг нэмэгдүүлнэ.\n\n<b>Унтраалттай</b> — нэмэгдүүлэлт хийхгүй (системийн анхдагч).\n<b>Бага</b> — зөвхөн хамгийн дээд аппад бага зэрэг нэмэгдүүлнэ.\n<b>Дунд</b> — дээд апп болон урд талын аппуудад дунд зэргээр нэмэгдүүлнэ.\n<b>Өндөр</b> — хүчтэй нэмэгдүүлэлт. Энэ түвшинд цөм нь арын аппуудын санах ойг эрт суллаж болох бөгөөд буцаж шилжихэд аппууд дахин ачаалагдаж магадгүй.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU зохицуулагч</string>
+    <string name="cpu_governor_summary">CPU давтамжаа хэрхэн өөрчлөхийг удирдана</string>
+    <string name="cpu_governor_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="cpu_governor_schedutil">Ухаалаг — schedutil (Санал болгох)</string>
+    <string name="cpu_governor_performance">Гүйцэтгэл — үргэлж дээд давтамж</string>
+    <string name="cpu_governor_powersave">Цэнэг хэмнэх — үргэлж доод давтамж</string>
+    <string name="cpu_governor_footer"><b>Ухаалаг (schedutil)</b> — Төлөвлөгчийн бодит ачаалалд тулгуурлан CPU давтамжийг тохируулна. Өдөр тутмын хэрэглээнд гүйцэтгэл ба батарейн хамгийн сайн тэнцвэрийг хангана.\n\n<b>Гүйцэтгэл</b> — Бүх CPU цөмийг үргэлж дээд давтамжид түгжинэ. Хамгийн тогтвортой гүйцэтгэлийг өгөх боловч батарейг хурдан дуусгаж, илүү хална. Удаан тоглоход тохиромжтой.\n\n<b>Цэнэг хэмнэх</b> — Бүх цөмийг доод давтамжид түгжинэ. Батарейн зарцуулалтыг мэдэгдэхүйц бууруулах боловч төхөөрөмжийг удаашруулна. Зөвхөн маш хөнгөн үйлдлүүдэд тохиромжтой.\n\nТэмдэглэл: Апп нээх эсвэл дэлгэцэнд хүрэх үед систем зохицуулагчийг түр хугацаанд өөрчилж болно. Энэ нь хэвийн үзэгдэл.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU давтамжийн хязгаар</string>
+    <string name="cpu_freq_cap_summary">Үндсэн CPU цөмийн дээд хурдыг хязгаарлах</string>
+    <string name="cpu_freq_cap_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="cpu_freq_cap_none">Хязгааргүй (Анхдагч)</string>
+    <string name="cpu_freq_cap_high">Өндөр — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Дунд — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Бага — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU цөмийн (cpu7) дээд давтамжийг хязгаарлана. Зөвхөн хамгийн дээд цөм хязгаарлагдах ба LITTLE болон BIG цөмүүдэд нөлөөлөхгүй.\n\nОргил гүйцэтгэл шаардлагагүй удаан тоглоом эсвэл видео үзэх үед төхөөрөмжийн халалт болон батарейн зарцуулалтыг бууруулахад хэрэгтэй.\n\n<b>Анхааруулга:</b> Үүнийг хэт багаар тохируулбал хүнд апп болон тоглоомуудад гүйцэтгэл мэдэгдэхүйц буурна. Хэрэв төхөөрөмж удааширвал хязгаарыг өсгөх эсвэл бүрмөсөн авч хаяна уу.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU зохицуулагч</string>
+    <string name="gpu_governor_summary">Adreno GPU давтамжаа хэрхэн өөрчлөхийг удирдана</string>
+    <string name="gpu_governor_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="gpu_governor_adreno_tz">Ухаалаг — msm-adreno-tz (Санал болгох)</string>
+    <string name="gpu_governor_performance">Гүйцэтгэл — үргэлж дээд давтамж</string>
+    <string name="gpu_governor_powersave">Цэнэг хэмнэх — үргэлж доод давтамж</string>
+    <string name="gpu_governor_simple_ondemand">Шаардлагаар — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Ухаалаг (msm-adreno-tz)</b> — Qualcomm-ийн дулаан мэдэрдэг GPU зохицуулагч. Ачаалал болон температурт тулгуурлан GPU давтамжийг ухаалгаар тохируулна. Өдөр тутмын хэрэглээ болон тоглоход хамгийн тохиромжтой.\n\n<b>Гүйцэтгэл</b> — GPU-г үргэлж дээд давтамжид (670 MHz) түгжинэ. Хамгийн тогтвортой фрэйм хурд өгөх боловч халалт болон батарейн зарцуулалтыг нэмэгдүүлнэ. Температураас илүү тогтвортой GPU гүйцэтгэл чухал хүнд тоглоомуудад тохиромжтой.\n\n<b>Цэнэг хэмнэх</b> — GPU-г доод давтамжид (305 MHz) түгжинэ. Батарейн зарцуулалтыг эрс бууруулах боловч GPU ачаалах аливаа үйлдлийг удаашруулна. Зөвхөн энгийн 2D үйлдлүүдэд тохиромжтой.\n\n<b>Шаардлагаар</b> — Энгийн давтамж тохируулагч. Ачаалал нэмэгдэхэд GPU давтамжийг хурдан өсгөх боловч msm-adreno-tz шиг дулааны хяналтгүй.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU давтамжийн хязгаар</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU-ийн дээд давтамжийг хязгаарлах</string>
+    <string name="gpu_freq_cap_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="gpu_freq_cap_none">Хязгааргүй — 670 MHz (Анхдагч)</string>
+    <string name="gpu_freq_cap_high">Өндөр — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Дунд — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Тэнцвэртэй — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Бага — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Хамгийн бага — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU-ийн дээд давтамжийг хязгаарлана. Удаан тоглох үед халалтыг бууруулж, фрэймийн хурдыг тогтворжуулахад тустай — бага давтамжид тогтвортой ажиллах GPU нь халалтаас болж тогтворгүй хурд сааруулдаг GPU-ээс илүү жигд санагддаг.\n\n<b>Тоглоомын зөвлөмж:</b> Тогтвортой фрэйм болон зохистой температурын тэнцвэрийг олохын тулд 490 MHz эсвэл 525 MHz-ийг туршаад үзээрэй.\n\n<b>Анхааруулга:</b> Үүнийг хэт багаар тохируулбал GPU их шаарддаг тоглоом, аппуудад фрэйм унах, гацах зэрэг илэрнэ. График удаан эсвэл тасалдаж байвал хязгаарыг өсгөнө үү.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Том цөмүүдийг илүүд үзэх</string>
+    <string name="prefer_big_cores_summary">Даалгавруудыг том CPU цөмүүд рүү чиглүүлэх</string>
+    <string name="prefer_big_cores_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="prefer_big_cores_footer">Идэвхжүүлсэн үед цөмийн төлөвлөгч даалгавруудыг LITTLE цөм дээр ажиллуулахын оронд том BIG болон PRIME CPU цөмүүд рүү идэвхтэй шилжүүлнэ.\n\nЭнэ нь тогтвортой гүйцэтгэлийг сайжруулж, идэвхтэй апп гацах магадлалыг бууруулах боловч том цөмүүд илүү их эрчим хүч зарцуулдаг тул цэнэгийн зарцуулалтыг нэмэгдүүлнэ.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Цөм шилжих хурд</string>
+    <string name="core_migration_summary">CPU кластер хооронд даалгавар хэр хурдан шилжихийг удирдана</string>
+    <string name="core_migration_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="core_migration_conservative">Хэмнэлттэй</string>
+    <string name="core_migration_default">Анхдагч (Санал болгох)</string>
+    <string name="core_migration_aggressive">Шуурхай</string>
+    <string name="core_migration_footer"><b>Хэмнэлттэй</b> — Даалгаврууд LITTLE цөм дээр илүү удаан үлдэнэ. Батарей хэмнэх боловч огцом ачааллын үед бага зэрэг удаан санагдаж магадгүй.\n\n<b>Анхдагч</b> — Тэнцвэртэй босго. Өдөр тутмын хэрэглээнд тохиромжтой.\n\n<b>Шуурхай</b> — Даалгаврууд BIG болон PRIME цөм рүү илүү хурдан шилжинэ. Хариу үйлдлийг сайжруулж, жижиг гацалтыг багасгах боловч ялангуяа арын аппуудаас болж батарейн зарцуулалтыг нэмэгдүүлнэ.\n\n<b>Анхааруулга:</b> Шуурхай шилжилт нь арын батарейн зарцуулалтыг мэдэгдэхүйц нэмэгдүүлж болзошгүй.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU хурдасгах хурд</string>
+    <string name="cpu_ramp_speed_summary">Гэнэтийн ачааллын огцом өсөлтөд CPU хэр хурдан хариулах</string>
+    <string name="cpu_ramp_speed_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="cpu_ramp_speed_battery">Батарей</string>
+    <string name="cpu_ramp_speed_default">Анхдагч (Санал болгох)</string>
+    <string name="cpu_ramp_speed_responsive">Шуурхай хариу</string>
+    <string name="cpu_ramp_speed_footer"><b>Батарей</b> — Өндөр хурдны зорилтот давтамжийг бууруулна. CPU илүү удаан хурдасч цэнэг хэмнэнэ. Апп нээх зэрэг богино ачааллын үед бага зэрэг удаан санагдаж магадгүй.\n\n<b>Анхдагч</b> — Тэнцвэртэй тохиргоо. Ерөнхий хэрэглээнд сайн тохирно.\n\n<b>Шуурхай хариу</b> — Өндөр хурдны зорилтот давтамжийг ихэсгэж, буурах хурдыг удаашруулна. CPU хурдан өсч, ачааллын дараа өндөр давтамжаа удаан хадгална. Хурдан үйлдэл болон тоглоомын үеийн гацалтыг багасгах боловч цэнэг бага зэрэг илүү зарцуулна.\n\nЗөвхөн CPU зохицуулагч Ухаалаг (schedutil) дээр байхад л үйлчилнэ.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Хүрэхэд хурдасгах</string>
+    <string name="touch_boost_summary">Дэлгэцэнд хүрэх үед CPU хурдыг түр нэмэгдүүлэх</string>
+    <string name="touch_boost_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="touch_boost_footer">Идэвхжүүлсэн үед дэлгэцэнд хүрэх бүрд CPU түр зуур өндөр давтамжид хүрнэ. Энэ нь CPU-г оролтыг шууд боловсруулахад бэлэн байлгаснаар товших, шудрах, гүйлгэх үйлдлийг илүү хурдан болгоно.\n\nХурдасгалт нь Хурдасгах хугацаа хэсэгт тохируулсан хугацаанд үргэлжилж, дараа нь CPU энгийн горимдоо буцна.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Хүрэх үед том цөмүүдийг чухалчлах</string>
+    <string name="big_cores_touch_summary">Хүрэх үед даалгавруудыг том цөм рүү шилжүүлэх</string>
+    <string name="big_cores_touch_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="big_cores_touch_footer">Идэвхжүүлсэн үед төлөвлөгч нь давтамж нэмэгдүүлэхээс гадна хүрэх үед ажиллаж буй даалгавруудыг BIG болон PRIME CPU цөмүүд рүү шилжүүлнэ.\n\nХүрэхэд хурдасгах тохиргоотой хослуулан ашиглахад хамгийн үр дүнтэй. Дэлгэцтэй харилцах агшинд дараалалд ажил хүлээгдэж буй аппуудын хүрэлтийн хариу үйлдлийг сайжруулна.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Хурдасгах хугацаа</string>
+    <string name="boost_duration_summary">Хүрсний дараа CPU хэр удаан өндөр хурдтай байх</string>
+    <string name="boost_duration_not_supported">Одоогийн цөм дэмжихгүй байна</string>
+    <string name="boost_duration_short">Богино — 40ms</string>
+    <string name="boost_duration_normal">Энгийн — 80ms</string>
+    <string name="boost_duration_default">Анхдагч — 120ms (Санал болгох)</string>
+    <string name="boost_duration_long">Урт — 200ms</string>
+    <string name="boost_duration_footer">Дэлгэцэнд хүрсний дараа CPU хэдэн ms өндөр давтамжид байхыг удирдана.\n\n<b>Богино (40ms)</b> — Хамгийн бага хурдасгалт. Батарей хэмнэх боловч хүнд аппуудын бүрэн хариу үйлдлийн мөчлөгийг гүйцэхгүй байж магадгүй.\n\n<b>Энгийн (80ms)</b> — Ихэнх UI харилцан үйлдлийг хангах илүү хөнгөн сонголт.\n\n<b>Анхдагч (120ms)</b> — Цөмийн анхдагч утга. Ихэнх аппуудын бүрэн UI хариу үйлдлийн мөчлөгийг хамарна.\n\n<b>Урт (200ms)</b> — Уртасгасан хурдасгалт. Фрэйм зурах нь удаан аппуудад хэрэгтэй боловч байнга хүрэх үед батарейн зарцуулалтыг мэдэгдэхүйц нэмэгдүүлнэ.\n\nЭнэ тохиргоо нь зөвхөн Хүрэхэд хурдасгах идэвхтэй үед л үйлчилнэ.\n\nДахин ачаалсны дараа автоматаар дахин хэрэгжинэ.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Анхдагч руу сэргээх</string>
+    <string name="reset_all_summary">Бүх Гүйцэтгэл болон Хүрэлтийн тохиргоог анхдагч утгад нь сэргээх</string>
+    <string name="reset_all_dialog_title">Бүх тохиргоог сэргээх үү?</string>
+    <string name="reset_all_dialog_message">Бүх Гүйцэтгэл болон Хүрэлт ба оролтын тохиргоо анхдагч утгад сэргээгдэнэ. Дагалдах хэрэгсэл, Дэлгэц болон Батарейн тохиргоонд нөлөөлөхгүй.</string>
+    <string name="reset_all_confirm">Сэргээх</string>
+    <string name="reset_all_done">Тохиргоо анхдагч утгад сэргээгдлээ</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Урьдчилан харах</string>
+    <string name="image_preview_next_page_content_description">Дараах</string>
+    <string name="image_preview_previous_page_content_description">Өмнөх</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Утга: %s</string>
+    <string name="custom_seekbar_default_value">анхдагчаар</string>
+    <string name="custom_seekbar_default_value_to_set">Анхдагч утга: %s\nТохируулахын тулд удаан дарна уу</string>
+    <string name="custom_seekbar_default_value_is_set">Анхдагч утга тохируулагдсан</string>
+
 </resources>

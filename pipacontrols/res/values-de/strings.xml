@@ -75,5 +75,150 @@
     <string name="pen_charge_in_progress">Wird geladen</string>
     <string name="pen_charge_not_charging_title">Eingabestift lädt nicht</string>
     <string name="pen_charge_not_charging_text">Der Eingabestift ist angebracht, lädt aber nicht. Versuchen Sie, seine Position anzupassen.</string>
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Gerätespezifische Einstellungen</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Zubehör</string>
+    <string name="pipa_category_display">Display</string>
+    <string name="pipa_category_performance">Leistung</string>
+    <string name="pipa_category_touch">Touch &amp; Eingabe</string>
+    <string name="pipa_category_battery">Akku</string>
+    <string name="pipa_category_reset">Zurücksetzen</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass-Laden</string>
+    <string name="bypass_charging_summary">Akkuladung pausieren, um das Gerät direkt über das Ladegerät zu betreiben</string>
+    <string name="bypass_charging_status_on">Status: Aktiv &#8212; Akkuladung ist pausiert</string>
+    <string name="bypass_charging_status_off">Status: Inaktiv &#8212; Normales Laden</string>
+    <string name="bypass_charging_not_supported">Bypass-Laden wird vom aktuellen Kernel nicht unterstützt</string>
+    <string name="bypass_charging_footer">Wenn aktiviert, fließt der Strom direkt vom Ladegerät zum Gerät und umgeht den Akku. Der Akku wird nicht geladen, solange diese Funktion aktiv ist.\n\nDie Funktion wird beim Neustart automatisch zurückgesetzt.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Bildwiederholrate pro App</string>
+    <string name="refresh_summary">Maximale Bildwiederholrate für eine bestimmte App festlegen</string>
+    <string name="refresh_default">Standard</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Display-Sättigung</string>
+    <string name="saturation_summary">Sättigungsstufe des Displays steuern</string>
+    <string name="saturation_footer_summary">Das Ändern des Farbmodus in den Display-Einstellungen überschreibt die Sättigungsstufe, sodass sie erneut angewendet werden muss.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Priorität der Vordergrund-App</string>
+    <string name="app_priority_summary">CPU-Scheduling für die aktive App beschleunigen</string>
+    <string name="app_priority_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="app_priority_high_warning_inline">kann dazu führen, dass Hintergrund-Apps häufiger beendet werden</string>
+    <string name="app_priority_footer">Erhöht die CPU-Scheduling-Priorität der aktuell auf dem Bildschirm angezeigten App und auf höheren Stufen des Vordergrund-App-Stacks.\n\n<b>Aus</b> — kein Boost angewendet (Systemstandard).\n<b>Niedrig</b> — leichter Boost nur für die oberste App.\n<b>Mittel</b> — moderater Boost sowohl für die oberste App als auch für Vordergrund-Apps.\n<b>Hoch</b> — starker Boost. Auf dieser Stufe kann der Kernel früher Speicher von Hintergrund-Apps freigeben, was dazu führen kann, dass Apps neu geladen werden, wenn Sie zu ihnen zurückwechseln.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-Governor</string>
+    <string name="cpu_governor_summary">Steuert, wie die CPU ihre Frequenz skaliert</string>
+    <string name="cpu_governor_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="cpu_governor_schedutil">Intelligent — schedutil (Empfohlen)</string>
+    <string name="cpu_governor_performance">Leistung — immer maximale Frequenz</string>
+    <string name="cpu_governor_powersave">Energiesparen — immer minimale Frequenz</string>
+    <string name="cpu_governor_footer"><b>Intelligent (schedutil)</b> — Skaliert die CPU-Frequenz basierend auf der tatsächlichen Scheduler-Auslastung. Beste Balance aus Leistung und Akkulaufzeit für den Alltag.\n\n<b>Leistung</b> — Sperrt alle CPU-Kerne dauerhaft auf die maximale Frequenz. Gleichmäßigste Leistung, entlädt jedoch den Akku schneller und erzeugt mehr Wärme. Empfohlen für längeres Gaming.\n\n<b>Energiesparen</b> — Sperrt alle Kerne auf die minimale Frequenz. Reduziert den Akkuverbrauch deutlich, lässt das Gerät aber träge wirken. Nur für sehr leichte Aufgaben sinnvoll.\n\nHinweis: Der Governor kann vom System während App-Starts oder Touch-Ereignissen vorübergehend überschrieben werden. Das ist normal.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-Frequenzbegrenzung</string>
+    <string name="cpu_freq_cap_summary">Maximale Geschwindigkeit des Haupt-CPU-Kerns begrenzen</string>
+    <string name="cpu_freq_cap_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="cpu_freq_cap_none">Keine Begrenzung (Standard)</string>
+    <string name="cpu_freq_cap_high">Hoch — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Mittel — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Niedrig — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Begrenzt die maximale Taktrate des PRIME-CPU-Kerns (cpu7). Nur der Top-Kern wird begrenzt — LITTLE- und BIG-Kerne bleiben unberührt.\n\nNützlich zur Reduzierung von Gerätetemperatur und Akkuverbrauch bei langen Gaming- oder Video-Sitzungen, wenn keine Spitzenleistung benötigt wird.\n\n<b>Warnung:</b> Ein zu niedriger Wert führt zu spürbaren Leistungseinbußen in anspruchsvollen Apps und Spielen. Wenn sich das Gerät träge anfühlt, erhöhen Sie die Begrenzung oder entfernen Sie sie vollständig.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-Governor</string>
+    <string name="gpu_governor_summary">Steuert, wie die Adreno-GPU ihre Frequenz skaliert</string>
+    <string name="gpu_governor_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="gpu_governor_adreno_tz">Intelligent — msm-adreno-tz (Empfohlen)</string>
+    <string name="gpu_governor_performance">Leistung — immer maximale Frequenz</string>
+    <string name="gpu_governor_powersave">Energiesparen — immer minimale Frequenz</string>
+    <string name="gpu_governor_simple_ondemand">Bei Bedarf — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Intelligent (msm-adreno-tz)</b> — Qualcomms temperaturbewusster GPU-Governor. Skaliert die GPU-Frequenz intelligent basierend auf Auslastung und Temperatur. Ideal für Alltag und Gaming.\n\n<b>Leistung</b> — Sperrt die GPU dauerhaft auf die maximale Frequenz (670 MHz). Bietet die stabilsten Bildraten, erhöht aber Wärmeentwicklung und Akkuverbrauch. Ideal für anspruchsvolle Spiele, bei denen stabile GPU-Leistung wichtiger ist als die Temperatur.\n\n<b>Energiesparen</b> — Sperrt die GPU auf die minimale Frequenz (305 MHz). Reduziert den Akkuverbrauch drastisch, lässt aber alle GPU-intensiven Aufgaben langsam wirken. Nur für einfache 2D-Aufgaben geeignet.\n\n<b>Bei Bedarf</b> — Ein generischer Governor zur Frequenzskalierung. Erhöht die GPU-Frequenz bei Last schnell, jedoch ohne das Temperaturmanagement von msm-adreno-tz.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-Frequenzbegrenzung</string>
+    <string name="gpu_freq_cap_summary">Maximale Taktrate der Adreno-GPU begrenzen</string>
+    <string name="gpu_freq_cap_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="gpu_freq_cap_none">Keine Begrenzung — 670 MHz (Standard)</string>
+    <string name="gpu_freq_cap_high">Hoch — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Mittel — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Ausgewogen — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Niedrig — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Begrenzt die maximale Taktrate der Adreno-GPU. Nützlich zur Reduzierung von Wärmeentwicklung und zur Stabilisierung der Bildraten bei langen Gaming-Sitzungen — eine gedrosselte GPU, die konstant mit niedrigerer Frequenz läuft, fühlt sich oft flüssiger an als eine, die unter thermischer Last unvorhersehbar drosselt.\n\n<b>Tipp für Gaming:</b> Probieren Sie 490 MHz oder 525 MHz für eine gute Balance aus stabilen Bildraten und moderaten Temperaturen.\n\n<b>Warnung:</b> Ein zu niedriger Wert verursacht sichtbare Bildrateneinbrüche und Ruckeln in GPU-intensiven Spielen und Apps. Wenn die Grafik langsam oder stockend wirkt, erhöhen Sie die Begrenzung.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Große Kerne bevorzugen</string>
+    <string name="prefer_big_cores_summary">Aufgaben auf größere CPU-Kerne verlagern</string>
+    <string name="prefer_big_cores_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="prefer_big_cores_footer">Wenn aktiviert, weist der Kernel-Scheduler Aufgaben aktiv den größeren BIG- und PRIME-CPU-Kernen zu, statt sie auf den LITTLE-Kernen ausführen zu lassen.\n\nDies verbessert die Dauerleistung und verringert das Risiko, dass sich die aktive App träge anfühlt, erhöht jedoch den Stromverbrauch, da die größeren Kerne mehr Energie benötigen.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Kern-Migrationsgeschwindigkeit</string>
+    <string name="core_migration_summary">Steuert, wie schnell Aufgaben zwischen CPU-Clustern wechseln</string>
+    <string name="core_migration_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="core_migration_conservative">Konservativ</string>
+    <string name="core_migration_default">Standard (Empfohlen)</string>
+    <string name="core_migration_aggressive">Aggressiv</string>
+    <string name="core_migration_footer"><b>Konservativ</b> — Aufgaben bleiben länger auf den LITTLE-Kernen. Spart Akku, kann sich aber bei Lastspitzen etwas langsamer anfühlen.\n\n<b>Standard</b> — Ausgewogene Schwellenwerte. Gut für den Alltag.\n\n<b>Aggressiv</b> — Aufgaben wechseln schneller auf die BIG- und PRIME-Kerne. Verbessert die Reaktionsgeschwindigkeit und reduziert Mikroruckler, erhöht jedoch den Akkuverbrauch, insbesondere durch Hintergrund-Apps.\n\n<b>Warnung:</b> Eine aggressive Migration kann den Akkuverbrauch im Hintergrund spürbar erhöhen.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU-Anstiegsgeschwindigkeit</string>
+    <string name="cpu_ramp_speed_summary">Wie schnell die CPU auf plötzliche Lastspitzen reagiert</string>
+    <string name="cpu_ramp_speed_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="cpu_ramp_speed_battery">Akku</string>
+    <string name="cpu_ramp_speed_default">Standard (Empfohlen)</string>
+    <string name="cpu_ramp_speed_responsive">Reaktionsschnell</string>
+    <string name="cpu_ramp_speed_footer"><b>Akku</b> — Niedrigere Hispeed-Zielwerte. Die CPU taktet langsamer hoch und spart Energie. Kann bei kurzen Lastspitzen wie dem Öffnen von Apps etwas träge wirken.\n\n<b>Standard</b> — Ausgewogene Hispeed-Einstellungen. Eignet sich gut für die allgemeine Nutzung.\n\n<b>Reaktionsschnell</b> — Höhere Hispeed-Zielwerte und langsameres Heruntertakten. Die CPU taktet schneller hoch und bleibt nach einer Lastspitze länger auf höherem Takt. Reduziert Ruckler bei schnellen Interaktionen und Spielen auf Kosten eines etwas höheren Stromverbrauchs.\n\nWirkt sich nur aus, wenn der CPU-Governor auf Intelligent (schedutil) eingestellt ist.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Touch-Boost</string>
+    <string name="touch_boost_summary">CPU-Geschwindigkeit bei Bildschirmberührungen kurzzeitig erhöhen</string>
+    <string name="touch_boost_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="touch_boost_footer">Wenn aktiviert, taktet die CPU bei jeder Bildschirmberührung kurzzeitig auf eine höhere Frequenz hoch. Dadurch wirken Tippen, Wischen und Scrollen flüssiger, da die CPU sofort bereit ist, Eingaben zu verarbeiten.\n\nDer Boost dauert so lange wie unter Boost-Dauer festgelegt, danach kehrt die CPU zur normalen Skalierung zurück.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Große Kerne bei Berührung priorisieren</string>
+    <string name="big_cores_touch_summary">Aufgaben bei Touch-Ereignissen auf größere Kerne verlagern</string>
+    <string name="big_cores_touch_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="big_cores_touch_footer">Wenn aktiviert, verlagert der Scheduler laufende Aufgaben bei Touch-Ereignissen zusätzlich zu einer Frequenzerhöhung auf die BIG- und PRIME-CPU-Kerne.\n\nFunktioniert am besten in Kombination mit Touch-Boost. Verbessert die Touch-Reaktionsfähigkeit in Apps, die im Moment der Bildschirm-Interaktion Aufgaben in der Warteschlange haben.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Boost-Dauer</string>
+    <string name="boost_duration_summary">Wie lange die CPU nach einer Berührung erhöht getaktet bleibt</string>
+    <string name="boost_duration_not_supported">Vom aktuellen Kernel nicht unterstützt</string>
+    <string name="boost_duration_short">Kurz — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Standard — 120ms (Empfohlen)</string>
+    <string name="boost_duration_long">Lang — 200ms</string>
+    <string name="boost_duration_footer">Steuert, wie viele Millisekunden die CPU nach einem Touch-Ereignis auf der erhöhten Frequenz bleibt.\n\n<b>Kurz (40ms)</b> — Minimaler Boost. Spart Akku, deckt aber bei rechenintensiveren Apps möglicherweise nicht den gesamten Reaktionszyklus ab.\n\n<b>Normal (80ms)</b> — Eine leichtere Option, die dennoch die meisten UI-Interaktionen abdeckt.\n\n<b>Standard (120ms)</b> — Der Kernel-Standard. Deckt den gesamten UI-Reaktionszyklus für die meisten Apps ab.\n\n<b>Lang (200ms)</b> — Erweiterter Boost. Nützlich für Apps mit langsamer Bildberechnung, erhöht jedoch bei häufigen Toucheingaben den Akkuverbrauch spürbar.\n\nDiese Einstellung wird nur wirksam, wenn Touch-Boost aktiviert ist.\n\nWird nach einem Neustart automatisch erneut angewendet.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Auf Standardwerte zurücksetzen</string>
+    <string name="reset_all_summary">Alle Leistungs- und Touch-Einstellungen auf ihre Standardwerte zurücksetzen</string>
+    <string name="reset_all_dialog_title">Alle Einstellungen zurücksetzen?</string>
+    <string name="reset_all_dialog_message">Alle Leistungs- sowie Touch &amp; Eingabe-Einstellungen werden auf die Standardwerte zurückgesetzt. Zubehör-, Display- und Akku-Einstellungen sind davon nicht betroffen.</string>
+    <string name="reset_all_confirm">Zurücksetzen</string>
+    <string name="reset_all_done">Einstellungen auf Standardwerte zurückgesetzt</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Vorschau</string>
+    <string name="image_preview_next_page_content_description">Weiter</string>
+    <string name="image_preview_previous_page_content_description">Zurück</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Wert: %s</string>
+    <string name="custom_seekbar_default_value">standardmäßig</string>
+    <string name="custom_seekbar_default_value_to_set">Standardwert: %s\nLange tippen zum Festlegen</string>
+    <string name="custom_seekbar_default_value_is_set">Standardwert ist festgelegt</string>
 
 </resources>

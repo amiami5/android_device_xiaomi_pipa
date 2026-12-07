@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Стылус не зараджаецца</string>
     <string name="pen_charge_not_charging_text">Стылус прымацаваны, але не зараджаецца. Паспрабуйце змяніць яго становішча.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Спецыфічныя налады прылады</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Аксесуары</string>
+    <string name="pipa_category_display">Дысплей</string>
+    <string name="pipa_category_performance">Прадукцыйнасць</string>
+    <string name="pipa_category_touch">Дотык і ўвод</string>
+    <string name="pipa_category_battery">Батарэя</string>
+    <string name="pipa_category_reset">Скід</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Абходная зарадка</string>
+    <string name="bypass_charging_summary">Прыпыніць зарадку батарэі для працы непасрэдна ад зараднай прылады</string>
+    <string name="bypass_charging_status_on">Статус: Актыўны &#8212; Падача энергіі ў батарэю прыпынена</string>
+    <string name="bypass_charging_status_off">Статус: Неактыўны &#8212; Звычайная зарадка</string>
+    <string name="bypass_charging_not_supported">Абходная зарадка не падтрымліваецца бягучым ядром</string>
+    <string name="bypass_charging_footer">Калі ўключана, сілкаванне падаецца непасрэдна ад зараднай прылады да прылады ў абыход батарэі. Батарэя не будзе зараджацца, пакуль гэта функцыя актыўная.\n\nФункцыя аўтаматычна скідаецца пасля перазагрузкі.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Частата абнаўлення для праграм</string>
+    <string name="refresh_summary">Усталяваць максімальную частату абнаўлення для асобнай праграмы</string>
+    <string name="refresh_default">Па змаўчанні</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Насычанасць дысплея</string>
+    <string name="saturation_summary">Кіраванне ўзроўнем насычанасці дысплея</string>
+    <string name="saturation_footer_summary">Змена рэжыму колераў у наладах дысплея перазапіша ўзровень насычанасці, і яго спатрэбіцца прымяніць зноў.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Прыярытэт актыўнай праграмы</string>
+    <string name="app_priority_summary">Паскорыць планаванне CPU для актыўнай праграмы</string>
+    <string name="app_priority_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="app_priority_high_warning_inline">можа павялічыць частату закрыцця фонавых праграм</string>
+    <string name="app_priority_footer">Павышае прыярытэт планавання CPU для праграмы, якая зараз на экране, а на вышэйшых узроўнях — і для стэка праграм пярэдняга плана.\n\n<b>Выкл.</b> — без паскарэння (сістэмнае значэнне па змаўчанні).\n<b>Нізкі</b> — лёгкае паскарэнне толькі для верхняй праграмы.\n<b>Сярэдні</b> — умеранае паскарэнне як для верхняй праграмы, так і для праграм пярэдняга плана.\n<b>Высокі</b> — моцнае паскарэнне. На гэтым узроўні ядро можа хутчэй вызваляць памяць ад фонавых праграм, з-за чаго яны могуць перазагружацца пры вяртанні да іх.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Рэгулятар CPU</string>
+    <string name="cpu_governor_summary">Вызначае, як CPU змяняе сваю частату</string>
+    <string name="cpu_governor_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="cpu_governor_schedutil">Разумны — schedutil (Рэкамендуецца)</string>
+    <string name="cpu_governor_performance">Прадукцыйнасць — заўсёды максімальная частата</string>
+    <string name="cpu_governor_powersave">Энергазберажэнне — заўсёды мінімальная частата</string>
+    <string name="cpu_governor_footer"><b>Разумны (schedutil)</b> — Маштабуе частату CPU на аснове рэальнай нагрузкі планіроўшчыка. Найлепшы баланс прадукцыйнасці і батарэі для штодзённага выкарыстання.\n\n<b>Прадукцыйнасць</b> — Заўсёды фіксуе ўсе ядры CPU на максімальнай частаце. Забяспечвае найбольш стабільную прадукцыйнасць, але хутчэй разраджае батарэю і мацней награвае прыладу. Рэкамендуецца для працяглых гульняў.\n\n<b>Энергазберажэнне</b> — Фіксуе ўсе ядры на мінімальнай частаце. Значна зніжае расход батарэі, але прылада можа працаваць павольна. Карысна толькі для вельмі лёгкіх задач.\n\nЗаўвага: рэгулятар можа часова перавызначацца сістэмай падчас запуску праграм або дотыкаў да экрана. Гэта нармальна.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Абмежаванне частоты CPU</string>
+    <string name="cpu_freq_cap_summary">Абмежаваць максімальную хуткасць галоўнага ядра CPU</string>
+    <string name="cpu_freq_cap_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="cpu_freq_cap_none">Без абмежавання (Па змаўчанні)</string>
+    <string name="cpu_freq_cap_high">Высокае — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Сярэдняе — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Нізкае — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Абмяжоўвае максімальную тактавую частату ядра CPU PRIME (cpu7). Абмяжоўваецца толькі самае магутнае ядро — ядры LITTLE і BIG не закранаюцца.\n\nКарысна для зніжэння тэмпературы прылады і расходу батарэі падчас працяглых гульняў або прагляду відэа, калі пікавая прадукцыйнасць не патрэбна.\n\n<b>Увага:</b> занадта нізкае значэнне прывядзе да прыкметнага падзення прадукцыйнасці ў патрабавальных праграмах і гульнях. Калі прылада пачне тармазіць, павялічце ліміт або зусім прыбярыце яго.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Рэгулятар GPU</string>
+    <string name="gpu_governor_summary">Вызначае, як Adreno GPU змяняе сваю частату</string>
+    <string name="gpu_governor_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="gpu_governor_adreno_tz">Разумны — msm-adreno-tz (Рэкамендуецца)</string>
+    <string name="gpu_governor_performance">Прадукцыйнасць — заўсёды максімальная частата</string>
+    <string name="gpu_governor_powersave">Энергазберажэнне — заўсёды мінімальная частата</string>
+    <string name="gpu_governor_simple_ondemand">Па патрабаванні — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Разумны (msm-adreno-tz)</b> — Тэрмаадчувальны рэгулятар GPU ад Qualcomm. Інтэлектуальна змяняе частату GPU на аснове нагрузкі і тэмпературы. Найлепшы выбар для штодзённага выкарыстання і гульняў.\n\n<b>Прадукцыйнасць</b> — Заўсёды фіксуе GPU на максімальнай частаце (670 MHz). Забяспечвае максімальна стабільную частату кадраў, але павялічвае нагрэў і расход батарэі. Лепш за ўсё падыходзіць для патрабавальных гульняў, дзе стабільная праца GPU важнейшая за тэмпературу.\n\n<b>Энергазберажэнне</b> — Фіксуе GPU на мінімальнай частаце (305 MHz). Рэзка зніжае расход батарэі, але робіць любыя графічна нагружаныя задачы павольнымі. Падыходзіць толькі для простых 2D-задач.\n\n<b>Па патрабаванні</b> — Універсальны рэгулятар маштабавання частоты. Хутка павышае частату GPU пры нагрузцы, але без уліку тэмпературы, як у msm-adreno-tz.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Абмежаванне частоты GPU</string>
+    <string name="gpu_freq_cap_summary">Абмежаваць максімальную тактавую частату Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="gpu_freq_cap_none">Без абмежавання — 670 MHz (Па змаўчанні)</string>
+    <string name="gpu_freq_cap_high">Высокае — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Сярэдняе — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Збалансаванае — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Нізкае — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Мінімальнае — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Абмяжоўвае максімальную тактавую частату Adreno GPU. Карысна для зніжэння нагрэву і стабілізацыі частаты кадраў падчас працяглых гульнявых сесій — GPU з абмежаваннем, які стабільна працуе на меншай частаце, часта адчуваецца больш плаўным, чым той, што непрадказальна скідвае частату пры перагрэве.\n\n<b>Парада для гульняў:</b> паспрабуйце 490 MHz або 525 MHz для добрага балансу стабільных кадраў і ўмеранай тэмпературы.\n\n<b>Увага:</b> занадта нізкае абмежаванне выкліча прыкметнае падзенне кадраў і падтарможванні ў патрабавальных да GPU гульнях і праграмах. Калі графіка стане павольнай або рыўковай, павялічце ліміт.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Перавага вялікіх ядраў</string>
+    <string name="prefer_big_cores_summary">Накіроўваць задачы на больш магутныя ядры CPU</string>
+    <string name="prefer_big_cores_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="prefer_big_cores_footer">Калі ўключана, планіроўшчык ядра актыўна накіроўвае задачы на большыя ядры CPU BIG і PRIME замест таго, каб выконваць іх на ядрах LITTLE.\n\nГэта паляпшае стабільную прадукцыйнасць і зніжае верагоднасць замаруджвання актыўнай праграмы, але павялічвае энергаспажыванне, бо большыя ядры спажываюць больш энергіі.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Хуткасць міграцыі паміж ядрамі</string>
+    <string name="core_migration_summary">Вызначае, наколькі актыўна задачы перамяшчаюцца паміж кластарамі CPU</string>
+    <string name="core_migration_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="core_migration_conservative">Кансерватыўная</string>
+    <string name="core_migration_default">Па змаўчанні (Рэкамендуецца)</string>
+    <string name="core_migration_aggressive">Агрэсіўная</string>
+    <string name="core_migration_footer"><b>Кансерватыўная</b> — Задачы даўжэй застаюцца на ядрах LITTLE. Эканоміць батарэю, але пры кароткіх піках нагрузкі можа адчувацца крыху павольней.\n\n<b>Па змаўчанні</b> — Збалансаваныя парогі. Добра падыходзіць для штодзённага выкарыстання.\n\n<b>Агрэсіўная</b> — Задачы больш ахвотна перамяшчаюцца на ядры BIG і PRIME. Паляпшае спагадлівасць і змяншае мікрафрызы, але павялічвае расход батарэі, асабліва ад фонавых праграм.\n\n<b>Увага:</b> агрэсіўная міграцыя можа прыкметна павялічыць расход батарэі ў фонавым рэжыме.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Хуткасць разгону CPU</string>
+    <string name="cpu_ramp_speed_summary">Наколькі хутка CPU рэагуе на раптоўныя скачкі нагрузкі</string>
+    <string name="cpu_ramp_speed_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="cpu_ramp_speed_battery">Эканомія батарэі</string>
+    <string name="cpu_ramp_speed_default">Па змаўчанні (Рэкамендуецца)</string>
+    <string name="cpu_ramp_speed_responsive">Спагадлівая</string>
+    <string name="cpu_ramp_speed_footer"><b>Эканомія батарэі</b> — Ніжэйшыя мэтавыя частоты hispeed. CPU разганяецца павольней і эканоміць энергію. Можа адчувацца крыху павольней пры кароткіх нагрузках, напрыклад пры адкрыцці праграм.\n\n<b>Па змаўчанні</b> — Збалансаваныя налады hispeed. Добра працуюць для звычайнага выкарыстання.\n\n<b>Спагадлівая</b> — Вышэйшыя мэтавыя частоты hispeed і павольнейшае зніжэнне частоты. CPU разганяецца хутчэй і даўжэй застаецца на павышанай частаце пасля піку нагрузкі. Змяншае падтарможванні пры хуткіх дзеяннях і ў гульнях цаной крыху большага энергаспажывання.\n\nДзейнічае толькі тады, калі для рэгулятара CPU выбрана значэнне Разумны (schedutil).\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Паскарэнне пры дотыку</string>
+    <string name="touch_boost_summary">Кароткачасова павышаць частату CPU пры дотыках да экрана</string>
+    <string name="touch_boost_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="touch_boost_footer">Калі ўключана, CPU кароткачасова павышае частату кожны раз, калі вы дакранаецеся да экрана. Дзякуючы гэтаму націсканні, жэсты і пракрутка адчуваюцца больш плаўнымі, бо CPU адразу гатовы апрацоўваць увод.\n\nПаскарэнне доўжыцца час, зададзены ў параметры «Працягласць паскарэння», пасля чаго CPU вяртаецца да звычайнага маштабавання.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Прыярытэт вялікіх ядраў пры дотыку</string>
+    <string name="big_cores_touch_summary">Пераносіць задачы на большыя ядры падчас дотыкаў</string>
+    <string name="big_cores_touch_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="big_cores_touch_footer">Калі ўключана, планіроўшчык таксама пераносіць запушчаныя задачы на ядры CPU BIG і PRIME падчас дотыкаў, у дадатак да любога павышэння частоты.\n\nЛепш за ўсё працуе ў спалучэнні з функцыяй «Паскарэнне пры дотыку». Паляпшае спагадлівасць у праграмах, якія маюць назапашаныя задачы ў момант узаемадзеяння з экранам.\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Працягласць паскарэння</string>
+    <string name="boost_duration_summary">Як доўга CPU застаецца паскораным пасля дотыку</string>
+    <string name="boost_duration_not_supported">Не падтрымліваецца бягучым ядром</string>
+    <string name="boost_duration_short">Кароткая — 40ms</string>
+    <string name="boost_duration_normal">Звычайная — 80ms</string>
+    <string name="boost_duration_default">Па змаўчанні — 120ms (Рэкамендуецца)</string>
+    <string name="boost_duration_long">Доўгая — 200ms</string>
+    <string name="boost_duration_footer">Вызначае, колькі мілісекунд CPU застаецца на павышанай частаце пасля дотыку.\n\n<b>Кароткая (40ms)</b> — Мінімальнае паскарэнне. Эканоміць батарэю, але можа не пакрываць поўны цыкл водгуку для больш цяжкіх праграм.\n\n<b>Звычайная (80ms)</b> — Больш лёгкі варыянт, які ўсё яшчэ пакрывае большасць узаемадзеянняў з інтэрфейсам.\n\n<b>Па змаўчанні (120ms)</b> — Значэнне ядра па змаўчанні. Пакрывае поўны цыкл водгуку інтэрфейсу для большасці праграм.\n\n<b>Доўгая (200ms)</b> — Падоўжанае паскарэнне. Карысна для праграм з павольнай адмалёўкай кадраў, але прыкметна павялічвае расход батарэі пры частых дотыках.\n\nГэта налада дзейнічае толькі тады, калі ўключана «Паскарэнне пры дотыку».\n\nАўтаматычна прымяняецца зноў пасля перазагрузкі.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Скінуць да змаўчання</string>
+    <string name="reset_all_summary">Аднавіць усе налады прадукцыйнасці і дотыку да значэнняў па змаўчанні</string>
+    <string name="reset_all_dialog_title">Скінуць усе налады?</string>
+    <string name="reset_all_dialog_message">Усе налады прадукцыйнасці, а таксама дотыку і ўводу будуць адноўлены да значэнняў па змаўчанні. Налады аксесуараў, дысплея і батарэі не будуць закрануты.</string>
+    <string name="reset_all_confirm">Скінуць</string>
+    <string name="reset_all_done">Налады адноўлены да значэнняў па змаўчанні</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Папярэдні прагляд</string>
+    <string name="image_preview_next_page_content_description">Далей</string>
+    <string name="image_preview_previous_page_content_description">Назад</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Значэнне: %s</string>
+    <string name="custom_seekbar_default_value">па змаўчанні</string>
+    <string name="custom_seekbar_default_value_to_set">Значэнне па змаўчанні: %s\nДоўгі націск, каб усталяваць</string>
+    <string name="custom_seekbar_default_value_is_set">Усталявана значэнне па змаўчанні</string>
+
 </resources>

@@ -71,4 +71,150 @@
     <string name="pen_charge_not_charging_title">觸控筆未充電</string>
     <string name="pen_charge_not_charging_text">觸控筆已吸附但未充電。請嘗試調整其位置。</string>
 
+    <string name="pipa_controls_title">Pipa 控制項</string>
+    <string name="pipa_controls_summary">裝置專屬設定</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">配件</string>
+    <string name="pipa_category_display">顯示</string>
+    <string name="pipa_category_performance">效能</string>
+    <string name="pipa_category_touch">觸控與輸入</string>
+    <string name="pipa_category_battery">電池</string>
+    <string name="pipa_category_reset">重設</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">旁路充電</string>
+    <string name="bypass_charging_summary">暫停對電池充電，直接由充電器供電運作</string>
+    <string name="bypass_charging_status_on">狀態：已啟用 &#8212; 已暫停電池輸入</string>
+    <string name="bypass_charging_status_off">狀態：未啟用 &#8212; 正常充電中</string>
+    <string name="bypass_charging_not_supported">目前核心不支援旁路充電</string>
+    <string name="bypass_charging_footer">啟用後，電力將繞過電池直接從充電器供應至裝置。此功能啟用期間電池不會充電。\n\n此功能會在重新啟動後自動重設。</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">個別應用程式更新率</string>
+    <string name="refresh_summary">為特定應用程式設定最高更新率</string>
+    <string name="refresh_default">預設</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">顯示飽和度</string>
+    <string name="saturation_summary">控制螢幕的色彩飽和度</string>
+    <string name="saturation_footer_summary">在顯示設定中變更色彩模式將會覆寫飽和度設定，需要重新套用。</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">前景應用程式優先權</string>
+    <string name="app_priority_summary">提升目前使用中應用程式的 CPU 排程優先權</string>
+    <string name="app_priority_not_supported">目前核心不支援</string>
+    <string name="app_priority_high_warning_inline">可能會提高背景應用程式被關閉的機率</string>
+    <string name="app_priority_footer">提高目前螢幕上應用程式的 CPU 排程優先權，而在較高等級時也會提高前景應用程式堆疊的優先權。\n\n<b>關閉</b> — 不套用加速（系統預設）。\n<b>低</b> — 僅對最上層應用程式進行輕微加速。\n<b>中</b> — 對最上層及前景應用程式進行適度加速。\n<b>高</b> — 強力加速。在此等級下，核心可能會更早回收背景應用程式的記憶體，這可能導致您切換回背景應用程式時需要重新載入。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU 調速器</string>
+    <string name="cpu_governor_summary">控制 CPU 如何調整其頻率</string>
+    <string name="cpu_governor_not_supported">目前核心不支援</string>
+    <string name="cpu_governor_schedutil">智慧 — schedutil（建議）</string>
+    <string name="cpu_governor_performance">效能 — 始終維持最高頻率</string>
+    <string name="cpu_governor_powersave">省電 — 始終維持最低頻率</string>
+    <string name="cpu_governor_footer"><b>智慧（schedutil）</b> — 根據實際排程負載動態調整 CPU 頻率。日常使用中效能與電池續航的最佳平衡。\n\n<b>效能</b> — 始終將所有 CPU 核心鎖定在最高頻率。效能最穩定，但耗電更快且發熱較高。建議用於長時間遊戲。\n\n<b>省電</b> — 將所有核心鎖定在最低頻率。大幅降低耗電量，但會讓裝置感覺遲鈍。僅適用於極輕量任務。\n\n注意：在啟動應用程式或觸控事件期間，系統可能會暫時覆寫調速器設定。這是正常現象。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU 頻率上限</string>
+    <string name="cpu_freq_cap_summary">限制主 CPU 核心的最高時脈速度</string>
+    <string name="cpu_freq_cap_not_supported">目前核心不支援</string>
+    <string name="cpu_freq_cap_none">無上限（預設）</string>
+    <string name="cpu_freq_cap_high">高 — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">中 — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">低 — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">限制 PRIME CPU 核心（cpu7）的最高時脈速度。僅限制頂級核心 — LITTLE 與 BIG 核心不受影響。\n\n在不需要極致效能的長時間遊戲或觀看影片期間，有助於降低裝置溫度與耗電量。\n\n<b>警告：</b>設定過低會導致高負載應用程式與遊戲的效能明顯下降。如果裝置感覺遲鈍，請調高上限或完全取消限制。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU 調速器</string>
+    <string name="gpu_governor_summary">控制 Adreno GPU 如何調整其頻率</string>
+    <string name="gpu_governor_not_supported">目前核心不支援</string>
+    <string name="gpu_governor_adreno_tz">智慧 — msm-adreno-tz（建議）</string>
+    <string name="gpu_governor_performance">效能 — 始終維持最高頻率</string>
+    <string name="gpu_governor_powersave">省電 — 始終維持最低頻率</string>
+    <string name="gpu_governor_simple_ondemand">依需求 — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>智慧（msm-adreno-tz）</b> — Qualcomm 具備溫控感知的 GPU 調速器。根據負載與溫度智慧調整 GPU 頻率。最適合日常使用與遊戲。\n\n<b>效能</b> — 始終將 GPU 鎖定在最高頻率（670 MHz）。提供最穩定的影格率，但會增加發熱與耗電量。最適合穩定 GPU 效能比溫度更重要的高負載遊戲。\n\n<b>省電</b> — 將 GPU 鎖定在最低頻率（305 MHz）。大幅降低耗電量，但會使任何重度 GPU 任務感覺緩慢。僅適合簡單的 2D 任務。\n\n<b>依需求</b> — 通用的頻率調整調速器。在負載時快速拉升 GPU 頻率，但缺乏 msm-adreno-tz 的溫控感知能力。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU 頻率上限</string>
+    <string name="gpu_freq_cap_summary">限制 Adreno GPU 的最高時脈速度</string>
+    <string name="gpu_freq_cap_not_supported">目前核心不支援</string>
+    <string name="gpu_freq_cap_none">無上限 — 670 MHz（預設）</string>
+    <string name="gpu_freq_cap_high">高 — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">中 — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">平衡 — 490 MHz</string>
+    <string name="gpu_freq_cap_low">低 — 400 MHz</string>
+    <string name="gpu_freq_cap_min">最低 — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">限制 Adreno GPU 的最高時脈速度。在長時間遊戲期間有助於減少發熱並穩定影格率 — 穩定運作於較低頻率上限的 GPU，往往比在熱壓力下發生不可預測降頻的 GPU 感覺更流暢。\n\n<b>遊戲提示：</b>嘗試使用 490 MHz 或 525 MHz，以在穩定影格率與可控溫度之間取得良好平衡。\n\n<b>警告：</b>設定過低會導致高 GPU 負載的遊戲與應用程式出現明顯掉幀與卡頓。如果畫面感覺緩慢或不順暢，請調高上限。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">優先使用大核心</string>
+    <string name="prefer_big_cores_summary">將任務分配至較大的 CPU 核心</string>
+    <string name="prefer_big_cores_not_supported">目前核心不支援</string>
+    <string name="prefer_big_cores_footer">啟用後，核心排程器會主動將任務分配至較大的 BIG 與 PRIME CPU 核心，而不是讓它們在 LITTLE 核心上執行。\n\n這可提升持續效能並減少目前應用程式感覺遲鈍的機率，但由於較大的核心耗電量較高，因此會增加功耗。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">核心遷移速度</string>
+    <string name="core_migration_summary">控制任務在 CPU 叢集之間遷移的積極程度</string>
+    <string name="core_migration_not_supported">目前核心不支援</string>
+    <string name="core_migration_conservative">保守</string>
+    <string name="core_migration_default">預設（建議）</string>
+    <string name="core_migration_aggressive">積極</string>
+    <string name="core_migration_footer"><b>保守</b> — 任務在 LITTLE 核心上停留更久。可節省電量，但在突發負載時可能感覺略慢。\n\n<b>預設</b> — 平衡的閾值設定。適合日常使用。\n\n<b>積極</b> — 任務更容易遷移至 BIG 與 PRIME 核心。可提升反應速度並減少微卡頓，但會增加耗電量，特別是來自背景應用程式的耗電。\n\n<b>警告：</b>積極遷移可能會明顯增加背景耗電量。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU 升頻速度</string>
+    <string name="cpu_ramp_speed_summary">CPU 對突發負載高峰的反應速度</string>
+    <string name="cpu_ramp_speed_not_supported">目前核心不支援</string>
+    <string name="cpu_ramp_speed_battery">省電</string>
+    <string name="cpu_ramp_speed_default">預設（建議）</string>
+    <string name="cpu_ramp_speed_responsive">靈敏</string>
+    <string name="cpu_ramp_speed_footer"><b>省電</b> — 較低的高速目標頻率。CPU 升頻較慢以節省電力。在開啟應用程式等短時間突發負載期間可能會感覺略微遲鈍。\n\n<b>預設</b> — 平衡的高速設定。適合一般日常使用。\n\n<b>靈敏</b> — 較高的高速目標頻率與較慢的降頻速率。CPU 在負載高峰後升頻更快且維持高頻更久。在快速互動與遊戲期間可減少卡頓，代價是耗電量略微增加。\n\n僅當 CPU 調速器設為智慧（schedutil）時生效。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">觸控加速</string>
+    <string name="touch_boost_summary">在觸碰螢幕時短暫提升 CPU 速度</string>
+    <string name="touch_boost_not_supported">目前核心不支援</string>
+    <string name="touch_boost_footer">啟用後，每當觸碰螢幕時，CPU 會短暫升頻至較高頻率。這能確保 CPU 立即準備好處理輸入，讓點擊、滑動與捲動感覺更流暢靈敏。\n\n加速會持續「加速持續時間」中所設定的時長，之後 CPU 會恢復正常調頻。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">觸控時優先使用大核心</string>
+    <string name="big_cores_touch_summary">在觸控事件期間將任務轉移至較大核心</string>
+    <string name="big_cores_touch_not_supported">目前核心不支援</string>
+    <string name="big_cores_touch_footer">啟用後，除了頻率加速外，排程器還會在觸控事件期間將執行中的任務遷移至 BIG 與 PRIME CPU 核心。\n\n與觸控加速搭配使用效果最佳。可提升在您與螢幕互動當下正有待處理工作之應用程式的觸控反應速度。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">加速持續時間</string>
+    <string name="boost_duration_summary">觸控後 CPU 維持加速狀態的時長</string>
+    <string name="boost_duration_not_supported">目前核心不支援</string>
+    <string name="boost_duration_short">短 — 40ms</string>
+    <string name="boost_duration_normal">一般 — 80ms</string>
+    <string name="boost_duration_default">預設 — 120ms（建議）</string>
+    <string name="boost_duration_long">長 — 200ms</string>
+    <string name="boost_duration_footer">控制在觸控事件後 CPU 維持在加速頻率的毫秒數。\n\n<b>短（40ms）</b> — 最短加速。可節省電量，但對於較重度應用程式可能無法涵蓋完整的反應週期。\n\n<b>一般（80ms）</b> — 較輕量的選項，仍可涵蓋大多數 UI 互動。\n\n<b>預設（120ms）</b> — 核心預設值。可涵蓋大多數應用程式的完整 UI 反應週期。\n\n<b>長（200ms）</b> — 延長加速。適用於影格算繪較慢的應用程式，但在頻繁觸控輸入時會明顯增加耗電量。\n\n此設定僅在啟用觸控加速時生效。\n\n重新啟動後會自動重新套用。</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">重設為預設值</string>
+    <string name="reset_all_summary">將所有效能與觸控設定恢復為預設值</string>
+    <string name="reset_all_dialog_title">要重設所有設定嗎？</string>
+    <string name="reset_all_dialog_message">所有「效能」與「觸控與輸入」設定都將恢復為預設值。「配件」、「顯示」與「電池」設定不受影響。</string>
+    <string name="reset_all_confirm">重設</string>
+    <string name="reset_all_done">已將設定恢復為預設值</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">預覽</string>
+    <string name="image_preview_next_page_content_description">下一頁</string>
+    <string name="image_preview_previous_page_content_description">上一頁</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">數值：%s</string>
+    <string name="custom_seekbar_default_value">依預設值</string>
+    <string name="custom_seekbar_default_value_to_set">預設值：%s\n長按以設定</string>
+    <string name="custom_seekbar_default_value_is_set">已設為預設值</string>
+
 </resources>

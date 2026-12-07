@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Стилус зарядталмай жатыр</string>
     <string name="pen_charge_not_charging_text">Стилус бекітілген, бірақ зарядталмай жатыр. Оның орнын реттеп көріңіз.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Құрылғыға тән параметрлер</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Керек-жарақтар</string>
+    <string name="pipa_category_display">Дисплей</string>
+    <string name="pipa_category_performance">Өнімділік</string>
+    <string name="pipa_category_touch">Жанасу және енгізу</string>
+    <string name="pipa_category_battery">Батарея</string>
+    <string name="pipa_category_reset">Қалпына келтіру</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Тікелей зарядтау</string>
+    <string name="bypass_charging_summary">Тікелей зарядтағыштан жұмыс істеу үшін батареядан қуат алуды тоқтата тұру</string>
+    <string name="bypass_charging_status_on">Күйі: Белсенді &#8212; Батарея кірісі тоқтатылды</string>
+    <string name="bypass_charging_status_off">Күйі: Белсенді емес &#8212; Қалыпты зарядталуда</string>
+    <string name="bypass_charging_not_supported">Тікелей зарядтауға ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="bypass_charging_footer">Қосылған кезде қуат батареяны айналып өтіп, зарядтағыштан тікелей құрылғыға беріледі. Бұл белсенді болған кезде батарея зарядталмайды.\n\nҚұрылғы қайта іске қосылғанда бұл мүмкіндік автоматты түрде қалпына келтіріледі.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Қолданба бойынша жаңарту жиілігі</string>
+    <string name="refresh_summary">Белгілі бір қолданба үшін ең жоғары жаңарту жиілігін орнату</string>
+    <string name="refresh_default">Әдепкі</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Дисплей қанықтылығы</string>
+    <string name="saturation_summary">Дисплейдің қанықтылық деңгейін басқару</string>
+    <string name="saturation_footer_summary">Дисплей параметрлерінде түс режимін өзгерту қанықтылық деңгейін қайта анықтайды, сондықтан оны қайта қолдану қажет болады.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Алдыңғы жоспардағы қолданба басымдығы</string>
+    <string name="app_priority_summary">Белсенді қолданба үшін CPU жоспарлауын күшейту</string>
+    <string name="app_priority_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="app_priority_high_warning_inline">фондық қолданбалардың жабылу жиілігін арттыруы мүмкін</string>
+    <string name="app_priority_footer">Қазір экранда тұрған қолданбаның және жоғары деңгейлерде алдыңғы жоспардағы қолданбалар стегінің CPU жоспарлау басымдығын арттырады.\n\n<b>Өшірулі</b> — күшейту қолданылмайды (жүйелік әдепкі).\n<b>Төмен</b> — тек жоғарғы қолданбаға жеңіл күшейту.\n<b>Орташа</b> — жоғарғы қолданбаға да, алдыңғы жоспардағы қолданбаларға да орташа күшейту.\n<b>Жоғары</b> — күшті күшейту. Бұл деңгейде ядро фондық қолданбалардан жадты ертерек қайтарып алуы мүмкін, бұл оларға қайта ауысқанда қолданбалардың қайта жүктелуіне әкелуі мүмкін.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU басқарушысы</string>
+    <string name="cpu_governor_summary">CPU жиілігін қалай реттейтінін басқарады</string>
+    <string name="cpu_governor_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="cpu_governor_schedutil">Ақылды — schedutil (Ұсынылады)</string>
+    <string name="cpu_governor_performance">Өнімділік — әрқашан ең жоғары жиілік</string>
+    <string name="cpu_governor_powersave">Қуат үнемдеу — әрқашан ең төменгі жиілік</string>
+    <string name="cpu_governor_footer"><b>Ақылды (schedutil)</b> — CPU жиілігін жоспарлаушының нақты жүктемесіне негіздеп реттейді. Күнделікті пайдалану үшін өнімділік пен батареяның ең жақсы теңгерімі.\n\n<b>Өнімділік</b> — Барлық CPU ядроларын әрдайым ең жоғары жиілікте бекітеді. Ең тұрақты өнімділікті береді, бірақ батареяны тезірек тауысады және құрылғыны қаттырақ қыздырады. Ұзақ ойындар үшін ұсынылады.\n\n<b>Қуат үнемдеу</b> — Барлық ядроларды ең төменгі жиілікте бекітеді. Батарея шығынын айтарлықтай азайтады, бірақ құрылғыны баяу етеді. Тек өте жеңіл тапсырмалар үшін пайдалы.\n\nЕскертпе: Қолданбаларды іске қосу немесе экранға тию кезінде жүйе басқарушыны уақытша қайта анықтауы мүмкін. Бұл қалыпты жағдай.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU жиілік шегі</string>
+    <string name="cpu_freq_cap_summary">Негізгі CPU ядросының ең жоғары жылдамдығын шектеу</string>
+    <string name="cpu_freq_cap_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="cpu_freq_cap_none">Шектеусіз (Әдепкі)</string>
+    <string name="cpu_freq_cap_high">Жоғары — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Орташа — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Төмен — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU ядросының (cpu7) ең жоғары тактілік жиілігін шектейді. Тек жоғарғы ядро шектеледі — LITTLE және BIG ядроларына әсер етпейді.\n\nЕң жоғары өнімділік қажет емес ұзақ ойын немесе бейне сеанстары кезінде құрылғы температурасы мен батарея шығынын азайту үшін пайдалы.\n\n<b>Ескерту:</b> Мұны тым төмен орнату талапшыл қолданбалар мен ойындарда өнімділіктің айқын төмендеуіне әкеледі. Құрылғы баяуласа, шекті көтеріңіз немесе оны толығымен алып тастаңыз.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU басқарушысы</string>
+    <string name="gpu_governor_summary">Adreno GPU жиілігін қалай реттейтінін басқарады</string>
+    <string name="gpu_governor_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="gpu_governor_adreno_tz">Ақылды — msm-adreno-tz (Ұсынылады)</string>
+    <string name="gpu_governor_performance">Өнімділік — әрқашан ең жоғары жиілік</string>
+    <string name="gpu_governor_powersave">Қуат үнемдеу — әрқашан ең төменгі жиілік</string>
+    <string name="gpu_governor_simple_ondemand">Талап бойынша — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Ақылды (msm-adreno-tz)</b> — Qualcomm-ның температураны ескеретін GPU басқарушысы. Жүктеме мен температураға байланысты GPU жиілігін ақылды түрде реттейді. Күнделікті пайдалану мен ойындар үшін ең жақсысы.\n\n<b>Өнімділік</b> — GPU-ды әрдайым ең жоғары жиілікте (670 MHz) бекітеді. Ең тұрақты кадр жиілігін қамтамасыз етеді, бірақ қызу мен батарея шығынын арттырады. Температурадан гөрі тұрақты GPU өнімділігі маңыздырақ талапшыл ойындар үшін ең жақсысы.\n\n<b>Қуат үнемдеу</b> — GPU-ды ең төменгі жиілікте (305 MHz) бекітеді. Батарея шығынын күрт азайтады, бірақ GPU-ға ауыр тапсырмаларды баяулатады. Тек қарапайым 2D тапсырмалар үшін қолайлы.\n\n<b>Талап бойынша</b> — Жалпы жиілікті реттеу басқарушысы. Жүктеме кезінде GPU жиілігін жылдам көтереді, бірақ msm-adreno-tz сияқты температураны ескермейді.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU жиілік шегі</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU ең жоғары тактілік жиілігін шектеу</string>
+    <string name="gpu_freq_cap_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="gpu_freq_cap_none">Шектеусіз — 670 MHz (Әдепкі)</string>
+    <string name="gpu_freq_cap_high">Жоғары — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Орташа — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Теңгерімді — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Төмен — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Ең төменгі — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU ең жоғары тактілік жиілігін шектейді. Ұзақ ойын сеанстары кезінде қызуды азайту және кадр жиілігін тұрақтандыру үшін пайдалы — төменірек жиілікте тұрақты жұмыс істейтін шектелген GPU көбіне қызу қысымынан күтпеген жерден баяулайтын GPU-ға қарағанда тегісірек сезіледі.\n\n<b>Ойындарға арналған кеңес:</b> Тұрақты кадр жиілігі мен қолайлы температураның жақсы теңгерімі үшін 490 MHz немесе 525 MHz қолданып көріңіз.\n\n<b>Ескерту:</b> Мұны тым төмен орнату GPU-ға ауыр ойындар мен қолданбаларда кадрлардың түсуіне және үзілістерге әкеледі. Графика баяу немесе үзік-үзік көрінсе, шекті көтеріңіз.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Үлкен ядроларға басымдық беру</string>
+    <string name="prefer_big_cores_summary">Тапсырмаларды үлкенірек CPU ядроларына бағыттау</string>
+    <string name="prefer_big_cores_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="prefer_big_cores_footer">Қосылған кезде ядро жоспарлаушысы тапсырмаларды LITTLE ядроларында орындатудың орнына үлкенірек BIG және PRIME CPU ядроларына белсенді түрде бағыттайды.\n\nБұл тұрақты өнімділікті жақсартады және белсенді қолданбаның баяулау ықтималдығын азайтады, бірақ үлкенірек ядролар көбірек энергия тұтынатындықтан қуат шығынын арттырады.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Ядролар арасында ауысу жылдамдығы</string>
+    <string name="core_migration_summary">Тапсырмалардың CPU кластерлері арасында қаншалықты жылдам ауысатынын басқарады</string>
+    <string name="core_migration_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="core_migration_conservative">Консервативті</string>
+    <string name="core_migration_default">Әдепкі (Ұсынылады)</string>
+    <string name="core_migration_aggressive">Агрессивті</string>
+    <string name="core_migration_footer"><b>Консервативті</b> — Тапсырмалар LITTLE ядроларында ұзағырақ қалады. Батареяны үнемдейді, бірақ жүктеме кенет артқанда сәл баяу сезілуі мүмкін.\n\n<b>Әдепкі</b> — Теңгерімді шектер. Күнделікті пайдалануға жақсы.\n\n<b>Агрессивті</b> — Тапсырмалар BIG және PRIME ядроларына тезірек ауысады. Жауап беру жылдамдығын жақсартады және шағын үзілістерді азайтады, бірақ әсіресе фондық қолданбалардан батарея шығынын арттырады.\n\n<b>Ескерту:</b> Агрессивті ауысу фондық режимде батарея шығынын айтарлықтай арттыруы мүмкін.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU жылдамдау қарқыны</string>
+    <string name="cpu_ramp_speed_summary">CPU кенет жүктеме өсуіне қаншалықты тез жауап беретіні</string>
+    <string name="cpu_ramp_speed_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="cpu_ramp_speed_battery">Батарея</string>
+    <string name="cpu_ramp_speed_default">Әдепкі (Ұсынылады)</string>
+    <string name="cpu_ramp_speed_responsive">Жылдам жауап</string>
+    <string name="cpu_ramp_speed_footer"><b>Батарея</b> — Төменірек жоғары жылдамдық межелері. CPU баяуырақ үдейді және қуатты үнемдейді. Қолданбаларды ашу сияқты қысқа жүктеме кезінде сәл баяу сезілуі мүмкін.\n\n<b>Әдепкі</b> — Теңгерімді жоғары жылдамдық параметрлері. Жалпы пайдалану үшін жақсы жұмыс істейді.\n\n<b>Жылдам жауап</b> — Жоғарырақ межелер және жиілікті баяуырақ төмендету. CPU жылдамырақ үдейді және жүктеме өскеннен кейін ұзағырақ жоғары деңгейде қалады. Қуатты сәл көбірек пайдалану есебінен жылдам әрекеттесу мен ойындар кезіндегі үзілістерді азайтады.\n\nТек CPU басқарушысы Ақылды (schedutil) күйіне орнатылғанда ғана әсер етеді.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Жанасу кезіндегі үдету</string>
+    <string name="touch_boost_summary">Экранға тиген кезде CPU жылдамдығын қысқа уақытқа арттыру</string>
+    <string name="touch_boost_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="touch_boost_footer">Қосылған кезде экранға тиген сайын CPU қысқа уақытқа жоғарырақ жиілікке көтеріледі. Бұл CPU-дың енгізуді бірден өңдеуге дайын болуын қамтамасыз етіп, түрту, сырғыту және айналдыруды жылдамырақ етеді.\n\nҮдету «Үдету ұзақтығы» параметрінде орнатылған уақытқа дейін жалғасады, содан кейін CPU қалыпты реттеуге оралады.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Жанасу кезінде үлкен ядроларға басымдық беру</string>
+    <string name="big_cores_touch_summary">Жанасу оқиғалары кезінде тапсырмаларды үлкенірек ядроларға ауыстыру</string>
+    <string name="big_cores_touch_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="big_cores_touch_footer">Қосылған кезде жоспарлаушы кез келген жиілікті арттырумен қатар, жанасу оқиғалары кезінде орындалып жатқан тапсырмаларды BIG және PRIME CPU ядроларына да ауыстырады.\n\n«Жанасу кезіндегі үдету» параметрімен бірге қолданғанда ең жақсы нәтиже береді. Экранмен әрекеттескен сәтте кезекте тұрған тапсырмалары бар қолданбаларда жанасуға жауап беру жылдамдығын жақсартады.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Үдету ұзақтығы</string>
+    <string name="boost_duration_summary">Жанасудан кейін CPU қанша уақыт үдетілген күйде қалатыны</string>
+    <string name="boost_duration_not_supported">Ағымдағы ядро қолдау көрсетпейді</string>
+    <string name="boost_duration_short">Қысқа — 40ms</string>
+    <string name="boost_duration_normal">Қалыпты — 80ms</string>
+    <string name="boost_duration_default">Әдепкі — 120ms (Ұсынылады)</string>
+    <string name="boost_duration_long">Ұзақ — 200ms</string>
+    <string name="boost_duration_footer">Жанасу оқиғасынан кейін CPU үдетілген жиілікте неше миллисекунд қалатынын басқарады.\n\n<b>Қысқа (40ms)</b> — Ең аз үдету. Батареяны үнемдейді, бірақ ауырлау қолданбалар үшін толық жауап беру циклін қамтымауы мүмкін.\n\n<b>Қалыпты (80ms)</b> — Көптеген UI әрекеттесулерін қамтитын жеңілірек нұсқа.\n\n<b>Әдепкі (120ms)</b> — Ядроның әдепкі мәні. Көптеген қолданбалар үшін толық UI жауап беру циклін қамтиды.\n\n<b>Ұзақ (200ms)</b> — Ұзартылған үдету. Кадрларды баяу көрсететін қолданбалар үшін пайдалы, бірақ жиі жанасу кезінде батарея шығынын айтарлықтай арттырады.\n\nБұл параметр тек «Жанасу кезіндегі үдету» қосулы болғанда ғана әсер етеді.\n\nҚайта іске қосылғаннан кейін автоматты түрде қайта қолданылады.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Әдепкі мәндерге қалпына келтіру</string>
+    <string name="reset_all_summary">Барлық «Өнімділік» және «Жанасу» параметрлерін әдепкі мәндеріне қалпына келтіру</string>
+    <string name="reset_all_dialog_title">Барлық параметрлерді қалпына келтіру керек пе?</string>
+    <string name="reset_all_dialog_message">Барлық «Өнімділік» және «Жанасу және енгізу» параметрлері әдепкі мәндерге қайтарылады. «Керек-жарақтар», «Дисплей» және «Батарея» параметрлеріне әсер етпейді.</string>
+    <string name="reset_all_confirm">Қалпына келтіру</string>
+    <string name="reset_all_done">Параметрлер әдепкі мәндерге қалпына келтірілді</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Алдын ала қарау</string>
+    <string name="image_preview_next_page_content_description">Келесі</string>
+    <string name="image_preview_previous_page_content_description">Алдыңғы</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Мәні: %s</string>
+    <string name="custom_seekbar_default_value">әдепкі бойынша</string>
+    <string name="custom_seekbar_default_value_to_set">Әдепкі мән: %s\nОрнату үшін ұзақ түртіңіз</string>
+    <string name="custom_seekbar_default_value_is_set">Әдепкі мән орнатылды</string>
+
 </resources>

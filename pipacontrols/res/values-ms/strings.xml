@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stilus tidak mengecas</string>
     <string name="pen_charge_not_charging_text">Stilus dilekatkan tetapi tidak mengecas. Cuba laraskan kedudukannya.</string>
 
+    <string name="pipa_controls_title">Kawalan Pipa</string>
+    <string name="pipa_controls_summary">Tetapan khusus peranti</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Aksesori</string>
+    <string name="pipa_category_display">Paparan</string>
+    <string name="pipa_category_performance">Prestasi</string>
+    <string name="pipa_category_touch">Sentuhan &amp; Input</string>
+    <string name="pipa_category_battery">Bateri</string>
+    <string name="pipa_category_reset">Tetap Semula</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Pengecasan Pintas</string>
+    <string name="bypass_charging_summary">Gantung input bateri untuk beroperasi terus daripada pengecas</string>
+    <string name="bypass_charging_status_on">Status: Aktif &#8212; Input bateri digantung</string>
+    <string name="bypass_charging_status_off">Status: Tidak aktif &#8212; Mengecas seperti biasa</string>
+    <string name="bypass_charging_not_supported">Pengecasan pintas tidak disokong oleh kernel semasa</string>
+    <string name="bypass_charging_footer">Apabila didayakan, kuasa mengalir terus daripada pengecas ke peranti, memintas bateri. Bateri tidak akan mengecas semasa ciri ini aktif.\n\nCiri ini ditetapkan semula secara automatik apabila but semula.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Kadar Segar Semula Setiap Apl</string>
+    <string name="refresh_summary">Tetapkan kadar segar semula maksimum untuk aplikasi tertentu</string>
+    <string name="refresh_default">Lalai</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Ketepuan Paparan</string>
+    <string name="saturation_summary">Kawal tahap ketepuan paparan</string>
+    <string name="saturation_footer_summary">Menukar mod warna dalam tetapan paparan akan mengatasi tahap ketepuan, dan memerlukan ia digunakan semula.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Keutamaan Apl Latar Depan</string>
+    <string name="app_priority_summary">Tingkatkan penjadualan CPU untuk apl aktif</string>
+    <string name="app_priority_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="app_priority_high_warning_inline">mungkin meningkatkan kadar penamatan apl latar belakang</string>
+    <string name="app_priority_footer">Meningkatkan keutamaan penjadualan CPU bagi apl yang sedang dipaparkan pada skrin dan, pada tahap yang lebih tinggi, tindanan apl latar depan.\n\n<b>Mati</b> — tiada rangsangan digunakan (lalai sistem).\n<b>Rendah</b> — rangsangan ringan untuk apl teratas sahaja.\n<b>Sederhana</b> — rangsangan sederhana untuk kedua-dua apl teratas dan apl latar depan.\n<b>Tinggi</b> — rangsangan kuat. Pada tahap ini, kernel mungkin menuntut semula memori daripada apl latar belakang dengan lebih cepat, yang boleh menyebabkan apl dimuat semula apabila anda bertukar kembali kepadanya.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Gabenor CPU</string>
+    <string name="cpu_governor_summary">Mengawal cara CPU menskalakan frekuensinya</string>
+    <string name="cpu_governor_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="cpu_governor_schedutil">Pintar — schedutil (Disyorkan)</string>
+    <string name="cpu_governor_performance">Prestasi — sentiasa frekuensi maksimum</string>
+    <string name="cpu_governor_powersave">Jimat Kuasa — sentiasa frekuensi minimum</string>
+    <string name="cpu_governor_footer"><b>Pintar (schedutil)</b> — Menskalakan frekuensi CPU berdasarkan beban penjadual sebenar. Keseimbangan terbaik antara prestasi dan bateri untuk kegunaan harian.\n\n<b>Prestasi</b> — Mengunci semua teras CPU pada frekuensi maksimum sepanjang masa. Prestasi paling konsisten tetapi menghabiskan bateri dengan lebih cepat dan lebih panas. Disyorkan untuk permainan berterusan.\n\n<b>Jimat Kuasa</b> — Mengunci semua teras pada frekuensi minimum. Mengurangkan penggunaan bateri dengan ketara tetapi membuatkan peranti terasa perlahan. Hanya berguna untuk tugasan yang sangat ringan.\n\nNota: Gabenor mungkin diatasi buat sementara waktu oleh sistem semasa pelancaran apl atau peristiwa sentuhan. Ini adalah normal.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Had Frekuensi CPU</string>
+    <string name="cpu_freq_cap_summary">Hadkan kelajuan maksimum teras CPU utama</string>
+    <string name="cpu_freq_cap_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="cpu_freq_cap_none">Tiada Had (Lalai)</string>
+    <string name="cpu_freq_cap_high">Tinggi — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Sederhana — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Rendah — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Mengehadkan kelajuan jam maksimum teras CPU PRIME (cpu7). Hanya teras teratas dihadkan — teras LITTLE dan BIG tidak terjejas.\n\nBerguna untuk mengurangkan suhu peranti dan penggunaan bateri semasa sesi permainan atau video yang panjang apabila prestasi puncak tidak diperlukan.\n\n<b>Amaran:</b> Menetapkan ini terlalu rendah akan menyebabkan penurunan prestasi yang ketara dalam apl dan permainan yang mencabar. Jika peranti terasa perlahan, naikkan had atau alih keluar sepenuhnya.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Gabenor GPU</string>
+    <string name="gpu_governor_summary">Mengawal cara Adreno GPU menskalakan frekuensinya</string>
+    <string name="gpu_governor_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="gpu_governor_adreno_tz">Pintar — msm-adreno-tz (Disyorkan)</string>
+    <string name="gpu_governor_performance">Prestasi — sentiasa frekuensi maksimum</string>
+    <string name="gpu_governor_powersave">Jimat Kuasa — sentiasa frekuensi minimum</string>
+    <string name="gpu_governor_simple_ondemand">Atas Permintaan — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Pintar (msm-adreno-tz)</b> — Gabenor GPU peka terma Qualcomm. Menskalakan frekuensi GPU secara pintar berdasarkan beban dan suhu. Terbaik untuk kegunaan harian dan permainan.\n\n<b>Prestasi</b> — Mengunci GPU pada frekuensi maksimum (670 MHz) sepanjang masa. Memberikan kadar bingkai paling konsisten tetapi meningkatkan haba dan penggunaan bateri. Terbaik untuk permainan berat yang mementingkan prestasi GPU yang stabil berbanding suhu.\n\n<b>Jimat Kuasa</b> — Mengunci GPU pada frekuensi minimum (305 MHz). Mengurangkan penggunaan bateri secara drastik tetapi membuatkan sebarang tugasan berat GPU terasa perlahan. Hanya sesuai untuk tugasan 2D yang ringkas.\n\n<b>Atas Permintaan</b> — Gabenor penskalaan frekuensi generik. Menaikkan frekuensi GPU dengan cepat apabila ada beban tetapi tanpa kepekaan terma msm-adreno-tz.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Had Frekuensi GPU</string>
+    <string name="gpu_freq_cap_summary">Hadkan kelajuan jam maksimum Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="gpu_freq_cap_none">Tiada Had — 670 MHz (Lalai)</string>
+    <string name="gpu_freq_cap_high">Tinggi — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Sederhana — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Seimbang — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Rendah — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Mengehadkan kelajuan jam maksimum Adreno GPU. Berguna untuk mengurangkan haba dan menstabilkan kadar bingkai semasa sesi permainan yang panjang — GPU yang dihadkan dan beroperasi secara konsisten pada frekuensi lebih rendah selalunya terasa lebih lancar berbanding yang dikekang secara tidak menentu di bawah tekanan terma.\n\n<b>Petua untuk permainan:</b> Cuba 490 MHz atau 525 MHz untuk keseimbangan baik antara kadar bingkai stabil dan suhu terkawal.\n\n<b>Amaran:</b> Menetapkan ini terlalu rendah akan menyebabkan penurunan bingkai yang ketara dan tersangkut-sangkut dalam permainan serta apl berat GPU. Jika grafik terasa perlahan atau tersekat-sekat, naikkan had.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Utamakan Teras Besar</string>
+    <string name="prefer_big_cores_summary">Tolak tugasan ke arah teras CPU yang lebih besar</string>
+    <string name="prefer_big_cores_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="prefer_big_cores_footer">Apabila didayakan, penjadual kernel menolak tugasan secara aktif ke arah teras CPU BIG dan PRIME yang lebih besar daripada membiarkannya berjalan pada teras LITTLE.\n\nIni meningkatkan prestasi berterusan dan mengurangkan kemungkinan apl aktif terasa perlahan, tetapi meningkatkan penggunaan kuasa kerana teras yang lebih besar menggunakan lebih banyak tenaga.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Kelajuan Migrasi Teras</string>
+    <string name="core_migration_summary">Mengawal sejauh mana kesediaan tugasan berpindah antara kluster CPU</string>
+    <string name="core_migration_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="core_migration_conservative">Konservatif</string>
+    <string name="core_migration_default">Lalai (Disyorkan)</string>
+    <string name="core_migration_aggressive">Agresif</string>
+    <string name="core_migration_footer"><b>Konservatif</b> — Tugasan kekal pada teras LITTLE lebih lama. Menjimatkan bateri tetapi mungkin terasa sedikit perlahan semasa lonjakan beban.\n\n<b>Lalai</b> — Ambang seimbang. Baik untuk kegunaan harian.\n\n<b>Agresif</b> — Tugasan berpindah ke teras BIG dan PRIME dengan lebih mudah. Meningkatkan responsif dan mengurangkan sangkut mikro tetapi meningkatkan penggunaan bateri, terutamanya daripada apl latar belakang.\n\n<b>Amaran:</b> Migrasi agresif boleh meningkatkan penggunaan bateri latar belakang dengan ketara.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Kelajuan Peningkatan CPU</string>
+    <string name="cpu_ramp_speed_summary">Seberapa cepat CPU bertindak balas terhadap lonjakan beban mengejut</string>
+    <string name="cpu_ramp_speed_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="cpu_ramp_speed_battery">Bateri</string>
+    <string name="cpu_ramp_speed_default">Lalai (Disyorkan)</string>
+    <string name="cpu_ramp_speed_responsive">Responsif</string>
+    <string name="cpu_ramp_speed_footer"><b>Bateri</b> — Sasaran hispeed yang lebih rendah. CPU meningkat dengan lebih perlahan dan menjimatkan kuasa. Mungkin terasa sedikit perlahan semasa lonjakan singkat seperti membuka apl.\n\n<b>Lalai</b> — Tetapan hispeed seimbang. Berfungsi dengan baik untuk kegunaan umum.\n\n<b>Responsif</b> — Sasaran hispeed yang lebih tinggi dan kadar penurunan yang lebih perlahan. CPU meningkat lebih cepat dan kekal tinggi lebih lama selepas lonjakan. Mengurangkan sangkut semasa interaksi pantas dan permainan dengan kos penggunaan kuasa yang sedikit lebih tinggi.\n\nHanya berkuat kuasa apabila Gabenor CPU ditetapkan kepada Pintar (schedutil).\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Rangsangan Sentuhan</string>
+    <string name="touch_boost_summary">Tingkatkan kelajuan CPU buat seketika apabila skrin disentuh</string>
+    <string name="touch_boost_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="touch_boost_footer">Apabila didayakan, CPU akan meningkat buat seketika ke frekuensi yang lebih tinggi setiap kali skrin disentuh. Ini menjadikan ketikan, leretan dan tatalan terasa lebih pantas dengan memastikan CPU bersedia mengendalikan input serta-merta.\n\nRangsangan berlangsung mengikut tempoh yang ditetapkan dalam Tempoh Rangsangan, kemudian CPU kembali kepada penskalaan biasa.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Utamakan Teras Besar semasa Sentuhan</string>
+    <string name="big_cores_touch_summary">Alihkan tugasan ke teras lebih besar semasa peristiwa sentuhan</string>
+    <string name="big_cores_touch_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="big_cores_touch_footer">Apabila didayakan, penjadual juga memindahkan tugasan yang sedang berjalan ke arah teras CPU BIG dan PRIME semasa peristiwa sentuhan, sebagai tambahan kepada sebarang rangsangan frekuensi.\n\nBerfungsi paling baik apabila digabungkan dengan Rangsangan Sentuhan. Meningkatkan responsif sentuhan dalam apl yang mempunyai kerja dalam baris gilir pada saat anda berinteraksi dengan skrin.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Tempoh Rangsangan</string>
+    <string name="boost_duration_summary">Berapa lama CPU kekal dirangsang selepas sentuhan</string>
+    <string name="boost_duration_not_supported">Tidak disokong oleh kernel semasa</string>
+    <string name="boost_duration_short">Pendek — 40ms</string>
+    <string name="boost_duration_normal">Biasa — 80ms</string>
+    <string name="boost_duration_default">Lalai — 120ms (Disyorkan)</string>
+    <string name="boost_duration_long">Panjang — 200ms</string>
+    <string name="boost_duration_footer">Mengawal berapa milisaat CPU kekal pada frekuensi yang dirangsang selepas peristiwa sentuhan.\n\n<b>Pendek (40ms)</b> — Rangsangan minimum. Menjimatkan bateri tetapi mungkin tidak meliputi keseluruhan kitaran tindak balas untuk apl yang lebih berat.\n\n<b>Biasa (80ms)</b> — Pilihan lebih ringan yang masih meliputi kebanyakan interaksi UI.\n\n<b>Lalai (120ms)</b> — Lalai kernel. Meliputi keseluruhan kitaran tindak balas UI untuk kebanyakan apl.\n\n<b>Panjang (200ms)</b> — Rangsangan lanjutan. Berguna untuk apl dengan pemaparan bingkai yang perlahan, tetapi meningkatkan penggunaan bateri dengan ketara dengan input sentuhan yang kerap.\n\nTetapan ini hanya berkuat kuasa apabila Rangsangan Sentuhan didayakan.\n\nDigunakan semula secara automatik selepas but semula.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Tetap semula kepada lalai</string>
+    <string name="reset_all_summary">Pulihkan semua tetapan Prestasi dan Sentuhan kepada nilai lalainya</string>
+    <string name="reset_all_dialog_title">Tetap semula semua tetapan?</string>
+    <string name="reset_all_dialog_message">Semua tetapan Prestasi dan Sentuhan &amp; Input akan dipulihkan kepada lalai. Tetapan Aksesori, Paparan dan Bateri tidak terjejas.</string>
+    <string name="reset_all_confirm">Tetap Semula</string>
+    <string name="reset_all_done">Tetapan dipulihkan kepada lalai</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Pratonton</string>
+    <string name="image_preview_next_page_content_description">Seterusnya</string>
+    <string name="image_preview_previous_page_content_description">Sebelumnya</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Nilai: %s</string>
+    <string name="custom_seekbar_default_value">secara lalai</string>
+    <string name="custom_seekbar_default_value_to_set">Nilai lalai: %s\nKetik lama untuk menetapkan</string>
+    <string name="custom_seekbar_default_value_is_set">Nilai lalai telah ditetapkan</string>
+
 </resources>

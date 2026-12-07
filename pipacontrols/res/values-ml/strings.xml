@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">സ്റ്റൈലസ് ചാർജ് ചെയ്യുന്നില്ല</string>
     <string name="pen_charge_not_charging_text">സ്റ്റൈലസ് ഘടിപ്പിച്ചിട്ടുണ്ടെങ്കിലും ചാർജ് ചെയ്യുന്നില്ല. അതിന്റെ സ്ഥാനം ക്രമീകരിക്കാൻ ശ്രമിക്കുക.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">ഉപകരണ-നിർദ്ദിഷ്ട ക്രമീകരണങ്ങൾ</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">ആക്‌സസറികൾ</string>
+    <string name="pipa_category_display">ഡിസ്പ്ലേ</string>
+    <string name="pipa_category_performance">പ്രകടനം</string>
+    <string name="pipa_category_touch">ടച്ച് &amp; ഇൻപുട്ട്</string>
+    <string name="pipa_category_battery">ബാറ്ററി</string>
+    <string name="pipa_category_reset">പുനഃസജ്ജമാക്കുക</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">ബൈപാസ് ചാർജിംഗ്</string>
+    <string name="bypass_charging_summary">ചാർജറിൽ നിന്ന് നേരിട്ട് പ്രവർത്തിക്കാൻ ബാറ്ററി ഇൻപുട്ട് താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="bypass_charging_status_on">നില: സജീവം &#8212; ബാറ്ററി ഇൻപുട്ട് താൽക്കാലികമായി നിർത്തി</string>
+    <string name="bypass_charging_status_off">നില: നിഷ്ക്രിയം &#8212; സാധാരണ പോലെ ചാർജ് ചെയ്യുന്നു</string>
+    <string name="bypass_charging_not_supported">നിലവിലെ കേർണൽ ബൈപാസ് ചാർജിംഗിനെ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="bypass_charging_footer">പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, പവർ ബാറ്ററിയെ മറികടന്ന് ചാർജറിൽ നിന്ന് നേരിട്ട് ഉപകരണത്തിലേക്ക് എത്തുന്നു. ഇത് സജീവമായിരിക്കുമ്പോൾ ബാറ്ററി ചാർജ് ആകില്ല.\n\nറീബൂട്ട് ചെയ്യുമ്പോൾ ഈ ഫീച്ചർ സ്വയമേവ പുനഃസജ്ജമാകും.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">ഓരോ ആപ്പിനുമുള്ള പുതുക്കൽ നിരക്ക്</string>
+    <string name="refresh_summary">ഒരു പ്രത്യേക ആപ്ലിക്കേഷനായി പരമാവധി പുതുക്കൽ നിരക്ക് സജ്ജമാക്കുക</string>
+    <string name="refresh_default">ഡിഫോൾട്ട്</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ഡിസ്പ്ലേ സാച്ചുറേഷൻ</string>
+    <string name="saturation_summary">ഡിസ്പ്ലേയുടെ സാച്ചുറേഷൻ നില നിയന്ത്രിക്കുക</string>
+    <string name="saturation_footer_summary">ഡിസ്പ്ലേ ക്രമീകരണങ്ങളിൽ കളർ മോഡ് മാറ്റുന്നത് സാച്ചുറേഷൻ നിലയെ അസാധുവാക്കും, അതിനാൽ അത് വീണ്ടും പ്രയോഗിക്കേണ്ടി വരും.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ഫോർഗ്രൗണ്ട് ആപ്പ് മുൻഗണന</string>
+    <string name="app_priority_summary">സജീവ ആപ്പിനായി CPU ഷെഡ്യൂളിംഗ് ബൂസ്റ്റ് ചെയ്യുക</string>
+    <string name="app_priority_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="app_priority_high_warning_inline">പശ്ചാത്തല ആപ്പുകൾ അടയ്ക്കപ്പെടാനുള്ള സാധ്യത വർദ്ധിപ്പിച്ചേക്കാം</string>
+    <string name="app_priority_footer">നിലവിൽ സ്ക്രീനിലുള്ള ആപ്പിന്റെയും, ഉയർന്ന തലങ്ങളിൽ ഫോർഗ്രൗണ്ട് ആപ്പ് സ്റ്റാക്കിന്റെയും CPU ഷെഡ്യൂളിംഗ് മുൻഗണന ഉയർത്തുന്നു.\n\n<b>ഓഫ്</b> — ബൂസ്റ്റ് ഇല്ല (സിസ്റ്റം ഡിഫോൾട്ട്).\n<b>കുറഞ്ഞത്</b> — മുകളിലുള്ള ആപ്പിന് മാത്രം നേരിയ ബൂസ്റ്റ്.\n<b>ഇടത്തരം</b> — മുകളിലുള്ള ആപ്പിനും ഫോർഗ്രൗണ്ട് ആപ്പുകൾക്കും മിതമായ ബൂസ്റ്റ്.\n<b>ഉയർന്നത്</b> — ശക്തമായ ബൂസ്റ്റ്. ഈ തലത്തിൽ കേർണൽ പശ്ചാത്തല ആപ്പുകളിൽ നിന്ന് മെമ്മറി വേഗത്തിൽ വീണ്ടെടുത്തേക്കാം, ഇത് നിങ്ങൾ അവയിലേക്ക് മടങ്ങുമ്പോൾ ആപ്പുകൾ വീണ്ടും ലോഡ് ചെയ്യാൻ കാരണമായേക്കാം.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU ഗവർണർ</string>
+    <string name="cpu_governor_summary">CPU അതിന്റെ ഫ്രീക്വൻസി എങ്ങനെ സ്കെയിൽ ചെയ്യുന്നുവെന്ന് നിയന്ത്രിക്കുന്നു</string>
+    <string name="cpu_governor_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="cpu_governor_schedutil">സ്മാർട്ട് — schedutil (ശുപാർശ ചെയ്യുന്നത്)</string>
+    <string name="cpu_governor_performance">പ്രകടനം — എപ്പോഴും പരമാവധി ഫ്രീക്വൻസി</string>
+    <string name="cpu_governor_powersave">പവർ സേവ് — എപ്പോഴും കുറഞ്ഞ ഫ്രീക്വൻസി</string>
+    <string name="cpu_governor_footer"><b>സ്മാർട്ട് (schedutil)</b> — യഥാർത്ഥ ഷെഡ്യൂളർ ലോഡിനെ അടിസ്ഥാനമാക്കി CPU ഫ്രീക്വൻസി ക്രമീകരിക്കുന്നു. ദൈനംദിന ഉപയോഗത്തിന് പ്രകടനത്തിന്റെയും ബാറ്ററിയുടെയും മികച്ച സന്തുലിതാവസ്ഥ.\n\n<b>പ്രകടനം</b> — എല്ലാ CPU കോറുകളും എല്ലായ്‌പ്പോഴും പരമാവധി ഫ്രീക്വൻസിയിൽ ലോക്ക് ചെയ്യുന്നു. ഏറ്റവും സ്ഥിരതയുള്ള പ്രകടനം നൽകുന്നു, പക്ഷേ ബാറ്ററി വേഗത്തിൽ തീരുകയും ഉപകരണം കൂടുതൽ ചൂടാകുകയും ചെയ്യും. തുടർച്ചയായ ഗെയിമിംഗിന് ശുപാർശ ചെയ്യുന്നു.\n\n<b>പവർ സേവ്</b> — എല്ലാ കോറുകളും കുറഞ്ഞ ഫ്രീക്വൻസിയിൽ ലോക്ക് ചെയ്യുന്നു. ബാറ്ററി ചെലവ് ഗണ്യമായി കുറയ്ക്കുന്നു, പക്ഷേ ഉപകരണം മന്ദഗതിയിലായതായി തോന്നാം. വളരെ ലളിതമായ ജോലികൾക്ക് മാത്രം അനുയോജ്യം.\n\nശ്രദ്ധിക്കുക: ആപ്പ് തുറക്കുമ്പോഴോ ടച്ച് ഇവന്റുകളിലോ സിസ്റ്റം താൽക്കാലികമായി ഗവർണറെ മറികടന്നേക്കാം. ഇത് സാധാരണമാണ്.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU ഫ്രീക്വൻസി പരിധി</string>
+    <string name="cpu_freq_cap_summary">പ്രധാന CPU കോറിന്റെ പരമാവധി വേഗത പരിമിതപ്പെടുത്തുക</string>
+    <string name="cpu_freq_cap_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="cpu_freq_cap_none">പരിധി ഇല്ല (ഡിഫോൾട്ട്)</string>
+    <string name="cpu_freq_cap_high">ഉയർന്നത് — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">ഇടത്തരം — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">കുറഞ്ഞത് — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU കോറിന്റെ (cpu7) പരമാവധി ക്ലോക്ക് വേഗത പരിമിതപ്പെടുത്തുന്നു. ഏറ്റവും മുകളിലുള്ള കോറിന് മാത്രമേ പരിധിയുള്ളൂ — LITTLE, BIG കോറുകളെ ബാധിക്കില്ല.\n\nപരമാവധി പ്രകടനം ആവശ്യമില്ലാത്ത ദീർഘമായ ഗെയിമിംഗ് അല്ലെങ്കിൽ വീഡിയോ സെഷനുകളിൽ ഉപകരണത്തിന്റെ താപനിലയും ബാറ്ററി ചെലവും കുറയ്ക്കാൻ ഇത് ഉപയോഗപ്രദമാണ്.\n\n<b>മുന്നറിയിപ്പ്:</b> ഇത് വളരെ താഴ്ത്തി വെക്കുന്നത് കനത്ത ആപ്പുകളിലും ഗെയിമുകളിലും പ്രകടനം കുറയാൻ കാരണമാകും. ഉപകരണം മന്ദഗതിയിലാണെന്ന് തോന്നിയാൽ പരിധി ഉയർത്തുകയോ പൂർണ്ണമായും നീക്കം ചെയ്യുകയോ ചെയ്യുക.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU ഗവർണർ</string>
+    <string name="gpu_governor_summary">Adreno GPU അതിന്റെ ഫ്രീക്വൻസി എങ്ങനെ സ്കെയിൽ ചെയ്യുന്നുവെന്ന് നിയന്ത്രിക്കുന്നു</string>
+    <string name="gpu_governor_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="gpu_governor_adreno_tz">സ്മാർട്ട് — msm-adreno-tz (ശുപാർശ ചെയ്യുന്നത്)</string>
+    <string name="gpu_governor_performance">പ്രകടനം — എപ്പോഴും പരമാവധി ഫ്രീക്വൻസി</string>
+    <string name="gpu_governor_powersave">പവർ സേവ് — എപ്പോഴും കുറഞ്ഞ ഫ്രീക്വൻസി</string>
+    <string name="gpu_governor_simple_ondemand">ഓൺ ഡിമാൻഡ് — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>സ്മാർട്ട് (msm-adreno-tz)</b> — Qualcomm-ന്റെ താപനിലാ അവബോധമുള്ള GPU ഗവർണർ. ലോഡും താപനിലയും അടിസ്ഥാനമാക്കി ബുദ്ധിപരമായി GPU ഫ്രീക്വൻസി ക്രമീകരിക്കുന്നു. ദൈനംദിന ഉപയോഗത്തിനും ഗെയിമിംഗിനും ഏറ്റവും മികച്ചത്.\n\n<b>പ്രകടനം</b> — GPU-യെ എല്ലായ്‌പ്പോഴും പരമാവധി ഫ്രീക്വൻസിയിൽ (670 MHz) ലോക്ക് ചെയ്യുന്നു. ഏറ്റവും സ്ഥിരതയുള്ള ഫ്രെയിം റേറ്റുകൾ നൽകുന്നു, പക്ഷേ ചൂടും ബാറ്ററി ചെലവും വർദ്ധിപ്പിക്കുന്നു. താപനിലയേക്കാൾ സ്ഥിരമായ GPU പ്രകടനം പ്രധാനമായ കനത്ത ഗെയിമുകൾക്ക് ഏറ്റവും മികച്ചത്.\n\n<b>പവർ സേവ്</b> — GPU-യെ കുറഞ്ഞ ഫ്രീക്വൻസിയിൽ (305 MHz) ലോക്ക് ചെയ്യുന്നു. ബാറ്ററി ചെലവ് ഗണ്യമായി കുറയ്ക്കുന്നു, പക്ഷേ GPU-തീവ്രമായ ജോലികൾ മന്ദഗതിയിലാക്കുന്നു. ലളിതമായ 2D ജോലികൾക്ക് മാത്രം അനുയോജ്യം.\n\n<b>ഓൺ ഡിമാൻഡ്</b> — ഒരു സാധാരണ ഫ്രീക്വൻസി സ്കെയിലിംഗ് ഗവർണർ. ലോഡ് വരുമ്പോൾ GPU ഫ്രീക്വൻസി വേഗത്തിൽ ഉയർത്തുന്നു, എന്നാൽ msm-adreno-tz-ന്റെ താപനിലാ നിയന്ത്രണം ഇതിനില്ല.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU ഫ്രീക്വൻസി പരിധി</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU-വിന്റെ പരമാവധി ക്ലോക്ക് വേഗത പരിമിതപ്പെടുത്തുക</string>
+    <string name="gpu_freq_cap_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="gpu_freq_cap_none">പരിധി ഇല്ല — 670 MHz (ഡിഫോൾട്ട്)</string>
+    <string name="gpu_freq_cap_high">ഉയർന്നത് — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">ഇടത്തരം — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">സന്തുലിതം — 490 MHz</string>
+    <string name="gpu_freq_cap_low">കുറഞ്ഞത് — 400 MHz</string>
+    <string name="gpu_freq_cap_min">ഏറ്റവും കുറഞ്ഞത് — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU-വിന്റെ പരമാവധി ക്ലോക്ക് വേഗത പരിമിതപ്പെടുത്തുന്നു. ദീർഘമായ ഗെയിമിംഗ് സെഷനുകളിൽ ചൂട് കുറയ്ക്കാനും ഫ്രെയിം റേറ്റുകൾ സ്ഥിരപ്പെടുത്താനും ഇത് സഹായിക്കുന്നു — താപ സമ്മർദ്ദത്തിൽ പ്രവചനാതീതമായി ത്രോട്ടിൽ ചെയ്യുന്നതിനേക്കാൾ താഴ്ന്ന ഫ്രീക്വൻസിയിൽ സ്ഥിരമായി പ്രവർത്തിക്കുന്ന GPU പലപ്പോഴും കൂടുതൽ സുഗമമായി അനുഭവപ്പെടും.\n\n<b>ഗെയിമിംഗിനുള്ള നുറുങ്ങ്:</b> സ്ഥിരമായ ഫ്രെയിം റേറ്റുകളുടെയും നിയന്ത്രിക്കാവുന്ന താപനിലയുടെയും നല്ല സന്തുലിതാവസ്ഥയ്ക്കായി 490 MHz അല്ലെങ്കിൽ 525 MHz പരീക്ഷിക്കുക.\n\n<b>മുന്നറിയിപ്പ്:</b> ഇത് വളരെ താഴ്ത്തി വെക്കുന്നത് GPU-തീവ്രമായ ഗെയിമുകളിലും ആപ്പുകളിലും ഫ്രെയിം ഡ്രോപ്പുകൾക്കും സ്റ്റട്ടറിംഗിനും കാരണമാകും. ഗ്രാഫിക്സ് മന്ദഗതിയിലോ തടസ്സപ്പെട്ടോ തോന്നിയാൽ പരിധി ഉയർത്തുക.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ബിഗ് കോറുകൾക്ക് മുൻഗണന നൽകുക</string>
+    <string name="prefer_big_cores_summary">ടാസ്കുകളെ വലിയ CPU കോറുകളിലേക്ക് മാറ്റുക</string>
+    <string name="prefer_big_cores_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="prefer_big_cores_footer">പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, കേർണൽ ഷെഡ്യൂളർ ടാസ്കുകളെ LITTLE കോറുകളിൽ പ്രവർത്തിപ്പിക്കാൻ അനുവദിക്കുന്നതിന് പകരം വലിയ BIG, PRIME CPU കോറുകളിലേക്ക് സജീവമായി മാറ്റുന്നു.\n\nഇത് തുടർച്ചയായ പ്രകടനം മെച്ചപ്പെടുത്തുകയും സജീവ ആപ്പ് മന്ദഗതിയിലാകാനുള്ള സാധ്യത കുറയ്ക്കുകയും ചെയ്യുന്നു, എന്നാൽ വലിയ കോറുകൾ കൂടുതൽ ഊർജ്ജം ഉപയോഗിക്കുന്നതിനാൽ പവർ ചെലവ് വർദ്ധിക്കുന്നു.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">കോർ മൈഗ്രേഷൻ വേഗത</string>
+    <string name="core_migration_summary">CPU ക്ലസ്റ്ററുകൾക്കിടയിൽ ടാസ്കുകൾ എത്ര വേഗത്തിൽ നീങ്ങുന്നുവെന്ന് നിയന്ത്രിക്കുന്നു</string>
+    <string name="core_migration_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="core_migration_conservative">കൺസർവേറ്റീവ്</string>
+    <string name="core_migration_default">ഡിഫോൾട്ട് (ശുപാർശ ചെയ്യുന്നത്)</string>
+    <string name="core_migration_aggressive">അഗ്രസീവ്</string>
+    <string name="core_migration_footer"><b>കൺസർവേറ്റീവ്</b> — ടാസ്കുകൾ LITTLE കോറുകളിൽ കൂടുതൽ നേരം നിലനിൽക്കും. ബാറ്ററി ലാഭിക്കുന്നു, പക്ഷേ പെട്ടെന്നുള്ള ലോഡുകളിൽ അല്പം വേഗത കുറഞ്ഞതായി തോന്നാം.\n\n<b>ഡിഫോൾട്ട്</b> — സന്തുലിതമായ പരിധികൾ. ദൈനംദിന ഉപയോഗത്തിന് മികച്ചത്.\n\n<b>അഗ്രസീവ്</b> — ടാസ്കുകൾ കൂടുതൽ വേഗത്തിൽ BIG, PRIME കോറുകളിലേക്ക് നീങ്ങുന്നു. പ്രതികരണശേഷി മെച്ചപ്പെടുത്തുകയും ചെറിയ തടസ്സങ്ങൾ കുറയ്ക്കുകയും ചെയ്യുന്നു, എന്നാൽ പ്രത്യേകിച്ച് പശ്ചാത്തല ആപ്പുകളിൽ നിന്ന് ബാറ്ററി ചെലവ് വർദ്ധിപ്പിക്കുന്നു.\n\n<b>മുന്നറിയിപ്പ്:</b> അഗ്രസീവ് മൈഗ്രേഷൻ പശ്ചാത്തല ബാറ്ററി ചെലവ് ഗണ്യമായി വർദ്ധിപ്പിച്ചേക്കാം.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU റാമ്പ് വേഗത</string>
+    <string name="cpu_ramp_speed_summary">പെട്ടെന്നുള്ള ലോഡ് വർദ്ധനവിനോട് CPU എത്ര വേഗത്തിൽ പ്രതികരിക്കുന്നു</string>
+    <string name="cpu_ramp_speed_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="cpu_ramp_speed_battery">ബാറ്ററി</string>
+    <string name="cpu_ramp_speed_default">ഡിഫോൾട്ട് (ശുപാർശ ചെയ്യുന്നത്)</string>
+    <string name="cpu_ramp_speed_responsive">റെസ്പോൺസീവ്</string>
+    <string name="cpu_ramp_speed_footer"><b>ബാറ്ററി</b> — താഴ്ന്ന hispeed ലക്ഷ്യങ്ങൾ. CPU കൂടുതൽ സാവധാനം വേഗത കൂട്ടുകയും പവർ ലാഭിക്കുകയും ചെയ്യുന്നു. ആപ്പുകൾ തുറക്കുന്നത് പോലുള്ള ചെറിയ പ്രവർത്തനങ്ങളിൽ അല്പം മന്ദഗതി അനുഭവപ്പെടാം.\n\n<b>ഡിഫോൾട്ട്</b> — സന്തുലിതമായ hispeed ക്രമീകരണങ്ങൾ. സാധാരണ ഉപയോഗത്തിന് നന്നായി പ്രവർത്തിക്കുന്നു.\n\n<b>റെസ്പോൺസീവ്</b> — ഉയർന്ന hispeed ലക്ഷ്യങ്ങളും സാവധാനത്തിലുള്ള ഡൗൺസ്കെയിൽ നിരക്കും. CPU വേഗത്തിൽ ഉയരുകയും ഒരു സ്പൈക്കിന് ശേഷം കൂടുതൽ നേരം ഉയർന്ന നിലയിൽ തുടരുകയും ചെയ്യുന്നു. അല്പം കൂടുതൽ പവർ ഉപയോഗിച്ച് വേഗത്തിലുള്ള ഇന്ററാക്ഷനുകളിലും ഗെയിമിംഗിലും തടസ്സങ്ങൾ കുറയ്ക്കുന്നു.\n\nCPU ഗവർണർ സ്മാർട്ട് (schedutil) ആയി സജ്ജീകരിക്കുമ്പോൾ മാത്രമേ ഇത് പ്രാബല്യത്തിൽ വരൂ.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ടച്ച് ബൂസ്റ്റ്</string>
+    <string name="touch_boost_summary">സ്ക്രീനിൽ സ്പർശിക്കുമ്പോൾ CPU വേഗത താൽക്കാലികമായി വർദ്ധിപ്പിക്കുക</string>
+    <string name="touch_boost_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="touch_boost_footer">പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, സ്ക്രീനിൽ സ്പർശിക്കുമ്പോഴെല്ലാം CPU താൽക്കാലികമായി ഉയർന്ന ഫ്രീക്വൻസിയിലേക്ക് ഉയരുന്നു. ഇൻപുട്ട് ഉടനടി കൈകാര്യം ചെയ്യാൻ CPU തയ്യാറാണെന്ന് ഉറപ്പാക്കുന്നതിലൂടെ ടാപ്പുകൾ, സ്വൈപ്പുകൾ, സ്ക്രോളിംഗ് എന്നിവ കൂടുതൽ വേഗതയുള്ളതാക്കുന്നു.\n\nബൂസ്റ്റ് ദൈർഘ്യത്തിൽ സജ്ജമാക്കിയ സമയത്തേക്ക് ബൂസ്റ്റ് നിലനിൽക്കും, തുടർന്ന് CPU സാധാരണ സ്കെയിലിംഗിലേക്ക് മടങ്ങുന്നു.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">സ്പർശനത്തിൽ ബിഗ് കോറുകൾക്ക് മുൻഗണന നൽകുക</string>
+    <string name="big_cores_touch_summary">ടച്ച് ഇവന്റുകളിൽ ടാസ്കുകളെ വലിയ കോറുകളിലേക്ക് മാറ്റുക</string>
+    <string name="big_cores_touch_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="big_cores_touch_footer">പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, ഏതൊരു ഫ്രീക്വൻസി ബൂസ്റ്റിനും പുറമെ, ടച്ച് ഇവന്റുകളിൽ പ്രവർത്തിക്കുന്ന ടാസ്കുകളെ ഷെഡ്യൂളർ BIG, PRIME CPU കോറുകളിലേക്ക് മാറ്റുന്നു.\n\nടച്ച് ബൂസ്റ്റിനൊപ്പം സംയോജിപ്പിക്കുമ്പോൾ ഇത് മികച്ച രീതിയിൽ പ്രവർത്തിക്കുന്നു. നിങ്ങൾ സ്ക്രീനുമായി ഇടപഴകുന്ന നിമിഷത്തിൽ ടാസ്കുകൾ ക്യൂവിലുള്ള ആപ്പുകളിൽ ടച്ച് പ്രതികരണശേഷി മെച്ചപ്പെടുത്തുന്നു.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ബൂസ്റ്റ് ദൈർഘ്യം</string>
+    <string name="boost_duration_summary">സ്പർശനത്തിന് ശേഷം CPU എത്ര നേരം ബൂസ്റ്റ് ചെയ്ത നിലയിൽ തുടരണം</string>
+    <string name="boost_duration_not_supported">നിലവിലെ കേർണൽ പിന്തുണയ്ക്കുന്നില്ല</string>
+    <string name="boost_duration_short">ഹ്രസ്വം — 40ms</string>
+    <string name="boost_duration_normal">സാധാരണം — 80ms</string>
+    <string name="boost_duration_default">ഡിഫോൾട്ട് — 120ms (ശുപാർശ ചെയ്യുന്നത്)</string>
+    <string name="boost_duration_long">ദീർഘം — 200ms</string>
+    <string name="boost_duration_footer">ഒരു ടച്ച് ഇവന്റിന് ശേഷം CPU എത്ര മില്ലിസെക്കൻഡ് ബൂസ്റ്റ് ചെയ്ത ഫ്രീക്വൻസിയിൽ തുടരണമെന്ന് നിയന്ത്രിക്കുന്നു.\n\n<b>ഹ്രസ്വം (40ms)</b> — ഏറ്റവും കുറഞ്ഞ ബൂസ്റ്റ്. ബാറ്ററി ലാഭിക്കുന്നു, പക്ഷേ കനത്ത ആപ്പുകളുടെ പൂർണ്ണ പ്രതികരണ ചക്രം ഉൾക്കൊള്ളാൻ കഴിഞ്ഞേക്കില്ല.\n\n<b>സാധാരണം (80ms)</b> — മിക്ക UI ഇന്ററാക്ഷനുകളെയും ഉൾക്കൊള്ളുന്ന ലളിതമായ ഒരു ഓപ്ഷൻ.\n\n<b>ഡിഫോൾട്ട് (120ms)</b> — കേർണൽ ഡിഫോൾട്ട്. മിക്ക ആപ്പുകളുടെയും പൂർണ്ണ UI പ്രതികരണ ചക്രം ഉൾക്കൊള്ളുന്നു.\n\n<b>ദീർഘം (200ms)</b> — നീട്ടിയ ബൂസ്റ്റ്. സാവധാനത്തിലുള്ള ഫ്രെയിം റെൻഡറിംഗ് ഉള്ള ആപ്പുകൾക്ക് ഉപയോഗപ്രദമാണ്, എന്നാൽ ഇടയ്ക്കിടെയുള്ള ടച്ച് ഇൻപുട്ടിൽ ബാറ്ററി ചെലവ് ഗണ്യമായി വർദ്ധിപ്പിക്കുന്നു.\n\nടച്ച് ബൂസ്റ്റ് പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ മാത്രമേ ഈ ക്രമീകരണം പ്രാബല്യത്തിൽ വരൂ.\n\nറീബൂട്ടിന് ശേഷം സ്വയമേവ വീണ്ടും പ്രയോഗിക്കും.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ഡിഫോൾട്ടുകളിലേക്ക് പുനഃസജ്ജമാക്കുക</string>
+    <string name="reset_all_summary">എല്ലാ പ്രകടന, ടച്ച് ക്രമീകരണങ്ങളും അവയുടെ ഡിഫോൾട്ട് മൂല്യങ്ങളിലേക്ക് പുനഃസ്ഥാപിക്കുക</string>
+    <string name="reset_all_dialog_title">എല്ലാ ക്രമീകരണങ്ങളും പുനഃസജ്ജമാക്കണോ?</string>
+    <string name="reset_all_dialog_message">എല്ലാ പ്രകടനം, ടച്ച് &amp; ഇൻപുട്ട് ക്രമീകരണങ്ങളും ഡിഫോൾട്ടുകളിലേക്ക് പുനഃസ്ഥാപിക്കപ്പെടും. ആക്‌സസറികൾ, ഡിസ്പ്ലേ, ബാറ്ററി ക്രമീകരണങ്ങളെ ഇത് ബാധിക്കില്ല.</string>
+    <string name="reset_all_confirm">പുനഃസജ്ജമാക്കുക</string>
+    <string name="reset_all_done">ക്രമീകരണങ്ങൾ ഡിഫോൾട്ടുകളിലേക്ക് പുനഃസ്ഥാപിച്ചു</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">പ്രിവ്യൂ</string>
+    <string name="image_preview_next_page_content_description">അടുത്തത്</string>
+    <string name="image_preview_previous_page_content_description">മുമ്പത്തേത്</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">മൂല്യം: %s</string>
+    <string name="custom_seekbar_default_value">ഡിഫോൾട്ടായി</string>
+    <string name="custom_seekbar_default_value_to_set">ഡിഫോൾട്ട് മൂല്യം: %s\nസജ്ജമാക്കാൻ ദീർഘനേരം ടാപ്പ് ചെയ്യുക</string>
+    <string name="custom_seekbar_default_value_is_set">ഡിഫോൾട്ട് മൂല്യം സജ്ജമാക്കിയിരിക്കുന്നു</string>
+
 </resources>

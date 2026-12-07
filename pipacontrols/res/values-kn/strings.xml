@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">ಸ್ಟೈಲಸ್ ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ</string>
     <string name="pen_charge_not_charging_text">ಸ್ಟೈಲಸ್ ಲಗತ್ತಿಸಲಾಗಿದೆ ಆದರೆ ಚಾರ್ಜ್ ಆಗುತ್ತಿಲ್ಲ. ಅದರ ಸ್ಥಾನವನ್ನು ಸರಿಹೊಂದಿಸಲು ಪ್ರಯತ್ನಿಸಿ.</string>
 
+    <string name="pipa_controls_title">Pipa ನಿಯಂತ್ರಣಗಳು</string>
+    <string name="pipa_controls_summary">ಸಾಧನ-ನಿರ್ದಿಷ್ಟ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">ಪರಿಕರಗಳು</string>
+    <string name="pipa_category_display">ಪ್ರದರ್ಶನ</string>
+    <string name="pipa_category_performance">ಕಾರ್ಯಕ್ಷಮತೆ</string>
+    <string name="pipa_category_touch">ಟಚ್ &amp; ಇನ್‌ಪುಟ್</string>
+    <string name="pipa_category_battery">ಬ್ಯಾಟರಿ</string>
+    <string name="pipa_category_reset">ಮರುಹೊಂದಿಸಿ</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್</string>
+    <string name="bypass_charging_summary">ಚಾರ್ಜರ್‌ನಿಂದ ನೇರವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಬ್ಯಾಟರಿ ಇನ್‌ಪುಟ್ ಅನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿ</string>
+    <string name="bypass_charging_status_on">ಸ್ಥಿತಿ: ಸಕ್ರಿಯ &#8212; ಬ್ಯಾಟರಿ ಇನ್‌ಪುಟ್ ಸ್ಥಗಿತಗೊಂಡಿದೆ</string>
+    <string name="bypass_charging_status_off">ಸ್ಥಿತಿ: ನಿಷ್ಕ್ರಿಯ &#8212; ಸಾಮಾನ್ಯವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="bypass_charging_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="bypass_charging_footer">ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಬ್ಯಾಟರಿಯನ್ನು ಬೈಪಾಸ್ ಮಾಡಿ ಚಾರ್ಜರ್‌ನಿಂದ ಸಾಧನಕ್ಕೆ ನೇರವಾಗಿ ವಿದ್ಯುತ್ ಹರಿಯುತ್ತದೆ. ಇದು ಸಕ್ರಿಯವಾಗಿರುವಾಗ ಬ್ಯಾಟರಿ ಚಾರ್ಜ್ ಆಗುವುದಿಲ್ಲ.\n\nಮರುಪ್ರಾರಂಭಿಸಿದಾಗ ಈ ವೈಶಿಷ್ಟ್ಯವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಹೊಂದಿಸಲ್ಪಡುತ್ತದೆ.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">ಆ್ಯಪ್‌ವಾರು ರಿಫ್ರೆಶ್ ದರ</string>
+    <string name="refresh_summary">ನಿರ್ದಿಷ್ಟ ಅಪ್ಲಿಕೇಶನ್‌ಗಾಗಿ ಗರಿಷ್ಠ ರಿಫ್ರೆಶ್ ದರವನ್ನು ಹೊಂದಿಸಿ</string>
+    <string name="refresh_default">ಡೀಫಾಲ್ಟ್</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ಪ್ರದರ್ಶನ ಸ್ಯಾಚುರೇಶನ್</string>
+    <string name="saturation_summary">ಪ್ರದರ್ಶನದ ಸ್ಯಾಚುರೇಶನ್ ಮಟ್ಟವನ್ನು ನಿಯಂತ್ರಿಸಿ</string>
+    <string name="saturation_footer_summary">ಪ್ರದರ್ಶನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬಣ್ಣದ ಮೋಡ್ ಅನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಸ್ಯಾಚುರೇಶನ್ ಮಟ್ಟವನ್ನು ಅತಿಕ್ರಮಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಅದನ್ನು ಮತ್ತೆ ಅನ್ವಯಿಸಬೇಕಾಗುತ್ತದೆ.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ಮುನ್ನೆಲೆ ಆ್ಯಪ್ ಆದ್ಯತೆ</string>
+    <string name="app_priority_summary">ಸಕ್ರಿಯ ಆ್ಯಪ್‌ಗಾಗಿ CPU ಶೆಡ್ಯೂಲಿಂಗ್ ಅನ್ನು ಬೂಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="app_priority_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="app_priority_high_warning_inline">ಹಿನ್ನೆಲೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚುವ ದರವನ್ನು ಹೆಚ್ಚಿಸಬಹುದು</string>
+    <string name="app_priority_footer">ಪ್ರಸ್ತುತ ಪರದೆಯ ಮೇಲಿರುವ ಆ್ಯಪ್ ಮತ್ತು ಹೆಚ್ಚಿನ ಮಟ್ಟಗಳಲ್ಲಿ ಮುನ್ನೆಲೆ ಆ್ಯಪ್ ಸ್ಟ್ಯಾಕ್‌ನ CPU ಶೆಡ್ಯೂಲಿಂಗ್ ಆದ್ಯತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.\n\n<b>ಆಫ್</b> — ಯಾವುದೇ ಬೂಸ್ಟ್ ಅನ್ವಯಿಸಲಾಗಿಲ್ಲ (ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್).\n<b>ಕಡಿಮೆ</b> — ಮೇಲ್ಭಾಗದ ಆ್ಯಪ್‌ಗೆ ಮಾತ್ರ ಸೌಮ್ಯ ಬೂಸ್ಟ್.\n<b>ಮಧ್ಯಮ</b> — ಮೇಲ್ಭಾಗದ ಆ್ಯಪ್ ಮತ್ತು ಮುನ್ನೆಲೆ ಆ್ಯಪ್‌ಗಳೆರಡಕ್ಕೂ ಮಧ್ಯಮ ಬೂಸ್ಟ್.\n<b>ಹೆಚ್ಚು</b> — ಬಲವಾದ ಬೂಸ್ಟ್. ಈ ಮಟ್ಟದಲ್ಲಿ ಕರ್ನಲ್ ಹಿನ್ನೆಲೆ ಆ್ಯಪ್‌ಗಳಿಂದ ಮೆಮೊರಿಯನ್ನು ಬೇಗನೆ ಮರುಪಡೆಯಬಹುದು, ಇದರಿಂದ ನೀವು ಅವುಗಳಿಗೆ ಹಿಂತಿರುಗಿದಾಗ ಆ್ಯಪ್‌ಗಳು ಮರುಲೋಡ್ ಆಗಬಹುದು.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU ಗವರ್ನರ್</string>
+    <string name="cpu_governor_summary">CPU ತನ್ನ ಆವರ್ತನವನ್ನು ಹೇಗೆ ಸ್ಕೇಲ್ ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ</string>
+    <string name="cpu_governor_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="cpu_governor_schedutil">ಸ್ಮಾರ್ಟ್ — schedutil (ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ)</string>
+    <string name="cpu_governor_performance">ಕಾರ್ಯಕ್ಷಮತೆ — ಯಾವಾಗಲೂ ಗರಿಷ್ಠ ಆವರ್ತನ</string>
+    <string name="cpu_governor_powersave">ವಿದ್ಯುತ್ ಉಳಿತಾಯ — ಯಾವಾಗಲೂ ಕನಿಷ್ಠ ಆವರ್ತನ</string>
+    <string name="cpu_governor_footer"><b>ಸ್ಮಾರ್ಟ್ (schedutil)</b> — ನಿಜವಾದ ಶೆಡ್ಯೂಲರ್ ಲೋಡ್ ಆಧಾರದ ಮೇಲೆ CPU ಆವರ್ತನವನ್ನು ಸ್ಕೇಲ್ ಮಾಡುತ್ತದೆ. ದೈನಂದಿನ ಬಳಕೆಗಾಗಿ ಕಾರ್ಯಕ್ಷಮತೆ ಮತ್ತು ಬ್ಯಾಟರಿಯ ಅತ್ಯುತ್ತಮ ಸಮತೋಲನ.\n\n<b>ಕಾರ್ಯಕ್ಷಮತೆ</b> — ಎಲ್ಲಾ CPU ಕೋರ್‌ಗಳನ್ನು ಯಾವಾಗಲೂ ಗರಿಷ್ಠ ಆವರ್ತನದಲ್ಲಿ ಲಾಕ್ ಮಾಡುತ್ತದೆ. ಅತ್ಯಂತ ಸ್ಥಿರವಾದ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ನೀಡುತ್ತದೆ ಆದರೆ ಬ್ಯಾಟರಿಯನ್ನು ವೇಗವಾಗಿ ಖಾಲಿ ಮಾಡುತ್ತದೆ ಮತ್ತು ಹೆಚ್ಚು ಬಿಸಿಯಾಗುತ್ತದೆ. ನಿರಂತರ ಗೇಮಿಂಗ್‌ಗೆ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.\n\n<b>ವಿದ್ಯುತ್ ಉಳಿತಾಯ</b> — ಎಲ್ಲಾ ಕೋರ್‌ಗಳನ್ನು ಕನಿಷ್ಠ ಆವರ್ತನದಲ್ಲಿ ಲಾಕ್ ಮಾಡುತ್ತದೆ. ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಆದರೆ ಸಾಧನವನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತದೆ. ಅತ್ಯಂತ ಹಗುರವಾದ ಕಾರ್ಯಗಳಿಗೆ ಮಾತ್ರ ಉಪಯುಕ್ತ.\n\nಗಮನಿಸಿ: ಆ್ಯಪ್ ಪ್ರಾರಂಭಿಸುವಾಗ ಅಥವಾ ಟಚ್ ಈವೆಂಟ್‌ಗಳ ಸಮಯದಲ್ಲಿ ಸಿಸ್ಟಮ್‌ನಿಂದ ಗವರ್ನರ್ ತಾತ್ಕಾಲಿಕವಾಗಿ ಅತಿಕ್ರಮಿಸಲ್ಪಡಬಹುದು. ಇದು ಸಾಮಾನ್ಯವಾಗಿದೆ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU ಆವರ್ತನ ಮಿತಿ</string>
+    <string name="cpu_freq_cap_summary">ಮುಖ್ಯ CPU ಕೋರ್‌ನ ಗರಿಷ್ಠ ವೇಗವನ್ನು ಮಿತಿಗೊಳಿಸಿ</string>
+    <string name="cpu_freq_cap_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="cpu_freq_cap_none">ಮಿತಿ ಇಲ್ಲ (ಡೀಫಾಲ್ಟ್)</string>
+    <string name="cpu_freq_cap_high">ಹೆಚ್ಚು — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">ಮಧ್ಯಮ — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">ಕಡಿಮೆ — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU ಕೋರ್ (cpu7) ನ ಗರಿಷ್ಠ ಕ್ಲಾಕ್ ವೇಗವನ್ನು ಮಿತಿಗೊಳಿಸುತ್ತದೆ. ಮೇಲ್ಭಾಗದ ಕೋರ್ ಮಾತ್ರ ಮಿತಿಯಲ್ಲಿದೆ — LITTLE ಮತ್ತು BIG ಕೋರ್‌ಗಳ ಮೇಲೆ ಯಾವುದೇ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.\n\nಗರಿಷ್ಠ ಕಾರ್ಯಕ್ಷಮತೆಯ ಅಗತ್ಯವಿಲ್ಲದ ದೀರ್ಘ ಗೇಮಿಂಗ್ ಅಥವಾ ವೀಡಿಯೊ ಅವಧಿಗಳಲ್ಲಿ ಸಾಧನದ ತಾಪಮಾನ ಮತ್ತು ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಉಪಯುಕ್ತ.\n\n<b>ಎಚ್ಚರಿಕೆ:</b> ಇದನ್ನು ತುಂಬಾ ಕಡಿಮೆ ಹೊಂದಿಸುವುದರಿಂದ ಭಾರೀ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಗೇಮ್‌ಗಳಲ್ಲಿ ಕಾರ್ಯಕ್ಷಮತೆಯ ಗಮನಾರ್ಹ ಕುಸಿತ ಉಂಟಾಗುತ್ತದೆ. ಸಾಧನವು ನಿಧಾನವೆನಿಸಿದರೆ, ಮಿತಿಯನ್ನು ಹೆಚ್ಚಿಸಿ ಅಥವಾ ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU ಗವರ್ನರ್</string>
+    <string name="gpu_governor_summary">Adreno GPU ತನ್ನ ಆವರ್ತನವನ್ನು ಹೇಗೆ ಸ್ಕೇಲ್ ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ</string>
+    <string name="gpu_governor_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="gpu_governor_adreno_tz">ಸ್ಮಾರ್ಟ್ — msm-adreno-tz (ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ)</string>
+    <string name="gpu_governor_performance">ಕಾರ್ಯಕ್ಷಮತೆ — ಯಾವಾಗಲೂ ಗರಿಷ್ಠ ಆವರ್ತನ</string>
+    <string name="gpu_governor_powersave">ವಿದ್ಯುತ್ ಉಳಿತಾಯ — ಯಾವಾಗಲೂ ಕನಿಷ್ಠ ಆವರ್ತನ</string>
+    <string name="gpu_governor_simple_ondemand">ಬೇಡಿಕೆ ಮೇರೆಗೆ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ಸ್ಮಾರ್ಟ್ (msm-adreno-tz)</b> — Qualcomm ನ ಉಷ್ಣ-ಸೂಕ್ಷ್ಮ GPU ಗವರ್ನರ್. ಲೋಡ್ ಮತ್ತು ತಾಪಮಾನದ ಆಧಾರದ ಮೇಲೆ GPU ಆವರ್ತನವನ್ನು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಸ್ಕೇಲ್ ಮಾಡುತ್ತದೆ. ದೈನಂದಿನ ಬಳಕೆ ಮತ್ತು ಗೇಮಿಂಗ್‌ಗೆ ಅತ್ಯುತ್ತಮ.\n\n<b>ಕಾರ್ಯಕ್ಷಮತೆ</b> — GPU ಅನ್ನು ಯಾವಾಗಲೂ ಗರಿಷ್ಠ ಆವರ್ತನದಲ್ಲಿ (670 MHz) ಲಾಕ್ ಮಾಡುತ್ತದೆ. ಅತ್ಯಂತ ಸ್ಥಿರವಾದ ಫ್ರೇಮ್ ದರಗಳನ್ನು ನೀಡುತ್ತದೆ ಆದರೆ ಶಾಖ ಮತ್ತು ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ. ತಾಪಮಾನಕ್ಕಿಂತ ಸ್ಥಿರವಾದ GPU ಕಾರ್ಯಕ್ಷಮತೆ ಮುಖ್ಯವಾಗಿರುವ ಭಾರೀ ಗೇಮ್‌ಗಳಿಗೆ ಅತ್ಯುತ್ತಮ.\n\n<b>ವಿದ್ಯುತ್ ಉಳಿತಾಯ</b> — GPU ಅನ್ನು ಕನಿಷ್ಠ ಆವರ್ತನದಲ್ಲಿ (305 MHz) ಲಾಕ್ ಮಾಡುತ್ತದೆ. ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ತೀವ್ರವಾಗಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಆದರೆ GPU-ಭಾರೀ ಕಾರ್ಯಗಳನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತದೆ. ಸರಳ 2D ಕಾರ್ಯಗಳಿಗೆ ಮಾತ್ರ ಸೂಕ್ತ.\n\n<b>ಬೇಡಿಕೆ ಮೇರೆಗೆ</b> — ಸಾಮಾನ್ಯ ಆವರ್ತನ ಸ್ಕೇಲಿಂಗ್ ಗವರ್ನರ್. ಲೋಡ್ ಆದಾಗ GPU ಆವರ್ತನವನ್ನು ತ್ವರಿತವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ ಆದರೆ msm-adreno-tz ನಂತಹ ಉಷ್ಣ-ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಹೊಂದಿರುವುದಿಲ್ಲ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU ಆವರ್ತನ ಮಿತಿ</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU ನ ಗರಿಷ್ಠ ಕ್ಲಾಕ್ ವೇಗವನ್ನು ಮಿತಿಗೊಳಿಸಿ</string>
+    <string name="gpu_freq_cap_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="gpu_freq_cap_none">ಮಿತಿ ಇಲ್ಲ — 670 MHz (ಡೀಫಾಲ್ಟ್)</string>
+    <string name="gpu_freq_cap_high">ಹೆಚ್ಚು — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">ಮಧ್ಯಮ — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">ಸಮತೋಲಿತ — 490 MHz</string>
+    <string name="gpu_freq_cap_low">ಕಡಿಮೆ — 400 MHz</string>
+    <string name="gpu_freq_cap_min">ಕನಿಷ್ಠ — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU ನ ಗರಿಷ್ಠ ಕ್ಲಾಕ್ ವೇಗವನ್ನು ಮಿತಿಗೊಳಿಸುತ್ತದೆ. ದೀರ್ಘ ಗೇಮಿಂಗ್ ಅವಧಿಗಳಲ್ಲಿ ಶಾಖವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಫ್ರೇಮ್ ದರಗಳನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ಉಪಯುಕ್ತ — ಉಷ್ಣ ಒತ್ತಡದಲ್ಲಿ ಅನಿರೀಕ್ಷಿತವಾಗಿ ನಿಧಾನಗೊಳ್ಳುವ GPU ಗಿಂತ ಕಡಿಮೆ ಆವರ್ತನದಲ್ಲಿ ಸ್ಥಿರವಾಗಿ ಚಲಿಸುವ ಮಿತಿಗೊಳಿಸಿದ GPU ಹೆಚ್ಚಾಗಿ ಸುಗಮವಾಗಿರುತ್ತದೆ.\n\n<b>ಗೇಮಿಂಗ್ ಸಲಹೆ:</b> ಸ್ಥಿರವಾದ ಫ್ರೇಮ್ ದರಗಳು ಮತ್ತು ನಿಯಂತ್ರಿಸಬಹುದಾದ ತಾಪಮಾನದ ಉತ್ತಮ ಸಮತೋಲನಕ್ಕಾಗಿ 490 MHz ಅಥವಾ 525 MHz ಅನ್ನು ಪ್ರಯತ್ನಿಸಿ.\n\n<b>ಎಚ್ಚರಿಕೆ:</b> ಇದನ್ನು ತುಂಬಾ ಕಡಿಮೆ ಹೊಂದಿಸುವುದರಿಂದ GPU-ಭಾರೀ ಗೇಮ್‌ಗಳು ಮತ್ತು ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಗೋಚರಿಸುವ ಫ್ರೇಮ್ ಡ್ರಾಪ್‌ಗಳು ಮತ್ತು ತೊದಲುವಿಕೆ ಉಂಟಾಗುತ್ತದೆ. ಗ್ರಾಫಿಕ್ಸ್ ನಿಧಾನ ಅಥವಾ ಅಸ್ಥಿರವೆನಿಸಿದರೆ, ಮಿತಿಯನ್ನು ಹೆಚ್ಚಿಸಿ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ದೊಡ್ಡ ಕೋರ್‌ಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಿ</string>
+    <string name="prefer_big_cores_summary">ಕಾರ್ಯಗಳನ್ನು ದೊಡ್ಡ CPU ಕೋರ್‌ಗಳತ್ತ ಕಳುಹಿಸಿ</string>
+    <string name="prefer_big_cores_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="prefer_big_cores_footer">ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಕರ್ನಲ್ ಶೆಡ್ಯೂಲರ್ ಕಾರ್ಯಗಳನ್ನು LITTLE ಕೋರ್‌ಗಳಲ್ಲಿ ಚಲಿಸುವ ಬದಲು ದೊಡ್ಡ BIG ಮತ್ತು PRIME CPU ಕೋರ್‌ಗಳತ್ತ ಸಕ್ರಿಯವಾಗಿ ಕಳುಹಿಸುತ್ತದೆ.\n\nಇದು ನಿರಂತರ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ ಮತ್ತು ಸಕ್ರಿಯ ಆ್ಯಪ್ ನಿಧಾನವಾಗುವ ಸಾಧ್ಯತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ, ಆದರೆ ದೊಡ್ಡ ಕೋರ್‌ಗಳು ಹೆಚ್ಚು ಶಕ್ತಿಯನ್ನು ಬಳಸುವುದರಿಂದ ವಿದ್ಯುತ್ ಬಳಕೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">ಕೋರ್ ವಲಸೆ ವೇಗ</string>
+    <string name="core_migration_summary">CPU ಕ್ಲಸ್ಟರ್‌ಗಳ ನಡುವೆ ಕಾರ್ಯಗಳು ಎಷ್ಟು ವೇಗವಾಗಿ ಚಲಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ</string>
+    <string name="core_migration_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="core_migration_conservative">ಸಂರಕ್ಷಣಾತ್ಮಕ</string>
+    <string name="core_migration_default">ಡೀಫಾಲ್ಟ್ (ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ)</string>
+    <string name="core_migration_aggressive">ತೀವ್ರ</string>
+    <string name="core_migration_footer"><b>ಸಂರಕ್ಷಣಾತ್ಮಕ</b> — ಕಾರ್ಯಗಳು LITTLE ಕೋರ್‌ಗಳಲ್ಲಿ ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯುತ್ತವೆ. ಬ್ಯಾಟರಿಯನ್ನು ಉಳಿಸುತ್ತದೆ ಆದರೆ ಹಠಾತ್ ಲೋಡ್ ಸಮಯದಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವೆನಿಸಬಹುದು.\n\n<b>ಡೀಫಾಲ್ಟ್</b> — ಸಮತೋಲಿತ ಮಿತಿಗಳು. ದೈನಂದಿನ ಬಳಕೆಗೆ ಉತ್ತಮ.\n\n<b>ತೀವ್ರ</b> — ಕಾರ್ಯಗಳು BIG ಮತ್ತು PRIME ಕೋರ್‌ಗಳಿಗೆ ಹೆಚ್ಚು ಸುಲಭವಾಗಿ ಚಲಿಸುತ್ತವೆ. ಪ್ರತಿಕ್ರಿಯಾಶೀಲತೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ ಮತ್ತು ಸಣ್ಣ ತಡೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಆದರೆ ವಿಶೇಷವಾಗಿ ಹಿನ್ನೆಲೆ ಆ್ಯಪ್‌ಗಳಿಂದ ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.\n\n<b>ಎಚ್ಚರಿಕೆ:</b> ತೀವ್ರ ವಲಸೆಯು ಹಿನ್ನೆಲೆ ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಹೆಚ್ಚಿಸಬಹುದು.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU ರ‍್ಯಾಂಪ್ ವೇಗ</string>
+    <string name="cpu_ramp_speed_summary">ಹಠಾತ್ ಲೋಡ್ ಹೆಚ್ಚಳಕ್ಕೆ CPU ಎಷ್ಟು ವೇಗವಾಗಿ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ</string>
+    <string name="cpu_ramp_speed_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="cpu_ramp_speed_battery">ಬ್ಯಾಟರಿ</string>
+    <string name="cpu_ramp_speed_default">ಡೀಫಾಲ್ಟ್ (ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ)</string>
+    <string name="cpu_ramp_speed_responsive">ವೇಗದ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="cpu_ramp_speed_footer"><b>ಬ್ಯಾಟರಿ</b> — ಕಡಿಮೆ hispeed ಗುರಿಗಳು. CPU ಹೆಚ್ಚು ನಿಧಾನವಾಗಿ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಮತ್ತು ವಿದ್ಯುತ್ ಉಳಿಸುತ್ತದೆ. ಆ್ಯಪ್‌ಗಳನ್ನು ತೆರೆಯುವಂತಹ ಸಣ್ಣ ಅವಧಿಗಳಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವೆನಿಸಬಹುದು.\n\n<b>ಡೀಫಾಲ್ಟ್</b> — ಸಮತೋಲಿತ hispeed ಸೆಟ್ಟಿಂಗ್‌ಗಳು. ಸಾಮಾನ್ಯ ಬಳಕೆಗೆ ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.\n\n<b>ವೇಗದ ಪ್ರತಿಕ್ರಿಯೆ</b> — ಹೆಚ್ಚಿನ hispeed ಗುರಿಗಳು ಮತ್ತು ನಿಧಾನವಾದ ಇಳಿಕೆ ದರ. CPU ವೇಗವಾಗಿ ಏರುತ್ತದೆ ಮತ್ತು ಹಠಾತ್ ಲೋಡ್ ನಂತರ ಹೆಚ್ಚು ಕಾಲ ಹೆಚ್ಚಿನ ವೇಗದಲ್ಲಿರುತ್ತದೆ. ಸ್ವಲ್ಪ ಹೆಚ್ಚು ವಿದ್ಯುತ್ ಬಳಕೆಯ ವೆಚ್ಚದಲ್ಲಿ ವೇಗದ ಸಂವಹನ ಮತ್ತು ಗೇಮಿಂಗ್ ಸಮಯದಲ್ಲಿ ತಡೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.\n\nCPU ಗವರ್ನರ್ ಅನ್ನು ಸ್ಮಾರ್ಟ್ (schedutil) ಗೆ ಹೊಂದಿಸಿದಾಗ ಮಾತ್ರ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ಟಚ್ ಬೂಸ್ಟ್</string>
+    <string name="touch_boost_summary">ಪರದೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿದಾಗ CPU ವೇಗವನ್ನು ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಹೆಚ್ಚಿಸಿ</string>
+    <string name="touch_boost_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="touch_boost_footer">ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಪರದೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿದಾಗಲೆಲ್ಲಾ CPU ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಹೆಚ್ಚಿನ ಆವರ್ತನಕ್ಕೆ ಏರುತ್ತದೆ. ಇನ್‌ಪುಟ್ ಅನ್ನು ತಕ್ಷಣವೇ ನಿರ್ವಹಿಸಲು CPU ಸಿದ್ಧವಾಗಿದೆ ಎಂದು ಖಚಿತಪಡಿಸುವ ಮೂಲಕ ಇದು ಟ್ಯಾಪ್‌ಗಳು, ಸ್ವೈಪ್‌ಗಳು ಮತ್ತು ಸ್ಕ್ರೋಲಿಂಗ್ ಅನ್ನು ಚುರುಕಾಗಿಸುತ್ತದೆ.\n\nಬೂಸ್ಟ್ ಅವಧಿಯಲ್ಲಿ ಹೊಂದಿಸಲಾದ ಸಮಯದವರೆಗೆ ಬೂಸ್ಟ್ ಇರುತ್ತದೆ, ನಂತರ CPU ಸಾಮಾನ್ಯ ಸ್ಕೇಲಿಂಗ್‌ಗೆ ಮರಳುತ್ತದೆ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ಸ್ಪರ್ಶದ ಸಮಯದಲ್ಲಿ ದೊಡ್ಡ ಕೋರ್‌ಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಿ</string>
+    <string name="big_cores_touch_summary">ಟಚ್ ಈವೆಂಟ್‌ಗಳ ಸಮಯದಲ್ಲಿ ಕಾರ್ಯಗಳನ್ನು ದೊಡ್ಡ ಕೋರ್‌ಗಳಿಗೆ ವರ್ಗಾಯಿಸಿ</string>
+    <string name="big_cores_touch_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="big_cores_touch_footer">ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಯಾವುದೇ ಆವರ್ತನ ಬೂಸ್ಟ್ ಜೊತೆಗೆ, ಟಚ್ ಈವೆಂಟ್‌ಗಳ ಸಮಯದಲ್ಲಿ ಶೆಡ್ಯೂಲರ್ ಚಾಲನೆಯಲ್ಲಿರುವ ಕಾರ್ಯಗಳನ್ನು BIG ಮತ್ತು PRIME CPU ಕೋರ್‌ಗಳತ್ತ ವರ್ಗಾಯಿಸುತ್ತದೆ.\n\nಟಚ್ ಬೂಸ್ಟ್ ಜೊತೆಗೆ ಸಂಯೋಜಿಸಿದಾಗ ಅತ್ಯುತ್ತಮವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನೀವು ಪರದೆಯೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸುವ ಕ್ಷಣದಲ್ಲಿ ಕೆಲಸವು ಸರತಿಯಲ್ಲಿರುವ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಟಚ್ ಪ್ರತಿಕ್ರಿಯಾಶೀಲತೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ಬೂಸ್ಟ್ ಅವಧಿ</string>
+    <string name="boost_duration_summary">ಸ್ಪರ್ಶದ ನಂತರ CPU ಎಷ್ಟು ಸಮಯ ಬೂಸ್ಟ್ ಆಗಿರುತ್ತದೆ</string>
+    <string name="boost_duration_not_supported">ಪ್ರಸ್ತುತ ಕರ್ನಲ್‌ನಿಂದ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="boost_duration_short">ಕಡಿಮೆ — 40ms</string>
+    <string name="boost_duration_normal">ಸಾಮಾನ್ಯ — 80ms</string>
+    <string name="boost_duration_default">ಡೀಫಾಲ್ಟ್ — 120ms (ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ)</string>
+    <string name="boost_duration_long">ದೀರ್ಘ — 200ms</string>
+    <string name="boost_duration_footer">ಟಚ್ ಈವೆಂಟ್ ನಂತರ CPU ಎಷ್ಟು ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳವರೆಗೆ ಬೂಸ್ಟ್ ಆವರ್ತನದಲ್ಲಿ ಇರುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.\n\n<b>ಕಡಿಮೆ (40ms)</b> — ಕನಿಷ್ಠ ಬೂಸ್ಟ್. ಬ್ಯಾಟರಿಯನ್ನು ಉಳಿಸುತ್ತದೆ ಆದರೆ ಭಾರೀ ಆ್ಯಪ್‌ಗಳ ಪೂರ್ಣ ಪ್ರತಿಕ್ರಿಯೆ ಚಕ್ರವನ್ನು ಒಳಗೊಳ್ಳದಿರಬಹುದು.\n\n<b>ಸಾಮಾನ್ಯ (80ms)</b> — ಹೆಚ್ಚಿನ UI ಸಂವಹನಗಳನ್ನು ಒಳಗೊಳ್ಳುವ ಹಗುರವಾದ ಆಯ್ಕೆ.\n\n<b>ಡೀಫಾಲ್ಟ್ (120ms)</b> — ಕರ್ನಲ್ ಡೀಫಾಲ್ಟ್. ಹೆಚ್ಚಿನ ಆ್ಯಪ್‌ಗಳ ಪೂರ್ಣ UI ಪ್ರತಿಕ್ರಿಯೆ ಚಕ್ರವನ್ನು ಒಳಗೊಳ್ಳುತ್ತದೆ.\n\n<b>ದೀರ್ಘ (200ms)</b> — ವಿಸ್ತೃತ ಬೂಸ್ಟ್. ನಿಧಾನ ಫ್ರೇಮ್ ರೆಂಡರಿಂಗ್ ಹೊಂದಿರುವ ಆ್ಯಪ್‌ಗಳಿಗೆ ಉಪಯುಕ್ತ, ಆದರೆ ಆಗಾಗ್ಗೆ ಟಚ್ ಇನ್‌ಪುಟ್ ಇದ್ದಾಗ ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ.\n\nಟಚ್ ಬೂಸ್ಟ್ ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ ಮಾತ್ರ ಈ ಸೆಟ್ಟಿಂಗ್ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ.\n\nಮರುಪ್ರಾರಂಭದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಅನ್ವಯಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ಡೀಫಾಲ್ಟ್‌ಗಳಿಗೆ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="reset_all_summary">ಎಲ್ಲಾ ಕಾರ್ಯಕ್ಷಮತೆ ಮತ್ತು ಟಚ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅವುಗಳ ಡೀಫಾಲ್ಟ್ ಮೌಲ್ಯಗಳಿಗೆ ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="reset_all_dialog_title">ಎಲ್ಲಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಹೊಂದಿಸುವುದೇ?</string>
+    <string name="reset_all_dialog_message">ಎಲ್ಲಾ ಕಾರ್ಯಕ್ಷಮತೆ ಮತ್ತು ಟಚ್ &amp; ಇನ್‌ಪುಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಡೀಫಾಲ್ಟ್‌ಗಳಿಗೆ ಮರುಸ್ಥಾಪಿಸಲಾಗುತ್ತದೆ. ಪರಿಕರಗಳು, ಪ್ರದರ್ಶನ ಮತ್ತು ಬ್ಯಾಟರಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಮೇಲೆ ಯಾವುದೇ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.</string>
+    <string name="reset_all_confirm">ಮರುಹೊಂದಿಸಿ</string>
+    <string name="reset_all_done">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಡೀಫಾಲ್ಟ್‌ಗಳಿಗೆ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">ಮುನ್ನೋಟ</string>
+    <string name="image_preview_next_page_content_description">ಮುಂದಿನದು</string>
+    <string name="image_preview_previous_page_content_description">ಹಿಂದಿನದು</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">ಮೌಲ್ಯ: %s</string>
+    <string name="custom_seekbar_default_value">ಡೀಫಾಲ್ಟ್ ಆಗಿ</string>
+    <string name="custom_seekbar_default_value_to_set">ಡೀಫಾಲ್ಟ್ ಮೌಲ್ಯ: %s\nಹೊಂದಿಸಲು ದೀರ್ಘವಾಗಿ ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="custom_seekbar_default_value_is_set">ಡೀಫಾಲ್ಟ್ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ</string>
+
 </resources>

@@ -76,4 +76,151 @@
     <string name="pen_charge_not_charging_title">Stylus tidak mengisi daya</string>
     <string name="pen_charge_not_charging_text">Stylus terpasang tetapi tidak mengisi daya. Coba sesuaikan posisinya.</string>
 
+
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Pengaturan khusus perangkat</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Aksesori</string>
+    <string name="pipa_category_display">Tampilan</string>
+    <string name="pipa_category_performance">Performa</string>
+    <string name="pipa_category_touch">Sentuhan &amp; Input</string>
+    <string name="pipa_category_battery">Baterai</string>
+    <string name="pipa_category_reset">Setel ulang</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass Charging</string>
+    <string name="bypass_charging_summary">Tangguhkan input baterai untuk beroperasi langsung dari pengisi daya</string>
+    <string name="bypass_charging_status_on">Status: Aktif &#8212; Input baterai ditangguhkan</string>
+    <string name="bypass_charging_status_off">Status: Tidak aktif &#8212; Mengisi daya secara normal</string>
+    <string name="bypass_charging_not_supported">Bypass charging tidak didukung oleh kernel saat ini</string>
+    <string name="bypass_charging_footer">Saat diaktifkan, daya mengalir langsung dari pengisi daya ke perangkat, melewati baterai. Baterai tidak akan terisi daya saat fitur ini aktif.\n\nFitur ini disetel ulang secara otomatis saat mulai ulang.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Kecepatan Penyegaran Per Aplikasi</string>
+    <string name="refresh_summary">Atur kecepatan penyegaran maksimum untuk aplikasi tertentu</string>
+    <string name="refresh_default">Default</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturasi Tampilan</string>
+    <string name="saturation_summary">Kontrol tingkat saturasi tampilan</string>
+    <string name="saturation_footer_summary">Mengubah mode warna di pengaturan tampilan akan menimpa tingkat saturasi, sehingga perlu diterapkan kembali.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioritas Aplikasi Latar Depan</string>
+    <string name="app_priority_summary">Tingkatkan penjadwalan CPU untuk aplikasi yang aktif</string>
+    <string name="app_priority_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="app_priority_high_warning_inline">dapat meningkatkan tingkat penghentian aplikasi latar belakang</string>
+    <string name="app_priority_footer">Meningkatkan prioritas penjadwalan CPU untuk aplikasi yang sedang tampil di layar dan, pada tingkat yang lebih tinggi, tumpukan aplikasi latar depan.\n\n<b>Mati</b> — tidak ada peningkatan yang diterapkan (default sistem).\n<b>Rendah</b> — peningkatan ringan hanya untuk aplikasi teratas.\n<b>Sedang</b> — peningkatan sedang untuk aplikasi teratas dan aplikasi latar depan.\n<b>Tinggi</b> — peningkatan kuat. Pada tingkat ini, kernel dapat mengambil kembali memori dari aplikasi latar belakang lebih cepat, yang dapat menyebabkan aplikasi dimuat ulang saat Anda beralih kembali ke aplikasi tersebut.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Governor CPU</string>
+    <string name="cpu_governor_summary">Mengontrol cara CPU menskalakan frekuensinya</string>
+    <string name="cpu_governor_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="cpu_governor_schedutil">Pintar — schedutil (Direkomendasikan)</string>
+    <string name="cpu_governor_performance">Performa — selalu frekuensi maks</string>
+    <string name="cpu_governor_powersave">Hemat Daya — selalu frekuensi min</string>
+    <string name="cpu_governor_footer"><b>Pintar (schedutil)</b> — Menskalakan frekuensi CPU berdasarkan beban penjadwal aktual. Keseimbangan terbaik antara performa dan baterai untuk penggunaan sehari-hari.\n\n<b>Performa</b> — Mengunci semua inti CPU pada frekuensi maksimum setiap saat. Performa paling konsisten tetapi menguras baterai lebih cepat dan lebih panas. Direkomendasikan untuk bermain game berkelanjutan.\n\n<b>Hemat Daya</b> — Mengunci semua inti pada frekuensi minimum. Mengurangi pengurasan baterai secara signifikan tetapi membuat perangkat terasa lambat. Hanya berguna untuk tugas yang sangat ringan.\n\nCatatan: Governor dapat ditimpa sementara oleh sistem saat peluncuran aplikasi atau peristiwa sentuhan. Ini normal.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Batas Frekuensi CPU</string>
+    <string name="cpu_freq_cap_summary">Batasi kecepatan maksimum inti CPU utama</string>
+    <string name="cpu_freq_cap_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="cpu_freq_cap_none">Tanpa Batas (Default)</string>
+    <string name="cpu_freq_cap_high">Tinggi — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Sedang — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Rendah — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Membatasi kecepatan clock maksimum inti CPU PRIME (cpu7). Hanya inti teratas yang dibatasi — inti LITTLE dan BIG tidak terpengaruh.\n\nBerguna untuk mengurangi suhu perangkat dan pengurasan baterai selama sesi bermain game atau video yang lama saat performa puncak tidak diperlukan.\n\n<b>Peringatan:</b> Mengatur ini terlalu rendah akan menyebabkan penurunan performa yang terasa di aplikasi dan game yang berat. Jika perangkat terasa lambat, naikkan batas atau hapus sepenuhnya.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Governor GPU</string>
+    <string name="gpu_governor_summary">Mengontrol cara GPU Adreno menskalakan frekuensinya</string>
+    <string name="gpu_governor_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="gpu_governor_adreno_tz">Pintar — msm-adreno-tz (Direkomendasikan)</string>
+    <string name="gpu_governor_performance">Performa — selalu frekuensi maks</string>
+    <string name="gpu_governor_powersave">Hemat Daya — selalu frekuensi min</string>
+    <string name="gpu_governor_simple_ondemand">Sesuai Permintaan — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Pintar (msm-adreno-tz)</b> — Governor GPU yang peka terhadap suhu dari Qualcomm. Menskalakan frekuensi GPU secara cerdas berdasarkan beban dan suhu. Terbaik untuk penggunaan sehari-hari dan bermain game.\n\n<b>Performa</b> — Mengunci GPU pada frekuensi maksimum (670 MHz) setiap saat. Memberikan frame rate yang paling konsisten tetapi meningkatkan panas dan pengurasan baterai. Terbaik untuk game berat di mana performa GPU yang stabil lebih penting daripada suhu.\n\n<b>Hemat Daya</b> — Mengunci GPU pada frekuensi minimum (305 MHz). Mengurangi pengurasan baterai secara drastis tetapi membuat tugas berat GPU terasa lambat. Hanya cocok untuk tugas 2D sederhana.\n\n<b>Sesuai Permintaan</b> — Governor penskalaan frekuensi generik. Menaikkan frekuensi GPU dengan cepat saat ada beban tetapi tanpa kesadaran suhu seperti msm-adreno-tz.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Batas Frekuensi GPU</string>
+    <string name="gpu_freq_cap_summary">Batasi kecepatan clock maksimum GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="gpu_freq_cap_none">Tanpa Batas — 670 MHz (Default)</string>
+    <string name="gpu_freq_cap_high">Tinggi — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Sedang — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Seimbang — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Rendah — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Membatasi kecepatan clock maksimum GPU Adreno. Berguna untuk mengurangi panas dan menstabilkan frame rate selama sesi bermain game yang lama — GPU yang dibatasi dan berjalan konsisten pada frekuensi lebih rendah sering kali terasa lebih mulus daripada yang mengalami throttling secara tidak terduga karena tekanan suhu.\n\n<b>Tips untuk bermain game:</b> Coba 490 MHz atau 525 MHz untuk keseimbangan yang baik antara frame rate yang stabil dan suhu yang terkendali.\n\n<b>Peringatan:</b> Mengatur ini terlalu rendah akan menyebabkan penurunan frame dan tersendat-sendat yang terlihat di game dan aplikasi berat GPU. Jika grafis terasa lambat atau patah-patah, naikkan batasnya.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Utamakan Inti Besar</string>
+    <string name="prefer_big_cores_summary">Arahkan tugas ke inti CPU yang lebih besar</string>
+    <string name="prefer_big_cores_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="prefer_big_cores_footer">Saat diaktifkan, penjadwal kernel secara aktif mengarahkan tugas ke inti CPU BIG dan PRIME yang lebih besar daripada membiarkannya berjalan di inti LITTLE.\n\nHal ini meningkatkan performa berkelanjutan dan mengurangi kemungkinan aplikasi yang aktif terasa lambat, tetapi meningkatkan konsumsi daya karena inti yang lebih besar menggunakan lebih banyak energi.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Kecepatan Migrasi Inti</string>
+    <string name="core_migration_summary">Mengontrol seberapa cepat tugas berpindah antar kluster CPU</string>
+    <string name="core_migration_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="core_migration_conservative">Konservatif</string>
+    <string name="core_migration_default">Default (Direkomendasikan)</string>
+    <string name="core_migration_aggressive">Agresif</string>
+    <string name="core_migration_footer"><b>Konservatif</b> — Tugas bertahan di inti LITTLE lebih lama. Menghemat baterai tetapi mungkin terasa sedikit lebih lambat saat lonjakan beban.\n\n<b>Default</b> — Ambang batas seimbang. Baik untuk penggunaan sehari-hari.\n\n<b>Agresif</b> — Tugas berpindah ke inti BIG dan PRIME lebih cepat. Meningkatkan responsivitas dan mengurangi micro-stutter tetapi meningkatkan pengurasan baterai, terutama dari aplikasi latar belakang.\n\n<b>Peringatan:</b> Migrasi agresif dapat meningkatkan pengurasan baterai di latar belakang secara nyata.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Kecepatan Peningkatan CPU</string>
+    <string name="cpu_ramp_speed_summary">Seberapa cepat CPU merespons lonjakan beban mendadak</string>
+    <string name="cpu_ramp_speed_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="cpu_ramp_speed_battery">Baterai</string>
+    <string name="cpu_ramp_speed_default">Default (Direkomendasikan)</string>
+    <string name="cpu_ramp_speed_responsive">Responsif</string>
+    <string name="cpu_ramp_speed_footer"><b>Baterai</b> — Target hispeed lebih rendah. CPU meningkat lebih lambat dan menghemat daya. Mungkin terasa sedikit lambat selama lonjakan singkat seperti saat membuka aplikasi.\n\n<b>Default</b> — Pengaturan hispeed seimbang. Berfungsi dengan baik untuk penggunaan umum.\n\n<b>Responsif</b> — Target hispeed lebih tinggi dan laju penurunan lebih lambat. CPU meningkat lebih cepat dan bertahan lebih tinggi lebih lama setelah lonjakan. Mengurangi tersendat saat interaksi cepat dan bermain game dengan sedikit peningkatan penggunaan daya.\n\nHanya berlaku saat Governor CPU diatur ke Pintar (schedutil).\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Touch Boost</string>
+    <string name="touch_boost_summary">Tingkatkan kecepatan CPU secara singkat saat layar disentuh</string>
+    <string name="touch_boost_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="touch_boost_footer">Saat diaktifkan, CPU meningkat secara singkat ke frekuensi yang lebih tinggi setiap kali layar disentuh. Ini membuat ketukan, usapan, dan pengguliran terasa lebih responsif dengan memastikan CPU siap menangani input segera.\n\nPeningkatan berlangsung selama durasi yang diatur di Durasi Boost, lalu CPU kembali ke penskalaan normal.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritaskan Inti Besar saat Sentuhan</string>
+    <string name="big_cores_touch_summary">Pindahkan tugas ke inti yang lebih besar saat terjadi sentuhan</string>
+    <string name="big_cores_touch_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="big_cores_touch_footer">Saat diaktifkan, penjadwal juga memindahkan tugas yang berjalan ke inti CPU BIG dan PRIME saat terjadi sentuhan, selain peningkatan frekuensi apa pun.\n\nBerfungsi paling baik jika digabungkan dengan Touch Boost. Meningkatkan responsivitas sentuhan di aplikasi yang memiliki antrean pekerjaan pada saat Anda berinteraksi dengan layar.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Durasi Boost</string>
+    <string name="boost_duration_summary">Berapa lama CPU tetap ditingkatkan setelah sentuhan</string>
+    <string name="boost_duration_not_supported">Tidak didukung oleh kernel saat ini</string>
+    <string name="boost_duration_short">Singkat — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Default — 120ms (Direkomendasikan)</string>
+    <string name="boost_duration_long">Lama — 200ms</string>
+    <string name="boost_duration_footer">Mengontrol berapa milidetik CPU tetap berada pada frekuensi yang ditingkatkan setelah peristiwa sentuhan.\n\n<b>Singkat (40ms)</b> — Peningkatan minimal. Menghemat baterai tetapi mungkin tidak mencakup seluruh siklus respons untuk aplikasi yang lebih berat.\n\n<b>Normal (80ms)</b> — Opsi yang lebih ringan namun tetap mencakup sebagian besar interaksi UI.\n\n<b>Default (120ms)</b> — Default kernel. Mencakup seluruh siklus respons UI untuk sebagian besar aplikasi.\n\n<b>Lama (200ms)</b> — Peningkatan diperpanjang. Berguna untuk aplikasi dengan rendering frame yang lambat, tetapi meningkatkan pengurasan baterai secara nyata dengan input sentuhan yang sering.\n\nPengaturan ini hanya berlaku saat Touch Boost diaktifkan.\n\nDiterapkan kembali secara otomatis setelah mulai ulang.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Setel ulang ke default</string>
+    <string name="reset_all_summary">Pulihkan semua pengaturan Performa dan Sentuhan ke nilai defaultnya</string>
+    <string name="reset_all_dialog_title">Setel ulang semua pengaturan?</string>
+    <string name="reset_all_dialog_message">Semua pengaturan Performa dan Sentuhan &amp; Input akan dipulihkan ke default. Pengaturan Aksesori, Tampilan, dan Baterai tidak terpengaruh.</string>
+    <string name="reset_all_confirm">Setel ulang</string>
+    <string name="reset_all_done">Pengaturan dipulihkan ke default</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Pratinjau</string>
+    <string name="image_preview_next_page_content_description">Berikutnya</string>
+    <string name="image_preview_previous_page_content_description">Sebelumnya</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Nilai: %s</string>
+    <string name="custom_seekbar_default_value">secara default</string>
+    <string name="custom_seekbar_default_value_to_set">Nilai default: %s\nKetuk lama untuk mengatur</string>
+    <string name="custom_seekbar_default_value_is_set">Nilai default telah diatur</string>
+
 </resources>

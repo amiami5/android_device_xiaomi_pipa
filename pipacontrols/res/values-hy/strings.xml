@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Ստիլուսը չի լիցքավորվում</string>
     <string name="pen_charge_not_charging_text">Ստիլուսը միացված է, բայց չի լիցքավորվում։ Փորձեք կարգավորել դրա դիրքը։</string>
 
+    <string name="pipa_controls_title">Pipa կառավարում</string>
+    <string name="pipa_controls_summary">Սարքին հատուկ կարգավորումներ</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Աքսեսուարներ</string>
+    <string name="pipa_category_display">Էկրան</string>
+    <string name="pipa_category_performance">Արդյունավետություն</string>
+    <string name="pipa_category_touch">Հպում և մուտքագրում</string>
+    <string name="pipa_category_battery">Մարտկոց</string>
+    <string name="pipa_category_reset">Վերակայում</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Շրջանցիկ լիցքավորում</string>
+    <string name="bypass_charging_summary">Դադարեցնել մարտկոցի լիցքավորումը՝ անմիջապես լիցքավորիչից աշխատելու համար</string>
+    <string name="bypass_charging_status_on">Կարգավիճակը: Ակտիվ &#8212; Մարտկոցի սնուցումը դադարեցված է</string>
+    <string name="bypass_charging_status_off">Կարգավիճակը: Ոչ ակտիվ &#8212; Սովորական լիցքավորում</string>
+    <string name="bypass_charging_not_supported">Շրջանցիկ լիցքավորումը չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="bypass_charging_footer">Երբ միացված է, էներգիան անմիջապես լիցքավորիչից փոխանցվում է սարքին՝ շրջանցելով մարտկոցը։ Մարտկոցը չի լիցքավորվի, քանի դեռ այս գործառույթն ակտիվ է։\n\nԳործառույթն ավտոմատ կերպով վերակայվում է վերաբեռնումից հետո։</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Թարմացման արագություն ըստ հավելվածի</string>
+    <string name="refresh_summary">Սահմանել թարմացման առավելագույն արագությունը կոնկրետ հավելվածի համար</string>
+    <string name="refresh_default">Լռելյայն</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Էկրանի հագեցվածություն</string>
+    <string name="saturation_summary">Կարգավորել էկրանի գույների հագեցվածության մակարդակը</string>
+    <string name="saturation_footer_summary">Էկրանի կարգավորումներում գունային ռեժիմը փոխելը կվերագրի հագեցվածության մակարդակը, ինչը կպահանջի կրկին կիրառել այն։</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Առաջին պլանի հավելվածի առաջնահերթություն</string>
+    <string name="app_priority_summary">Բարձրացնել CPU-ի պլանավորման առաջնահերթությունը ակտիվ հավելվածի համար</string>
+    <string name="app_priority_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="app_priority_high_warning_inline">կարող է մեծացնել ֆոնային հավելվածների փակման հավանականությունը</string>
+    <string name="app_priority_footer">Բարձրացնում է էկրանին բացված հավելվածի, իսկ ավելի բարձր մակարդակներում՝ նաև առաջին պլանի հավելվածների խմբի CPU պլանավորման առաջնահերթությունը։\n\n<b>Անջատված</b> — արագացում չի կիրառվում (համակարգային լռելյայն)։\n<b>Ցածր</b> — թեթև արագացում միայն վերին հավելվածի համար։\n<b>Միջին</b> — չափավոր արագացում թե՛ վերին, թե՛ առաջին պլանի հավելվածների համար։\n<b>Բարձր</b> — ուժեղ արագացում։ Այս մակարդակում միջուկը կարող է ավելի շուտ ազատել ֆոնային հավելվածների հիշողությունը, ինչի պատճառով դրանց վերադառնալիս հավելվածները կարող են վերաբեռնվել։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU կառավարիչ</string>
+    <string name="cpu_governor_summary">Կառավարում է, թե ինչպես է CPU-ն կարգավորում իր հաճախականությունը</string>
+    <string name="cpu_governor_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="cpu_governor_schedutil">Խելացի — schedutil (Խորհուրդ է տրվում)</string>
+    <string name="cpu_governor_performance">Արդյունավետություն — միշտ առավելագույն հաճախականություն</string>
+    <string name="cpu_governor_powersave">Էներգախնայողություն — միշտ նվազագույն հաճախականություն</string>
+    <string name="cpu_governor_footer"><b>Խելացի (schedutil)</b> — Կարգավորում է CPU-ի հաճախականությունը՝ ելնելով պլանավորողի փաստացի բեռնվածությունից։ Արդյունավետության և մարտկոցի լավագույն հավասարակշռությունը ամենօրյա օգտագործման համար։\n\n<b>Արդյունավետություն</b> — Մշտապես արգելափակում է CPU-ի բոլոր միջուկները առավելագույն հաճախականության վրա։ Ապահովում է առավել կայուն արդյունավետություն, բայց ավելի արագ է սպառում մարտկոցը և տաքացնում սարքը։ Խորհուրդ է տրվում երկարատև խաղերի համար։\n\n<b>Էներգախնայողություն</b> — Արգելափակում է բոլոր միջուկները նվազագույն հաճախականության վրա։ Զգալիորեն նվազեցնում է մարտկոցի սպառումը, սակայն սարքը դառնում է դանդաղաշարժ։ Հարմար է միայն շատ թեթև առաջադրանքների համար։\n\nՆշում․ հավելվածների գործարկման կամ հպումների ժամանակ համակարգը կարող է ժամանակավորապես վերագրել կառավարիչը։ Սա նորմալ է։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU հաճախականության սահմանափակում</string>
+    <string name="cpu_freq_cap_summary">Սահմանափակել հիմնական CPU միջուկի առավելագույն արագությունը</string>
+    <string name="cpu_freq_cap_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="cpu_freq_cap_none">Առանց սահմանափակման (Լռելյայն)</string>
+    <string name="cpu_freq_cap_high">Բարձր — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Միջին — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Ցածր — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Սահմանափակում է PRIME CPU միջուկի (cpu7) առավելագույն տակտային հաճախականությունը։ Սահմանափակվում է միայն գլխավոր միջուկը — LITTLE և BIG միջուկները մնում են անփոփոխ։\n\nՕգտակար է սարքի տաքացումը և մարտկոցի սպառումը նվազեցնելու համար երկար խաղերի կամ տեսանյութերի դիտման ժամանակ, երբ առավելագույն հզորություն չի պահանջվում։\n\n<b>Զգուշացում․</b> Սա չափազանց ցածր սահմանելը կառաջացնի արդյունավետության նկատելի անկում պահանջկոտ հավելվածներում և խաղերում։ Եթե սարքը դանդաղում է, բարձրացրեք սահմանաչափը կամ ամբողջությամբ հանեք այն։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU կառավարիչ</string>
+    <string name="gpu_governor_summary">Կառավարում է, թե ինչպես է Adreno GPU-ն կարգավորում իր հաճախականությունը</string>
+    <string name="gpu_governor_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="gpu_governor_adreno_tz">Խելացի — msm-adreno-tz (Խորհուրդ է տրվում)</string>
+    <string name="gpu_governor_performance">Արդյունավետություն — միշտ առավելագույն հաճախականություն</string>
+    <string name="gpu_governor_powersave">Էներգախնայողություն — միշտ նվազագույն հաճախականություն</string>
+    <string name="gpu_governor_simple_ondemand">Ըստ պահանջի — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Խելացի (msm-adreno-tz)</b> — Qualcomm-ի ջերմազգայուն GPU կառավարիչ։ Խելամտորեն կարգավորում է GPU-ի հաճախականությունը՝ ելնելով բեռնվածությունից և ջերմաստիճանից։ Լավագույնն է ամենօրյա օգտագործման և խաղերի համար։\n\n<b>Արդյունավետություն</b> — Մշտապես արգելափակում է GPU-ն առավելագույն հաճախականության վրա (670 MHz)։ Ապահովում է առավել կայուն կադրերի հաճախականություն, բայց ավելացնում է տաքացումը և մարտկոցի սպառումը։ Լավագույնն է պահանջկոտ խաղերի համար, որտեղ կայուն GPU արդյունավետությունն ավելի կարևոր է, քան ջերմաստիճանը։\n\n<b>Էներգախնայողություն</b> — Արգելափակում է GPU-ն նվազագույն հաճախականության վրա (305 MHz)։ Կտրուկ նվազեցնում է մարտկոցի սպառումը, սակայն GPU-ծանրաբեռնված առաջադրանքները դանդաղում են։ Հարմար է միայն պարզ 2D առաջադրանքների համար։\n\n<b>Ըստ պահանջի</b> — Հաճախականության կարգավորման ստանդարտ կառավարիչ։ Բեռնվածության դեպքում արագ բարձրացնում է GPU-ի հաճախականությունը, բայց առանց msm-adreno-tz-ի ջերմային վերահսկման։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU հաճախականության սահմանափակում</string>
+    <string name="gpu_freq_cap_summary">Սահմանափակել Adreno GPU-ի առավելագույն տակտային հաճախականությունը</string>
+    <string name="gpu_freq_cap_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="gpu_freq_cap_none">Առանց սահմանափակման — 670 MHz (Լռելյայն)</string>
+    <string name="gpu_freq_cap_high">Բարձր — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Միջին — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Հավասարակշռված — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Ցածր — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Նվազագույն — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Սահմանափակում է Adreno GPU-ի առավելագույն տակտային հաճախականությունը։ Օգտակար է երկար խաղերի ընթացքում տաքացումը նվազեցնելու և կադրերի հաճախականությունը կայունացնելու համար — ցածր հաճախականությամբ կայուն աշխատող սահմանափակված GPU-ն հաճախ ավելի սահուն է թվում, քան ջերմային ճնշման տակ անկանխատեսելիորեն թուլացողը։\n\n<b>Խորհուրդ խաղերի համար․</b> Փորձեք 490 MHz կամ 525 MHz՝ կայուն կադրերի և կառավարելի ջերմաստիճանի լավ հավասարակշռության համար։\n\n<b>Զգուշացում․</b> Սա չափազանց ցածր սահմանելը կառաջացնի կադրերի նկատելի անկում և կտրտում GPU-ծանրաբեռնված խաղերում ու հավելվածներում։ Եթե գրաֆիկան դանդաղ կամ կտրտվող է թվում, բարձրացրեք սահմանաչափը։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Նախապատվություն մեծ միջուկներին</string>
+    <string name="prefer_big_cores_summary">Ուղղորդել առաջադրանքները դեպի ավելի մեծ CPU միջուկներ</string>
+    <string name="prefer_big_cores_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="prefer_big_cores_footer">Երբ միացված է, միջուկի պլանավորողը ակտիվորեն ուղղորդում է առաջադրանքները դեպի ավելի մեծ BIG և PRIME CPU միջուկները՝ LITTLE միջուկների վրա աշխատեցնելու փոխարեն։\n\nՍա բարելավում է կայուն արդյունավետությունը և նվազեցնում ակտիվ հավելվածի դանդաղելու հավանականությունը, սակայն մեծացնում է էներգիայի սպառումը, քանի որ մեծ միջուկներն ավելի շատ էներգիա են օգտագործում։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Միջուկների տեղափոխման արագություն</string>
+    <string name="core_migration_summary">Կառավարում է, թե որքան արագ են առաջադրանքները տեղափոխվում CPU կլաստերների միջև</string>
+    <string name="core_migration_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="core_migration_conservative">Պահպանողական</string>
+    <string name="core_migration_default">Լռելյայն (Խորհուրդ է տրվում)</string>
+    <string name="core_migration_aggressive">Ագրեսիվ</string>
+    <string name="core_migration_footer"><b>Պահպանողական</b> — Առաջադրանքներն ավելի երկար են մնում LITTLE միջուկների վրա։ Խնայում է մարտկոցը, բայց կարող է մի փոքր դանդաղ թվալ կտրուկ ծանրաբեռնվածության ժամանակ։\n\n<b>Լռելյայն</b> — Հավասարակշռված շեմեր։ Հարմար է ամենօրյա օգտագործման համար։\n\n<b>Ագրեսիվ</b> — Առաջադրանքներն ավելի հեշտությամբ են տեղափոխվում BIG և PRIME միջուկներ։ Բարելավում է արձագանքման արագությունը և նվազեցնում միկրո-կտրտումները, բայց ավելացնում է մարտկոցի սպառումը, հատկապես ֆոնային հավելվածներից։\n\n<b>Զգուշացում․</b> Ագրեսիվ տեղափոխումը կարող է նկատելիորեն մեծացնել մարտկոցի ֆոնային սպառումը։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU հաճախականության աճի արագություն</string>
+    <string name="cpu_ramp_speed_summary">Որքան արագ է CPU-ն արձագանքում բեռնվածության հանկարծակի աճին</string>
+    <string name="cpu_ramp_speed_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="cpu_ramp_speed_battery">Մարտկոց</string>
+    <string name="cpu_ramp_speed_default">Լռելյայն (Խորհուրդ է տրվում)</string>
+    <string name="cpu_ramp_speed_responsive">Արագ արձագանքող</string>
+    <string name="cpu_ramp_speed_footer"><b>Մարտկոց</b> — Ավելի ցածր բարձր արագության թիրախներ։ CPU-ն ավելի դանդաղ է բարձրացնում հաճախականությունը և խնայում է էներգիան։ Կարող է մի փոքր դանդաղ թվալ կարճատև ծանրաբեռնվածության ժամանակ, օրինակ՝ հավելվածներ բացելիս։\n\n<b>Լռելյայն</b> — Հավասարակշռված արագության կարգավորումներ։ Լավ է աշխատում ընդհանուր օգտագործման համար։\n\n<b>Արագ արձագանքող</b> — Ավելի բարձր արագության թիրախներ և հաճախականության ավելի դանդաղ նվազեցում։ CPU-ն ավելի արագ է բարձրանում և պիկից հետո ավելի երկար է մնում բարձր մակարդակում։ Նվազեցնում է կտրտումը արագ գործողությունների և խաղերի ժամանակ՝ փոքր-ինչ ավելի շատ էներգիայի սպառման գնով։\n\nԳործում է միայն այն դեպքում, երբ CPU կառավարիչը սահմանված է Խելացի (schedutil)։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Հպման արագացում</string>
+    <string name="touch_boost_summary">Էկրանին հպվելիս կարճ ժամանակով բարձրացնել CPU-ի արագությունը</string>
+    <string name="touch_boost_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="touch_boost_footer">Երբ միացված է, էկրանին ամեն հպման ժամանակ CPU-ն կարճ ժամանակով բարձրանում է ավելի բարձր հաճախականության։ Սա հպումները, սահեցումները և ոլորումը դարձնում է ավելի արագ՝ ապահովելով, որ CPU-ն պատրաստ է անմիջապես մշակել մուտքագրումը։\n\nԱրագացումը տևում է «Արագացման տևողություն» բաժնում սահմանված ժամանակահատվածում, որից հետո CPU-ն վերադառնում է սովորական կարգավորմանը։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Հպման ժամանակ մեծ միջուկների առաջնահերթություն</string>
+    <string name="big_cores_touch_summary">Հպումների ժամանակ տեղափոխել առաջադրանքները ավելի մեծ միջուկներ</string>
+    <string name="big_cores_touch_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="big_cores_touch_footer">Երբ միացված է, պլանավորողը հպումների ժամանակ՝ ի լրումն հաճախականության ցանկացած բարձրացման, տեղափոխում է նաև ընթացիկ առաջադրանքները դեպի BIG և PRIME CPU միջուկներ։\n\nԱռավել արդյունավետ է «Հպման արագացում» գործառույթի հետ համատեղ։ Բարելավում է հպման արձագանքումը այն հավելվածներում, որոնք էկրանի հետ փոխազդելու պահին ունեն հերթագրված առաջադրանքներ։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Արագացման տևողություն</string>
+    <string name="boost_duration_summary">Որքան երկար է CPU-ն մնում արագացված հպումից հետո</string>
+    <string name="boost_duration_not_supported">Չի աջակցվում ընթացիկ միջուկի կողմից</string>
+    <string name="boost_duration_short">Կարճ — 40ms</string>
+    <string name="boost_duration_normal">Սովորական — 80ms</string>
+    <string name="boost_duration_default">Լռելյայն — 120ms (Խորհուրդ է տրվում)</string>
+    <string name="boost_duration_long">Երկար — 200ms</string>
+    <string name="boost_duration_footer">Կառավարում է, թե քանի միլիվայրկյան է CPU-ն մնում բարձրացված հաճախականության վրա հպումից հետո։\n\n<b>Կարճ (40ms)</b> — Նվազագույն արագացում։ Խնայում է մարտկոցը, բայց ծանր հավելվածների դեպքում կարող է չծածկել արձագանքման ամբողջ ցիկլը։\n\n<b>Սովորական (80ms)</b> — Ավելի թեթև տարբերակ, որը դեռ ծածկում է ինտերֆեյսի փոխազդեցությունների մեծ մասը։\n\n<b>Լռելյայն (120ms)</b> — Միջուկի լռելյայն արժեքը։ Ծածկում է ինտերֆեյսի արձագանքման ամբողջ ցիկլը հավելվածների մեծ մասի համար։\n\n<b>Երկար (200ms)</b> — Երկարացված արագացում։ Օգտակար է դանդաղ կադրերի մշակում ունեցող հավելվածների համար, սակայն հաճախակի հպումների դեպքում զգալիորեն մեծացնում է մարտկոցի սպառումը։\n\nԱյս կարգավորումը գործում է միայն այն դեպքում, երբ միացված է «Հպման արագացում»-ը։\n\nԱվտոմատ վերակիրառվում է վերաբեռնումից հետո։</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Վերականգնել լռելյայն արժեքները</string>
+    <string name="reset_all_summary">Վերականգնել Արդյունավետության և Հպման բոլոր կարգավորումները լռելյայն արժեքներով</string>
+    <string name="reset_all_dialog_title">Վերակայե՞լ բոլոր կարգավորումները։</string>
+    <string name="reset_all_dialog_message">Արդյունավետության և Հպում ու մուտքագրում բաժինների բոլոր կարգավորումները կվերականգնվեն լռելյայն արժեքներով։ Աքսեսուարների, Էկրանի և Մարտկոցի կարգավորումները չեն փոփոխվի։</string>
+    <string name="reset_all_confirm">Վերակայել</string>
+    <string name="reset_all_done">Կարգավորումները վերականգնված են լռելյայն արժեքներով</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Նախադիտում</string>
+    <string name="image_preview_next_page_content_description">Հաջորդ</string>
+    <string name="image_preview_previous_page_content_description">Նախորդ</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Արժեքը: %s</string>
+    <string name="custom_seekbar_default_value">լռելյայնորեն</string>
+    <string name="custom_seekbar_default_value_to_set">Լռելյայն արժեքը: %s\nԵրկար սեղմեք՝ սահմանելու համար</string>
+    <string name="custom_seekbar_default_value_is_set">Լռելյայն արժեքը սահմանված է</string>
+
 </resources>

@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">ஸ்டைலஸ் சார்ஜ் ஆகவில்லை</string>
     <string name="pen_charge_not_charging_text">ஸ்டைலஸ் இணைக்கப்பட்டுள்ளது ஆனால் சார்ஜ் ஆகவில்லை. அதன் நிலையைச் சரிசெய்யவும்.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">சாதனத்திற்கான பிரத்யேக அமைப்புகள்</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">துணைக்கருவிகள்</string>
+    <string name="pipa_category_display">காட்சி</string>
+    <string name="pipa_category_performance">செயல்திறன்</string>
+    <string name="pipa_category_touch">தொடுதல் &amp; உள்ளீடு</string>
+    <string name="pipa_category_battery">பேட்டரி</string>
+    <string name="pipa_category_reset">மீட்டமை</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">பைபாஸ் சார்ஜிங்</string>
+    <string name="bypass_charging_summary">சார்ஜரிலிருந்து நேரடியாக இயக்க பேட்டரி உள்ளீட்டை இடைநிறுத்து</string>
+    <string name="bypass_charging_status_on">நிலை: செயலில் &#8212; பேட்டரி உள்ளீடு இடைநிறுத்தப்பட்டுள்ளது</string>
+    <string name="bypass_charging_status_off">நிலை: செயலற்றது &#8212; சாதாரணமாக சார்ஜ் ஆகிறது</string>
+    <string name="bypass_charging_not_supported">தற்போதைய கர்னலில் பைபாஸ் சார்ஜிங் ஆதரிக்கப்படவில்லை</string>
+    <string name="bypass_charging_footer">இயக்கப்படும்போது, பேட்டரியைத் தவிர்த்து சார்ஜரிலிருந்து சாதனத்திற்கு நேரடியாக மின்சாரம் செல்லும். இது செயலில் இருக்கும்போது பேட்டரி சார்ஜ் ஆகாது.\n\nமறுதொடக்கம் செய்யும்போது இந்த அம்சம் தானாகவே மீட்டமைக்கப்படும்.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">செயலி வாரியான புதுப்பிப்பு விகிதம்</string>
+    <string name="refresh_summary">குறிப்பிட்ட செயலிக்கு அதிகபட்ச புதுப்பிப்பு விகிதத்தை அமைக்கவும்</string>
+    <string name="refresh_default">இயல்புநிலை</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">காட்சி நிறச்செறிவு</string>
+    <string name="saturation_summary">காட்சியின் நிறச்செறிவு அளவைக் கட்டுப்படுத்தவும்</string>
+    <string name="saturation_footer_summary">காட்சி அமைப்புகளில் வண்ணப் பயன்முறையை மாற்றுவது நிறச்செறிவு அளவை மேலெழுதும்; எனவே அதை மீண்டும் பயன்படுத்த வேண்டியிருக்கும்.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">முன்புறச் செயலி முன்னுரிமை</string>
+    <string name="app_priority_summary">செயலில் உள்ள செயலிக்கான CPU திட்டமிடலை மேம்படுத்து</string>
+    <string name="app_priority_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="app_priority_high_warning_inline">பின்னணி செயலிகள் மூடப்படும் வீதத்தை அதிகரிக்கலாம்</string>
+    <string name="app_priority_footer">தற்போது திரையில் உள்ள செயலியின் மற்றும் உயர் நிலைகளில் முன்புறச் செயலி அடுக்கின் CPU திட்டமிடல் முன்னுரிமையை உயர்த்துகிறது.\n\n<b>முடக்கம்</b> — மேம்படுத்தல் இல்லை (கணினி இயல்புநிலை).\n<b>குறைவு</b> — முதன்மைச் செயலிக்கு மட்டும் லேசான மேம்படுத்தல்.\n<b>நடுத்தரம்</b> — முதன்மைச் செயலி மற்றும் முன்புறச் செயலிகள் இரண்டிற்கும் மிதமான மேம்படுத்தல்.\n<b>உயர்வு</b> — வலுவான மேம்படுத்தல். இந்த நிலையில் கர்னல் பின்னணி செயலிகளிலிருந்து நினைவகத்தை விரைவில் மீட்டெடுக்கக்கூடும், இதனால் நீங்கள் மீண்டும் அவற்றுக்குத் திரும்பும்போது செயலிகள் மறுஏற்றம் செய்யப்படலாம்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU கவர்னர்</string>
+    <string name="cpu_governor_summary">CPU தனது அதிர்வெண்ணை எவ்வாறு அளவிடுகிறது என்பதைக் கட்டுப்படுத்துகிறது</string>
+    <string name="cpu_governor_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="cpu_governor_schedutil">ஸ்மார்ட் — schedutil (பரிந்துரைக்கப்பட்டது)</string>
+    <string name="cpu_governor_performance">செயல்திறன் — எப்போதும் அதிகபட்ச அதிர்வெண்</string>
+    <string name="cpu_governor_powersave">மின் சேமிப்பு — எப்போதும் குறைந்தபட்ச அதிர்வெண்</string>
+    <string name="cpu_governor_footer"><b>ஸ்மார்ட் (schedutil)</b> — உண்மையான திட்டமிடல் சுமையின் அடிப்படையில் CPU அதிர்வெண்ணை அளவிடுகிறது. அன்றாடப் பயன்பாட்டிற்குச் செயல்திறன் மற்றும் பேட்டரியின் சிறந்த சமநிலை.\n\n<b>செயல்திறன்</b> — எல்லா CPU கோர்களையும் எல்லா நேரத்திலும் அதிகபட்ச அதிர்வெண்ணில் பூட்டுகிறது. மிகவும் நிலையான செயல்திறனைத் தரும், ஆனால் பேட்டரியை விரைவாகக் குறைத்து வெப்பத்தை அதிகரிக்கும். தொடர்ச்சியான கேமிங்கிற்குப் பரிந்துரைக்கப்படுகிறது.\n\n<b>மின் சேமிப்பு</b> — எல்லா கோர்களையும் குறைந்தபட்ச அதிர்வெண்ணில் பூட்டுகிறது. பேட்டரி இழப்பைக் கணிசமாகக் குறைக்கும், ஆனால் சாதனம் மந்தமாகத் தோன்றும். மிக எளிய பணிகளுக்கு மட்டுமே பயனுள்ளதாக இருக்கும்.\n\nகுறிப்பு: செயலி தொடங்கப்படும்போது அல்லது தொடு நிகழ்வுகளின்போது கவர்னர் கணினியால் தற்காலிகமாக மாற்றப்படலாம். இது இயல்பானது.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU அதிர்வெண் வரம்பு</string>
+    <string name="cpu_freq_cap_summary">முதன்மை CPU கோரின் அதிகபட்ச வேகத்தைக் கட்டுப்படுத்து</string>
+    <string name="cpu_freq_cap_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="cpu_freq_cap_none">வரம்பு இல்லை (இயல்புநிலை)</string>
+    <string name="cpu_freq_cap_high">உயர்வு — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">நடுத்தரம் — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">குறைவு — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU கோரின் (cpu7) அதிகபட்ச கடிகார வேகத்தைக் கட்டுப்படுத்துகிறது. முதன்மை கோர் மட்டுமே கட்டுப்படுத்தப்படும் — LITTLE மற்றும் BIG கோர்கள் பாதிக்கப்படாது.\n\nஉச்ச செயல்திறன் தேவைப்படாத நீண்ட கேமிங் அல்லது வீடியோ அமர்வுகளின்போது சாதன வெப்பத்தையும் பேட்டரி இழப்பையும் குறைக்கப் பயனுள்ளதாக இருக்கும்.\n\n<b>எச்சரிக்கை:</b> இதை மிகவும் குறைவாக அமைப்பது அதிகத் திறன் தேவைப்படும் செயலிகள் மற்றும் கேம்களில் குறிப்பிடத்தக்க செயல்திறன் குறைவை ஏற்படுத்தும். சாதனம் மந்தமாகத் தோன்றினால், வரம்பை உயர்த்தவும் அல்லது முற்றிலும் நீக்கவும்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU கவர்னர்</string>
+    <string name="gpu_governor_summary">Adreno GPU தனது அதிர்வெண்ணை எவ்வாறு அளவிடுகிறது என்பதைக் கட்டுப்படுத்துகிறது</string>
+    <string name="gpu_governor_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="gpu_governor_adreno_tz">ஸ்மார்ட் — msm-adreno-tz (பரிந்துரைக்கப்பட்டது)</string>
+    <string name="gpu_governor_performance">செயல்திறன் — எப்போதும் அதிகபட்ச அதிர்வெண்</string>
+    <string name="gpu_governor_powersave">மின் சேமிப்பு — எப்போதும் குறைந்தபட்ச அதிர்வெண்</string>
+    <string name="gpu_governor_simple_ondemand">தேவைக்கேற்ப — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ஸ்மார்ட் (msm-adreno-tz)</b> — Qualcomm-இன் வெப்ப-உணர் GPU கவர்னர். சுமை மற்றும் வெப்பநிலையின் அடிப்படையில் GPU அதிர்வெண்ணை நுண்ணறிவுடன் அளவிடுகிறது. அன்றாடப் பயன்பாட்டிற்கும் கேமிங்கிற்கும் சிறந்தது.\n\n<b>செயல்திறன்</b> — GPU-ஐ எப்போதும் அதிகபட்ச அதிர்வெண்ணில் (670 MHz) பூட்டுகிறது. மிகவும் நிலையான பிரேம் விகிதங்களை வழங்குகிறது, ஆனால் வெப்பத்தையும் பேட்டரி இழப்பையும் அதிகரிக்கிறது. வெப்பநிலையை விட நிலையான GPU செயல்திறன் முக்கியமான அதிகத் திறன் கொண்ட கேம்களுக்குச் சிறந்தது.\n\n<b>மின் சேமிப்பு</b> — GPU-ஐ குறைந்தபட்ச அதிர்வெண்ணில் (305 MHz) பூட்டுகிறது. பேட்டரி இழப்பைக் கணிசமாகக் குறைக்கிறது, ஆனால் GPU-சார்ந்த எந்தப் பணிகளும் மெதுவாகத் தோன்றும். எளிய 2D பணிகளுக்கு மட்டுமே பொருத்தமானது.\n\n<b>தேவைக்கேற்ப</b> — ஒரு பொதுவான அதிர்வெண் அளவீட்டு கவர்னர். சுமையின்போது GPU அதிர்வெண்ணை விரைவாக உயர்த்துகிறது, ஆனால் msm-adreno-tz போன்ற வெப்ப உணர்தல் இல்லாமல் செயல்படுகிறது.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU அதிர்வெண் வரம்பு</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU-இன் அதிகபட்ச கடிகார வேகத்தைக் கட்டுப்படுத்து</string>
+    <string name="gpu_freq_cap_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="gpu_freq_cap_none">வரம்பு இல்லை — 670 MHz (இயல்புநிலை)</string>
+    <string name="gpu_freq_cap_high">உயர்வு — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">நடுத்தரம் — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">சமநிலை — 490 MHz</string>
+    <string name="gpu_freq_cap_low">குறைவு — 400 MHz</string>
+    <string name="gpu_freq_cap_min">குறைந்தபட்சம் — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU-இன் அதிகபட்ச கடிகார வேகத்தைக் கட்டுப்படுத்துகிறது. நீண்ட கேமிங் அமர்வுகளின்போது வெப்பத்தைக் குறைக்கவும் பிரேம் விகிதங்களை நிலைப்படுத்தவும் பயனுள்ளதாக இருக்கும் — வெப்ப அழுத்தத்தால் கணிக்க முடியாத வகையில் வேகம் குறைவதை விட, குறைந்த அதிர்வெண்ணில் சீராக இயங்கும் வரம்பிடப்பட்ட GPU பெரும்பாலும் மென்மையாகத் தோன்றும்.\n\n<b>கேமிங் குறிப்பு:</b> நிலையான பிரேம் விகிதங்கள் மற்றும் கட்டுப்படுத்தக்கூடிய வெப்பநிலையின் நல்ல சமநிலைக்கு 490 MHz அல்லது 525 MHz-ஐ முயற்சிக்கவும்.\n\n<b>எச்சரிக்கை:</b> இதை மிகவும் குறைவாக அமைப்பது GPU-சார்ந்த கேம்கள் மற்றும் செயலிகளில் வெளிப்படையான பிரேம் குறைவுகளையும் தடுமாற்றங்களையும் ஏற்படுத்தும். கிராபிக்ஸ் மெதுவாகவோ தட்டுத்தடுமாற்றமாகவோ இருந்தால், வரம்பை உயர்த்தவும்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">பெரிய கோர்களுக்கு முன்னுரிமை</string>
+    <string name="prefer_big_cores_summary">பணிகளைப் பெரிய CPU கோர்களை நோக்கி நகர்த்து</string>
+    <string name="prefer_big_cores_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="prefer_big_cores_footer">இயக்கப்படும்போது, கர்னல் திட்டமிடுபவர் பணிகளை LITTLE கோர்களில் இயக்க விடுவதற்குப் பதிலாக பெரிய BIG மற்றும் PRIME CPU கோர்களை நோக்கிச் செயலில் நகர்த்துகிறது.\n\nஇது நிலையான செயல்திறனை மேம்படுத்தி செயலில் உள்ள செயலி மந்தமாகத் தோன்றும் வாய்ப்பைக் குறைக்கிறது, ஆனால் பெரிய கோர்கள் அதிக ஆற்றலைப் பயன்படுத்துவதால் மின் நுகர்வு அதிகரிக்கும்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">கோர் இடமாற்ற வேகம்</string>
+    <string name="core_migration_summary">CPU கிளஸ்டர்களுக்கு இடையே பணிகள் எவ்வளவு விரைவாக நகர்கின்றன என்பதைக் கட்டுப்படுத்துகிறது</string>
+    <string name="core_migration_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="core_migration_conservative">மிதமான</string>
+    <string name="core_migration_default">இயல்புநிலை (பரிந்துரைக்கப்பட்டது)</string>
+    <string name="core_migration_aggressive">தீவிரமான</string>
+    <string name="core_migration_footer"><b>மிதமான</b> — பணிகள் LITTLE கோர்களில் நீண்ட நேரம் தங்கும். பேட்டரியைச் சேமிக்கும், ஆனால் திடீர் சுமையின்போது சற்று மெதுவாகத் தோன்றலாம்.\n\n<b>இயல்புநிலை</b> — சமநிலையான வரம்புகள். அன்றாடப் பயன்பாட்டிற்குச் சிறந்தது.\n\n<b>தீவிரமான</b> — பணிகள் BIG மற்றும் PRIME கோர்களுக்கு மிக எளிதாக நகரும். மறுமொழித் திறனை மேம்படுத்தி சிறிய தடுமாற்றங்களைக் குறைக்கிறது, ஆனால் குறிப்பாகப் பின்னணி செயலிகளால் பேட்டரி இழப்பு அதிகரிக்கும்.\n\n<b>எச்சரிக்கை:</b> தீவிர இடமாற்றம் பின்னணி பேட்டரி இழப்பைக் கணிசமாக அதிகரிக்கலாம்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU வேக உயர்வு வீதம்</string>
+    <string name="cpu_ramp_speed_summary">திடீர் சுமை உயர்வுகளுக்கு CPU எவ்வளவு விரைவாகப் பதிலளிக்கிறது</string>
+    <string name="cpu_ramp_speed_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="cpu_ramp_speed_battery">பேட்டரி</string>
+    <string name="cpu_ramp_speed_default">இயல்புநிலை (பரிந்துரைக்கப்பட்டது)</string>
+    <string name="cpu_ramp_speed_responsive">விரைவான பதிலளிப்பு</string>
+    <string name="cpu_ramp_speed_footer"><b>பேட்டரி</b> — குறைந்த உயர்வேக இலக்குகள். CPU மெதுவாக வேகத்தை அதிகரித்து மின்சாரத்தைச் சேமிக்கிறது. செயலிகளைத் திறப்பது போன்ற குறுகிய சுமைகளின்போது சற்று மந்தமாகத் தோன்றலாம்.\n\n<b>இயல்புநிலை</b> — சமநிலையான உயர்வேக அமைப்புகள். பொதுப் பயன்பாட்டிற்கு நன்றாக வேலை செய்கிறது.\n\n<b>விரைவான பதிலளிப்பு</b> — அதிக உயர்வேக இலக்குகள் மற்றும் மெதுவான வேகக் குறைப்பு விகிதம். CPU விரைவாக வேகத்தை உயர்த்தி, சுமை உயர்வுக்குப் பிறகு நீண்ட நேரம் உயர்ந்த நிலையில் இருக்கும். சற்று அதிக மின் பயன்பாட்டிற்கு ஈடாக வேகமான ஊடாடல்கள் மற்றும் கேமிங்கின்போது தடுமாற்றத்தைக் குறைக்கிறது.\n\nCPU கவர்னர் ஸ்மார்ட் (schedutil) ஆக அமைக்கப்பட்டிருக்கும்போது மட்டுமே செயல்படும்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">தொடுதல் ஊக்கம்</string>
+    <string name="touch_boost_summary">திரையைத் தொடும்போது CPU வேகத்தைச் சிறிது நேரம் உயர்த்து</string>
+    <string name="touch_boost_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="touch_boost_footer">இயக்கப்படும்போது, திரையைத் தொடும்போதெல்லாம் CPU சிறிது நேரம் உயர் அதிர்வெண்ணுக்கு உயரும். இது உள்ளீட்டை உடனடியாகக் கையாள CPU தயாராக இருப்பதை உறுதிசெய்து தட்டல்கள், ஸ்வைப்கள் மற்றும் ஸ்க்ரோலிங்கை விரைவாக உணர வைக்கிறது.\n\nஊக்க கால அளவில் அமைக்கப்பட்ட நேரம் வரை இந்த ஊக்கம் நீடிக்கும், பின்னர் CPU சாதாரண அளவீட்டிற்குத் திரும்பும்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">தொடுதலின்போது பெரிய கோர்களுக்கு முன்னுரிமை</string>
+    <string name="big_cores_touch_summary">தொடு நிகழ்வுகளின்போது பணிகளைப் பெரிய கோர்களுக்கு மாற்று</string>
+    <string name="big_cores_touch_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="big_cores_touch_footer">இயக்கப்படும்போது, எந்த அதிர்வெண் ஊக்கத்திற்கும் மேலாக, தொடு நிகழ்வுகளின்போது இயங்கும் பணிகளைத் திட்டமிடுபவர் BIG மற்றும் PRIME CPU கோர்களை நோக்கியும் நகர்த்துகிறது.\n\nதொடுதல் ஊக்கத்துடன் இணைக்கும்போது சிறப்பாகச் செயல்படும். நீங்கள் திரையுடன் ஊடாடும் தருணத்தில் வரிசையில் வேலை உள்ள செயலிகளில் தொடுதல் மறுமொழித் திறனை மேம்படுத்துகிறது.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ஊக்க கால அளவு</string>
+    <string name="boost_duration_summary">தொடுதலுக்குப் பிறகு CPU எவ்வளவு நேரம் ஊக்க நிலையில் இருக்கும்</string>
+    <string name="boost_duration_not_supported">தற்போதைய கர்னலில் ஆதரிக்கப்படவில்லை</string>
+    <string name="boost_duration_short">குறுகியது — 40ms</string>
+    <string name="boost_duration_normal">சாதாரணம் — 80ms</string>
+    <string name="boost_duration_default">இயல்புநிலை — 120ms (பரிந்துரைக்கப்பட்டது)</string>
+    <string name="boost_duration_long">நீண்டது — 200ms</string>
+    <string name="boost_duration_footer">தொடு நிகழ்வுக்குப் பிறகு CPU எத்தனை மில்லிவினாடிகள் ஊக்க அதிர்வெண்ணில் இருக்கும் என்பதைக் கட்டுப்படுத்துகிறது.\n\n<b>குறுகியது (40ms)</b> — குறைந்தபட்ச ஊக்கம். பேட்டரியைச் சேமிக்கும், ஆனால் கனமான செயலிகளின் முழு மறுமொழி சுழற்சியையும் உள்ளடக்காமல் போகலாம்.\n\n<b>சாதாரணம் (80ms)</b> — பெரும்பாலான UI ஊடாடல்களை உள்ளடக்கும் இலகுவான விருப்பம்.\n\n<b>இயல்புநிலை (120ms)</b> — கர்னல் இயல்புநிலை. பெரும்பாலான செயலிகளின் முழு UI மறுமொழி சுழற்சியையும் உள்ளடக்குகிறது.\n\n<b>நீண்டது (200ms)</b> — நீட்டிக்கப்பட்ட ஊக்கம். மெதுவான பிரேம் ரெண்டரிங் கொண்ட செயலிகளுக்குப் பயனுள்ளது, ஆனால் அடிக்கடி தொடு உள்ளீடு இருக்கும்போது பேட்டரி இழப்பைக் கணிசமாக அதிகரிக்கும்.\n\nதொடுதல் ஊக்கம் இயக்கப்பட்டிருக்கும்போது மட்டுமே இந்த அமைப்பு செயல்படும்.\n\nமறுதொடக்கத்திற்குப் பிறகு தானாகவே மீண்டும் பயன்படுத்தப்படும்.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">இயல்புநிலைகளுக்கு மீட்டமை</string>
+    <string name="reset_all_summary">அனைத்து செயல்திறன் மற்றும் தொடுதல் அமைப்புகளையும் அவற்றின் இயல்புநிலை மதிப்புகளுக்கு மீட்டமை</string>
+    <string name="reset_all_dialog_title">அனைத்து அமைப்புகளையும் மீட்டமைக்கவா?</string>
+    <string name="reset_all_dialog_message">அனைத்து செயல்திறன் மற்றும் தொடுதல் &amp; உள்ளீடு அமைப்புகளும் இயல்புநிலைகளுக்கு மீட்டமைக்கப்படும். துணைக்கருவிகள், காட்சி மற்றும் பேட்டரி அமைப்புகள் பாதிக்கப்படாது.</string>
+    <string name="reset_all_confirm">மீட்டமை</string>
+    <string name="reset_all_done">அமைப்புகள் இயல்புநிலைகளுக்கு மீட்டமைக்கப்பட்டன</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">முன்னோட்டம்</string>
+    <string name="image_preview_next_page_content_description">அடுத்து</string>
+    <string name="image_preview_previous_page_content_description">முந்தையது</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">மதிப்பு: %s</string>
+    <string name="custom_seekbar_default_value">இயல்புநிலையாக</string>
+    <string name="custom_seekbar_default_value_to_set">இயல்புநிலை மதிப்பு: %s\nஅமைக்க நீண்ட நேரம் தட்டவும்</string>
+    <string name="custom_seekbar_default_value_is_set">இயல்புநிலை மதிப்பு அமைக்கப்பட்டது</string>
+
 </resources>

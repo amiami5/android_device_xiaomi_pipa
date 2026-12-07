@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">ස්ටයිලසය ආරෝපණය නොවේ</string>
     <string name="pen_charge_not_charging_text">ස්ටයිලසය සම්බන්ධ කර ඇතත් ආරෝපණය නොවේ. එහි පිහිටීම සකස් කිරීමට උත්සාහ කරන්න.</string>
 
+    <string name="pipa_controls_title">Pipa පාලන</string>
+    <string name="pipa_controls_summary">උපාංග-විශේෂිත සැකසුම්</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">අමතර උපාංග</string>
+    <string name="pipa_category_display">සංදර්ශකය</string>
+    <string name="pipa_category_performance">කාර්යසාධනය</string>
+    <string name="pipa_category_touch">ස්පර්ශය &amp; ආදානය</string>
+    <string name="pipa_category_battery">බැටරිය</string>
+    <string name="pipa_category_reset">යළි පිහිටුවන්න</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">බයිපාස් ආරෝපණය</string>
+    <string name="bypass_charging_summary">චාජරයෙන් සෘජුවම ක්‍රියාත්මක වීමට බැටරි ආදානය අත්හිටුවන්න</string>
+    <string name="bypass_charging_status_on">තත්ත්වය: ක්‍රියාකාරී &#8212; බැටරි ආදානය අත්හිටුවා ඇත</string>
+    <string name="bypass_charging_status_off">තත්ත්වය: අක්‍රියයි &#8212; සාමාන්‍ය පරිදි ආරෝපණය වේ</string>
+    <string name="bypass_charging_not_supported">වත්මන් කර්නලය මගින් බයිපාස් ආරෝපණය සඳහා සහය නොදක්වයි</string>
+    <string name="bypass_charging_footer">සබල කළ විට, බැටරිය මඟහැර චාජරයෙන් සෘජුවම උපාංගයට බලය ගලා යයි. මෙය ක්‍රියාකාරීව පවතින අතරතුර බැටරිය ආරෝපණය නොවේ.\n\nඋපාංගය යළි පණගැන්වීමේදී මෙම විශේෂාංගය ස්වයංක්‍රීයව යළි පිහිටුවනු ලැබේ.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">යෙදුම අනුව නැවුම් කිරීමේ අනුපාතය</string>
+    <string name="refresh_summary">නිශ්චිත යෙදුමක් සඳහා උපරිම නැවුම් කිරීමේ අනුපාතය සකසන්න</string>
+    <string name="refresh_default">පෙරනිමි</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">සංදර්ශක සන්තෘප්තිය</string>
+    <string name="saturation_summary">සංදර්ශකයේ සන්තෘප්ති මට්ටම පාලනය කරන්න</string>
+    <string name="saturation_footer_summary">සංදර්ශක සැකසුම්වල වර්ණ මාදිලිය වෙනස් කිරීමෙන් සන්තෘප්ති මට්ටම අභිබවා යන අතර, එය නැවත යෙදීමට අවශ්‍ය වේ.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">පෙරබිම් යෙදුම් ප්‍රමුඛතාව</string>
+    <string name="app_priority_summary">සක්‍රිය යෙදුම සඳහා CPU කාලසටහන්ගත කිරීම වේගවත් කරන්න</string>
+    <string name="app_priority_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="app_priority_high_warning_inline">පසුබිම් යෙදුම් වැසීමේ අනුපාතය වැඩි විය හැක</string>
+    <string name="app_priority_footer">දැනට තිරයේ ඇති යෙදුමේ සහ ඉහළ මට්ටම්වලදී පෙරබිම් යෙදුම් සමූහයේ CPU කාලසටහන්ගත කිරීමේ ප්‍රමුඛතාව ඉහළ නංවයි.\n\n<b>අක්‍රිය</b> — කිසිදු වේගවත් කිරීමක් නොමැත (පද්ධති පෙරනිමිය).\n<b>අඩු</b> — ඉහළම යෙදුමට පමණක් සුළු වේගවත් කිරීමක්.\n<b>මධ්‍යම</b> — ඉහළම යෙදුම සහ පෙරබිම් යෙදුම් දෙකටම මධ්‍යස්ථ වේගවත් කිරීමක්.\n<b>ඉහළ</b> — ප්‍රබල වේගවත් කිරීමක්. මෙම මට්ටමේදී කර්නලය පසුබිම් යෙදුම්වලින් මතකය ඉක්මනින් ආපසු ලබා ගත හැකි අතර, එමඟින් ඔබ නැවත ඒවාට මාරු වන විට යෙදුම් නැවත පූරණය වීමට හේතු විය හැක.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU පාලකය</string>
+    <string name="cpu_governor_summary">CPU එහි සංඛ්‍යාතය පාලනය කරන ආකාරය මෙහෙයවයි</string>
+    <string name="cpu_governor_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="cpu_governor_schedutil">ස්මාර්ට් — schedutil (නිර්දේශිත)</string>
+    <string name="cpu_governor_performance">කාර්යසාධනය — සැමවිටම උපරිම සංඛ්‍යාතය</string>
+    <string name="cpu_governor_powersave">බල ඉතිරිය — සැමවිටම අවම සංඛ්‍යාතය</string>
+    <string name="cpu_governor_footer"><b>ස්මාර්ට් (schedutil)</b> — සැබෑ scheduler භාරය මත පදනම්ව CPU සංඛ්‍යාතය සකසයි. එදිනෙදා භාවිතය සඳහා කාර්යසාධනයේ සහ බැටරියේ හොඳම සමතුලිතතාවය ලබා දෙයි.\n\n<b>කාර්යසාධනය</b> — සියලුම CPU හරයන් සෑම විටම උපරිම සංඛ්‍යාතයේ අගුළු දමයි. වඩාත්ම ස්ථාවර කාර්යසාධනය ලබා දෙන නමුත් බැටරිය වේගයෙන් බැස යන අතර උෂ්ණත්වය ඉහළ යයි. අඛණ්ඩ ක්‍රීඩා කිරීම සඳහා නිර්දේශ කෙරේ.\n\n<b>බල ඉතිරිය</b> — සියලුම හරයන් අවම සංඛ්‍යාතයේ අගුළු දමයි. බැටරි බැසයාම සැලකිය යුතු ලෙස අඩු කරන නමුත් උපාංගය මන්දගාමී බවක් දැනිය හැක. ඉතා සැහැල්ලු කාර්යයන් සඳහා පමණක් ප්‍රයෝජනවත් වේ.\n\nසටහන: යෙදුම් දියත් කිරීම් හෝ ස්පර්ශ සිදුවීම් අතරතුර පද්ධතිය මගින් පාලකය තාවකාලිකව අභිබවා යා හැක. මෙය සාමාන්‍ය දෙයකි.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU සංඛ්‍යාත සීමාව</string>
+    <string name="cpu_freq_cap_summary">ප්‍රධාන CPU හරයේ උපරිම වේගය සීමා කරන්න</string>
+    <string name="cpu_freq_cap_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="cpu_freq_cap_none">සීමාවක් නැත (පෙරනිමි)</string>
+    <string name="cpu_freq_cap_high">ඉහළ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">මධ්‍යම — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">අඩු — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU හරයේ (cpu7) උපරිම ඔරලෝසු වේගය සීමා කරයි. ඉහළම හරය පමණක් සීමා කෙරේ — LITTLE සහ BIG හරයන්ට බලපෑමක් නැත.\n\nඋපරිම කාර්යසාධනය අවශ්‍ය නොවන දිගු ක්‍රීඩා හෝ වීඩියෝ සැසිවලදී උපාංගයේ උෂ්ණත්වය සහ බැටරි බැසයාම අඩු කිරීම සඳහා ප්‍රයෝජනවත් වේ.\n\n<b>අවවාදයයි:</b> මෙය ඉතා අඩු මට්ටමක සැකසීමෙන් ඉහළ ඉල්ලුමක් ඇති යෙදුම් සහ ක්‍රීඩාවල කැපී පෙනෙන කාර්යසාධන අඩුවීම් ඇති වේ. උපාංගය මන්දගාමී බවක් දැනේ නම්, සීමාව වැඩි කරන්න හෝ සම්පූර්ණයෙන්ම ඉවත් කරන්න.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU පාලකය</string>
+    <string name="gpu_governor_summary">Adreno GPU එහි සංඛ්‍යාතය පාලනය කරන ආකාරය මෙහෙයවයි</string>
+    <string name="gpu_governor_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="gpu_governor_adreno_tz">ස්මාර්ට් — msm-adreno-tz (නිර්දේශිත)</string>
+    <string name="gpu_governor_performance">කාර්යසාධනය — සැමවිටම උපරිම සංඛ්‍යාතය</string>
+    <string name="gpu_governor_powersave">බල ඉතිරිය — සැමවිටම අවම සංඛ්‍යාතය</string>
+    <string name="gpu_governor_simple_ondemand">අවශ්‍යතාව අනුව — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ස්මාර්ට් (msm-adreno-tz)</b> — Qualcomm හි තාප-සංවේදී GPU පාලකයයි. භාරය සහ උෂ්ණත්වය මත පදනම්ව බුද්ධිමත්ව GPU සංඛ්‍යාතය සකසයි. එදිනෙදා භාවිතය සහ ක්‍රීඩා සඳහා වඩාත් සුදුසුය.\n\n<b>කාර්යසාධනය</b> — GPU සෑම විටම උපරිම සංඛ්‍යාතයේ (670 MHz) අගුළු දමයි. වඩාත්ම ස්ථාවර රාමු අනුපාත ලබා දෙන නමුත් තාපය හා බැටරි බැසයාම වැඩි කරයි. උෂ්ණත්වයට වඩා ස්ථාවර GPU කාර්යසාධනය වැදගත් වන ඉහළ ඉල්ලුමක් ඇති ක්‍රීඩා සඳහා වඩාත් සුදුසුය.\n\n<b>බල ඉතිරිය</b> — GPU අවම සංඛ්‍යාතයේ (305 MHz) අගුළු දමයි. බැටරි බැසයාම විශාල ලෙස අඩු කරන නමුත් GPU-බර කාර්යයන් මන්දගාමී කරයි. සරල 2D කාර්යයන් සඳහා පමණක් සුදුසුය.\n\n<b>අවශ්‍යතාව අනුව</b> — සාමාන්‍ය සංඛ්‍යාත පාලකයකි. භාරය ඇති විට GPU සංඛ්‍යාතය ඉක්මනින් ඉහළ නංවන නමුත් msm-adreno-tz හි ඇති තාප-සංවේදීතාව නොමැත.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU සංඛ්‍යාත සීමාව</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU හි උපරිම ඔරලෝසු වේගය සීමා කරන්න</string>
+    <string name="gpu_freq_cap_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="gpu_freq_cap_none">සීමාවක් නැත — 670 MHz (පෙරනිමි)</string>
+    <string name="gpu_freq_cap_high">ඉහළ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">මධ්‍යම — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">සමතුලිත — 490 MHz</string>
+    <string name="gpu_freq_cap_low">අඩු — 400 MHz</string>
+    <string name="gpu_freq_cap_min">අවම — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU හි උපරිම ඔරලෝසු වේගය සීමා කරයි. දිගු ක්‍රීඩා සැසිවලදී තාපය අඩු කිරීමට සහ රාමු අනුපාත ස්ථාවර කිරීමට ප්‍රයෝජනවත් වේ — තාප පීඩනය යටතේ අනපේක්ෂිත ලෙස වේගය අඩු වන GPU එකකට වඩා, අඩු සංඛ්‍යාතයකින් අඛණ්ඩව ක්‍රියාත්මක වන සීමා කළ GPU එකක් බොහෝ විට සුමට බවක් දැනේ.\n\n<b>ක්‍රීඩා සඳහා ඉඟිය:</b> ස්ථාවර රාමු අනුපාත සහ පාලනය කළ හැකි උෂ්ණත්වයන්හි හොඳ සමතුලිතතාවයක් සඳහා 490 MHz හෝ 525 MHz උත්සාහ කරන්න.\n\n<b>අවවාදයයි:</b> මෙය ඉතා අඩු මට්ටමක සැකසීමෙන් GPU-බර ක්‍රීඩා සහ යෙදුම්වල දෘශ්‍යමාන රාමු අඩුවීම් සහ සිරවීම් ඇති වේ. ග්‍රැෆික්ස් මන්දගාමී හෝ කැඩී යන බවක් දැනේ නම්, සීමාව වැඩි කරන්න.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">විශාල හරයන්ට ප්‍රමුඛත්වය දෙන්න</string>
+    <string name="prefer_big_cores_summary">කාර්යයන් විශාල CPU හරයන් වෙත යොමු කරන්න</string>
+    <string name="prefer_big_cores_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="prefer_big_cores_footer">සබල කළ විට, කර්නල් scheduler මගින් කාර්යයන් LITTLE හරයන් මත ධාවනය වීමට ඉඩ දෙනවා වෙනුවට විශාල BIG සහ PRIME CPU හරයන් වෙත සක්‍රීයව යොමු කරයි.\n\nමෙය අඛණ්ඩ කාර්යසාධනය වැඩි දියුණු කරන අතර සක්‍රීය යෙදුම මන්දගාමී වීමේ සම්භාවිතාව අඩු කරයි, නමුත් විශාල හරයන් වැඩි ශක්තියක් පරිභෝජනය කරන බැවින් බල පරිභෝජනය වැඩි වේ.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">හර සංක්‍රමණ වේගය</string>
+    <string name="core_migration_summary">CPU පොකුරු අතර කාර්යයන් මාරු වන වේගය පාලනය කරයි</string>
+    <string name="core_migration_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="core_migration_conservative">සංරක්ෂණශීලී</string>
+    <string name="core_migration_default">පෙරනිමි (නිර්දේශිත)</string>
+    <string name="core_migration_aggressive">ආක්‍රමණශීලී</string>
+    <string name="core_migration_footer"><b>සංරක්ෂණශීලී</b> — කාර්යයන් LITTLE හරයන් මත වැඩි වේලාවක් රැඳී සිටී. බැටරිය ඉතිරි කරන නමුත් හදිසි ඉහළ භාරයන්හිදී තරමක් මන්දගාමී බවක් දැනිය හැක.\n\n<b>පෙරනිමි</b> — සමතුලිත සීමාවන්. එදිනෙදා භාවිතය සඳහා සුදුසුය.\n\n<b>ආක්‍රමණශීලී</b> — කාර්යයන් BIG සහ PRIME හරයන් වෙත වඩාත් පහසුවෙන් මාරු වේ. ප්‍රතිචාර දැක්වීම වැඩි දියුණු කරන අතර සුළු සිරවීම් අඩු කරයි, නමුත් විශේෂයෙන් පසුබිම් යෙදුම් වලින් බැටරි බැසයාම වැඩි කරයි.\n\n<b>අවවාදයයි:</b> ආක්‍රමණශීලී සංක්‍රමණය පසුබිම් බැටරි බැසයාම සැලකිය යුතු ලෙස වැඩි කළ හැක.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU වේගවත් වීමේ වේගය</string>
+    <string name="cpu_ramp_speed_summary">හදිසි භාර වැඩිවීම්වලට CPU ප්‍රතිචාර දක්වන වේගය</string>
+    <string name="cpu_ramp_speed_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="cpu_ramp_speed_battery">බැටරිය</string>
+    <string name="cpu_ramp_speed_default">පෙරනිමි (නිර්දේශිත)</string>
+    <string name="cpu_ramp_speed_responsive">ප්‍රතිචාරාත්මක</string>
+    <string name="cpu_ramp_speed_footer"><b>බැටරිය</b> — අඩු hispeed ඉලක්ක. CPU වඩාත් සෙමින් වේගවත් වන අතර බලය ඉතිරි කරයි. යෙදුම් විවෘත කිරීම වැනි කෙටි කාර්යයන්හිදී තරමක් මන්දගාමී බවක් දැනිය හැක.\n\n<b>පෙරනිමි</b> — සමතුලිත hispeed සැකසුම්. සාමාන්‍ය භාවිතය සඳහා හොඳින් ක්‍රියා කරයි.\n\n<b>ප්‍රතිචාරාත්මක</b> — ඉහළ hispeed ඉලක්ක සහ මන්දගාමී පහළ දැමීමේ අනුපාතයක්. භාරය ඉහළ යාමකින් පසු CPU වේගයෙන් ඉහළ ගොස් වැඩි වේලාවක් ඉහළ මට්ටමක පවතී. සුළු වශයෙන් වැඩි බල පරිභෝජනයක් සහිතව වේගවත් අන්තර්ක්‍රියා සහ ක්‍රීඩා අතරතුර සිරවීම් අඩු කරයි.\n\nක්‍රියාත්මක වන්නේ CPU පාලකය ස්මාර්ට් (schedutil) ලෙස සකසා ඇති විට පමණි.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ස්පර්ශ වේගවත් කිරීම</string>
+    <string name="touch_boost_summary">තිරය ස්පර්ශ කරන විට CPU වේගය කෙටි වේලාවකට වැඩි කරන්න</string>
+    <string name="touch_boost_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="touch_boost_footer">සබල කළ විට, තිරය ස්පර්ශ කරන සෑම විටම CPU කෙටි වේලාවකට ඉහළ සංඛ්‍යාතයකට ඉහළ යයි. ආදානය වහාම හැසිරවීමට CPU සූදානම් බව සහතික කිරීමෙන් තට්ටු කිරීම්, ස්වයිප් කිරීම් සහ අනුචලනය වඩාත් වේගවත් බවක් දැනේ.\n\nමෙම වේගවත් කිරීම "වේගවත් කිරීමේ කාලසීමාව" තුළ සකසා ඇති කාලය සඳහා පවතින අතර, පසුව CPU සාමාන්‍ය පරිමාණයට ආපසු පැමිණේ.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ස්පර්ශයේදී විශාල හරයන්ට ප්‍රමුඛත්වය දෙන්න</string>
+    <string name="big_cores_touch_summary">ස්පර්ශ සිදුවීම් අතරතුර කාර්යයන් විශාල හරයන් වෙත මාරු කරන්න</string>
+    <string name="big_cores_touch_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="big_cores_touch_footer">සබල කළ විට, ඕනෑම සංඛ්‍යාත වේගවත් කිරීමකට අමතරව, ස්පර්ශ සිදුවීම් අතරතුර scheduler මගින් ධාවනය වන කාර්යයන් BIG සහ PRIME CPU හරයන් වෙතද සංක්‍රමණය කරයි.\n\nස්පර්ශ වේගවත් කිරීම සමඟ ඒකාබද්ධ කළ විට වඩාත් හොඳින් ක්‍රියා කරයි. ඔබ තිරය සමඟ අන්තර්ක්‍රියා කරන මොහොතේ පෝලිම්ගත කාර්යයන් ඇති යෙදුම්වල ස්පර්ශ ප්‍රතිචාර දැක්වීම වැඩි දියුණු කරයි.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">වේගවත් කිරීමේ කාලසීමාව</string>
+    <string name="boost_duration_summary">ස්පර්ශයකින් පසු CPU වේගවත්ව පවතින කාලය</string>
+    <string name="boost_duration_not_supported">වත්මන් කර්නලය මගින් සහය නොදක්වයි</string>
+    <string name="boost_duration_short">කෙටි — 40ms</string>
+    <string name="boost_duration_normal">සාමාන්‍ය — 80ms</string>
+    <string name="boost_duration_default">පෙරනිමි — 120ms (නිර්දේශිත)</string>
+    <string name="boost_duration_long">දිගු — 200ms</string>
+    <string name="boost_duration_footer">ස්පර්ශ සිදුවීමකින් පසු CPU වේගවත් කළ සංඛ්‍යාතයක පවතින මිලි තත්පර ගණන පාලනය කරයි.\n\n<b>කෙටි (40ms)</b> — අවම වේගවත් කිරීම. බැටරිය ඉතිරි කරන නමුත් බර යෙදුම් සඳහා සම්පූර්ණ ප්‍රතිචාර චක්‍රය ආවරණය නොකළ හැකිය.\n\n<b>සාමාන්‍ය (80ms)</b> — බොහෝ UI අන්තර්ක්‍රියා තවමත් ආවරණය කරන සැහැල්ලු විකල්පයකි.\n\n<b>පෙරනිමි (120ms)</b> — කර්නල් පෙරනිමිය. බොහෝ යෙදුම් සඳහා සම්පූර්ණ UI ප්‍රතිචාර චක්‍රය ආවරණය කරයි.\n\n<b>දිගු (200ms)</b> — දීර්ඝ කළ වේගවත් කිරීම. මන්දගාමී රාමු විදැහුම්කරණයක් ඇති යෙදුම් සඳහා ප්‍රයෝජනවත් වේ, නමුත් නිරන්තර ස්පර්ශ ආදාන සමඟ බැටරි බැසයාම සැලකිය යුතු ලෙස වැඩි කරයි.\n\nමෙම සැකසුම ක්‍රියාත්මක වන්නේ ස්පර්ශ වේගවත් කිරීම සබල කර ඇති විට පමණි.\n\nයළි පණගැන්වීමෙන් පසු ස්වයංක්‍රීයව නැවත යොදනු ලැබේ.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">පෙරනිමි වෙත යළි පිහිටුවන්න</string>
+    <string name="reset_all_summary">සියලුම කාර්යසාධන සහ ස්පර්ශ සැකසුම් ඒවායේ පෙරනිමි අගයන් වෙත ප්‍රතිසාධනය කරන්න</string>
+    <string name="reset_all_dialog_title">සියලු සැකසුම් යළි පිහිටුවන්නද?</string>
+    <string name="reset_all_dialog_message">සියලුම කාර්යසාධන සහ ස්පර්ශය &amp; ආදාන සැකසුම් පෙරනිමි වෙත ප්‍රතිසාධනය කෙරේ. අමතර උපාංග, සංදර්ශක සහ බැටරි සැකසුම්වලට බලපෑමක් නොවේ.</string>
+    <string name="reset_all_confirm">යළි පිහිටුවන්න</string>
+    <string name="reset_all_done">සැකසුම් පෙරනිමි වෙත ප්‍රතිසාධනය කෙරිණි</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">පෙරදසුන</string>
+    <string name="image_preview_next_page_content_description">ඊළඟ</string>
+    <string name="image_preview_previous_page_content_description">පෙර</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">අගය: %s</string>
+    <string name="custom_seekbar_default_value">පෙරනිමියෙන්</string>
+    <string name="custom_seekbar_default_value_to_set">පෙරනිමි අගය: %s\nසැකසීමට දිගු වේලාවක් තට්ටු කරන්න</string>
+    <string name="custom_seekbar_default_value_is_set">පෙරනිමි අගය සකසා ඇත</string>
+
 </resources>

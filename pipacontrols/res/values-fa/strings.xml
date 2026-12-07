@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">قلم شارژ نمی‌شود</string>
     <string name="pen_charge_not_charging_text">قلم متصل است اما شارژ نمی‌شود. سعی کنید موقعیت آن را تنظیم کنید.</string>
 
+    <string name="pipa_controls_title">کنترل‌های Pipa</string>
+    <string name="pipa_controls_summary">تنظیمات اختصاصی دستگاه</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">لوازم جانبی</string>
+    <string name="pipa_category_display">نمایشگر</string>
+    <string name="pipa_category_performance">عملکرد</string>
+    <string name="pipa_category_touch">لمس و ورودی</string>
+    <string name="pipa_category_battery">باتری</string>
+    <string name="pipa_category_reset">بازنشانی</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">شارژ بای‌پس</string>
+    <string name="bypass_charging_summary">توقف شارژ باتری و تأمین مستقیم برق از شارژر</string>
+    <string name="bypass_charging_status_on">وضعیت: فعال &#8212; ورودی باتری متوقف شده است</string>
+    <string name="bypass_charging_status_off">وضعیت: غیرفعال &#8212; شارژ عادی</string>
+    <string name="bypass_charging_not_supported">شارژ بای‌پس توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="bypass_charging_footer">هنگامی که فعال باشد، برق بدون عبور از باتری مستقیماً از شارژر به دستگاه منتقل می‌شود. تا زمانی که این قابلیت فعال است، باتری شارژ نخواهد شد.\n\nاین قابلیت پس از راه‌اندازی مجدد به‌طور خودکار بازنشانی می‌شود.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">نرخ تازه‌سازی هر برنامه</string>
+    <string name="refresh_summary">تنظیم حداکثر نرخ تازه‌سازی برای یک برنامه خاص</string>
+    <string name="refresh_default">پیش‌فرض</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">اشباع رنگ نمایشگر</string>
+    <string name="saturation_summary">کنترل میزان اشباع رنگ نمایشگر</string>
+    <string name="saturation_footer_summary">تغییر حالت رنگ در تنظیمات نمایشگر، میزان اشباع رنگ را بازنویسی می‌کند و نیاز به اعمال مجدد آن دارد.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">اولویت برنامه پیش‌زمینه</string>
+    <string name="app_priority_summary">تقویت زمان‌بندی CPU برای برنامه فعال</string>
+    <string name="app_priority_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="app_priority_high_warning_inline">ممکن است نرخ بسته شدن برنامه‌های پس‌زمینه را افزایش دهد</string>
+    <string name="app_priority_footer">اولویت زمان‌بندی CPU را برای برنامه‌ای که هم‌اکنون روی صفحه است و در سطوح بالاتر برای پشته برنامه‌های پیش‌زمینه افزایش می‌دهد.\n\n<b>خاموش</b> — هیچ تقویتی اعمال نمی‌شود (پیش‌فرض سیستم).\n<b>کم</b> — تقویت ملایم فقط برای برنامه فعال.\n<b>متوسط</b> — تقویت متعادل برای برنامه فعال و برنامه‌های پیش‌زمینه.\n<b>زیاد</b> — تقویت قوی. در این سطح کرنل ممکن است حافظه برنامه‌های پس‌زمینه را زودتر آزاد کند که می‌تواند باعث بارگذاری مجدد آن‌ها هنگام بازگشت به آن‌ها شود.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">گاورنر CPU</string>
+    <string name="cpu_governor_summary">نحوه تغییر مقیاس فرکانس CPU را کنترل می‌کند</string>
+    <string name="cpu_governor_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="cpu_governor_schedutil">هوشمند — schedutil (پیشنهادی)</string>
+    <string name="cpu_governor_performance">عملکرد — همیشه حداکثر فرکانس</string>
+    <string name="cpu_governor_powersave">صرفه‌جویی در مصرف — همیشه حداقل فرکانس</string>
+    <string name="cpu_governor_footer"><b>هوشمند (schedutil)</b> — فرکانس CPU را بر اساس بار واقعی زمان‌بند تنظیم می‌کند. بهترین تعادل بین عملکرد و باتری برای استفاده روزمره.\n\n<b>عملکرد</b> — همه هسته‌های CPU را در تمام اوقات روی حداکثر فرکانس قفل می‌کند. پایدارترین عملکرد را ارائه می‌دهد اما باتری را سریع‌تر مصرف کرده و دستگاه را گرم‌تر می‌کند. برای بازی‌های طولانی پیشنهاد می‌شود.\n\n<b>صرفه‌جویی در مصرف</b> — همه هسته‌ها را روی حداقل فرکانس قفل می‌کند. مصرف باتری را به‌طور چشمگیری کاهش می‌دهد اما باعث کندی دستگاه می‌شود. فقط برای کارهای بسیار سبک مفید است.\n\nتوجه: ممکن است گاورنر هنگام اجرای برنامه‌ها یا لمس صفحه به‌طور موقت توسط سیستم تغییر داده شود. این طبیعی است.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">محدودیت فرکانس CPU</string>
+    <string name="cpu_freq_cap_summary">محدود کردن حداکثر سرعت هسته اصلی CPU</string>
+    <string name="cpu_freq_cap_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="cpu_freq_cap_none">بدون محدودیت (پیش‌فرض)</string>
+    <string name="cpu_freq_cap_high">زیاد — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">متوسط — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">کم — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">حداکثر سرعت کلاک هسته PRIME پردازنده CPU (cpu7) را محدود می‌کند. فقط قوی‌ترین هسته محدود می‌شود — هسته‌های LITTLE و BIG تحت تأثیر قرار نمی‌گیرند.\n\nمفید برای کاهش دمای دستگاه و مصرف باتری در جلسات طولانی بازی یا تماشای ویدیو که نیازی به حداکثر عملکرد نیست.\n\n<b>هشدار:</b> تنظیم بیش از حد پایین باعث افت محسوس عملکرد در برنامه‌ها و بازی‌های سنگین می‌شود. اگر دستگاه کند به نظر می‌رسد، محدودیت را افزایش دهید یا کاملاً بردارید.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">گاورنر GPU</string>
+    <string name="gpu_governor_summary">نحوه تغییر مقیاس فرکانس Adreno GPU را کنترل می‌کند</string>
+    <string name="gpu_governor_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="gpu_governor_adreno_tz">هوشمند — msm-adreno-tz (پیشنهادی)</string>
+    <string name="gpu_governor_performance">عملکرد — همیشه حداکثر فرکانس</string>
+    <string name="gpu_governor_powersave">صرفه‌جویی در مصرف — همیشه حداقل فرکانس</string>
+    <string name="gpu_governor_simple_ondemand">بر اساس نیاز — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>هوشمند (msm-adreno-tz)</b> — گاورنر GPU آگاه از دما از Qualcomm. فرکانس GPU را به‌صورت هوشمند بر اساس بار کاری و دما تنظیم می‌کند. بهترین گزینه برای استفاده روزمره و بازی.\n\n<b>عملکرد</b> — GPU را در تمام اوقات روی حداکثر فرکانس (670 MHz) قفل می‌کند. پایدارترین نرخ فریم را ارائه می‌دهد اما گرما و مصرف باتری را افزایش می‌دهد. مناسب برای بازی‌های سنگین که عملکرد پایدار GPU مهم‌تر از دما است.\n\n<b>صرفه‌جویی در مصرف</b> — GPU را روی حداقل فرکانس (305 MHz) قفل می‌کند. مصرف باتری را به شدت کاهش می‌دهد اما کارهای گرافیکی سنگین را کند می‌کند. فقط برای کارهای دو‌بعدی ساده مناسب است.\n\n<b>بر اساس نیاز</b> — یک گاورنر عمومی تنظیم فرکانس. هنگام افزایش بار، فرکانس GPU را سریع بالا می‌برد اما بدون آگاهی از دمای msm-adreno-tz.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">محدودیت فرکانس GPU</string>
+    <string name="gpu_freq_cap_summary">محدود کردن حداکثر سرعت کلاک Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="gpu_freq_cap_none">بدون محدودیت — 670 MHz (پیش‌فرض)</string>
+    <string name="gpu_freq_cap_high">زیاد — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">متوسط — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">متعادل — 490 MHz</string>
+    <string name="gpu_freq_cap_low">کم — 400 MHz</string>
+    <string name="gpu_freq_cap_min">حداقل — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">حداکثر سرعت کلاک Adreno GPU را محدود می‌کند. برای کاهش گرما و تثبیت نرخ فریم در جلسات طولانی بازی مفید است — یک GPU محدودشده که به‌طور پیوسته در فرکانس پایین‌تر کار می‌کند اغلب روان‌تر از حالتی است که تحت فشار حرارتی به‌طور غیرقابل‌پیش‌بینی گلوگاه (throttle) شود.\n\n<b>نکته برای بازی:</b> برای تعادل خوب بین نرخ فریم پایدار و دمای قابل کنترل، 490 MHz یا 525 MHz را امتحان کنید.\n\n<b>هشدار:</b> تنظیم بیش از حد پایین باعث افت محسوس فریم و لگ در بازی‌ها و برنامه‌های گرافیکی سنگین می‌شود. اگر گرافیک کند یا بریده‌بریده است، محدودیت را افزایش دهید.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ترجیح هسته‌های بزرگ</string>
+    <string name="prefer_big_cores_summary">هدایت وظایف به سمت هسته‌های بزرگ‌تر CPU</string>
+    <string name="prefer_big_cores_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="prefer_big_cores_footer">هنگامی که فعال باشد، زمان‌بند کرنل به‌جای اجرای وظایف روی هسته‌های LITTLE، آن‌ها را به‌طور فعال به سمت هسته‌های بزرگ‌تر BIG و PRIME پردازنده CPU هدایت می‌کند.\n\nاین کار عملکرد پایدار را بهبود می‌بخشد و احتمال کند شدن برنامه فعال را کاهش می‌دهد، اما به دلیل مصرف بیشتر هسته‌های بزرگ‌تر، مصرف انرژی را افزایش می‌دهد.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">سرعت انتقال بین هسته‌ها</string>
+    <string name="core_migration_summary">کنترل میزان تمایل برای جابه‌جایی وظایف بین خوشه‌های CPU</string>
+    <string name="core_migration_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="core_migration_conservative">محافظه‌کارانه</string>
+    <string name="core_migration_default">پیش‌فرض (پیشنهادی)</string>
+    <string name="core_migration_aggressive">تهاجمی</string>
+    <string name="core_migration_footer"><b>محافظه‌کارانه</b> — وظایف مدت بیشتری روی هسته‌های LITTLE می‌مانند. در مصرف باتری صرفه‌جویی می‌کند اما در بارهای ناگهانی ممکن است کمی کندتر به نظر برسد.\n\n<b>پیش‌فرض</b> — آستانه‌های متعادل. مناسب برای استفاده روزمره.\n\n<b>تهاجمی</b> — وظایف سریع‌تر به هسته‌های BIG و PRIME منتقل می‌شوند. پاسخگویی را بهبود می‌بخشد و لکنت‌های جزئی را کاهش می‌دهد اما مصرف باتری، به‌ویژه از سوی برنامه‌های پس‌زمینه را افزایش می‌دهد.\n\n<b>هشدار:</b> انتقال تهاجمی ممکن است مصرف باتری در پس‌زمینه را به‌طور محسوسی افزایش دهد.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">سرعت افزایش فرکانس CPU</string>
+    <string name="cpu_ramp_speed_summary">سرعت واکنش CPU به افزایش ناگهانی بار کاری</string>
+    <string name="cpu_ramp_speed_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="cpu_ramp_speed_battery">باتری</string>
+    <string name="cpu_ramp_speed_default">پیش‌فرض (پیشنهادی)</string>
+    <string name="cpu_ramp_speed_responsive">پاسخگو</string>
+    <string name="cpu_ramp_speed_footer"><b>باتری</b> — اهداف سرعت بالا (hispeed) پایین‌تر. CPU آهسته‌تر فرکانس را افزایش می‌دهد و در مصرف برق صرفه‌جویی می‌کند. ممکن است هنگام بارهای کوتاه مانند باز کردن برنامه‌ها کمی کند به نظر برسد.\n\n<b>پیش‌فرض</b> — تنظیمات متعادل hispeed. برای استفاده عمومی مناسب است.\n\n<b>پاسخگو</b> — اهداف hispeed بالاتر و نرخ کاهش آهسته‌تر. CPU سریع‌تر بالا می‌رود و پس از جهش بار مدت بیشتری در سطح بالا می‌ماند. لگ را در تعاملات سریع و بازی به بهای مصرف برق کمی بیشتر کاهش می‌دهد.\n\nفقط زمانی اعمال می‌شود که گاورنر CPU روی هوشمند (schedutil) تنظیم شده باشد.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">تقویت لمس</string>
+    <string name="touch_boost_summary">افزایش موقت سرعت CPU هنگام لمس صفحه</string>
+    <string name="touch_boost_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="touch_boost_footer">هنگامی که فعال باشد، هر بار که صفحه لمس شود، CPU به‌طور موقت به فرکانس بالاتری می‌رود. این کار با اطمینان از آمادگی فوری CPU برای پردازش ورودی، ضربه‌ها، کشیدن‌ها و اسکرول را روان‌تر می‌کند.\n\nاین تقویت به اندازه مدت تنظیم‌شده در «مدت زمان تقویت» ادامه می‌یابد و سپس CPU به مقیاس‌بندی عادی بازمی‌گردد.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">اولویت هسته‌های بزرگ هنگام لمس</string>
+    <string name="big_cores_touch_summary">انتقال وظایف به هسته‌های بزرگ‌تر هنگام رویدادهای لمس</string>
+    <string name="big_cores_touch_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="big_cores_touch_footer">هنگامی که فعال باشد، زمان‌بند علاوه بر تقویت فرکانس، وظایف در حال اجرا را هنگام رویدادهای لمس به سمت هسته‌های BIG و PRIME پردازنده CPU منتقل می‌کند.\n\nدر ترکیب با «تقویت لمس» بهترین عملکرد را دارد. پاسخگویی لمس را در برنامه‌هایی که در لحظه تعامل شما با صفحه کارهای در صف دارند بهبود می‌بخشد.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">مدت زمان تقویت</string>
+    <string name="boost_duration_summary">مدت زمانی که CPU پس از لمس در حالت تقویت باقی می‌ماند</string>
+    <string name="boost_duration_not_supported">توسط کرنل فعلی پشتیبانی نمی‌شود</string>
+    <string name="boost_duration_short">کوتاه — 40ms</string>
+    <string name="boost_duration_normal">عادی — 80ms</string>
+    <string name="boost_duration_default">پیش‌فرض — 120ms (پیشنهادی)</string>
+    <string name="boost_duration_long">طولانی — 200ms</string>
+    <string name="boost_duration_footer">مدت زمانی را (بر حسب ms) که CPU پس از یک رویداد لمس در فرکانس تقویت‌شده باقی می‌ماند کنترل می‌کند.\n\n<b>کوتاه (40ms)</b> — تقویت حداقلی. در مصرف باتری صرفه‌جویی می‌کند اما ممکن است چرخه پاسخ کامل برنامه‌های سنگین‌تر را پوشش ندهد.\n\n<b>عادی (80ms)</b> — گزینه‌ای سبک‌تر که همچنان بیشتر تعاملات رابط کاربری را پوشش می‌دهد.\n\n<b>پیش‌فرض (120ms)</b> — پیش‌فرض کرنل. چرخه پاسخ کامل رابط کاربری را برای بیشتر برنامه‌ها پوشش می‌دهد.\n\n<b>طولانی (200ms)</b> — تقویت طولانی‌تر. برای برنامه‌هایی با رندر فریم کند مفید است، اما با لمس‌های مکرر مصرف باتری را به‌طور محسوسی افزایش می‌دهد.\n\nاین تنظیم فقط زمانی اعمال می‌شود که «تقویت لمس» فعال باشد.\n\nپس از راه‌اندازی مجدد به‌طور خودکار دوباره اعمال می‌شود.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">بازنشانی به پیش‌فرض‌ها</string>
+    <string name="reset_all_summary">بازگرداندن همه تنظیمات عملکرد و لمس به مقادیر پیش‌فرض</string>
+    <string name="reset_all_dialog_title">بازنشانی همه تنظیمات؟</string>
+    <string name="reset_all_dialog_message">همه تنظیمات «عملکرد» و «لمس و ورودی» به مقادیر پیش‌فرض بازگردانده خواهند شد. تنظیمات «لوازم جانبی»، «نمایشگر» و «باتری» تحت تأثیر قرار نمی‌گیرند.</string>
+    <string name="reset_all_confirm">بازنشانی</string>
+    <string name="reset_all_done">تنظیمات به پیش‌فرض‌ها بازگردانده شد</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">پیش‌نمایش</string>
+    <string name="image_preview_next_page_content_description">بعدی</string>
+    <string name="image_preview_previous_page_content_description">قبلی</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">مقدار: %s</string>
+    <string name="custom_seekbar_default_value">به‌طور پیش‌فرض</string>
+    <string name="custom_seekbar_default_value_to_set">مقدار پیش‌فرض: %s\nبرای تنظیم نگه دارید</string>
+    <string name="custom_seekbar_default_value_is_set">مقدار پیش‌فرض تنظیم شده است</string>
+
 </resources>

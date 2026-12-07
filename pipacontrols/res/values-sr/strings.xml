@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Оловка се не пуни</string>
     <string name="pen_charge_not_charging_text">Оловка је причвршћена, али се не пуни. Покушајте да прилагодите њен положај.</string>
 
+    <string name="pipa_controls_title">Pipa контроле</string>
+    <string name="pipa_controls_summary">Подешавања специфична за уређај</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Додаци</string>
+    <string name="pipa_category_display">Екран</string>
+    <string name="pipa_category_performance">Перформансе</string>
+    <string name="pipa_category_touch">Додир и унос</string>
+    <string name="pipa_category_battery">Батерија</string>
+    <string name="pipa_category_reset">Ресетовање</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Заобилажење пуњења</string>
+    <string name="bypass_charging_summary">Обустављање улаза батерије за рад директно са пуњача</string>
+    <string name="bypass_charging_status_on">Статус: Активан &#8212; Улаз батерије је обустављен</string>
+    <string name="bypass_charging_status_off">Статус: Неактиван &#8212; Нормално пуњење</string>
+    <string name="bypass_charging_not_supported">Заобилажење пуњења није подржано у тренутном кернелу</string>
+    <string name="bypass_charging_footer">Када је омогућено, напајање иде директно са пуњача на уређај, заобилазећи батерију. Батерија се неће пунити док је ово активно.\n\nОва функција се аутоматски ресетује након поновног покретања.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Брзина освежавања по апликацији</string>
+    <string name="refresh_summary">Подесите максималну брзину освежавања за одређену апликацију</string>
+    <string name="refresh_default">Подразумевано</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Засићеност екрана</string>
+    <string name="saturation_summary">Контролишите ниво засићености екрана</string>
+    <string name="saturation_footer_summary">Промена режима боја у подешавањима екрана ће прегазити ниво засићености, због чега ће бити потребно да га поново примените.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Приоритет активне апликације</string>
+    <string name="app_priority_summary">Појачај CPU планирање за активну апликацију</string>
+    <string name="app_priority_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="app_priority_high_warning_inline">може повећати учесталост гашења позадинских апликација</string>
+    <string name="app_priority_footer">Повећава приоритет CPU заказивања апликације која је тренутно на екрану, а на вишим нивоима и стека апликација у првом плану.\n\n<b>Искључено</b> — појачање није примењено (подразумевано у систему).\n<b>Ниско</b> — благо појачање само за вршну апликацију.\n<b>Средње</b> — умерено појачање и за вршну и за апликације у првом плану.\n<b>Високо</b> — снажно појачање. На овом нивоу кернел може раније да ослободи меморију од позадинских апликација, што може довести до поновног учитавања апликација када се вратите на њих.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU регулатор</string>
+    <string name="cpu_governor_summary">Контролише како CPU скалира своју фреквенцију</string>
+    <string name="cpu_governor_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="cpu_governor_schedutil">Паметни — schedutil (Препоручено)</string>
+    <string name="cpu_governor_performance">Перформансе — увек максимална фреквенција</string>
+    <string name="cpu_governor_powersave">Уштеда енергије — увек минимална фреквенција</string>
+    <string name="cpu_governor_footer"><b>Паметни (schedutil)</b> — Скалира CPU фреквенцију на основу стварног оптерећења планера. Најбољи баланс перформанси и батерије за свакодневну употребу.\n\n<b>Перформансе</b> — Закључава сва CPU језгра на максималну фреквенцију све време. Најстабилније перформансе, али брже троши батерију и више греје уређај. Препоручено за дуже играње игара.\n\n<b>Уштеда енергије</b> — Закључава сва језгра на минималну фреквенцију. Значајно смањује потрошњу батерије, али уређај делује споро. Корисно само за веома лаке задатке.\n\nНапомена: Систем може привремено премостити регулатор током покретања апликација или догађаја додира. То је нормално.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Ограничење CPU фреквенције</string>
+    <string name="cpu_freq_cap_summary">Ограничите максималну брзину главног CPU језгра</string>
+    <string name="cpu_freq_cap_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="cpu_freq_cap_none">Без ограничења (Подразумевано)</string>
+    <string name="cpu_freq_cap_high">Високо — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Средње — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Ниско — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Ограничава максимални радни такт PRIME CPU језгра (cpu7). Ограничено је само најјаче језгро — LITTLE и BIG језгра остају непромењена.\n\nКорисно за смањење температуре уређаја и потрошње батерије током дугих сесија играња игара или гледања видеа где врхунске перформансе нису потребне.\n\n<b>Упозорење:</b> Прениско подешавање ће довести до приметног пада перформанси у захтевним апликацијама и играма. Ако уређај делује споро, повисите ограничење или га у потпуности уклоните.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU регулатор</string>
+    <string name="gpu_governor_summary">Контролише како Adreno GPU скалира своју фреквенцију</string>
+    <string name="gpu_governor_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="gpu_governor_adreno_tz">Паметни — msm-adreno-tz (Препоручено)</string>
+    <string name="gpu_governor_performance">Перформансе — увек максимална фреквенција</string>
+    <string name="gpu_governor_powersave">Уштеда енергије — увек минимална фреквенција</string>
+    <string name="gpu_governor_simple_ondemand">На захтев — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Паметни (msm-adreno-tz)</b> — GPU регулатор компаније Qualcomm са праћењем температуре. Интелигентно скалира GPU фреквенцију на основу оптерећења и температуре. Најбољи за свакодневну употребу и игре.\n\n<b>Перформансе</b> — Закључава GPU на максималну фреквенцију (670 MHz) све време. Пружа најстабилнију брзину кадрова, али повећава загревање и потрошњу батерије. Најбољи за захтевне игре где су стабилне GPU перформансе важније од температуре.\n\n<b>Уштеда енергије</b> — Закључава GPU на минималну фреквенцију (305 MHz). Драстично смањује потрошњу батерије, али чини да сви GPU-захтевни задаци делују споро. Погодан само за једноставне 2D задатке.\n\n<b>На захтев</b> — Генерички регулатор за скалирање фреквенције. Брзо подиже GPU фреквенцију при оптерећењу, али без праћења температуре као msm-adreno-tz.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Ограничење GPU фреквенције</string>
+    <string name="gpu_freq_cap_summary">Ограничите максимални радни такт Adreno GPU-а</string>
+    <string name="gpu_freq_cap_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="gpu_freq_cap_none">Без ограничења — 670 MHz (Подразумевано)</string>
+    <string name="gpu_freq_cap_high">Високо — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Средње — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Уравнотежено — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Ниско — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Минимално — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Ограничава максимални радни такт Adreno GPU-а. Корисно за смањење загревања и стабилизацију брзине кадрова током дугих сесија играња игара — GPU са ограничењем који доследно ради на нижој фреквенцији често делује глађе него онај који непредвидиво успорава услед прегревања.\n\n<b>Савет за игре:</b> Пробајте 490 MHz или 525 MHz за добар баланс стабилних кадрова и прихватљиве температуре.\n\n<b>Упозорење:</b> Прениско подешавање ће изазвати видљив пад броја кадрова и сецкање у GPU-захтевним играма и апликацијама. Ако графика делује споро или испрекидано, повисите ограничење.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Дај предност великим језгрима</string>
+    <string name="prefer_big_cores_summary">Усмеравај задатке ка већим CPU језгрима</string>
+    <string name="prefer_big_cores_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="prefer_big_cores_footer">Када је омогућено, планер кернела активно усмерава задатке ка већим BIG и PRIME CPU језгрима уместо да их пушта да се извршавају на LITTLE језгрима.\n\nОво побољшава дугорочне перформансе и смањује вероватноћу да активна апликација делује споро, али повећава потрошњу енергије јер већа језгра троше више струје.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Брзина миграције језгара</string>
+    <string name="core_migration_summary">Контролише колико брзо се задаци премештају између CPU кластера</string>
+    <string name="core_migration_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="core_migration_conservative">Конзервативно</string>
+    <string name="core_migration_default">Подразумевано (Препоручено)</string>
+    <string name="core_migration_aggressive">Агресивно</string>
+    <string name="core_migration_footer"><b>Конзервативно</b> — Задаци остају дуже на LITTLE језгрима. Штеди батерију, али може деловати благо спорије при наглим оптерећењима.\n\n<b>Подразумевано</b> — Уравнотежени прагови. Добро за свакодневну употребу.\n\n<b>Агресивно</b> — Задаци се лакше премештају на BIG и PRIME језгра. Побољшава одзив и смањује ситна застајкивања, али повећава потрошњу батерије, нарочито због позадинских апликација.\n\n<b>Упозорење:</b> Агресивна миграција може приметно повећати потрошњу батерије у позадини.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Брзина подизања CPU такта</string>
+    <string name="cpu_ramp_speed_summary">Колико брзо CPU реагује на нагле скокове оптерећења</string>
+    <string name="cpu_ramp_speed_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="cpu_ramp_speed_battery">Батерија</string>
+    <string name="cpu_ramp_speed_default">Подразумевано (Препоручено)</string>
+    <string name="cpu_ramp_speed_responsive">Брз одзив</string>
+    <string name="cpu_ramp_speed_footer"><b>Батерија</b> — Ниже hispeed циљне вредности. CPU спорије подиже фреквенцију и штеди енергију. Може деловати благо споро при кратким оптерећењима као што је отварање апликација.\n\n<b>Подразумевано</b> — Уравнотежена hispeed подешавања. Добро функционише за општу употребу.\n\n<b>Брз одзив</b> — Више hispeed циљне вредности и спорије снижавање фреквенције. CPU брже подиже такт и остаје дуже на вишој фреквенцији након скока оптерећења. Смањује сецкање током брзих интеракција и игара уз нешто већу потрошњу енергије.\n\nСтупа на снагу само када је CPU регулатор постављен на Паметни (schedutil).\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Појачање при додиру</string>
+    <string name="touch_boost_summary">Кратко појачај брзину CPU-а при додиру екрана</string>
+    <string name="touch_boost_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="touch_boost_footer">Када је омогућено, CPU накратко подиже фреквенцију кад год додирнете екран. То чини додире, превлачења и скроловање одзивнијим јер обезбеђује да CPU одмах буде спреман да обради унос.\n\nПојачање траје онолико колико је подешено у опцији Трајање појачања, након чега се CPU враћа на нормално скалирање.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Дај предност великим језгрима при додиру</string>
+    <string name="big_cores_touch_summary">Пребаци задатке на већа језгра током додира</string>
+    <string name="big_cores_touch_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="big_cores_touch_footer">Када је омогућено, планер такође премешта активне задатке ка BIG и PRIME CPU језгрима током догађаја додира, поред самог појачања фреквенције.\n\nНајбоље функционише у комбинацији са опцијом Појачање при додиру. Побољшава одзив на додир у апликацијама које имају задатке на чекању у тренутку када додирујете екран.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Трајање појачања</string>
+    <string name="boost_duration_summary">Колико дуго CPU остаје појачан након додира</string>
+    <string name="boost_duration_not_supported">Није подржано у тренутном кернелу</string>
+    <string name="boost_duration_short">Кратко — 40ms</string>
+    <string name="boost_duration_normal">Нормално — 80ms</string>
+    <string name="boost_duration_default">Подразумевано — 120ms (Препоручено)</string>
+    <string name="boost_duration_long">Дуго — 200ms</string>
+    <string name="boost_duration_footer">Контролише колико милисекунди (ms) CPU остаје на појачаној фреквенцији након догађаја додира.\n\n<b>Кратко (40ms)</b> — Минимално појачање. Штеди батерију, али можда неће покрити цео циклус одзива код захтевнијих апликација.\n\n<b>Нормално (80ms)</b> — Лакша опција која и даље покрива већину интеракција са корисничким интерфејсом.\n\n<b>Подразумевано (120ms)</b> — Подразумевана вредност кернела. Покрива цео циклус одзива интерфејса за већину апликација.\n\n<b>Дуго (200ms)</b> — Продужено појачање. Корисно за апликације са спорим исцртавањем кадрова, али приметно повећава потрошњу батерије при честом додиривању.\n\nОво подешавање ступа на снагу само када је омогућено Појачање при додиру.\n\nАутоматски се поново примењује након поновног покретања.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Врати на подразумевано</string>
+    <string name="reset_all_summary">Врати сва подешавања Перформанси и Додира на подразумеване вредности</string>
+    <string name="reset_all_dialog_title">Ресетовати сва подешавања?</string>
+    <string name="reset_all_dialog_message">Сва подешавања за Перформансе и Додир и унос биће враћена на подразумеване вредности. Подешавања за Додатке, Екран и Батерију неће бити промењена.</string>
+    <string name="reset_all_confirm">Ресетуј</string>
+    <string name="reset_all_done">Подешавања су враћена на подразумеване вредности</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Преглед</string>
+    <string name="image_preview_next_page_content_description">Следеће</string>
+    <string name="image_preview_previous_page_content_description">Претходно</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Вредност: %s</string>
+    <string name="custom_seekbar_default_value">подразумевано</string>
+    <string name="custom_seekbar_default_value_to_set">Подразумевана вредност: %s\nДуги притисак за постављање</string>
+    <string name="custom_seekbar_default_value_is_set">Подразумевана вредност је постављена</string>
+
 </resources>

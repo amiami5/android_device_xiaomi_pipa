@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stylus sa nenabíja</string>
     <string name="pen_charge_not_charging_text">Stylus je pripojený, ale nenabíja sa. Skúste upraviť jeho polohu.</string>
 
+    <string name="pipa_controls_title">Ovládanie Pipa</string>
+    <string name="pipa_controls_summary">Nastavenia špecifické pre zariadenie</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Príslušenstvo</string>
+    <string name="pipa_category_display">Displej</string>
+    <string name="pipa_category_performance">Výkon</string>
+    <string name="pipa_category_touch">Dotyk &amp; vstup</string>
+    <string name="pipa_category_battery">Batéria</string>
+    <string name="pipa_category_reset">Obnovenie</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Obídenie nabíjania</string>
+    <string name="bypass_charging_summary">Pozastaví napájanie z batérie pre priamy chod z nabíjačky</string>
+    <string name="bypass_charging_status_on">Stav: Aktívne &#8212; Napájanie z batérie je pozastavené</string>
+    <string name="bypass_charging_status_off">Stav: Neaktívne &#8212; Normálne nabíjanie</string>
+    <string name="bypass_charging_not_supported">Obídenie nabíjania nie je podporované aktuálnym jadrom</string>
+    <string name="bypass_charging_footer">Keď je funkcia povolená, energia prúdi priamo z nabíjačky do zariadenia a obchádza batériu. Batéria sa počas aktivity nebude nabíjať.\n\nFunkcia sa po reštarte automaticky resetuje.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Obnovovacia frekvencia pre aplikácie</string>
+    <string name="refresh_summary">Nastaví maximálnu obnovovaciu frekvenciu pre konkrétnu aplikáciu</string>
+    <string name="refresh_default">Predvolené</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Sýtosť displeja</string>
+    <string name="saturation_summary">Ovládanie úrovne sýtosti displeja</string>
+    <string name="saturation_footer_summary">Zmena režimu farieb v nastaveniach displeja prepíše úroveň sýtosti, takže ju bude potrebné znova použiť.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Priorita aplikácie v popredí</string>
+    <string name="app_priority_summary">Zvýši prioritu plánovania CPU pre aktívnu aplikáciu</string>
+    <string name="app_priority_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="app_priority_high_warning_inline">môže zvýšiť mieru ukončovania aplikácií na pozadí</string>
+    <string name="app_priority_footer">Zvyšuje prioritu plánovania CPU pre aplikáciu aktuálne zobrazenú na obrazovke a na vyšších úrovniach aj pre zásobník aplikácií v popredí.\n\n<b>Vypnuté</b> — bez zrýchlenia (predvolené nastavenie systému).\n<b>Nízka</b> — mierne zvýšenie priority len pre vrchnú aplikáciu.\n<b>Stredná</b> — stredné zvýšenie priority pre vrchnú aplikáciu aj aplikácie v popredí.\n<b>Vysoká</b> — výrazné zvýšenie priority. Na tejto úrovni môže jadro uvoľňovať pamäť z aplikácií na pozadí skôr, čo môže spôsobiť ich opätovné načítanie po prepnutí späť.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Regulátor CPU</string>
+    <string name="cpu_governor_summary">Riadi, ako CPU škáluje svoju frekvenciu</string>
+    <string name="cpu_governor_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="cpu_governor_schedutil">Inteligentný — schedutil (Odporúčané)</string>
+    <string name="cpu_governor_performance">Výkon — vždy maximálna frekvencia</string>
+    <string name="cpu_governor_powersave">Úspora energie — vždy minimálna frekvencia</string>
+    <string name="cpu_governor_footer"><b>Inteligentný (schedutil)</b> — Škáluje frekvenciu CPU na základe aktuálneho zaťaženia plánovača. Najlepšia rovnováha medzi výkonom a výdržou batérie na každodenné používanie.\n\n<b>Výkon</b> — Uzamkne všetky jadrá CPU trvalo na maximálnej frekvencii. Poskytuje najstabilnejší výkon, ale rýchlejšie vybíja batériu a zariadenie sa viac zahrieva. Odporúča sa na dlhšie hranie hier.\n\n<b>Úspora energie</b> — Uzamkne všetky jadrá na minimálnej frekvencii. Výrazne znižuje spotrebu batérie, ale zariadenie môže pôsobiť pomalšie. Vhodné len na veľmi nenáročné úlohy.\n\nPoznámka: Systém môže regulátor dočasne prepísať pri spúšťaní aplikácií alebo dotykových udalostiach. Je to normálne.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Obmedzenie frekvencie CPU</string>
+    <string name="cpu_freq_cap_summary">Obmedzí maximálnu rýchlosť hlavného jadra CPU</string>
+    <string name="cpu_freq_cap_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="cpu_freq_cap_none">Bez obmedzenia (Predvolené)</string>
+    <string name="cpu_freq_cap_high">Vysoké — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Stredné — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Nízke — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Obmedzuje maximálny takt jadra CPU PRIME (cpu7). Obmedzené je iba najvýkonnejšie jadro — jadrá LITTLE a BIG zostávajú neovplyvnené.\n\nUžitočné na zníženie teploty zariadenia a spotreby batérie počas dlhého hrania alebo sledovania videí, keď nie je potrebný špičkový výkon.\n\n<b>Upozornenie:</b> Príliš nízke nastavenie spôsobí citeľný pokles výkonu v náročných aplikáciách a hrách. Ak zariadenie pôsobí spomalene, zvýšte limit alebo ho úplne zrušte.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Regulátor GPU</string>
+    <string name="gpu_governor_summary">Riadi, ako GPU Adreno škáluje svoju frekvenciu</string>
+    <string name="gpu_governor_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="gpu_governor_adreno_tz">Inteligentný — msm-adreno-tz (Odporúčané)</string>
+    <string name="gpu_governor_performance">Výkon — vždy maximálna frekvencia</string>
+    <string name="gpu_governor_powersave">Úspora energie — vždy minimálna frekvencia</string>
+    <string name="gpu_governor_simple_ondemand">Na vyžiadanie — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Inteligentný (msm-adreno-tz)</b> — Regulátor GPU od spoločnosti Qualcomm zohľadňujúci teplotu. Inteligentne škáluje frekvenciu GPU na základe zaťaženia a teploty. Najlepší na každodenné používanie a hranie hier.\n\n<b>Výkon</b> — Uzamkne GPU trvalo na maximálnej frekvencii (670 MHz). Poskytuje najstabilnejšiu snímkovú frekvenciu, ale zvyšuje zahrievanie a spotrebu batérie. Najlepšie pre náročné hry, kde je stabilný výkon GPU dôležitejší ako teplota.\n\n<b>Úspora energie</b> — Uzamkne GPU na minimálnej frekvencii (305 MHz). Výrazne znižuje spotrebu batérie, ale všetky graficky náročné úlohy budú pôsobiť pomaly. Vhodné len na jednoduché 2D úlohy.\n\n<b>Na vyžiadanie</b> — Všeobecný regulátor škálovania frekvencie. Pri záťaži rýchlo zvýši frekvenciu GPU, ale bez teplotnej regulácie ako pri msm-adreno-tz.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Obmedzenie frekvencie GPU</string>
+    <string name="gpu_freq_cap_summary">Obmedzí maximálny takt GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="gpu_freq_cap_none">Bez obmedzenia — 670 MHz (Predvolené)</string>
+    <string name="gpu_freq_cap_high">Vysoké — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Stredné — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Vyvážené — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Nízke — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimálne — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Obmedzuje maximálny takt GPU Adreno. Užitočné na zníženie zahrievania a stabilizáciu snímkovej frekvencie počas dlhého hrania hier — GPU s obmedzením bežiace stabilne na nižšej frekvencii často pôsobí plynulejšie než GPU, ktoré sa nepredvídateľne spomaľuje v dôsledku prehrievania.\n\n<b>Tip na hranie hier:</b> Vyskúšajte 490 MHz alebo 525 MHz pre dobrú rovnováhu medzi stabilnou snímkovou frekvenciou a prijateľnými teplotami.\n\n<b>Upozornenie:</b> Príliš nízke nastavenie spôsobí viditeľné poklesy snímok a zasekávanie v graficky náročných hrách a aplikáciách. Ak grafika pôsobí pomaly alebo trhane, zvýšte limit.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Uprednostniť veľké jadrá</string>
+    <string name="prefer_big_cores_summary">Presúva úlohy na väčšie jadrá CPU</string>
+    <string name="prefer_big_cores_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="prefer_big_cores_footer">Keď je funkcia povolená, plánovač jadra aktívne presúva úlohy na väčšie jadrá CPU BIG a PRIME namiesto toho, aby ich nechával bežať na jadrách LITTLE.\n\nTo zlepšuje dlhodobý výkon a znižuje riziko spomalenia aktívnej aplikácie, ale zvyšuje spotrebu energie, pretože väčšie jadrá spotrebujú viac energie.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Rýchlosť migrácie jadier</string>
+    <string name="core_migration_summary">Riadi, ako ochotne sa úlohy presúvajú medzi klastrami CPU</string>
+    <string name="core_migration_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="core_migration_conservative">Konzervatívna</string>
+    <string name="core_migration_default">Predvolená (Odporúčané)</string>
+    <string name="core_migration_aggressive">Agresívna</string>
+    <string name="core_migration_footer"><b>Konzervatívna</b> — Úlohy zostávajú na jadrách LITTLE dlhšie. Šetrí batériu, ale pri nárazovej záťaži môže pôsobiť o niečo pomalšie.\n\n<b>Predvolená</b> — Vyvážené prahové hodnoty. Vhodné na každodenné používanie.\n\n<b>Agresívna</b> — Úlohy sa pohotovejšie presúvajú na jadrá BIG a PRIME. Zlepšuje odozvu a znižuje drobné záseky, ale zvyšuje spotrebu batérie, najmä pri aplikáciách na pozadí.\n\n<b>Upozornenie:</b> Agresívna migrácia môže citeľne zvýšiť vybíjanie batérie na pozadí.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Rýchlosť nábehu CPU</string>
+    <string name="cpu_ramp_speed_summary">Ako rýchlo CPU reaguje na náhle špičky zaťaženia</string>
+    <string name="cpu_ramp_speed_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="cpu_ramp_speed_battery">Batéria</string>
+    <string name="cpu_ramp_speed_default">Predvolená (Odporúčané)</string>
+    <string name="cpu_ramp_speed_responsive">Pohotová</string>
+    <string name="cpu_ramp_speed_footer"><b>Batéria</b> — Nižšie cieľové hodnoty vysokej frekvencie. CPU zvyšuje takt pomalšie a šetrí energiu. Pri krátkych nárazoch, ako je otváranie aplikácií, môže pôsobiť o niečo pomalšie.\n\n<b>Predvolená</b> — Vyvážené nastavenia vysokej frekvencie. Funguje dobre pri bežnom používaní.\n\n<b>Pohotová</b> — Vyššie cieľové hodnoty vysokej frekvencie a pomalšie znižovanie taktu. CPU zrýchli pohotovejšie a po špičke zostane na vyššej frekvencii dlhšie. Znižuje zasekávanie pri rýchlych interakciách a hraní hier za cenu mierne vyššej spotreby energie.\n\nPlatí iba vtedy, keď je Regulátor CPU nastavený na Inteligentný (schedutil).\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Zrýchlenie pri dotyku</string>
+    <string name="touch_boost_summary">Krátkodobo zvýši rýchlosť CPU pri dotyku obrazovky</string>
+    <string name="touch_boost_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="touch_boost_footer">Keď je funkcia povolená, CPU pri každom dotyku obrazovky krátkodobo zvýši frekvenciu. Ťuknutia, potiahnutia a posúvanie tak pôsobia svižnejšie, pretože CPU je okamžite pripravené spracovať vstup.\n\nZrýchlenie trvá počas času nastaveného v položke Trvanie zrýchlenia, potom sa CPU vráti k bežnému škálovaniu.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Uprednostniť veľké jadrá pri dotyku</string>
+    <string name="big_cores_touch_summary">Presunie úlohy na väčšie jadrá počas dotykových udalostí</string>
+    <string name="big_cores_touch_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="big_cores_touch_footer">Keď je funkcia povolená, plánovač počas dotykových udalostí okrem zvýšenia frekvencie presúva spustené úlohy aj na jadrá CPU BIG a PRIME.\n\nNajlepšie funguje v kombinácii so Zrýchlením pri dotyku. Zlepšuje dotykovú odozvu v aplikáciách, ktoré majú v okamihu interakcie s obrazovkou prácu v rade.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Trvanie zrýchlenia</string>
+    <string name="boost_duration_summary">Ako dlho zostane CPU zrýchlené po dotyku</string>
+    <string name="boost_duration_not_supported">Nie je podporované aktuálnym jadrom</string>
+    <string name="boost_duration_short">Krátke — 40ms</string>
+    <string name="boost_duration_normal">Normálne — 80ms</string>
+    <string name="boost_duration_default">Predvolené — 120ms (Odporúčané)</string>
+    <string name="boost_duration_long">Dlhé — 200ms</string>
+    <string name="boost_duration_footer">Určuje, koľko milisekúnd zostane CPU na zvýšenej frekvencii po dotykovej udalosti.\n\n<b>Krátke (40ms)</b> — Minimálne zrýchlenie. Šetrí batériu, ale pri náročnejších aplikáciách nemusí pokryť celý cyklus odozvy.\n\n<b>Normálne (80ms)</b> — Miernejšia možnosť, ktorá stále pokrýva väčšinu interakcií používateľského rozhrania.\n\n<b>Predvolené (120ms)</b> — Predvolená hodnota jadra. Pokrýva celý cyklus odozvy rozhrania pre väčšinu aplikácií.\n\n<b>Dlhé (200ms)</b> — Predĺžené zrýchlenie. Užitočné pre aplikácie s pomalým vykresľovaním snímok, ale pri častom dotyku citeľne zvyšuje spotrebu batérie.\n\nToto nastavenie platí iba vtedy, keď je povolené Zrýchlenie pri dotyku.\n\nPo reštarte sa automaticky znova použije.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Obnoviť predvolené hodnoty</string>
+    <string name="reset_all_summary">Obnoví všetky nastavenia výkonu a dotyku na ich predvolené hodnoty</string>
+    <string name="reset_all_dialog_title">Obnoviť všetky nastavenia?</string>
+    <string name="reset_all_dialog_message">Všetky nastavenia výkonu a dotyku &amp; vstupu budú obnovené na predvolené hodnoty. Nastavenia príslušenstva, displeja a batérie zostanú nedotknuté.</string>
+    <string name="reset_all_confirm">Obnoviť</string>
+    <string name="reset_all_done">Nastavenia obnovené na predvolené hodnoty</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Náhľad</string>
+    <string name="image_preview_next_page_content_description">Ďalej</string>
+    <string name="image_preview_previous_page_content_description">Predchádzajúca</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Hodnota: %s</string>
+    <string name="custom_seekbar_default_value">predvolene</string>
+    <string name="custom_seekbar_default_value_to_set">Predvolená hodnota: %s\nDlhým klepnutím nastavíte</string>
+    <string name="custom_seekbar_default_value_is_set">Predvolená hodnota je nastavená</string>
+
 </resources>

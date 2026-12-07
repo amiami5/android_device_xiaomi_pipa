@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stilus laai nie</string>
     <string name="pen_charge_not_charging_text">Die stilus is geheg, maar laai nie. Probeer om sy posisie aan te pas.</string>
 
+    <string name="pipa_controls_title">Pipa-kontroles</string>
+    <string name="pipa_controls_summary">Toestelspesifieke instellings</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Bykomstighede</string>
+    <string name="pipa_category_display">Skerm</string>
+    <string name="pipa_category_performance">Werkverrigting</string>
+    <string name="pipa_category_touch">Raak &amp; Invoer</string>
+    <string name="pipa_category_battery">Battery</string>
+    <string name="pipa_category_reset">Stel terug</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Omseil-laai</string>
+    <string name="bypass_charging_summary">Onderbreek battery-invoer om direk vanaf die laaier te werk</string>
+    <string name="bypass_charging_status_on">Status: Aktief &#8212; Battery-invoer is onderbreek</string>
+    <string name="bypass_charging_status_off">Status: Onaktief &#8212; Laai normaalweg</string>
+    <string name="bypass_charging_not_supported">Omseil-laai word nie deur die huidige kern ondersteun nie</string>
+    <string name="bypass_charging_footer">Wanneer dit geaktiveer is, vloei krag direk vanaf die laaier na die toestel en omseil die battery. Die battery sal nie laai terwyl dit aktief is nie.\n\nDie kenmerk stel outomaties terug met herbegin.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Verfristempo per program</string>
+    <string name="refresh_summary">Stel die maksimum verfristempo vir \'n spesifieke toepassing in</string>
+    <string name="refresh_default">Verstek</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Skermversadiging</string>
+    <string name="saturation_summary">Beheer die versadigingsvlak van die skerm</string>
+    <string name="saturation_footer_summary">As jy die kleurmodus in skerminstellings verander, sal dit die versadigingsvlak oorheers en sal dit weer toegepas moet word.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Voorgrondprogram-prioriteit</string>
+    <string name="app_priority_summary">Verhoog CPU-skedulering vir die aktiewe program</string>
+    <string name="app_priority_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="app_priority_high_warning_inline">kan die tempo waarteen agtergrondprogramme gesluit word verhoog</string>
+    <string name="app_priority_footer">Verhoog die CPU-skeduleringsprioriteit van die program wat tans op die skerm is en, op hoër vlakke, die voorgrondprogram-stapel.\n\n<b>Af</b> — geen hupstoot toegepas nie (stelselverstek).\n<b>Laag</b> — ligte hupstoot slegs vir die boonste program.\n<b>Medium</b> — matige hupstoot vir beide die boonste program en voorgrondprogramme.\n<b>Hoog</b> — sterk hupstoot. Op hierdie vlak kan die kern gouer geheue van agtergrondprogramme terugeis, wat kan veroorsaak dat programme herlaai wanneer jy na hulle terugskakel.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-regeerder</string>
+    <string name="cpu_governor_summary">Beheer hoe die CPU sy frekwensie skaal</string>
+    <string name="cpu_governor_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="cpu_governor_schedutil">Slim — schedutil (Aanbeveel)</string>
+    <string name="cpu_governor_performance">Werkverrigting — altyd maksimum frekwensie</string>
+    <string name="cpu_governor_powersave">Kragbesparing — altyd minimum frekwensie</string>
+    <string name="cpu_governor_footer"><b>Slim (schedutil)</b> — Skaal CPU-frekwensie gebaseer op werklike skeduleerderlas. Beste balans tussen werkverrigting en battery vir daaglikse gebruik.\n\n<b>Werkverrigting</b> — Sluit alle CPU-kerns te alle tye op maksimum frekwensie. Mees konsekwente werkverrigting, maar tap die battery vinniger en word warmer. Aanbeveel vir volgehoue speletjies.\n\n<b>Kragbesparing</b> — Sluit alle kerns op minimum frekwensie. Verminder batteryverbruik aansienlik, maar laat die toestel traag voel. Slegs nuttig vir baie ligte take.\n\nLet wel: Die regeerder kan tydelik deur die stelsel oorheers word tydens die oopmaak van programme of raakgebeure. Dit is normaal.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-frekwensieperk</string>
+    <string name="cpu_freq_cap_summary">Beperk die maksimum spoed van die hoof-CPU-kern</string>
+    <string name="cpu_freq_cap_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="cpu_freq_cap_none">Geen perk (Verstek)</string>
+    <string name="cpu_freq_cap_high">Hoog — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Medium — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Laag — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Beperk die maksimum klokspoed van die PRIME CPU-kern (cpu7). Slegs die boonste kern word beperk — LITTLE- en BIG-kerns word nie geraak nie.\n\nNuttig om toesteltemperatuur en batteryverbruik te verminder tydens lang speletjie- of videosessies waar piekwerkverrigting nie nodig is nie.\n\n<b>Waarskuwing:</b> As jy dit te laag stel, sal dit merkbare dalings in werkverrigting in veeleisende programme en speletjies veroorsaak. As die toestel traag voel, verhoog die perk of verwyder dit heeltemal.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-regeerder</string>
+    <string name="gpu_governor_summary">Beheer hoe die Adreno GPU sy frekwensie skaal</string>
+    <string name="gpu_governor_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="gpu_governor_adreno_tz">Slim — msm-adreno-tz (Aanbeveel)</string>
+    <string name="gpu_governor_performance">Werkverrigting — altyd maksimum frekwensie</string>
+    <string name="gpu_governor_powersave">Kragbesparing — altyd minimum frekwensie</string>
+    <string name="gpu_governor_simple_ondemand">Op aanvraag — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Slim (msm-adreno-tz)</b> — Qualcomm se termies-bewuste GPU-regeerder. Skaal GPU-frekwensie intelligent gebaseer op las en temperatuur. Beste vir daaglikse gebruik en speletjies.\n\n<b>Werkverrigting</b> — Sluit die GPU te alle tye op maksimum frekwensie (670 MHz). Lewer die mees konsekwente raamtempo\'s, maar verhoog hitte en batteryverbruik. Beste vir veeleisende speletjies waar stabiele GPU-werkverrigting belangriker is as temperatuur.\n\n<b>Kragbesparing</b> — Sluit die GPU op minimum frekwensie (305 MHz). Verminder batteryverbruik drasties, maar laat enige GPU-swaar take stadig voel. Slegs geskik vir eenvoudige 2D-take.\n\n<b>Op aanvraag</b> — \'n Generiese frekwensieskaal-regeerder. Verhoog GPU-frekwensie vinnig met las, maar sonder die termiese bewustheid van msm-adreno-tz.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-frekwensieperk</string>
+    <string name="gpu_freq_cap_summary">Beperk die maksimum klokspoed van die Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="gpu_freq_cap_none">Geen perk — 670 MHz (Verstek)</string>
+    <string name="gpu_freq_cap_high">Hoog — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Medium — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Gebalanseerd — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Laag — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Beperk die maksimum klokspoed van die Adreno GPU. Nuttig om hitte te verminder en raamtempo\'s te stabiliseer tydens lang speletjiesessies — \'n beperkte GPU wat konsekwent teen \'n laer frekwensie loop, voel dikwels gladder as een wat onvoorspelbaar versmoor onder termiese druk.\n\n<b>Wenk vir speletjies:</b> Probeer 490 MHz of 525 MHz vir \'n goeie balans van stabiele raamtempo\'s en hanteerbare temperature.\n\n<b>Waarskuwing:</b> As jy dit te laag stel, sal dit sigbare raamvalle en hakkelings in GPU-swaar speletjies en programme veroorsaak. As grafika stadig of hakkerig voel, verhoog die perk.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Verkies groot kerns</string>
+    <string name="prefer_big_cores_summary">Stuur take na groter CPU-kerns</string>
+    <string name="prefer_big_cores_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="prefer_big_cores_footer">Wanneer dit geaktiveer is, stuur die kernskeduleerder take aktief na die groter BIG- en PRIME CPU-kerns in plaas daarvan om hulle op die LITTLE-kerns te laat loop.\n\nDit verbeter volgehoue werkverrigting en verminder die kans dat die aktiewe program traag voel, maar verhoog kragverbruik aangesien die groter kerns meer energie gebruik.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Kern-migrasiespoed</string>
+    <string name="core_migration_summary">Beheer hoe gretig take tussen CPU-klusters beweeg</string>
+    <string name="core_migration_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="core_migration_conservative">Konserwatief</string>
+    <string name="core_migration_default">Verstek (Aanbeveel)</string>
+    <string name="core_migration_aggressive">Aggressief</string>
+    <string name="core_migration_footer"><b>Konserwatief</b> — Take bly langer op LITTLE-kerns. Bespaar battery, maar kan effens stadiger voel tydens sarsies.\n\n<b>Verstek</b> — Gebalanseerde drempels. Goed vir daaglikse gebruik.\n\n<b>Aggressief</b> — Take beweeg geredelik na BIG- en PRIME-kerns. Verbeter responsiwiteit en verminder mikro-hakkelings, maar verhoog batteryverbruik, veral vanaf agtergrondprogramme.\n\n<b>Waarskuwing:</b> Aggressiewe migrasie kan agtergrond-batteryverbruik merkbaar verhoog.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU-opskalingsspoed</string>
+    <string name="cpu_ramp_speed_summary">Hoe vinnig die CPU op skielike laspieke reageer</string>
+    <string name="cpu_ramp_speed_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="cpu_ramp_speed_battery">Battery</string>
+    <string name="cpu_ramp_speed_default">Verstek (Aanbeveel)</string>
+    <string name="cpu_ramp_speed_responsive">Responsief</string>
+    <string name="cpu_ramp_speed_footer"><b>Battery</b> — Laer hoëspoed-teikens. Die CPU skaal stadiger op en bespaar krag. Kan effens traag voel tydens kort sarsies soos om programme oop te maak.\n\n<b>Verstek</b> — Gebalanseerde hoëspoed-instellings. Werk goed vir algemene gebruik.\n\n<b>Responsief</b> — Hoër hoëspoed-teikens en \'n stadiger afskalingstempo. Die CPU skaal vinniger op en bly langer verhoog ná \'n piek. Verminder hakkeling tydens vinnige interaksies en speletjies teen die koste van effens meer kragverbruik.\n\nTree slegs in werking wanneer CPU-regeerder op Slim (schedutil) gestel is.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Raak-hupstoot</string>
+    <string name="touch_boost_summary">Verhoog CPU-spoed kortliks by skermraak</string>
+    <string name="touch_boost_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="touch_boost_footer">Wanneer dit geaktiveer is, skaal die CPU kortliks op na \'n hoër frekwensie wanneer die skerm ook al geraak word. Dit laat tikke, vee-bewegings en rol flinker voel deur te verseker dat die CPU gereed is om invoer onmiddellik te hanteer.\n\nDie hupstoot duur vir die tydsduur wat in Hupstoot-duur gestel is, waarna die CPU na normale skalering terugkeer.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritiseer groot kerns by raak</string>
+    <string name="big_cores_touch_summary">Verskuif take na groter kerns tydens raakgebeure</string>
+    <string name="big_cores_touch_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="big_cores_touch_footer">Wanneer dit geaktiveer is, migreer die skeduleerder ook lopende take na die BIG- en PRIME CPU-kerns tydens raakgebeure, bo en behalwe enige frekwensie-hupstoot.\n\nWerk die beste wanneer dit met Raak-hupstoot gekombineer word. Verbeter raakresponsiwiteit in programme wat werk in die ry het op die oomblik wat jy met die skerm interakteer.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Hupstoot-duur</string>
+    <string name="boost_duration_summary">Hoe lank die CPU verhoog bly ná \'n raak</string>
+    <string name="boost_duration_not_supported">Word nie deur die huidige kern ondersteun nie</string>
+    <string name="boost_duration_short">Kort — 40ms</string>
+    <string name="boost_duration_normal">Normaal — 80ms</string>
+    <string name="boost_duration_default">Verstek — 120ms (Aanbeveel)</string>
+    <string name="boost_duration_long">Lank — 200ms</string>
+    <string name="boost_duration_footer">Beheer hoeveel millisekondes die CPU op \'n verhoogde frekwensie bly ná \'n raakgebeurtenis.\n\n<b>Kort (40ms)</b> — Minimale hupstoot. Bespaar battery, maar dek dalk nie die volle reaksiesiklus vir swaarder programme nie.\n\n<b>Normaal (80ms)</b> — \'n Ligter opsie wat steeds die meeste UI-interaksies dek.\n\n<b>Verstek (120ms)</b> — Die kernverstek. Dek die volle UI-reaksiesiklus vir die meeste programme.\n\n<b>Lank (200ms)</b> — Verlengde hupstoot. Nuttig vir programme met stadige raamweergawe, maar verhoog batteryverbruik merkbaar met gereelde raakinvoer.\n\nHierdie instelling tree slegs in werking wanneer Raak-hupstoot geaktiveer is.\n\nWord outomaties weer toegepas ná herbegin.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Stel terug na verstek</string>
+    <string name="reset_all_summary">Herstel alle Werkverrigting- en Raak-instellings na hul verstekwaardes</string>
+    <string name="reset_all_dialog_title">Stel alle instellings terug?</string>
+    <string name="reset_all_dialog_message">Alle Werkverrigting- en Raak &amp; Invoer-instellings sal na verstek herstel word. Bykomstighede-, Skerm- en Battery-instellings word nie geraak nie.</string>
+    <string name="reset_all_confirm">Stel terug</string>
+    <string name="reset_all_done">Instellings na verstek herstel</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Voorskou</string>
+    <string name="image_preview_next_page_content_description">Volgende</string>
+    <string name="image_preview_previous_page_content_description">Vorige</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Waarde: %s</string>
+    <string name="custom_seekbar_default_value">by verstek</string>
+    <string name="custom_seekbar_default_value_to_set">Verstekwaarde: %s\nLang tik om te stel</string>
+    <string name="custom_seekbar_default_value_is_set">Verstekwaarde is gestel</string>
+
 </resources>

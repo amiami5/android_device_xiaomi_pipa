@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Pekpennan laddas inte</string>
     <string name="pen_charge_not_charging_text">Pekpennan är fäst men laddas inte. Försök att justera dess position.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Enhetsspecifika inställningar</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Tillbehör</string>
+    <string name="pipa_category_display">Skärm</string>
+    <string name="pipa_category_performance">Prestanda</string>
+    <string name="pipa_category_touch">Tryck &amp; inmatning</string>
+    <string name="pipa_category_battery">Batteri</string>
+    <string name="pipa_category_reset">Återställ</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Förbikoppla laddning</string>
+    <string name="bypass_charging_summary">Stäng av batteriladdning och driv enheten direkt från laddaren</string>
+    <string name="bypass_charging_status_on">Status: Aktiv &#8212; Batteriingången är avstängd</string>
+    <string name="bypass_charging_status_off">Status: Inaktiv &#8212; Laddar normalt</string>
+    <string name="bypass_charging_not_supported">Förbikoppling av laddning stöds inte av den aktuella kärnan</string>
+    <string name="bypass_charging_footer">När detta är aktiverat går strömmen direkt från laddaren till enheten och förbikopplar batteriet. Batteriet laddas inte medan detta är aktivt.\n\nFunktionen återställs automatiskt vid omstart.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Uppdateringsfrekvens per app</string>
+    <string name="refresh_summary">Ställ in maximal uppdateringsfrekvens för en specifik app</string>
+    <string name="refresh_default">Standard</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Skärmmättnad</string>
+    <string name="saturation_summary">Styr skärmens färgmättnadsnivå</string>
+    <string name="saturation_footer_summary">Om du ändrar färgläget i skärminställningarna åsidosätts mättnadsnivån och den måste tillämpas på nytt.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioritet för förgrundsapp</string>
+    <string name="app_priority_summary">Öka CPU-schemaläggningen för den aktiva appen</string>
+    <string name="app_priority_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="app_priority_high_warning_inline">kan öka risken att bakgrundsappar stängs</string>
+    <string name="app_priority_footer">Höjer CPU-schemaläggningsprioriteten för appen som visas på skärmen och, vid högre nivåer, för förgrundsappstacken.\n\n<b>Av</b> — ingen ökning tillämpas (systemstandard).\n<b>Låg</b> — mild ökning endast för den översta appen.\n<b>Medel</b> — måttlig ökning för både den översta appen och förgrundsappar.\n<b>Hög</b> — kraftig ökning. På denna nivå kan kärnan återta minne från bakgrundsappar tidigare, vilket kan göra att appar laddas om när du växlar tillbaka till dem.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-guvernör</string>
+    <string name="cpu_governor_summary">Styr hur CPU:n skalar sin frekvens</string>
+    <string name="cpu_governor_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="cpu_governor_schedutil">Smart — schedutil (Rekommenderas)</string>
+    <string name="cpu_governor_performance">Prestanda — alltid maxfrekvens</string>
+    <string name="cpu_governor_powersave">Energisparläge — alltid minfrekvens</string>
+    <string name="cpu_governor_footer"><b>Smart (schedutil)</b> — Skalar CPU-frekvensen baserat på faktisk schemaläggningsbelastning. Bästa balansen mellan prestanda och batteri för vardagsanvändning.\n\n<b>Prestanda</b> — Låser alla CPU-kärnor till maximal frekvens hela tiden. Ger jämnast prestanda men drar mer batteri och blir varmare. Rekommenderas för längre spelsessioner.\n\n<b>Energisparläge</b> — Låser alla kärnor till lägsta frekvens. Minskar batteriförbrukningen avsevärt men gör att enheten känns trög. Endast lämpligt för mycket lätta uppgifter.\n\nObs: Guvernören kan tillfälligt åsidosättas av systemet när appar startas eller vid tryck. Detta är normalt.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-frekvensgräns</string>
+    <string name="cpu_freq_cap_summary">Begränsa maxhastigheten för den huvudsakliga CPU-kärnan</string>
+    <string name="cpu_freq_cap_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="cpu_freq_cap_none">Ingen gräns (Standard)</string>
+    <string name="cpu_freq_cap_high">Hög — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Medel — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Låg — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Begränsar den maximala klockfrekvensen för PRIME CPU-kärnan (cpu7). Endast den kraftfullaste kärnan begränsas — LITTLE- och BIG-kärnor påverkas inte.\n\nAnvändbart för att minska enhetens temperatur och batteriförbrukning under långa spel- eller videosessioner där maximal prestanda inte behövs.\n\n<b>Varning:</b> Om gränsen sätts för lågt kan det orsaka märkbara prestandafall i krävande appar och spel. Om enheten känns trög bör du höja gränsen eller ta bort den helt.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-guvernör</string>
+    <string name="gpu_governor_summary">Styr hur Adreno-GPU:n skalar sin frekvens</string>
+    <string name="gpu_governor_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="gpu_governor_adreno_tz">Smart — msm-adreno-tz (Rekommenderas)</string>
+    <string name="gpu_governor_performance">Prestanda — alltid maxfrekvens</string>
+    <string name="gpu_governor_powersave">Energisparläge — alltid minfrekvens</string>
+    <string name="gpu_governor_simple_ondemand">Vid behov — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Smart (msm-adreno-tz)</b> — Qualcomms temperaturmedvetna GPU-guvernör. Skalar GPU-frekvensen intelligent baserat på belastning och temperatur. Bäst för vardagsanvändning och spel.\n\n<b>Prestanda</b> — Låser GPU:n till maximal frekvens (670 MHz) hela tiden. Ger jämnast bildfrekvens men ökar värme och batteriförbrukning. Bäst för krävande spel där stabil GPU-prestanda är viktigare än temperatur.\n\n<b>Energisparläge</b> — Låser GPU:n till lägsta frekvens (305 MHz). Minskar batteriförbrukningen drastiskt men gör GPU-tunga uppgifter långsamma. Endast lämpligt för enkla 2D-uppgifter.\n\n<b>Vid behov</b> — En generell frekvensskalande guvernör. Ökar GPU-frekvensen snabbt vid belastning men utan temperaturmedvetenheten hos msm-adreno-tz.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-frekvensgräns</string>
+    <string name="gpu_freq_cap_summary">Begränsa maxklockfrekvensen för Adreno-GPU:n</string>
+    <string name="gpu_freq_cap_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="gpu_freq_cap_none">Ingen gräns — 670 MHz (Standard)</string>
+    <string name="gpu_freq_cap_high">Hög — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Medel — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Balanserad — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Låg — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Begränsar den maximala klockfrekvensen för Adreno-GPU:n. Användbart för att minska värmeutveckling och stabilisera bildfrekvensen under långa spelsessioner — en begränsad GPU som körs jämnt på en lägre frekvens känns ofta mjukare än en som stryps oförutsägbart vid hög värme.\n\n<b>Tips för spel:</b> Prova 490 MHz eller 525 MHz för en bra balans mellan stabil bildfrekvens och hanterbar temperatur.\n\n<b>Varning:</b> Om gränsen sätts för lågt uppstår synliga tapp i bildfrekvens och hack i GPU-tunga spel och appar. Om grafiken känns långsam eller ryckig bör du höja gränsen.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Föredra stora kärnor</string>
+    <string name="prefer_big_cores_summary">Styr uppgifter mot större CPU-kärnor</string>
+    <string name="prefer_big_cores_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="prefer_big_cores_footer">När detta är aktiverat styr kärnans schemaläggare aktivt uppgifter mot de större BIG- och PRIME-CPU-kärnorna i stället för att låta dem köras på LITTLE-kärnorna.\n\nDetta förbättrar uthållig prestanda och minskar risken att den aktiva appen känns trög, men ökar strömförbrukningen eftersom de större kärnorna drar mer energi.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Migreringshastighet mellan kärnor</string>
+    <string name="core_migration_summary">Styr hur snabbt uppgifter flyttas mellan CPU-kluster</string>
+    <string name="core_migration_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="core_migration_conservative">Konservativ</string>
+    <string name="core_migration_default">Standard (Rekommenderas)</string>
+    <string name="core_migration_aggressive">Aggressiv</string>
+    <string name="core_migration_footer"><b>Konservativ</b> — Uppgifter stannar längre på LITTLE-kärnorna. Sparar batteri men kan kännas något långsammare vid plötsliga belastningstoppar.\n\n<b>Standard</b> — Balanserade tröskelvärden. Bra för vardagsanvändning.\n\n<b>Aggressiv</b> — Uppgifter flyttas lättare till BIG- och PRIME-kärnorna. Förbättrar responsen och minskar mikrostutter men ökar batteriförbrukningen, särskilt från bakgrundsappar.\n\n<b>Varning:</b> Aggressiv migrering kan öka batteriförbrukningen i bakgrunden märkbart.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU-upprampningshastighet</string>
+    <string name="cpu_ramp_speed_summary">Hur snabbt CPU:n reagerar på plötsliga belastningstoppar</string>
+    <string name="cpu_ramp_speed_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="cpu_ramp_speed_battery">Batteri</string>
+    <string name="cpu_ramp_speed_default">Standard (Rekommenderas)</string>
+    <string name="cpu_ramp_speed_responsive">Responsiv</string>
+    <string name="cpu_ramp_speed_footer"><b>Batteri</b> — Lägre hispeed-mål. CPU:n skalar upp långsammare och sparar ström. Kan kännas något trög vid korta toppar som när appar öppnas.\n\n<b>Standard</b> — Balanserade hispeed-inställningar. Fungerar bra för allmän användning.\n\n<b>Responsiv</b> — Högre hispeed-mål och långsammare nedskalning. CPU:n skalar upp snabbare och stannar på hög frekvens längre efter en topp. Minskar hack vid snabba interaktioner och spel till priset av något högre strömförbrukning.\n\nTräder endast i kraft när CPU-guvernör är inställd på Smart (schedutil).\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Tryckboost</string>
+    <string name="touch_boost_summary">Öka CPU-hastigheten kortvarigt vid skärmtryck</string>
+    <string name="touch_boost_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="touch_boost_footer">När detta är aktiverat går CPU:n kortvarigt upp till en högre frekvens varje gång skärmen vidrörs. Det gör att tryck, svep och skrollning känns rappare genom att säkerställa att CPU:n är redo att hantera inmatning omedelbart.\n\nBoosten varar under den tid som ställts in i Boostvaraktighet, varefter CPU:n återgår till normal skalning.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritera stora kärnor vid tryck</string>
+    <string name="big_cores_touch_summary">Flytta uppgifter till större kärnor vid tryckhändelser</string>
+    <string name="big_cores_touch_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="big_cores_touch_footer">När detta är aktiverat migrerar schemaläggaren även pågående uppgifter mot BIG- och PRIME-CPU-kärnorna vid tryckhändelser, utöver eventuell frekvensboost.\n\nFungerar bäst tillsammans med Tryckboost. Förbättrar tryckresponsen i appar som har köat arbete i samma ögonblick som du interagerar med skärmen.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Boostvaraktighet</string>
+    <string name="boost_duration_summary">Hur länge CPU:n förblir boostad efter ett tryck</string>
+    <string name="boost_duration_not_supported">Stöds inte av den aktuella kärnan</string>
+    <string name="boost_duration_short">Kort — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Standard — 120ms (Rekommenderas)</string>
+    <string name="boost_duration_long">Lång — 200ms</string>
+    <string name="boost_duration_footer">Styr hur många millisekunder CPU:n stannar på boostad frekvens efter en tryckhändelse.\n\n<b>Kort (40ms)</b> — Minimal boost. Sparar batteri men täcker kanske inte hela responscykeln för tyngre appar.\n\n<b>Normal (80ms)</b> — Ett lättare alternativ som ändå täcker de flesta gränssnittsinteraktioner.\n\n<b>Standard (120ms)</b> — Kärnans standardvärde. Täcker hela responscykeln i gränssnittet för de flesta appar.\n\n<b>Lång (200ms)</b> — Förlängd boost. Användbart för appar med långsam bildrendering, men ökar batteriförbrukningen märkbart vid täta tryck.\n\nDenna inställning träder endast i kraft när Tryckboost är aktiverat.\n\nTillämpas automatiskt igen efter omstart.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Återställ till standardvärden</string>
+    <string name="reset_all_summary">Återställ alla inställningar för Prestanda och Tryck till sina standardvärden</string>
+    <string name="reset_all_dialog_title">Återställa alla inställningar?</string>
+    <string name="reset_all_dialog_message">Alla inställningar för Prestanda och Tryck &amp; inmatning återställs till standardvärden. Inställningar för Tillbehör, Skärm och Batteri påverkas inte.</string>
+    <string name="reset_all_confirm">Återställ</string>
+    <string name="reset_all_done">Inställningar återställda till standardvärden</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Förhandsgranskning</string>
+    <string name="image_preview_next_page_content_description">Nästa</string>
+    <string name="image_preview_previous_page_content_description">Föregående</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Värde: %s</string>
+    <string name="custom_seekbar_default_value">som standard</string>
+    <string name="custom_seekbar_default_value_to_set">Standardvärde: %s\nTryck och håll ned för att ange</string>
+    <string name="custom_seekbar_default_value_is_set">Standardvärdet är inställt</string>
+
 </resources>

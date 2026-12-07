@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Rašiklis neįkraunamas</string>
     <string name="pen_charge_not_charging_text">Rašiklis prijungtas, bet neįkraunamas. Pabandykite pakoreguoti jo padėtį.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Įrenginiui būdingi nustatymai</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Priedai</string>
+    <string name="pipa_category_display">Ekranas</string>
+    <string name="pipa_category_performance">Našumas</string>
+    <string name="pipa_category_touch">Lietimas ir įvestis</string>
+    <string name="pipa_category_battery">Akumuliatorius</string>
+    <string name="pipa_category_reset">Atstatymas</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Aplinkinis įkrovimas</string>
+    <string name="bypass_charging_summary">Sustabdyti akumuliatoriaus įkrovimą ir maitinti tiesiogiai iš įkroviklio</string>
+    <string name="bypass_charging_status_on">Būsena: Aktyvus &#8212; akumuliatoriaus įkrovimas sustabdytas</string>
+    <string name="bypass_charging_status_off">Būsena: Neaktyvus &#8212; įkraunama įprastai</string>
+    <string name="bypass_charging_not_supported">Dabartinis branduolys nepalaiko aplinkinio įkrovimo</string>
+    <string name="bypass_charging_footer">Įjungus šią funkciją, energija iš įkroviklio tiekiama tiesiai į įrenginį, aplenkiant akumuliatorių. Kol funkcija aktyvi, akumuliatorius nebus įkraunamas.\n\nPo įrenginio paleidimo iš naujo funkcija automatiškai išjungiama.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Atnaujinimo dažnis pagal programą</string>
+    <string name="refresh_summary">Nustatyti maksimalų atnaujinimo dažnį konkrečiai programai</string>
+    <string name="refresh_default">Numatytasis</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Ekrano sodrumas</string>
+    <string name="saturation_summary">Valdyti ekrano spalvų sodrumo lygį</string>
+    <string name="saturation_footer_summary">Pakeitus spalvų režimą ekrano nustatymuose, sodrumo lygis bus perrašytas ir jį reikės pritaikyti iš naujo.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Aktyvios programos prioritetas</string>
+    <string name="app_priority_summary">Padidinti CPU planavimo prioritetą aktyviai programai</string>
+    <string name="app_priority_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="app_priority_high_warning_inline">gali padidinti foninių programų uždarymo dažnį</string>
+    <string name="app_priority_footer">Padidina šiuo metu ekrane esančios programos CPU planavimo prioritetą, o esant aukštesniam lygiui — ir priekinio plano programų dėklo prioritetą.\n\n<b>Išjungta</b> — padidinimas netaikomas (sistemos numatytoji reikšmė).\n<b>Žemas</b> — lengvas padidinimas tik viršutinei programai.\n<b>Vidutinis</b> — vidutinis padidinimas tiek viršutinei, tiek kitoms priekinio plano programoms.\n<b>Aukštas</b> — stiprus padidinimas. Šiuo lygiu branduolys gali greičiau atlaisvinti atmintį iš foninių programų, todėl grįžus į jas jos gali būti įkeliamos iš naujo.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU valdiklis</string>
+    <string name="cpu_governor_summary">Valdo, kaip CPU keičia savo dažnį</string>
+    <string name="cpu_governor_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="cpu_governor_schedutil">Išmanusis — schedutil (Rekomenduojama)</string>
+    <string name="cpu_governor_performance">Našumas — visada maksimalus dažnis</string>
+    <string name="cpu_governor_powersave">Energijos taupymas — visada minimalus dažnis</string>
+    <string name="cpu_governor_footer"><b>Išmanusis (schedutil)</b> — keičia CPU dažnį pagal faktinę planavimo apkrovą. Geriausias našumo ir baterijos balansas kasdieniam naudojimui.\n\n<b>Našumas</b> — visada užfiksuoja visus CPU branduolius ties maksimaliu dažniu. Užtikrina stabiliausią našumą, bet greičiau iškrauna bateriją ir įrenginys labiau kaista. Rekomenduojama ilgiems žaidimų seansams.\n\n<b>Energijos taupymas</b> — užfiksuoja visus branduolius ties minimaliu dažniu. Žymiai sumažina baterijos sąnaudas, bet įrenginys tampa lėtesnis. Tinka tik labai lengvoms užduotims.\n\nPastaba: sistema gali laikinai pakeisti valdiklį paleidžiant programas ar liečiant ekraną. Tai yra normalu.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU dažnio riba</string>
+    <string name="cpu_freq_cap_summary">Apriboti maksimalią pagrindinio CPU branduolio spartą</string>
+    <string name="cpu_freq_cap_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="cpu_freq_cap_none">Be apribojimų (Numatytoji)</string>
+    <string name="cpu_freq_cap_high">Aukšta — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Vidutinė — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Žema — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Apriboja maksimalų PRIME CPU branduolio (cpu7) taktinį dažnį. Apribojamas tik pagrindinis branduolys — LITTLE ir BIG branduoliai lieka nepaveikti.\n\nNaudinga norint sumažinti įrenginio kaitimą ir baterijos sąnaudas per ilgus žaidimų ar vaizdo įrašų žiūrėjimo seansus, kai nereikia maksimalaus našumo.\n\n<b>Įspėjimas:</b> nustačius per žemą ribą, pastebimai sumažės našumas reikliose programose ir žaidimuose. Jei įrenginys veikia lėtai, padidinkite ribą arba ją visiškai pašalinkite.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU valdiklis</string>
+    <string name="gpu_governor_summary">Valdo, kaip Adreno GPU keičia savo dažnį</string>
+    <string name="gpu_governor_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="gpu_governor_adreno_tz">Išmanusis — msm-adreno-tz (Rekomenduojama)</string>
+    <string name="gpu_governor_performance">Našumas — visada maksimalus dažnis</string>
+    <string name="gpu_governor_powersave">Energijos taupymas — visada minimalus dažnis</string>
+    <string name="gpu_governor_simple_ondemand">Pagal poreikį — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Išmanusis (msm-adreno-tz)</b> — temperatūrą įvertinantis Qualcomm GPU valdiklis. Išmaniai keičia GPU dažnį pagal apkrovą ir temperatūrą. Geriausias pasirinkimas kasdieniam naudojimui ir žaidimams.\n\n<b>Našumas</b> — visada užfiksuoja GPU ties maksimaliu dažniu (670 MHz). Užtikrina stabiliausius kadrų dažnius, tačiau padidina kaitimą ir baterijos sąnaudas. Geriausiai tinka reikliems žaidimams, kur svarbesnis stabilus GPU našumas nei temperatūra.\n\n<b>Energijos taupymas</b> — užfiksuoja GPU ties minimaliu dažniu (305 MHz). Drastiškai sumažina baterijos sąnaudas, bet bet kokios GPU reiklios užduotys veiks lėtai. Tinka tik paprastoms 2D užduotims.\n\n<b>Pagal poreikį</b> — bendros paskirties dažnio valdiklis. Esant apkrovai greitai pakelia GPU dažnį, bet neatsižvelgia į temperatūrą taip, kaip msm-adreno-tz.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU dažnio riba</string>
+    <string name="gpu_freq_cap_summary">Apriboti maksimalią Adreno GPU taktinę spartą</string>
+    <string name="gpu_freq_cap_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="gpu_freq_cap_none">Be apribojimų — 670 MHz (Numatytoji)</string>
+    <string name="gpu_freq_cap_high">Aukšta — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Vidutinė — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Subalansuota — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Žema — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimali — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Apriboja maksimalų Adreno GPU taktinį dažnį. Naudinga norint sumažinti kaitimą ir stabilizuoti kadrų dažnį per ilgus žaidimų seansus — pastoviai žemesniu dažniu veikiantis GPU dažnai atrodo sklandesnis nei tas, kuris neprognozuojamai mažina dažnį dėl perkaitimo.\n\n<b>Patarimas žaidimams:</b> išbandykite 490 MHz arba 525 MHz, kad pasiektumėte gerą stabilaus kadrų dažnio ir valdomos temperatūros balansą.\n\n<b>Įspėjimas:</b> nustačius per žemą ribą, GPU reikliuose žaidimuose ir programose pastebimai kris kadrų dažnis ir atsiras strigimų. Jei grafika atrodo lėta ar trūkčiojanti, padidinkite ribą.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Teikti pirmenybę didiesiems branduoliams</string>
+    <string name="prefer_big_cores_summary">Nukreipti užduotis į didesnius CPU branduolius</string>
+    <string name="prefer_big_cores_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="prefer_big_cores_footer">Įjungus šią parinktį, branduolio planuoklis aktyviai nukreipia užduotis į didesnius BIG ir PRIME CPU branduolius, užuot leidęs joms veikti LITTLE branduoliuose.\n\nTai pagerina ilgalaikį našumą ir sumažina tikimybę, kad aktyvi programa veiks lėtai, tačiau padidina energijos suvartojimą, nes didesni branduoliai naudoja daugiau energijos.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Branduolių migracijos greitis</string>
+    <string name="core_migration_summary">Valdo, kaip noriai užduotys perkeliamos tarp CPU klasterių</string>
+    <string name="core_migration_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="core_migration_conservative">Konservatyvus</string>
+    <string name="core_migration_default">Numatytasis (Rekomenduojama)</string>
+    <string name="core_migration_aggressive">Agresyvus</string>
+    <string name="core_migration_footer"><b>Konservatyvus</b> — užduotys ilgiau lieka LITTLE branduoliuose. Taupo bateriją, bet trumpų apkrovų metu gali jaustis šiek tiek lėčiau.\n\n<b>Numatytasis</b> — subalansuotos ribos. Tinka kasdieniam naudojimui.\n\n<b>Agresyvus</b> — užduotys lengviau perkeliamos į BIG ir PRIME branduolius. Pagerina reakciją ir sumažina smulkius strigimus, tačiau padidina baterijos sąnaudas, ypač dėl foninių programų.\n\n<b>Įspėjimas:</b> agresyvi migracija gali pastebimai padidinti baterijos išsikrovimą fone.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU dažnio kilimo greitis</string>
+    <string name="cpu_ramp_speed_summary">Kaip greitai CPU reaguoja į staigius apkrovos šuolius</string>
+    <string name="cpu_ramp_speed_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="cpu_ramp_speed_battery">Baterija</string>
+    <string name="cpu_ramp_speed_default">Numatytasis (Rekomenduojama)</string>
+    <string name="cpu_ramp_speed_responsive">Greita reakcija</string>
+    <string name="cpu_ramp_speed_footer"><b>Baterija</b> — žemesni aukšto dažnio tikslai. CPU dažnis kyla lėčiau ir taupo energiją. Trumpų apkrovų metu, pavyzdžiui, atidarant programas, gali jaustis šiek tiek lėčiau.\n\n<b>Numatytasis</b> — subalansuoti aukšto dažnio nustatymai. Gerai tinka įprastam naudojimui.\n\n<b>Greita reakcija</b> — aukštesni aukšto dažnio tikslai ir lėtesnis dažnio mažinimas. CPU greičiau pakelia dažnį ir ilgiau išlaiko jį aukštesnį po šuolio. Sumažina strigimus greitos sąveikos ir žaidimų metu, tačiau naudoja šiek tiek daugiau energijos.\n\nVeikia tik tada, kai CPU valdiklis nustatytas į Išmanusis (schedutil).\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Lietimo paspartinimas</string>
+    <string name="touch_boost_summary">Trumpam padidinti CPU spartą palietus ekraną</string>
+    <string name="touch_boost_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="touch_boost_footer">Įjungus, CPU trumpam pakelia dažnį kaskart palietus ekraną. Dėl to paspaudimai, braukimai ir slinkimas jaučiasi sklandesni, nes CPU iškart pasiruošia apdoroti įvestį.\n\nPaspartinimas trunka tiek, kiek nustatyta parinktyje Paspartinimo trukmė, po to CPU grįžta prie įprasto dažnio valdymo.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Didieji branduoliai liečiant ekraną</string>
+    <string name="big_cores_touch_summary">Perkelti užduotis į didesnius branduolius lietimo įvykių metu</string>
+    <string name="big_cores_touch_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="big_cores_touch_footer">Įjungus, planuoklis lietimo įvykių metu taip pat perkelia vykdomas užduotis į BIG ir PRIME CPU branduolius, be jokio papildomo dažnio padidinimo.\n\nGeriausiai veikia kartu su Lietimo paspartinimu. Pagerina lietimo reakciją programose, kurios turi eilėje laukiančių užduočių tuo metu, kai liečiate ekraną.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Paspartinimo trukmė</string>
+    <string name="boost_duration_summary">Kiek laiko CPU išlieka paspartintas po palietimo</string>
+    <string name="boost_duration_not_supported">Nepalaikoma dabartinio branduolio</string>
+    <string name="boost_duration_short">Trumpa — 40ms</string>
+    <string name="boost_duration_normal">Įprasta — 80ms</string>
+    <string name="boost_duration_default">Numatytoji — 120ms (Rekomenduojama)</string>
+    <string name="boost_duration_long">Ilga — 200ms</string>
+    <string name="boost_duration_footer">Nustato, kiek milisekundžių CPU išlieka padidinto dažnio būsenoje po lietimo įvykio.\n\n<b>Trumpa (40ms)</b> — minimalus paspartinimas. Taupo bateriją, bet gali neaprėpti viso atsako ciklo sunkesnėse programose.\n\n<b>Įprasta (80ms)</b> — lengvesnė parinktis, vis dar apimanti daugumą sąsajos veiksmų.\n\n<b>Numatytoji (120ms)</b> — branduolio numatytoji reikšmė. Apima visą sąsajos atsako ciklą daugumoje programų.\n\n<b>Ilga (200ms)</b> — prailgintas paspartinimas. Naudinga programoms su lėtu kadrų atvaizdavimu, bet dažnai liečiant ekraną pastebimai padidina baterijos sąnaudas.\n\nŠis nustatymas veikia tik tada, kai įjungtas Lietimo paspartinimas.\n\nAutomatiškai pritaikoma iš naujo po paleidimo iš naujo.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Atkurti numatytuosius nustatymus</string>
+    <string name="reset_all_summary">Atkurti visus našumo ir lietimo nustatymus į numatytąsias reikšmes</string>
+    <string name="reset_all_dialog_title">Atkurti visus nustatymus?</string>
+    <string name="reset_all_dialog_message">Visi našumo ir lietimo bei įvesties nustatymai bus atkurti į numatytuosius. Priedų, ekrano ir akumuliatoriaus nustatymai nebus paveikti.</string>
+    <string name="reset_all_confirm">Atkurti</string>
+    <string name="reset_all_done">Nustatymai atkurti į numatytuosius</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Peržiūra</string>
+    <string name="image_preview_next_page_content_description">Kitas</string>
+    <string name="image_preview_previous_page_content_description">Ankstesnis</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Reikšmė: %s</string>
+    <string name="custom_seekbar_default_value">pagal numatymą</string>
+    <string name="custom_seekbar_default_value_to_set">Numatytoji reikšmė: %s\nIlgai palaikykite, kad nustatytumėte</string>
+    <string name="custom_seekbar_default_value_is_set">Numatytoji reikšmė nustatyta</string>
+
 </resources>

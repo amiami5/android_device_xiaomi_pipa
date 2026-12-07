@@ -75,4 +75,151 @@
     <string name="pen_charge_not_charging_title">စတိုင်လပ်စ် အားမသွင်းပါ</string>
     <string name="pen_charge_not_charging_text">စတိုင်လပ်စ် ချိတ်ဆက်ထားသော်လည်း အားမသွင်းပါ။ ၎င်း၏ နေရာကို ချိန်ညှိကြည့်ပါ။</string>
 
+
+    <string name="pipa_controls_title">Pipa ထိန်းချုပ်မှုများ</string>
+    <string name="pipa_controls_summary">စက်ပစ္စည်းဆိုင်ရာ သီးသန့် ဆက်တင်များ</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">ဆက်စပ်ပစ္စည်းများ</string>
+    <string name="pipa_category_display">မျက်နှာပြင်</string>
+    <string name="pipa_category_performance">စွမ်းဆောင်ရည်</string>
+    <string name="pipa_category_touch">ထိတွေ့မှု &amp; ထည့်သွင်းမှု</string>
+    <string name="pipa_category_battery">ဘက်ထရီ</string>
+    <string name="pipa_category_reset">ပြန်လည်သတ်မှတ်ရန်</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass အားသွင်းခြင်း</string>
+    <string name="bypass_charging_summary">အားသွင်းကြိုးမှ တိုက်ရိုက်အသုံးပြုရန် ဘက်ထရီအားသွင်းမှုကို ခေတ္တရပ်ဆိုင်းထားရန်</string>
+    <string name="bypass_charging_status_on">အခြေအနေ- အသက်ဝင်နေသည် &#8212; ဘက်ထရီအားသွင်းမှုကို ရပ်ဆိုင်းထားသည်</string>
+    <string name="bypass_charging_status_off">အခြေအနေ- မလှုပ်မရှား &#8212; ပုံမှန်အတိုင်း အားသွင်းနေသည်</string>
+    <string name="bypass_charging_not_supported">လက်ရှိ kernel မှ Bypass အားသွင်းခြင်းကို ပံ့ပိုးမထားပါ</string>
+    <string name="bypass_charging_footer">ဖွင့်ထားသည့်အခါ ပါဝါသည် ဘက်ထရီကို ကျော်ဖြတ်၍ အားသွင်းကြိုးမှ စက်ပစ္စည်းသို့ တိုက်ရိုက်စီးဆင်းသည်။ ၎င်းအသက်ဝင်နေစဉ် ဘက်ထရီ အားဝင်မည်မဟုတ်ပါ။\n\nစက်ပြန်လည်စတင်သည့်အခါ ဤလုပ်ဆောင်ချက်သည် အလိုအလျောက် ပြန်လည်ပိတ်သွားမည်ဖြစ်သည်။</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">အက်ပ်တစ်ခုချင်းစီအလိုက် ပြန်လည်ဆန်းသစ်မှုနှုန်း</string>
+    <string name="refresh_summary">သတ်မှတ်ထားသော အက်ပ်တစ်ခုအတွက် အမြင့်ဆုံး ပြန်လည်ဆန်းသစ်မှုနှုန်းကို သတ်မှတ်ရန်</string>
+    <string name="refresh_default">မူလ</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">မျက်နှာပြင် အရောင်ပြည့်ဝမှု</string>
+    <string name="saturation_summary">မျက်နှာပြင်၏ အရောင်ပြည့်ဝမှုအဆင့်ကို ထိန်းချုပ်ရန်</string>
+    <string name="saturation_footer_summary">မျက်နှာပြင် ဆက်တင်များတွင် အရောင်မုဒ်ကို ပြောင်းလဲခြင်းသည် အရောင်ပြည့်ဝမှုအဆင့်ကို ဖျက်သိမ်းသွားမည်ဖြစ်ပြီး ပြန်လည်အသုံးချရန် လိုအပ်မည်ဖြစ်သည်။</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ရှေ့မျက်နှာပြင် အက်ပ် ဦးစားပေးမှု</string>
+    <string name="app_priority_summary">လက်ရှိအသုံးပြုနေသော အက်ပ်အတွက် CPU စီစဉ်ဆောင်ရွက်မှုကို မြှင့်တင်ရန်</string>
+    <string name="app_priority_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="app_priority_high_warning_inline">နောက်ခံအက်ပ်များ ပိတ်သိမ်းခံရနှုန်း မြင့်တက်စေနိုင်သည်</string>
+    <string name="app_priority_footer">လက်ရှိ မျက်နှာပြင်ပေါ်ရှိ အက်ပ်နှင့် ပိုမြင့်သောအဆင့်များတွင် ရှေ့မျက်နှာပြင် အက်ပ်အစုအဝေး၏ CPU စီစဉ်ဆောင်ရွက်မှု ဦးစားပေးအဆင့်ကို မြှင့်တင်ပေးသည်။\n\n<b>ပိတ်</b> — မြှင့်တင်မှု မလုပ်ဆောင်ပါ (စနစ်မူလ)။\n<b>နိမ့်</b> — ထိပ်ဆုံးအက်ပ် တစ်ခုတည်းကိုသာ အနည်းငယ် မြှင့်တင်သည်။\n<b>အလယ်အလတ်</b> — ထိပ်ဆုံးအက်ပ်နှင့် ရှေ့မျက်နှာပြင် အက်ပ်နှစ်ခုလုံးကို အသင့်အတင့် မြှင့်တင်သည်။\n<b>မြင့်</b> — အားကောင်းစွာ မြှင့်တင်သည်။ ဤအဆင့်တွင် kernel သည် နောက်ခံအက်ပ်များမှ မှတ်ဉာဏ်ကို ပိုစော၍ ပြန်လည်သိမ်းယူနိုင်ပြီး ၎င်းတို့ထံ ပြန်ပြောင်းသည့်အခါ အက်ပ်များ ပြန်လည်စတင်ရစေနိုင်သည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU Governor</string>
+    <string name="cpu_governor_summary">CPU ၏ ကြိမ်နှုန်းကို မည်သို့ ချိန်ညှိမည်ကို ထိန်းချုပ်သည်</string>
+    <string name="cpu_governor_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="cpu_governor_schedutil">စမတ် — schedutil (အကြံပြုထားသည်)</string>
+    <string name="cpu_governor_performance">စွမ်းဆောင်ရည် — အမြဲတမ်း အမြင့်ဆုံး ကြိမ်နှုန်း</string>
+    <string name="cpu_governor_powersave">ပါဝါချွေတာမှု — အမြဲတမ်း အနိမ့်ဆုံး ကြိမ်နှုန်း</string>
+    <string name="cpu_governor_footer"><b>စမတ် (schedutil)</b> — လက်တွေ့ scheduler ဝန်အားပေါ် မူတည်၍ CPU ကြိမ်နှုန်းကို ချိန်ညှိသည်။ နေ့စဉ်အသုံးပြုမှုအတွက် စွမ်းဆောင်ရည်နှင့် ဘက်ထရီကြား အကောင်းဆုံး မျှတမှုဖြစ်သည်။\n\n<b>စွမ်းဆောင်ရည်</b> — CPU core အားလုံးကို အချိန်တိုင်း အမြင့်ဆုံး ကြိမ်နှုန်းတွင် ထိန်းထားသည်။ စွမ်းဆောင်ရည် အတည်ငြိမ်ဆုံးဖြစ်သော်လည်း ဘက်ထရီပိုကုန်မြန်ပြီး အပူပိုတက်စေသည်။ ရေရှည် ဂိမ်းကစားခြင်းအတွက် အကြံပြုသည်။\n\n<b>ပါဝါချွေတာမှု</b> — core အားလုံးကို အနိမ့်ဆုံး ကြိမ်နှုန်းတွင် ထိန်းထားသည်။ ဘက်ထရီကုန်ဆုံးမှုကို သိသာစွာ လျှော့ချပေးသော်လည်း စက်ကို နှေးကွေးစေနိုင်သည်။ အလွန်ပေါ့ပါးသော လုပ်ငန်းများအတွက်သာ အသုံးဝင်သည်။\n\nမှတ်ချက်- အက်ပ်ဖွင့်ချိန် သို့မဟုတ် မျက်နှာပြင်ထိတွေ့ချိန်များတွင် စနစ်မှ governor ကို ခေတ္တ ကျော်လွှားအသုံးပြုနိုင်သည်။ ၎င်းသည် ပုံမှန်ဖြစ်သည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU ကြိမ်နှုန်း ကန့်သတ်ချက်</string>
+    <string name="cpu_freq_cap_summary">ပင်မ CPU core ၏ အမြင့်ဆုံး အမြန်နှုန်းကို ကန့်သတ်ရန်</string>
+    <string name="cpu_freq_cap_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="cpu_freq_cap_none">ကန့်သတ်ချက်မရှိ (မူလ)</string>
+    <string name="cpu_freq_cap_high">မြင့် — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">အလယ်အလတ် — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">နိမ့် — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU core (cpu7) ၏ အမြင့်ဆုံး clock speed ကို ကန့်သတ်ပေးသည်။ ထိပ်ဆုံး core တစ်ခုတည်းကိုသာ ကန့်သတ်ထားပြီး LITTLE နှင့် BIG core များအပေါ် သက်ရောက်မှုမရှိပါ။\n\nအမြင့်ဆုံး စွမ်းဆောင်ရည် မလိုအပ်သော ဂိမ်းကစားခြင်း သို့မဟုတ် ဗီဒီယိုကြည့်ရှုခြင်း အချိန်ကြာမြင့်စွာ ပြုလုပ်စဉ် စက်အပူချိန်နှင့် ဘက်ထရီကုန်ဆုံးမှုကို လျှော့ချရန် အသုံးဝင်သည်။\n\n<b>သတိပေးချက်-</b> ၎င်းကို အလွန်နိမ့်စွာ သတ်မှတ်ပါက စွမ်းအားမြင့် အက်ပ်များနှင့် ဂိမ်းများတွင် စွမ်းဆောင်ရည် သိသာစွာ ကျဆင်းစေမည်။ စက်နှေးကွေးနေပါက ကန့်သတ်ချက်ကို မြှင့်တင်ပါ သို့မဟုတ် လုံးဝပယ်ဖျက်ပါ။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU Governor</string>
+    <string name="gpu_governor_summary">Adreno GPU ၏ ကြိမ်နှုန်းကို မည်သို့ ချိန်ညှိမည်ကို ထိန်းချုပ်သည်</string>
+    <string name="gpu_governor_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="gpu_governor_adreno_tz">စမတ် — msm-adreno-tz (အကြံပြုထားသည်)</string>
+    <string name="gpu_governor_performance">စွမ်းဆောင်ရည် — အမြဲတမ်း အမြင့်ဆုံး ကြိမ်နှုန်း</string>
+    <string name="gpu_governor_powersave">ပါဝါချွေတာမှု — အမြဲတမ်း အနိမ့်ဆုံး ကြိမ်နှုန်း</string>
+    <string name="gpu_governor_simple_ondemand">လိုအပ်သလို — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>စမတ် (msm-adreno-tz)</b> — Qualcomm ၏ အပူချိန်သိရှိနိုင်သော GPU governor ဖြစ်သည်။ ဝန်အားနှင့် အပူချိန်အပေါ် မူတည်၍ GPU ကြိမ်နှုန်းကို ထက်မြက်စွာ ချိန်ညှိပေးသည်။ နေ့စဉ်အသုံးပြုမှုနှင့် ဂိမ်းကစားခြင်းအတွက် အကောင်းဆုံးဖြစ်သည်။\n\n<b>စွမ်းဆောင်ရည်</b> — GPU ကို အချိန်တိုင်း အမြင့်ဆုံး ကြိမ်နှုန်း (670 MHz) တွင် ထိန်းထားသည်။ အတည်ငြိမ်ဆုံး frame rate များကို ပေးစွမ်းနိုင်သော်လည်း အပူနှင့် ဘက်ထရီကုန်ဆုံးမှုကို တိုးစေသည်။ အပူချိန်ထက် တည်ငြိမ်သော GPU စွမ်းဆောင်ရည် ပိုအရေးကြီးသည့် စွမ်းအားမြင့် ဂိမ်းများအတွက် အကောင်းဆုံးဖြစ်သည်။\n\n<b>ပါဝါချွေတာမှု</b> — GPU ကို အနိမ့်ဆုံး ကြိမ်နှုန်း (305 MHz) တွင် ထိန်းထားသည်။ ဘက်ထရီကုန်ဆုံးမှုကို သိသာစွာ လျှော့ချပေးသော်လည်း GPU အသုံးများသော လုပ်ငန်းများကို နှေးကွေးစေသည်။ ရိုးရှင်းသော 2D လုပ်ငန်းများအတွက်သာ သင့်တော်သည်။\n\n<b>လိုအပ်သလို</b> — သာမန် ကြိမ်နှုန်းချိန်ညှိ governor ဖြစ်သည်။ ဝန်အားတက်လာချိန်တွင် GPU ကြိမ်နှုန်းကို လျင်မြန်စွာ မြှင့်တင်ပေးသော်လည်း msm-adreno-tz ကဲ့သို့ အပူချိန်သိရှိမှု မပါဝင်ပါ။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU ကြိမ်နှုန်း ကန့်သတ်ချက်</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU ၏ အမြင့်ဆုံး clock speed ကို ကန့်သတ်ရန်</string>
+    <string name="gpu_freq_cap_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="gpu_freq_cap_none">ကန့်သတ်ချက်မရှိ — 670 MHz (မူလ)</string>
+    <string name="gpu_freq_cap_high">မြင့် — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">အလယ်အလတ် — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">မျှတ — 490 MHz</string>
+    <string name="gpu_freq_cap_low">နိမ့် — 400 MHz</string>
+    <string name="gpu_freq_cap_min">အနိမ့်ဆုံး — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU ၏ အမြင့်ဆုံး clock speed ကို ကန့်သတ်ပေးသည်။ အချိန်ကြာမြင့်စွာ ဂိမ်းကစားစဉ် အပူလျှော့ချရန်နှင့် frame rate များ တည်ငြိမ်စေရန် အသုံးဝင်သည် — အပူကြောင့် မမှန်မကန် အရှိန်လျော့ကျသွားသည့် GPU ထက် နိမ့်သော ကြိမ်နှုန်းတွင် တသမတ်တည်း လည်ပတ်နေသော ကန့်သတ် GPU က ပိုမိုချောမွေ့လေ့ရှိသည်။\n\n<b>ဂိမ်းကစားရန် အကြံပြုချက်-</b> တည်ငြိမ်သော frame rate နှင့် ထိန်းချုပ်နိုင်သော အပူချိန် မျှတစေရန် 490 MHz သို့မဟုတ် 525 MHz ကို စမ်းကြည့်ပါ။\n\n<b>သတိပေးချက်-</b> ၎င်းကို အလွန်နိမ့်စွာ သတ်မှတ်ပါက GPU အသုံးများသော ဂိမ်းများနှင့် အက်ပ်များတွင် frame ကျဆင်းခြင်းနှင့် ထစ်ငေါ့ခြင်းများ သိသာစွာ ဖြစ်ပေါ်စေမည်။ ဂရပ်ဖစ် နှေးကွေးခြင်း သို့မဟုတ် ထစ်ခြင်း ဖြစ်ပါက ကန့်သတ်ချက်ကို မြှင့်တင်ပါ။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Big Core များကို ဦးစားပေးရန်</string>
+    <string name="prefer_big_cores_summary">လုပ်ငန်းများကို ပိုကြီးသော CPU core များဆီသို့ တွန်းပို့ရန်</string>
+    <string name="prefer_big_cores_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="prefer_big_cores_footer">ဖွင့်ထားသည့်အခါ kernel scheduler သည် လုပ်ငန်းများကို LITTLE core များပေါ်တွင် လုပ်ဆောင်စေမည့်အစား ပိုကြီးသော BIG နှင့် PRIME CPU core များဆီသို့ တက်ကြွစွာ တွန်းပို့ပေးသည်။\n\n၎င်းသည် ရေရှည်စွမ်းဆောင်ရည်ကို တိုးတက်စေပြီး လက်ရှိအက်ပ် နှေးကွေးသကဲ့သို့ ခံစားရနိုင်ခြေကို လျှော့ချပေးသော်လည်း ပိုကြီးသော core များက စွမ်းအင်ပိုမိုသုံးစွဲသောကြောင့် ပါဝါသုံးစွဲမှု မြင့်တက်စေသည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Core ပြောင်းရွှေ့မှု အမြန်နှုန်း</string>
+    <string name="core_migration_summary">CPU cluster များအကြား လုပ်ငန်းများ မည်မျှလျင်မြန်စွာ ရွေ့လျားမည်ကို ထိန်းချုပ်သည်</string>
+    <string name="core_migration_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="core_migration_conservative">ထိန်းသိမ်းသော</string>
+    <string name="core_migration_default">မူလ (အကြံပြုထားသည်)</string>
+    <string name="core_migration_aggressive">တက်ကြွသော</string>
+    <string name="core_migration_footer"><b>ထိန်းသိမ်းသော</b> — လုပ်ငန်းများသည် LITTLE core များပေါ်တွင် ပိုမိုကြာရှည်စွာ နေသည်။ ဘက်ထရီသက်သာစေသော်လည်း ရုတ်တရက်ဝန်အားမြင့်ချိန်တွင် အနည်းငယ် နှေးသကဲ့သို့ ခံစားရနိုင်သည်။\n\n<b>မူလ</b> — မျှတသော ကန့်သတ်ချက်များ။ နေ့စဉ်အသုံးပြုမှုအတွက် ကောင်းမွန်သည်။\n\n<b>တက်ကြွသော</b> — လုပ်ငန်းများသည် BIG နှင့် PRIME core များသို့ ပိုမိုလွယ်ကူစွာ ပြောင်းရွှေ့သည်။ တုံ့ပြန်မှုကို တိုးတက်စေပြီး အနည်းငယ်ထစ်ငေါ့မှုများကို လျှော့ချပေးသော်လည်း အထူးသဖြင့် နောက်ခံအက်ပ်များမှ ဘက်ထရီကုန်ဆုံးမှုကို တိုးစေသည်။\n\n<b>သတိပေးချက်-</b> တက်ကြွသော ပြောင်းရွှေ့မှုသည် နောက်ခံဘက်ထရီကုန်ဆုံးမှုကို သိသာစွာ တိုးစေနိုင်သည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU အရှိန်မြှင့်နှုန်း</string>
+    <string name="cpu_ramp_speed_summary">ရုတ်တရက် ဝန်အားမြင့်တက်မှုများကို CPU က မည်မျှလျင်မြန်စွာ တုံ့ပြန်မည်နည်း</string>
+    <string name="cpu_ramp_speed_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="cpu_ramp_speed_battery">ဘက်ထရီ</string>
+    <string name="cpu_ramp_speed_default">မူလ (အကြံပြုထားသည်)</string>
+    <string name="cpu_ramp_speed_responsive">တုံ့ပြန်မှုမြန်သော</string>
+    <string name="cpu_ramp_speed_footer"><b>ဘက်ထရီ</b> — hispeed ပစ်မှတ်များ နိမ့်သည်။ CPU သည် ပိုမိုနှေးကွေးစွာ အရှိန်တက်ပြီး ပါဝါချွေတာသည်။ အက်ပ်ဖွင့်ခြင်းကဲ့သို့ ခဏတာ ဝန်အားမြင့်ချိန်တွင် အနည်းငယ်နှေးသကဲ့သို့ ခံစားရနိုင်သည်။\n\n<b>မူလ</b> — မျှတသော hispeed ဆက်တင်များ။ ယေဘုယျအသုံးပြုမှုအတွက် ကောင်းမွန်စွာ အလုပ်လုပ်သည်။\n\n<b>တုံ့ပြန်မှုမြန်သော</b> — ပိုမြင့်သော hispeed ပစ်မှတ်များနှင့် ပိုနှေးသော အရှိန်လျှော့နှုန်း။ CPU သည် ပိုမိုမြန်ဆန်စွာ အရှိန်တက်ပြီး ဝန်အားမြင့်တက်ပြီးနောက် ပိုမိုကြာရှည်စွာ မြင့်မားနေသည်။ ပါဝါအနည်းငယ် ပိုသုံးစွဲမှုဖြင့် လျင်မြန်သော ထိတွေ့တုံ့ပြန်မှုများနှင့် ဂိမ်းကစားစဉ် ထစ်ငေါ့မှုကို လျှော့ချပေးသည်။\n\nCPU Governor ကို စမတ် (schedutil) ဟု သတ်မှတ်ထားမှသာ အကျိုးသက်ရောက်မှုရှိသည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ထိတွေ့မှု အရှိန်မြှင့်တင်ခြင်း</string>
+    <string name="touch_boost_summary">မျက်နှာပြင်ကို ထိတွေ့ချိန်တွင် CPU အမြန်နှုန်းကို ခဏတာ မြှင့်တင်ရန်</string>
+    <string name="touch_boost_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="touch_boost_footer">ဖွင့်ထားသည့်အခါ မျက်နှာပြင်ကို ထိတွေ့တိုင်း CPU သည် ပိုမြင့်သော ကြိမ်နှုန်းသို့ ခဏတာ တက်သွားသည်။ ၎င်းသည် CPU ကို ထည့်သွင်းမှုအား ချက်ချင်းကိုင်တွယ်ရန် အသင့်ဖြစ်စေခြင်းဖြင့် နှိပ်ခြင်း၊ ပွတ်ဆွဲခြင်းနှင့် စာမျက်နှာရွှေ့ခြင်းများကို ပိုမိုသွက်လက်စေသည်။\n\nမြှင့်တင်မှုသည် မြှင့်တင်မှုကြာချိန်တွင် သတ်မှတ်ထားသော အချိန်အတိုင်းအတာအထိ ကြာမြင့်ပြီးနောက် CPU သည် ပုံမှန်ချိန်ညှိမှုသို့ ပြန်ရောက်သွားသည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ထိတွေ့ချိန်တွင် Big Core များကို ဦးစားပေးရန်</string>
+    <string name="big_cores_touch_summary">ထိတွေ့မှု ဖြစ်စဉ်များအတွင်း လုပ်ငန်းများကို ပိုကြီးသော core များသို့ ရွှေ့ပြောင်းရန်</string>
+    <string name="big_cores_touch_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="big_cores_touch_footer">ဖွင့်ထားသည့်အခါ scheduler သည် ကြိမ်နှုန်းမြှင့်တင်မှုအပြင် ထိတွေ့မှုဖြစ်စဉ်များအတွင်း လုပ်ဆောင်နေသော လုပ်ငန်းများကို BIG နှင့် PRIME CPU core များဆီသို့လည်း ပြောင်းရွှေ့ပေးသည်။\n\nထိတွေ့မှု အရှိန်မြှင့်တင်ခြင်းနှင့် တွဲဖက်အသုံးပြုသည့်အခါ အကောင်းဆုံး အလုပ်လုပ်သည်။ သင် မျက်နှာပြင်နှင့် ထိတွေ့တုံ့ပြန်သည့်အခိုက်တွင် တန်းစီစောင့်ဆိုင်းနေသော လုပ်ငန်းများရှိသည့် အက်ပ်များ၌ ထိတွေ့တုံ့ပြန်မှုကို တိုးတက်စေသည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">မြှင့်တင်မှု ကြာချိန်</string>
+    <string name="boost_duration_summary">ထိတွေ့ပြီးနောက် CPU အရှိန်မြှင့်ထားမည့် ကြာချိန်</string>
+    <string name="boost_duration_not_supported">လက်ရှိ kernel မှ ပံ့ပိုးမထားပါ</string>
+    <string name="boost_duration_short">တို — 40ms</string>
+    <string name="boost_duration_normal">ပုံမှန် — 80ms</string>
+    <string name="boost_duration_default">မူလ — 120ms (အကြံပြုထားသည်)</string>
+    <string name="boost_duration_long">ရှည် — 200ms</string>
+    <string name="boost_duration_footer">ထိတွေ့မှုဖြစ်စဉ်တစ်ခုပြီးနောက် CPU သည် မြှင့်တင်ထားသော ကြိမ်နှုန်းတွင် မီလီစက္ကန့် မည်မျှကြာ နေမည်ကို ထိန်းချုပ်သည်။\n\n<b>တို (40ms)</b> — အနည်းဆုံး မြှင့်တင်မှု။ ဘက်ထရီသက်သာစေသော်လည်း ပိုလေးသော အက်ပ်များအတွက် တုံ့ပြန်မှုစက်ဝန်း အပြည့်အဝကို မလွှမ်းခြုံနိုင်ပါ။\n\n<b>ပုံမှန် (80ms)</b> — UI ထိတွေ့ဆက်သွယ်မှု အများစုကို လွှမ်းခြုံနိုင်သေးသည့် ပိုပေါ့ပါးသော ရွေးချယ်မှု။\n\n<b>မူလ (120ms)</b> — kernel မူလ။ အက်ပ်အများစုအတွက် UI တုံ့ပြန်မှုစက်ဝန်း အပြည့်အဝကို လွှမ်းခြုံသည်။\n\n<b>ရှည် (200ms)</b> — တိုးချဲ့မြှင့်တင်မှု။ frame rendering နှေးကွေးသော အက်ပ်များအတွက် အသုံးဝင်သော်လည်း မကြာခဏ ထိတွေ့အသုံးပြုပါက ဘက်ထရီကုန်ဆုံးမှုကို သိသာစွာ တိုးစေသည်။\n\nထိတွေ့မှု အရှိန်မြှင့်တင်ခြင်းကို ဖွင့်ထားမှသာ ဤဆက်တင်သည် အကျိုးသက်ရောက်မှုရှိသည်။\n\nစက်ပြန်လည်စတင်ပြီးနောက် အလိုအလျောက် ပြန်လည်အသုံးချသည်။</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">မူလအတိုင်း ပြန်လည်သတ်မှတ်ရန်</string>
+    <string name="reset_all_summary">စွမ်းဆောင်ရည်နှင့် ထိတွေ့မှု ဆက်တင်အားလုံးကို ၎င်းတို့၏ မူလတန်ဖိုးများသို့ ပြန်လည်သတ်မှတ်ရန်</string>
+    <string name="reset_all_dialog_title">ဆက်တင်အားလုံးကို ပြန်လည်သတ်မှတ်မလား?</string>
+    <string name="reset_all_dialog_message">စွမ်းဆောင်ရည်နှင့် ထိတွေ့မှု &amp; ထည့်သွင်းမှု ဆက်တင်အားလုံးကို မူလအတိုင်း ပြန်လည်သတ်မှတ်ပါမည်။ ဆက်စပ်ပစ္စည်းများ၊ မျက်နှာပြင်နှင့် ဘက်ထရီ ဆက်တင်များအပေါ် သက်ရောက်မှုမရှိပါ။</string>
+    <string name="reset_all_confirm">ပြန်လည်သတ်မှတ်ရန်</string>
+    <string name="reset_all_done">ဆက်တင်များကို မူလအတိုင်း ပြန်လည်သတ်မှတ်ပြီးပါပြီ</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">အစမ်းကြည့်ရှုရန်</string>
+    <string name="image_preview_next_page_content_description">ရှေ့သို့</string>
+    <string name="image_preview_previous_page_content_description">ယခင်</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">တန်ဖိုး- %s</string>
+    <string name="custom_seekbar_default_value">မူလအတိုင်း</string>
+    <string name="custom_seekbar_default_value_to_set">မူလတန်ဖိုး- %s\nသတ်မှတ်ရန် ဖိထားပါ</string>
+    <string name="custom_seekbar_default_value_is_set">မူလတန်ဖိုးကို သတ်မှတ်ထားသည်</string>
+
 </resources>

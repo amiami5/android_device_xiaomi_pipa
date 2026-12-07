@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">O lapis óptico non está a cargar</string>
     <string name="pen_charge_not_charging_text">O lapis óptico está acoplado pero non carga. Tenta axustar a súa posición.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Configuración específica do dispositivo</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Accesorios</string>
+    <string name="pipa_category_display">Pantalla</string>
+    <string name="pipa_category_performance">Rendemento</string>
+    <string name="pipa_category_touch">Táctil e entrada</string>
+    <string name="pipa_category_battery">Batería</string>
+    <string name="pipa_category_reset">Restablecer</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Carga directa</string>
+    <string name="bypass_charging_summary">Suspende a entrada da batería para funcionar directamente desde o cargador</string>
+    <string name="bypass_charging_status_on">Estado: Activo &#8212; A entrada da batería está suspendida</string>
+    <string name="bypass_charging_status_off">Estado: Inactivo &#8212; Cargando normalmente</string>
+    <string name="bypass_charging_not_supported">A carga directa non é compatible co kernel actual</string>
+    <string name="bypass_charging_footer">Cando está activada, a enerxía flúe directamente do cargador ao dispositivo sen pasar pola batería. A batería non se cargará mentres esta función estea activa.\n\nEsta función restablécese automaticamente ao reiniciar.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Taxa de actualización por aplicación</string>
+    <string name="refresh_summary">Establece a taxa de actualización máxima para unha aplicación específica</string>
+    <string name="refresh_default">Predeterminado</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturación da pantalla</string>
+    <string name="saturation_summary">Controla o nivel de saturación da pantalla</string>
+    <string name="saturation_footer_summary">Cambiar o modo de cor nos axustes da pantalla anulará o nivel de saturación, polo que será necesario volvelo aplicar.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioridade da aplicación en primeiro plano</string>
+    <string name="app_priority_summary">Mellora a planificación da CPU para a aplicación activa</string>
+    <string name="app_priority_not_supported">Non compatible co kernel actual</string>
+    <string name="app_priority_high_warning_inline">pode aumentar o peche de aplicacións en segundo plano</string>
+    <string name="app_priority_footer">Aumenta a prioridade de planificación da CPU da aplicación actual en pantalla e, nos niveis máis altos, da pila de aplicacións en primeiro plano.\n\n<b>Desactivado</b> — non se aplica ningún impulso (predeterminado do sistema).\n<b>Baixo</b> — impulso leve só para a aplicación superior.\n<b>Medio</b> — impulso moderado tanto para a aplicación superior como para as aplicacións en primeiro plano.\n<b>Alto</b> — impulso forte. Neste nivel, o kernel pode recuperar memoria das aplicacións en segundo plano antes, o que pode provocar que as aplicacións se recarguen cando volvas a elas.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Gobernador da CPU</string>
+    <string name="cpu_governor_summary">Controla como a CPU escala a súa frecuencia</string>
+    <string name="cpu_governor_not_supported">Non compatible co kernel actual</string>
+    <string name="cpu_governor_schedutil">Intelixente — schedutil (Recomendado)</string>
+    <string name="cpu_governor_performance">Rendemento — sempre á frecuencia máxima</string>
+    <string name="cpu_governor_powersave">Aforro de enerxía — sempre á frecuencia mínima</string>
+    <string name="cpu_governor_footer"><b>Intelixente (schedutil)</b> — Escala a frecuencia da CPU segundo a carga real do planificador. O mellor equilibrio entre rendemento e batería para o uso diario.\n\n<b>Rendemento</b> — Bloquea todos os núcleos da CPU á frecuencia máxima en todo momento. Ofrece o rendemento máis constante, pero consome batería máis rápido e quéntase máis. Recomendado para sesións de xogo sostidas.\n\n<b>Aforro de enerxía</b> — Bloquea todos os núcleos á frecuencia mínima. Reduce significativamente o consumo de batería, pero fai que o dispositivo se note lento. Só útil para tarefas moi lixeiras.\n\nNota: o sistema pode anular temporalmente o gobernador ao abrir aplicacións ou en eventos táctiles. Isto é normal.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Límite de frecuencia da CPU</string>
+    <string name="cpu_freq_cap_summary">Limita a velocidade máxima do núcleo principal da CPU</string>
+    <string name="cpu_freq_cap_not_supported">Non compatible co kernel actual</string>
+    <string name="cpu_freq_cap_none">Sen límite (Predeterminado)</string>
+    <string name="cpu_freq_cap_high">Alto — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Medio — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Baixo — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Limita a velocidade máxima de reloxo do núcleo PRIME da CPU (cpu7). Só se limita o núcleo superior — os núcleos LITTLE e BIG non se ven afectados.\n\nÚtil para reducir a temperatura do dispositivo e o consumo de batería durante sesións longas de xogo ou vídeo nas que non se precisa o rendemento máximo.\n\n<b>Aviso:</b> establecer un valor demasiado baixo causará caídas de rendemento notables en aplicacións e xogos esixentes. Se o dispositivo se nota lento, aumenta o límite ou elimínao por completo.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Gobernador da GPU</string>
+    <string name="gpu_governor_summary">Controla como a GPU Adreno escala a súa frecuencia</string>
+    <string name="gpu_governor_not_supported">Non compatible co kernel actual</string>
+    <string name="gpu_governor_adreno_tz">Intelixente — msm-adreno-tz (Recomendado)</string>
+    <string name="gpu_governor_performance">Rendemento — sempre á frecuencia máxima</string>
+    <string name="gpu_governor_powersave">Aforro de enerxía — sempre á frecuencia mínima</string>
+    <string name="gpu_governor_simple_ondemand">Baixo demanda — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Intelixente (msm-adreno-tz)</b> — O gobernador térmico da GPU de Qualcomm. Escala a frecuencia da GPU de forma intelixente segundo a carga e a temperatura. O mellor para uso diario e xogos.\n\n<b>Rendemento</b> — Bloquea a GPU á frecuencia máxima (670 MHz) en todo momento. Ofrece as taxas de fotogramas máis estables, pero aumenta a calor e o consumo de batería. Ideal para xogos esixentes onde importa máis un rendemento estable da GPU que a temperatura.\n\n<b>Aforro de enerxía</b> — Bloquea a GPU á frecuencia mínima (305 MHz). Reduce drasticamente o consumo de batería, pero fai que calquera tarefa intensiva de GPU vaia lenta. Só axeitado para tarefas 2D sinxelas.\n\n<b>Baixo demanda</b> — Un gobernador xenérico de escalado de frecuencia. Aumenta rapidamente a frecuencia da GPU coa carga, pero sen o control térmico de msm-adreno-tz.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Límite de frecuencia da GPU</string>
+    <string name="gpu_freq_cap_summary">Limita a velocidade máxima de reloxo da GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Non compatible co kernel actual</string>
+    <string name="gpu_freq_cap_none">Sen límite — 670 MHz (Predeterminado)</string>
+    <string name="gpu_freq_cap_high">Alto — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Medio — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Equilibrado — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Baixo — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Mínimo — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Limita a velocidade máxima de reloxo da GPU Adreno. Útil para reducir a calor e estabilizar a taxa de fotogramas durante sesións longas de xogo — unha GPU limitada funcionando de forma constante a unha frecuencia menor adoita sentirse máis fluída ca unha que reduce a velocidade de xeito imprevisible pola presión térmica.\n\n<b>Consello para xogar:</b> proba 490 MHz ou 525 MHz para conseguir un bo equilibrio entre taxas de fotogramas estables e temperaturas manexables.\n\n<b>Aviso:</b> establecer un valor demasiado baixo provocará caídas visibles de fotogramas e tiróns en xogos e aplicacións con moita carga gráfica. Se os gráficos van lentos ou a trompicóns, aumenta o límite.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Preferir núcleos grandes</string>
+    <string name="prefer_big_cores_summary">Dirixe as tarefas cara aos núcleos máis grandes da CPU</string>
+    <string name="prefer_big_cores_not_supported">Non compatible co kernel actual</string>
+    <string name="prefer_big_cores_footer">Cando está activado, o planificador do kernel envía activamente as tarefas cara aos núcleos BIG e PRIME da CPU en lugar de deixalas executarse nos núcleos LITTLE.\n\nIsto mellora o rendemento sostido e reduce a posibilidade de que a aplicación activa se note lenta, pero aumenta o consumo enerxético xa que os núcleos máis grandes consumen máis enerxía.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Velocidade de migración entre núcleos</string>
+    <string name="core_migration_summary">Controla con que rapidez se moven as tarefas entre os clústeres da CPU</string>
+    <string name="core_migration_not_supported">Non compatible co kernel actual</string>
+    <string name="core_migration_conservative">Conservadora</string>
+    <string name="core_migration_default">Predeterminada (Recomendado)</string>
+    <string name="core_migration_aggressive">Agresiva</string>
+    <string name="core_migration_footer"><b>Conservadora</b> — As tarefas permanecen nos núcleos LITTLE durante máis tempo. Aforra batería, pero pode sentirse lixeiramente máis lento durante picos de carga.\n\n<b>Predeterminada</b> — Limiares equilibrados. Boa para o uso diario.\n\n<b>Agresiva</b> — As tarefas móvense aos núcleos BIG e PRIME con maior facilidade. Mellora a capacidade de resposta e reduce os microcortes, pero aumenta o consumo de batería, especialmente polas aplicacións en segundo plano.\n\n<b>Aviso:</b> a migración agresiva pode aumentar notablemente o consumo de batería en segundo plano.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Velocidade de escalado da CPU</string>
+    <string name="cpu_ramp_speed_summary">Con que rapidez responde a CPU aos picos repentinos de carga</string>
+    <string name="cpu_ramp_speed_not_supported">Non compatible co kernel actual</string>
+    <string name="cpu_ramp_speed_battery">Batería</string>
+    <string name="cpu_ramp_speed_default">Predeterminado (Recomendado)</string>
+    <string name="cpu_ramp_speed_responsive">Reactivo</string>
+    <string name="cpu_ramp_speed_footer"><b>Batería</b> — Obxectivos de hispeed máis baixos. A CPU sobe de frecuencia máis amodo e aforra enerxía. Pode notarse lixeiramente lenta en picos curtos, como ao abrir aplicacións.\n\n<b>Predeterminado</b> — Axustes de hispeed equilibrados. Funciona ben para un uso xeral.\n\n<b>Reactivo</b> — Obxectivos de hispeed máis altos e unha baixada de frecuencia máis lenta. A CPU sobe máis rápido e mantense elevada máis tempo despois dun pico. Reduce os tiróns durante interaccións rápidas e xogos a cambio dun consumo de enerxía lixeiramente maior.\n\nSó ten efecto cando o gobernador da CPU está configurado como Intelixente (schedutil).\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Impulso táctil</string>
+    <string name="touch_boost_summary">Aumenta brevemente a velocidade da CPU ao tocar a pantalla</string>
+    <string name="touch_boost_not_supported">Non compatible co kernel actual</string>
+    <string name="touch_boost_footer">Cando está activado, a CPU sobe brevemente a unha frecuencia máis alta cada vez que se toca a pantalla. Isto fai que os toques, os deslizamentos e o desprazamento se sintan máis áxiles ao garantir que a CPU estea lista para procesar a entrada de inmediato.\n\nO impulso dura o tempo establecido en Duración do impulso e, despois, a CPU volve ao escalado normal.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Priorizar núcleos grandes ao tocar</string>
+    <string name="big_cores_touch_summary">Move as tarefas aos núcleos máis grandes durante os eventos táctiles</string>
+    <string name="big_cores_touch_not_supported">Non compatible co kernel actual</string>
+    <string name="big_cores_touch_footer">Cando está activado, o planificador tamén migra as tarefas en execución cara aos núcleos BIG e PRIME da CPU durante os eventos táctiles, ademais de calquera impulso de frecuencia.\n\nFunciona mellor cando se combina con Impulso táctil. Mellora a resposta táctil en aplicacións que teñen traballo en cola no momento en que interactúas coa pantalla.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Duración do impulso</string>
+    <string name="boost_duration_summary">Canto tempo permanece impulsada a CPU despois dun toque</string>
+    <string name="boost_duration_not_supported">Non compatible co kernel actual</string>
+    <string name="boost_duration_short">Curta — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Predeterminada — 120ms (Recomendado)</string>
+    <string name="boost_duration_long">Longa — 200ms</string>
+    <string name="boost_duration_footer">Controla cantos milisegundos permanece a CPU na frecuencia impulsada despois dun evento táctil.\n\n<b>Curta (40ms)</b> — Impulso mínimo. Aforra batería, pero pode non cubrir o ciclo completo de resposta en aplicacións máis pesadas.\n\n<b>Normal (80ms)</b> — Unha opción máis lixeira que aínda cobre a maioría das interaccións da interface.\n\n<b>Predeterminada (120ms)</b> — O valor predeterminado do kernel. Cobre o ciclo completo de resposta da interface na maioría das aplicacións.\n\n<b>Longa (200ms)</b> — Impulso estendido. Útil para aplicacións con renderización lenta de fotogramas, pero aumenta notablemente o consumo de batería cunha entrada táctil frecuente.\n\nEste axuste só ten efecto cando Impulso táctil está activado.\n\nVolve aplicarse automaticamente despois de reiniciar.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Restablecer valores predeterminados</string>
+    <string name="reset_all_summary">Restaura todos os axustes de Rendemento e Táctil aos seus valores predeterminados</string>
+    <string name="reset_all_dialog_title">Restablecer todos os axustes?</string>
+    <string name="reset_all_dialog_message">Todos os axustes de Rendemento e Táctil e entrada restauraranse aos valores predeterminados. Os axustes de Accesorios, Pantalla e Batería non se ven afectados.</string>
+    <string name="reset_all_confirm">Restablecer</string>
+    <string name="reset_all_done">Axustes restaurados aos valores predeterminados</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Vista previa</string>
+    <string name="image_preview_next_page_content_description">Seguinte</string>
+    <string name="image_preview_previous_page_content_description">Anterior</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Valor: %s</string>
+    <string name="custom_seekbar_default_value">predeterminado</string>
+    <string name="custom_seekbar_default_value_to_set">Valor predeterminado: %s\nMantén premido para establecer</string>
+    <string name="custom_seekbar_default_value_is_set">Valor predeterminado establecido</string>
+
 </resources>

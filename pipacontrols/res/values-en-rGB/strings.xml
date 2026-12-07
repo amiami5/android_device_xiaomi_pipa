@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stylus is not charging</string>
     <string name="pen_charge_not_charging_text">The stylus is attached but not charging. Try adjusting its position.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Device-specific settings</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Accessories</string>
+    <string name="pipa_category_display">Display</string>
+    <string name="pipa_category_performance">Performance</string>
+    <string name="pipa_category_touch">Touch &amp; Input</string>
+    <string name="pipa_category_battery">Battery</string>
+    <string name="pipa_category_reset">Reset</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass Charging</string>
+    <string name="bypass_charging_summary">Suspend battery input to run directly from the charger</string>
+    <string name="bypass_charging_status_on">Status: Active &#8212; Battery input is suspended</string>
+    <string name="bypass_charging_status_off">Status: Inactive &#8212; Charging normally</string>
+    <string name="bypass_charging_not_supported">Bypass charging is not supported by the current kernel</string>
+    <string name="bypass_charging_footer">When enabled, power flows directly from the charger to the device, bypassing the battery. The battery will not charge while this is active.\n\nThe feature resets automatically on reboot.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Per-app Refresh Rate</string>
+    <string name="refresh_summary">Set the maximum refresh rate for a specific application</string>
+    <string name="refresh_default">Default</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Display Saturation</string>
+    <string name="saturation_summary">Control the saturation level of the display</string>
+    <string name="saturation_footer_summary">Changing the colour mode in display settings will override the saturation level, requiring it to be reapplied.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Foreground App Priority</string>
+    <string name="app_priority_summary">Boost CPU scheduling for the active app</string>
+    <string name="app_priority_not_supported">Not supported by the current kernel</string>
+    <string name="app_priority_high_warning_inline">may increase background app kill rate</string>
+    <string name="app_priority_footer">Raises the CPU scheduling priority of the app currently on screen and, at higher levels, the foreground app stack.\n\n<b>Off</b> — no boost applied (system default).\n<b>Low</b> — mild boost to the top app only.\n<b>Medium</b> — moderate boost to both the top app and foreground apps.\n<b>High</b> — strong boost. At this level the kernel may reclaim memory from background apps sooner, which can cause apps to reload when you switch back to them.\n\nReapplied automatically after reboot.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU Governor</string>
+    <string name="cpu_governor_summary">Controls how the CPU scales its frequency</string>
+    <string name="cpu_governor_not_supported">Not supported by the current kernel</string>
+    <string name="cpu_governor_schedutil">Smart — schedutil (Recommended)</string>
+    <string name="cpu_governor_performance">Performance — always max frequency</string>
+    <string name="cpu_governor_powersave">Power Save — always min frequency</string>
+    <string name="cpu_governor_footer"><b>Smart (schedutil)</b> — Scales CPU frequency based on actual scheduler load. Best balance of performance and battery for everyday use.\n\n<b>Performance</b> — Locks all CPU cores to maximum frequency at all times. Most consistent performance but drains battery faster and runs hotter. Recommended for sustained gaming.\n\n<b>Power Save</b> — Locks all cores to minimum frequency. Reduces battery drain significantly but makes the device feel sluggish. Only useful for very light tasks.\n\nNote: The governor may be temporarily overridden by the system during app launches or touch events. This is normal.\n\nReapplied automatically after reboot.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU Frequency Cap</string>
+    <string name="cpu_freq_cap_summary">Limit the maximum speed of the main CPU core</string>
+    <string name="cpu_freq_cap_not_supported">Not supported by the current kernel</string>
+    <string name="cpu_freq_cap_none">No Cap (Default)</string>
+    <string name="cpu_freq_cap_high">High — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Medium — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Low — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Limits the maximum clock speed of the PRIME CPU core (cpu7). Only the top core is capped — LITTLE and BIG cores are unaffected.\n\nUseful for reducing device temperature and battery drain during long gaming or video sessions where peak performance is not needed.\n\n<b>Warning:</b> Setting this too low will cause noticeable performance drops in demanding apps and games. If the device feels sluggish, raise the cap or remove it entirely.\n\nReapplied automatically after reboot.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU Governor</string>
+    <string name="gpu_governor_summary">Controls how the Adreno GPU scales its frequency</string>
+    <string name="gpu_governor_not_supported">Not supported by the current kernel</string>
+    <string name="gpu_governor_adreno_tz">Smart — msm-adreno-tz (Recommended)</string>
+    <string name="gpu_governor_performance">Performance — always max frequency</string>
+    <string name="gpu_governor_powersave">Power Save — always min frequency</string>
+    <string name="gpu_governor_simple_ondemand">On Demand — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Smart (msm-adreno-tz)</b> — Qualcomm\'s thermal-aware GPU governor. Scales GPU frequency intelligently based on load and temperature. Best for everyday use and gaming.\n\n<b>Performance</b> — Locks the GPU at maximum frequency (670 MHz) at all times. Delivers the most consistent frame rates but increases heat and battery drain. Best for demanding games where stable GPU performance matters more than temperature.\n\n<b>Power Save</b> — Locks the GPU at minimum frequency (305 MHz). Drastically reduces battery drain but makes any GPU-heavy tasks feel slow. Only suitable for simple 2D tasks.\n\n<b>On Demand</b> — A generic frequency scaling governor. Ramps GPU frequency up quickly on load but without the thermal awareness of msm-adreno-tz.\n\nReapplied automatically after reboot.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU Frequency Cap</string>
+    <string name="gpu_freq_cap_summary">Limit the maximum clock speed of the Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Not supported by the current kernel</string>
+    <string name="gpu_freq_cap_none">No Cap — 670 MHz (Default)</string>
+    <string name="gpu_freq_cap_high">High — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Medium — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Balanced — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Low — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Limits the maximum clock speed of the Adreno GPU. Useful for reducing heat and stabilising frame rates during long gaming sessions — a capped GPU running consistently at a lower frequency often feels smoother than one that throttles unpredictably under thermal pressure.\n\n<b>Tip for gaming:</b> Try 490 MHz or 525 MHz for a good balance of stable frame rates and manageable temperatures.\n\n<b>Warning:</b> Setting this too low will cause visible frame drops and stuttering in GPU-heavy games and apps. If graphics feel slow or choppy, raise the cap.\n\nReapplied automatically after reboot.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Prefer Big Cores</string>
+    <string name="prefer_big_cores_summary">Push tasks towards larger CPU cores</string>
+    <string name="prefer_big_cores_not_supported">Not supported by the current kernel</string>
+    <string name="prefer_big_cores_footer">When enabled, the kernel scheduler actively pushes tasks towards the larger BIG and PRIME CPU cores instead of letting them run on the LITTLE cores.\n\nThis improves sustained performance and reduces the chance of the active app feeling sluggish, but increases power draw since the larger cores consume more energy.\n\nReapplied automatically after reboot.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Core Migration Speed</string>
+    <string name="core_migration_summary">Controls how eagerly tasks move between CPU clusters</string>
+    <string name="core_migration_not_supported">Not supported by the current kernel</string>
+    <string name="core_migration_conservative">Conservative</string>
+    <string name="core_migration_default">Default (Recommended)</string>
+    <string name="core_migration_aggressive">Aggressive</string>
+    <string name="core_migration_footer"><b>Conservative</b> — Tasks stay on LITTLE cores longer. Saves battery but may feel slightly slower during bursts.\n\n<b>Default</b> — Balanced thresholds. Good for everyday use.\n\n<b>Aggressive</b> — Tasks move to BIG and PRIME cores more readily. Improves responsiveness and reduces micro-stutters but increases battery drain, especially from background apps.\n\n<b>Warning:</b> Aggressive migration may increase background battery drain noticeably.\n\nReapplied automatically after reboot.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU Ramp Speed</string>
+    <string name="cpu_ramp_speed_summary">How quickly the CPU responds to sudden load spikes</string>
+    <string name="cpu_ramp_speed_not_supported">Not supported by the current kernel</string>
+    <string name="cpu_ramp_speed_battery">Battery</string>
+    <string name="cpu_ramp_speed_default">Default (Recommended)</string>
+    <string name="cpu_ramp_speed_responsive">Responsive</string>
+    <string name="cpu_ramp_speed_footer"><b>Battery</b> — Lower hispeed targets. The CPU ramps up more slowly and conserves power. May feel slightly sluggish during short bursts like opening apps.\n\n<b>Default</b> — Balanced hispeed settings. Works well for general use.\n\n<b>Responsive</b> — Higher hispeed targets and a slower downscale rate. The CPU ramps up faster and stays elevated longer after a spike. Reduces stutter during fast interactions and gaming at the cost of slightly more power usage.\n\nOnly takes effect when CPU Governor is set to Smart (schedutil).\n\nReapplied automatically after reboot.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Touch Boost</string>
+    <string name="touch_boost_summary">Briefly boost CPU speed on screen touches</string>
+    <string name="touch_boost_not_supported">Not supported by the current kernel</string>
+    <string name="touch_boost_footer">When enabled, the CPU briefly ramps up to a higher frequency whenever the screen is touched. This makes taps, swipes and scrolling feel snappier by ensuring the CPU is ready to handle input immediately.\n\nThe boost lasts for the duration set in Boost Duration, then the CPU returns to normal scaling.\n\nReapplied automatically after reboot.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritise Big Cores on Touch</string>
+    <string name="big_cores_touch_summary">Shift tasks to larger cores during touch events</string>
+    <string name="big_cores_touch_not_supported">Not supported by the current kernel</string>
+    <string name="big_cores_touch_footer">When enabled, the scheduler also migrates running tasks towards the BIG and PRIME CPU cores during touch events, on top of any frequency boost.\n\nWorks best when combined with Touch Boost. Improves touch responsiveness in apps that have work queued up at the moment you interact with the screen.\n\nReapplied automatically after reboot.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Boost Duration</string>
+    <string name="boost_duration_summary">How long the CPU stays boosted after a touch</string>
+    <string name="boost_duration_not_supported">Not supported by the current kernel</string>
+    <string name="boost_duration_short">Short — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Default — 120ms (Recommended)</string>
+    <string name="boost_duration_long">Long — 200ms</string>
+    <string name="boost_duration_footer">Controls how many milliseconds the CPU stays at boosted frequency after a touch event.\n\n<b>Short (40ms)</b> — Minimal boost. Saves battery but may not cover the full response cycle for heavier apps.\n\n<b>Normal (80ms)</b> — A lighter option that still covers most UI interactions.\n\n<b>Default (120ms)</b> — The kernel default. Covers the full UI response cycle for most apps.\n\n<b>Long (200ms)</b> — Extended boost. Useful for apps with slow frame rendering, but increases battery drain noticeably with frequent touch input.\n\nThis setting only takes effect when Touch Boost is enabled.\n\nReapplied automatically after reboot.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Reset to defaults</string>
+    <string name="reset_all_summary">Restore all Performance and Touch settings to their default values</string>
+    <string name="reset_all_dialog_title">Reset all settings?</string>
+    <string name="reset_all_dialog_message">All Performance and Touch &amp; Input settings will be restored to defaults. Accessories, Display and Battery settings are not affected.</string>
+    <string name="reset_all_confirm">Reset</string>
+    <string name="reset_all_done">Settings restored to defaults</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Preview</string>
+    <string name="image_preview_next_page_content_description">Next</string>
+    <string name="image_preview_previous_page_content_description">Previous</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Value: %s</string>
+    <string name="custom_seekbar_default_value">by default</string>
+    <string name="custom_seekbar_default_value_to_set">Default value: %s\nLong tap to set</string>
+    <string name="custom_seekbar_default_value_is_set">Default value is set</string>
+
 </resources>

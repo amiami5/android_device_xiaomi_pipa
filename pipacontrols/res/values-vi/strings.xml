@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">Bút cảm ứng không sạc</string>
     <string name="pen_charge_not_charging_text">Bút cảm ứng đã gắn nhưng không sạc. Hãy thử điều chỉnh vị trí của bút.</string>
 
+    <string name="pipa_controls_title">Điều khiển Pipa</string>
+    <string name="pipa_controls_summary">Cài đặt dành riêng cho thiết bị</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Phụ kiện</string>
+    <string name="pipa_category_display">Màn hình</string>
+    <string name="pipa_category_performance">Hiệu năng</string>
+    <string name="pipa_category_touch">Cảm ứng &amp; Nhập liệu</string>
+    <string name="pipa_category_battery">Pin</string>
+    <string name="pipa_category_reset">Đặt lại</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Sạc trực tiếp</string>
+    <string name="bypass_charging_summary">Tạm ngưng cấp nguồn vào pin để chạy trực tiếp từ bộ sạc</string>
+    <string name="bypass_charging_status_on">Trạng thái: Đang hoạt động &#8212; Nguồn vào pin đã tạm ngưng</string>
+    <string name="bypass_charging_status_off">Trạng thái: Không hoạt động &#8212; Đang sạc bình thường</string>
+    <string name="bypass_charging_not_supported">Kernel hiện tại không hỗ trợ sạc trực tiếp</string>
+    <string name="bypass_charging_footer">Khi bật, nguồn điện sẽ đi trực tiếp từ bộ sạc vào thiết bị mà không qua pin. Pin sẽ không được sạc trong khi tính năng này đang hoạt động.\n\nTính năng này tự động đặt lại khi khởi động lại thiết bị.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Tốc độ làm mới theo ứng dụng</string>
+    <string name="refresh_summary">Đặt tốc độ làm mới tối đa cho từng ứng dụng cụ thể</string>
+    <string name="refresh_default">Mặc định</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Độ bão hòa màn hình</string>
+    <string name="saturation_summary">Điều chỉnh mức độ bão hòa màu của màn hình</string>
+    <string name="saturation_footer_summary">Việc thay đổi chế độ màu trong cài đặt màn hình sẽ ghi đè mức độ bão hòa và yêu cầu áp dụng lại.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Ưu tiên ứng dụng tiền cảnh</string>
+    <string name="app_priority_summary">Tăng cường lập lịch CPU cho ứng dụng đang hoạt động</string>
+    <string name="app_priority_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="app_priority_high_warning_inline">có thể làm tăng tỷ lệ đóng ứng dụng nền</string>
+    <string name="app_priority_footer">Tăng mức độ ưu tiên lập lịch CPU cho ứng dụng đang hiển thị trên màn hình và ở các mức cao hơn là ngăn xếp ứng dụng tiền cảnh.\n\n<b>Tắt</b> — không tăng cường (mặc định hệ thống).\n<b>Thấp</b> — tăng cường nhẹ chỉ cho ứng dụng trên cùng.\n<b>Trung bình</b> — tăng cường vừa phải cho cả ứng dụng trên cùng và các ứng dụng tiền cảnh.\n<b>Cao</b> — tăng cường mạnh. Ở mức này, kernel có thể thu hồi bộ nhớ từ các ứng dụng nền sớm hơn, khiến ứng dụng phải tải lại khi bạn chuyển về.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Bộ điều tốc CPU</string>
+    <string name="cpu_governor_summary">Điều khiển cách CPU thay đổi tần số</string>
+    <string name="cpu_governor_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="cpu_governor_schedutil">Thông minh — schedutil (Khuyên dùng)</string>
+    <string name="cpu_governor_performance">Hiệu năng — luôn ở tần số tối đa</string>
+    <string name="cpu_governor_powersave">Tiết kiệm pin — luôn ở tần số tối thiểu</string>
+    <string name="cpu_governor_footer"><b>Thông minh (schedutil)</b> — Điều chỉnh tần số CPU dựa trên tải thực tế của bộ lập lịch. Cân bằng tốt nhất giữa hiệu năng và pin cho nhu cầu sử dụng hằng ngày.\n\n<b>Hiệu năng</b> — Khóa tất cả các nhân CPU ở tần số tối đa mọi lúc. Hiệu năng ổn định nhất nhưng hao pin nhanh hơn và máy nóng hơn. Khuyên dùng khi chơi game liên tục.\n\n<b>Tiết kiệm pin</b> — Khóa tất cả các nhân ở tần số tối thiểu. Giảm đáng kể mức tiêu thụ pin nhưng làm thiết bị phản hồi chậm chạp. Chỉ phù hợp cho các tác vụ rất nhẹ.\n\nLưu ý: Hệ thống có thể tạm thời ghi đè bộ điều tốc khi mở ứng dụng hoặc khi chạm màn hình. Đây là hiện tượng bình thường.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Giới hạn tần số CPU</string>
+    <string name="cpu_freq_cap_summary">Giới hạn xung nhịp tối đa của nhân CPU chính</string>
+    <string name="cpu_freq_cap_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="cpu_freq_cap_none">Không giới hạn (Mặc định)</string>
+    <string name="cpu_freq_cap_high">Cao — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Trung bình — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Thấp — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Giới hạn xung nhịp tối đa của nhân CPU PRIME (cpu7). Chỉ nhân cao nhất bị giới hạn — các nhân LITTLE và BIG không bị ảnh hưởng.\n\nHữu ích để giảm nhiệt độ thiết bị và mức tiêu thụ pin khi chơi game hoặc xem video thời gian dài mà không cần hiệu năng đỉnh.\n\n<b>Cảnh báo:</b> Đặt mức này quá thấp sẽ gây giảm hiệu năng rõ rệt trong các ứng dụng và trò chơi nặng. Nếu thiết bị có cảm giác giật lag, hãy tăng mức giới hạn hoặc tắt hoàn toàn.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Bộ điều tốc GPU</string>
+    <string name="gpu_governor_summary">Điều khiển cách GPU Adreno thay đổi tần số</string>
+    <string name="gpu_governor_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="gpu_governor_adreno_tz">Thông minh — msm-adreno-tz (Khuyên dùng)</string>
+    <string name="gpu_governor_performance">Hiệu năng — luôn ở tần số tối đa</string>
+    <string name="gpu_governor_powersave">Tiết kiệm pin — luôn ở tần số tối thiểu</string>
+    <string name="gpu_governor_simple_ondemand">Theo nhu cầu — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Thông minh (msm-adreno-tz)</b> — Bộ điều tốc GPU nhận biết nhiệt của Qualcomm. Điều chỉnh tần số GPU thông minh dựa trên tải và nhiệt độ. Tốt nhất cho sử dụng hằng ngày và chơi game.\n\n<b>Hiệu năng</b> — Khóa GPU ở tần số tối đa (670 MHz) mọi lúc. Mang lại tốc độ khung hình ổn định nhất nhưng tăng nhiệt độ và hao pin. Tốt nhất cho các trò chơi nặng cần hiệu năng GPU ổn định hơn là nhiệt độ.\n\n<b>Tiết kiệm pin</b> — Khóa GPU ở tần số tối thiểu (305 MHz). Giảm mạnh mức tiêu thụ pin nhưng làm các tác vụ nặng về GPU trở nên chậm chạp. Chỉ phù hợp cho tác vụ 2D đơn giản.\n\n<b>Theo nhu cầu</b> — Bộ điều tốc thay đổi tần số thông thường. Tăng tần số GPU nhanh khi có tải nhưng không có khả năng nhận biết nhiệt như msm-adreno-tz.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Giới hạn tần số GPU</string>
+    <string name="gpu_freq_cap_summary">Giới hạn xung nhịp tối đa của GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="gpu_freq_cap_none">Không giới hạn — 670 MHz (Mặc định)</string>
+    <string name="gpu_freq_cap_high">Cao — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Trung bình — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Cân bằng — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Thấp — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Tối thiểu — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Giới hạn xung nhịp tối đa của GPU Adreno. Hữu ích để giảm nhiệt và ổn định tốc độ khung hình khi chơi game trong thời gian dài — GPU được giới hạn chạy ổn định ở tần số thấp hơn thường cho cảm giác mượt mà hơn so với GPU bị giảm xung thất thường do quá nhiệt.\n\n<b>Mẹo khi chơi game:</b> Hãy thử mức 490 MHz hoặc 525 MHz để cân bằng tốt giữa tốc độ khung hình ổn định và nhiệt độ dễ kiểm soát.\n\n<b>Cảnh báo:</b> Đặt mức này quá thấp sẽ gây tụt khung hình và giật lag rõ rệt trong các trò chơi và ứng dụng nặng đồ họa. Nếu đồ họa bị chậm hoặc giật, hãy tăng mức giới hạn.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Ưu tiên nhân lớn</string>
+    <string name="prefer_big_cores_summary">Đẩy các tác vụ sang các nhân CPU lớn hơn</string>
+    <string name="prefer_big_cores_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="prefer_big_cores_footer">Khi bật, bộ lập lịch của kernel sẽ chủ động đẩy các tác vụ sang các nhân CPU BIG và PRIME lớn hơn thay vì để chúng chạy trên các nhân LITTLE.\n\nĐiều này giúp cải thiện hiệu năng duy trì và giảm khả năng ứng dụng đang chạy bị chậm, nhưng sẽ làm tăng mức tiêu thụ điện vì các nhân lớn tốn nhiều năng lượng hơn.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Tốc độ chuyển nhân</string>
+    <string name="core_migration_summary">Điều khiển mức độ sẵn sàng di chuyển tác vụ giữa các cụm CPU</string>
+    <string name="core_migration_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="core_migration_conservative">Thận trọng</string>
+    <string name="core_migration_default">Mặc định (Khuyên dùng)</string>
+    <string name="core_migration_aggressive">Mạnh mẽ</string>
+    <string name="core_migration_footer"><b>Thận trọng</b> — Các tác vụ ở lại nhân LITTLE lâu hơn. Tiết kiệm pin nhưng có thể hơi chậm khi xử lý tác vụ đột ngột.\n\n<b>Mặc định</b> — Ngưỡng cân bằng. Phù hợp cho sử dụng hằng ngày.\n\n<b>Mạnh mẽ</b> — Các tác vụ chuyển sang nhân BIG và PRIME dễ dàng hơn. Cải thiện độ phản hồi và giảm khựng nhẹ nhưng tăng hao pin, đặc biệt từ các ứng dụng nền.\n\n<b>Cảnh báo:</b> Chuyển nhân mạnh mẽ có thể làm tăng rõ rệt mức hao pin ở chế độ nền.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Tốc độ tăng xung CPU</string>
+    <string name="cpu_ramp_speed_summary">Mức độ nhanh chóng của CPU khi phản hồi các đợt tăng tải đột ngột</string>
+    <string name="cpu_ramp_speed_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="cpu_ramp_speed_battery">Tiết kiệm pin</string>
+    <string name="cpu_ramp_speed_default">Mặc định (Khuyên dùng)</string>
+    <string name="cpu_ramp_speed_responsive">Phản hồi nhanh</string>
+    <string name="cpu_ramp_speed_footer"><b>Tiết kiệm pin</b> — Mục tiêu tần số cao thấp hơn. CPU tăng xung chậm hơn và tiết kiệm điện năng. Có thể hơi chậm trong các tác vụ ngắn như mở ứng dụng.\n\n<b>Mặc định</b> — Cài đặt tần số cao cân bằng. Hoạt động tốt cho nhu cầu sử dụng thông thường.\n\n<b>Phản hồi nhanh</b> — Mục tiêu tần số cao hơn và tốc độ hạ xung chậm hơn. CPU tăng xung nhanh hơn và duy trì ở mức cao lâu hơn sau khi tăng tải đột ngột. Giảm giật lag khi thao tác nhanh và chơi game nhưng tốn thêm một chút điện năng.\n\nChỉ có hiệu lực khi Bộ điều tốc CPU được đặt thành Thông minh (schedutil).\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Tăng tốc khi chạm</string>
+    <string name="touch_boost_summary">Tăng nhanh tốc độ CPU trong thời gian ngắn khi chạm vào màn hình</string>
+    <string name="touch_boost_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="touch_boost_footer">Khi bật, CPU sẽ tăng nhanh lên tần số cao hơn bất cứ khi nào bạn chạm vào màn hình. Điều này giúp thao tác chạm, vuốt và cuộn mượt mà hơn bằng cách đảm bảo CPU sẵn sàng xử lý tín hiệu đầu vào ngay lập tức.\n\nMức tăng tốc kéo dài theo thời gian được đặt trong Thời lượng tăng tốc, sau đó CPU trở về chế độ điều chỉnh thông thường.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Ưu tiên nhân lớn khi chạm</string>
+    <string name="big_cores_touch_summary">Chuyển tác vụ sang các nhân lớn hơn khi có sự kiện chạm</string>
+    <string name="big_cores_touch_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="big_cores_touch_footer">Khi bật, bộ lập lịch cũng sẽ chuyển các tác vụ đang chạy sang các nhân CPU BIG và PRIME khi có sự kiện chạm, kết hợp cùng với mức tăng tần số.\n\nHoạt động tốt nhất khi kết hợp với Tăng tốc khi chạm. Cải thiện độ phản hồi cảm ứng trong các ứng dụng có tác vụ đang chờ xử lý tại thời điểm bạn tương tác với màn hình.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Thời lượng tăng tốc</string>
+    <string name="boost_duration_summary">Thời gian CPU duy trì mức tăng tốc sau khi chạm</string>
+    <string name="boost_duration_not_supported">Không được hỗ trợ bởi kernel hiện tại</string>
+    <string name="boost_duration_short">Ngắn — 40ms</string>
+    <string name="boost_duration_normal">Bình thường — 80ms</string>
+    <string name="boost_duration_default">Mặc định — 120ms (Khuyên dùng)</string>
+    <string name="boost_duration_long">Dài — 200ms</string>
+    <string name="boost_duration_footer">Điều chỉnh số mili giây CPU duy trì ở tần số tăng tốc sau một sự kiện chạm.\n\n<b>Ngắn (40ms)</b> — Tăng tốc tối thiểu. Tiết kiệm pin nhưng có thể không bao phủ hết chu kỳ phản hồi đối với các ứng dụng nặng.\n\n<b>Bình thường (80ms)</b> — Tùy chọn nhẹ nhàng hơn nhưng vẫn đáp ứng hầu hết các tương tác giao diện.\n\n<b>Mặc định (120ms)</b> — Mặc định của kernel. Bao phủ đầy đủ chu kỳ phản hồi giao diện cho hầu hết ứng dụng.\n\n<b>Dài (200ms)</b> — Tăng tốc kéo dài. Hữu ích cho các ứng dụng kết xuất khung hình chậm, nhưng làm tăng hao pin rõ rệt khi chạm màn hình thường xuyên.\n\nCài đặt này chỉ có hiệu lực khi Tăng tốc khi chạm được bật.\n\nTự động áp dụng lại sau khi khởi động lại.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Đặt lại về mặc định</string>
+    <string name="reset_all_summary">Khôi phục tất cả cài đặt Hiệu năng và Cảm ứng về giá trị mặc định</string>
+    <string name="reset_all_dialog_title">Đặt lại tất cả cài đặt?</string>
+    <string name="reset_all_dialog_message">Tất cả cài đặt Hiệu năng và Cảm ứng &amp; Nhập liệu sẽ được khôi phục về mặc định. Các cài đặt Phụ kiện, Màn hình và Pin sẽ không bị ảnh hưởng.</string>
+    <string name="reset_all_confirm">Đặt lại</string>
+    <string name="reset_all_done">Đã khôi phục cài đặt về mặc định</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Xem trước</string>
+    <string name="image_preview_next_page_content_description">Tiếp theo</string>
+    <string name="image_preview_previous_page_content_description">Trước</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Giá trị: %s</string>
+    <string name="custom_seekbar_default_value">mặc định</string>
+    <string name="custom_seekbar_default_value_to_set">Giá trị mặc định: %s\nNhấn giữ để đặt</string>
+    <string name="custom_seekbar_default_value_is_set">Đã đặt giá trị mặc định</string>
+
 </resources>

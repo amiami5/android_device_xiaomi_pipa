@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">स्टाइलस चार्ज भइरहेको छैन</string>
     <string name="pen_charge_not_charging_text">स्टाइलस जोडिएको छ तर चार्ज भइरहेको छैन। यसको स्थिति मिलाउने प्रयास गर्नुहोस्।</string>
 
+    <string name="pipa_controls_title">Pipa नियन्त्रणहरू</string>
+    <string name="pipa_controls_summary">उपकरण-विशिष्ट सेटिङहरू</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">सहायक उपकरणहरू</string>
+    <string name="pipa_category_display">डिस्प्ले</string>
+    <string name="pipa_category_performance">कार्यसम्पादन</string>
+    <string name="pipa_category_touch">टच &amp; इनपुट</string>
+    <string name="pipa_category_battery">ब्याट्री</string>
+    <string name="pipa_category_reset">रिसेट</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">बाइपास चार्जिङ</string>
+    <string name="bypass_charging_summary">चार्जरबाट सिधै चलाउन ब्याट्री इनपुट निलम्बन गर्नुहोस्</string>
+    <string name="bypass_charging_status_on">स्थिति: सक्रिय &#8212; ब्याट्री इनपुट निलम्बित छ</string>
+    <string name="bypass_charging_status_off">स्थिति: निष्क्रिय &#8212; सामान्य रूपमा चार्ज हुँदैछ</string>
+    <string name="bypass_charging_not_supported">हालको कर्नेलद्वारा बाइपास चार्जिङ समर्थित छैन</string>
+    <string name="bypass_charging_footer">सक्षम हुँदा, ब्याट्रीलाई बाइपास गर्दै पावर चार्जरबाट सिधै उपकरणमा जान्छ। यो सक्रिय रहँदा ब्याट्री चार्ज हुने छैन।\n\nरिबुट गर्दा यो सुविधा स्वतः रिसेट हुन्छ।</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">प्रति-एप रिफ्रेस दर</string>
+    <string name="refresh_summary">कुनै निश्चित अनुप्रयोगको लागि अधिकतम रिफ्रेस दर सेट गर्नुहोस्</string>
+    <string name="refresh_default">पूर्वनिर्धारित</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">डिस्प्ले स्याचुरेसन</string>
+    <string name="saturation_summary">डिस्प्लेको स्याचुरेसन स्तर नियन्त्रण गर्नुहोस्</string>
+    <string name="saturation_footer_summary">डिस्प्ले सेटिङहरूमा रङ मोड परिवर्तन गर्नाले स्याचुरेसन स्तर ओभरराइड हुनेछ, र यसलाई पुनः लागू गर्न आवश्यक पर्नेछ।</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">फोरग्राउन्ड एप प्राथमिकता</string>
+    <string name="app_priority_summary">सक्रिय एपको लागि CPU तालिका गति बढाउनुहोस्</string>
+    <string name="app_priority_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="app_priority_high_warning_inline">पृष्ठभूमि एपहरू बन्द हुने दर बढाउन सक्छ</string>
+    <string name="app_priority_footer">हाल स्क्रिनमा रहेको एप र उच्च स्तरहरूमा फोरग्राउन्ड एप स्ट्याकको CPU तालिका प्राथमिकता बढाउँछ।\n\n<b>बन्द</b> — कुनै बूस्ट लागू गरिएको छैन (प्रणाली पूर्वनिर्धारित)।\n<b>कम</b> — शीर्ष एपलाई मात्र हल्का बूस्ट।\n<b>मध्यम</b> — शीर्ष एप र फोरग्राउन्ड एप दुवैलाई मध्यम बूस्ट।\n<b>उच्च</b> — कडा बूस्ट। यस स्तरमा कर्नेलले पृष्ठभूमि एपहरूबाट मेमोरी छिट्टै फिर्ता लिन सक्छ, जसले गर्दा तपाईं तिनीहरूमा फर्कँदा एपहरू पुनः लोड हुन सक्छन्।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU गभर्नर</string>
+    <string name="cpu_governor_summary">CPU ले आफ्नो फ्रिक्वेन्सी कसरी स्केल गर्छ भनेर नियन्त्रण गर्छ</string>
+    <string name="cpu_governor_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="cpu_governor_schedutil">स्मार्ट — schedutil (सिफारिस गरिएको)</string>
+    <string name="cpu_governor_performance">कार्यसम्पादन — सधैं अधिकतम फ्रिक्वेन्सी</string>
+    <string name="cpu_governor_powersave">पावर बचत — सधैं न्यूनतम फ्रिक्वेन्सी</string>
+    <string name="cpu_governor_footer"><b>स्मार्ट (schedutil)</b> — वास्तविक सेड्युलर लोडको आधारमा CPU फ्रिक्वेन्सी स्केल गर्छ। दैनिक प्रयोगको लागि कार्यसम्पादन र ब्याट्रीको उत्कृष्ट सन्तुलन।\n\n<b>कार्यसम्पादन</b> — सबै CPU कोरहरूलाई सधैं अधिकतम फ्रिक्वेन्सीमा लक गर्छ। सबैभन्दा स्थिर कार्यसम्पादन तर ब्याट्री छिटो खपत हुन्छ र उपकरण बढी तात्छ। निरन्तर गेमिङको लागि सिफारिस गरिएको।\n\n<b>पावर बचत</b> — सबै कोरहरूलाई न्यूनतम फ्रिक्वेन्सीमा लक गर्छ। ब्याट्री खपत उल्लेखनीय रूपमा घटाउँछ तर उपकरण सुस्त महसुस हुन्छ। धेरै हल्का कार्यहरूको लागि मात्र उपयोगी।\n\nनोट: एप खोल्दा वा टच घटनाहरूको समयमा प्रणालीद्वारा गभर्नर अस्थायी रूपमा ओभरराइड हुन सक्छ। यो सामान्य हो।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU फ्रिक्वेन्सी सीमा</string>
+    <string name="cpu_freq_cap_summary">मुख्य CPU कोरको अधिकतम गति सीमित गर्नुहोस्</string>
+    <string name="cpu_freq_cap_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="cpu_freq_cap_none">कुनै सीमा छैन (पूर्वनिर्धारित)</string>
+    <string name="cpu_freq_cap_high">उच्च — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">मध्यम — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">कम — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU कोर (cpu7) को अधिकतम क्लक गति सीमित गर्छ। शीर्ष कोर मात्र सीमित हुन्छ — LITTLE र BIG कोरहरू प्रभावित हुँदैनन्।\n\nलामो गेमिङ वा भिडियो सत्रहरूमा जहाँ उच्चतम कार्यसम्पादन आवश्यक हुँदैन, त्यहाँ उपकरणको तापक्रम र ब्याट्री खपत घटाउन उपयोगी हुन्छ।\n\n<b>चेतावनी:</b> यसलाई धेरै कम सेट गर्नाले भारी एप र गेमहरूमा कार्यसम्पादनमा देखिने गिरावट आउनेछ। यदि उपकरण सुस्त महसुस हुन्छ भने, सीमा बढाउनुहोस् वा पूर्ण रूपमा हटाउनुहोस्।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU गभर्नर</string>
+    <string name="gpu_governor_summary">Adreno GPU ले आफ्नो फ्रिक्वेन्सी कसरी स्केल गर्छ भनेर नियन्त्रण गर्छ</string>
+    <string name="gpu_governor_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="gpu_governor_adreno_tz">स्मार्ट — msm-adreno-tz (सिफारिस गरिएको)</string>
+    <string name="gpu_governor_performance">कार्यसम्पादन — सधैं अधिकतम फ्रिक्वेन्सी</string>
+    <string name="gpu_governor_powersave">पावर बचत — सधैं न्यूनतम फ्रिक्वेन्सी</string>
+    <string name="gpu_governor_simple_ondemand">अन डिमान्ड — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>स्मार्ट (msm-adreno-tz)</b> — Qualcomm को थर्मल-सचेत GPU गभर्नर। लोड र तापक्रमको आधारमा GPU फ्रिक्वेन्सी बुद्धिमत्तापूर्वक स्केल गर्छ। दैनिक प्रयोग र गेमिङको लागि उत्कृष्ट।\n\n<b>कार्यसम्पादन</b> — GPU लाई सधैं अधिकतम फ्रिक्वेन्सी (670 MHz) मा लक गर्छ। सबैभन्दा स्थिर फ्रेम दर प्रदान गर्छ तर ताप र ब्याट्री खपत बढाउँछ। तापक्रमभन्दा स्थिर GPU कार्यसम्पादन महत्त्वपूर्ण हुने भारी गेमहरूको लागि उत्कृष्ट।\n\n<b>पावर बचत</b> — GPU लाई न्यूनतम फ्रिक्वेन्सी (305 MHz) मा लक गर्छ। ब्याट्री खपत भारी मात्रामा घटाउँछ तर GPU-भारी कार्यहरू सुस्त बनाउँछ। साधारण 2D कार्यहरूको लागि मात्र उपयुक्त।\n\n<b>अन डिमान्ड</b> — एक सामान्य फ्रिक्वेन्सी स्केलिङ गभर्नर। लोड हुँदा GPU फ्रिक्वेन्सी छिटो बढाउँछ तर msm-adreno-tz को जस्तो थर्मल सचेतना बिना।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU फ्रिक्वेन्सी सीमा</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU को अधिकतम क्लक गति सीमित गर्नुहोस्</string>
+    <string name="gpu_freq_cap_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="gpu_freq_cap_none">कुनै सीमा छैन — 670 MHz (पूर्वनिर्धारित)</string>
+    <string name="gpu_freq_cap_high">उच्च — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">मध्यम — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">सन्तुलित — 490 MHz</string>
+    <string name="gpu_freq_cap_low">कम — 400 MHz</string>
+    <string name="gpu_freq_cap_min">न्यूनतम — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU को अधिकतम क्लक गति सीमित गर्छ। लामो गेमिङ सत्रहरूमा ताप घटाउन र फ्रेम दरहरू स्थिर राख्न उपयोगी — थर्मल दबाबमा अनपेक्षित रूपमा थ्रोटल हुने GPU भन्दा कम फ्रिक्वेन्सीमा लगातार चल्ने सीमित GPU प्रायः बढी स्मूथ महसुस हुन्छ।\n\n<b>गेमिङको लागि सुझाव:</b> स्थिर फ्रेम दर र व्यवस्थित तापक्रमको राम्रो सन्तुलनको लागि 490 MHz वा 525 MHz प्रयास गर्नुहोस्।\n\n<b>चेतावनी:</b> यसलाई धेरै कम सेट गर्नाले GPU-भारी गेम र एपहरूमा देखिने फ्रेम ड्रप र अड्कावट आउनेछ। यदि ग्राफिक्स सुस्त वा अड्किने महसुस हुन्छ भने, सीमा बढाउनुहोस्।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ठूला कोरहरूलाई प्राथमिकता दिनुहोस्</string>
+    <string name="prefer_big_cores_summary">कार्यहरूलाई ठूला CPU कोरहरूतर्फ धकेल्नुहोस्</string>
+    <string name="prefer_big_cores_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="prefer_big_cores_footer">सक्षम हुँदा, कर्नेल सेड्युलरले कार्यहरूलाई LITTLE कोरहरूमा चल्न दिनुको सट्टा सक्रिय रूपमा ठूला BIG र PRIME CPU कोरहरूतर्फ धकेल्छ।\n\nयसले निरन्तर कार्यसम्पादनमा सुधार गर्छ र सक्रिय एप सुस्त महसुस हुने सम्भावना कम गर्छ, तर ठूला कोरहरूले बढी ऊर्जा खपत गर्ने भएकाले पावर खपत बढाउँछ।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">कोर माइग्रेसन गति</string>
+    <string name="core_migration_summary">CPU क्लस्टरहरू बीच कार्यहरू कति छिटो सर्छन् भनेर नियन्त्रण गर्छ</string>
+    <string name="core_migration_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="core_migration_conservative">संरक्षणवादी</string>
+    <string name="core_migration_default">पूर्वनिर्धारित (सिफारिस गरिएको)</string>
+    <string name="core_migration_aggressive">आक्रामक</string>
+    <string name="core_migration_footer"><b>संरक्षणवादी</b> — कार्यहरू LITTLE कोरहरूमा लामो समयसम्म रहन्छन्। ब्याट्री बचत गर्छ तर अचानक भार पर्दा थोरै सुस्त महसुस हुन सक्छ।\n\n<b>पूर्वनिर्धारित</b> — सन्तुलित सीमाहरू। दैनिक प्रयोगको लागि राम्रो।\n\n<b>आक्रामक</b> — कार्यहरू BIG र PRIME कोरहरूमा अझ छिटो सर्छन्। प्रतिक्रियाशीलता सुधार्छ र सूक्ष्म अड्कावट घटाउँछ तर विशेष गरी पृष्ठभूमि एपहरूबाट ब्याट्री खपत बढाउँछ।\n\n<b>चेतावनी:</b> आक्रामक माइग्रेसनले पृष्ठभूमि ब्याट्री खपत उल्लेखनीय रूपमा बढाउन सक्छ।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU र्‍याम्प गति</string>
+    <string name="cpu_ramp_speed_summary">अचानक लोड बढ्दा CPU ले कति छिटो प्रतिक्रिया जनाउँछ</string>
+    <string name="cpu_ramp_speed_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="cpu_ramp_speed_battery">ब्याट्री</string>
+    <string name="cpu_ramp_speed_default">पूर्वनिर्धारित (सिफारिस गरिएको)</string>
+    <string name="cpu_ramp_speed_responsive">प्रतिक्रियाशील</string>
+    <string name="cpu_ramp_speed_footer"><b>ब्याट्री</b> — कम हाई-स्पिड लक्ष्यहरू। CPU बिस्तारै बढ्छ र पावर बचत गर्छ। एप खोल्ने जस्ता छोटो भारहरूमा थोरै सुस्त महसुस हुन सक्छ।\n\n<b>पूर्वनिर्धारित</b> — सन्तुलित हाई-स्पिड सेटिङहरू। सामान्य प्रयोगको लागि राम्रो काम गर्छ।\n\n<b>प्रतिक्रियाशील</b> — उच्च हाई-स्पिड लक्ष्यहरू र ढिलो डाउनस्केल दर। CPU छिटो बढ्छ र लोड स्पाइक पछि लामो समयसम्म उच्च रहन्छ। थोरै बढी पावर प्रयोगको लागतमा छिटो अन्तरक्रिया र गेमिङको समयमा अड्कावट घटाउँछ।\n\nCPU गभर्नर स्मार्ट (schedutil) मा सेट हुँदा मात्र प्रभावकारी हुन्छ।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">टच बूस्ट</string>
+    <string name="touch_boost_summary">स्क्रिन छुँदा छोटो समयको लागि CPU गति बढाउनुहोस्</string>
+    <string name="touch_boost_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="touch_boost_footer">सक्षम हुँदा, स्क्रिन छोइएको प्रत्येक पटक CPU छोटो समयको लागि उच्च फ्रिक्वेन्सीमा जान्छ। यसले इनपुट तुरुन्तै ह्यान्डल गर्न CPU तयार रहेको सुनिश्चित गरी ट्याप, स्वाइप र स्क्रोलिङलाई अझ छिटो महसुस गराउँछ।\n\nबूस्ट अवधिमा सेट गरिएको अवधिसम्म बूस्ट रहन्छ, त्यसपछि CPU सामान्य स्केलिङमा फर्कन्छ।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">टचमा ठूला कोरहरूलाई प्राथमिकता दिनुहोस्</string>
+    <string name="big_cores_touch_summary">टच घटनाहरूको समयमा कार्यहरूलाई ठूला कोरहरूमा सार्नुहोस्</string>
+    <string name="big_cores_touch_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="big_cores_touch_footer">सक्षम हुँदा, सेड्युलरले टच घटनाहरूको समयमा कुनै पनि फ्रिक्वेन्सी बूस्टको अतिरिक्त चलिरहेका कार्यहरूलाई BIG र PRIME CPU कोरहरूतर्फ पनि सार्छ।\n\nटच बूस्टसँग संयोजन गर्दा उत्कृष्ट काम गर्छ। तपाईंले स्क्रिनसँग अन्तरक्रिया गर्ने क्षणमा काम लाइनमा रहेका एपहरूमा टच प्रतिक्रियाशीलता सुधार गर्छ।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">बूस्ट अवधि</string>
+    <string name="boost_duration_summary">टच पछि CPU कति समयसम्म बूस्ट रहन्छ</string>
+    <string name="boost_duration_not_supported">हालको कर्नेलद्वारा समर्थित छैन</string>
+    <string name="boost_duration_short">छोटो — 40ms</string>
+    <string name="boost_duration_normal">सामान्य — 80ms</string>
+    <string name="boost_duration_default">पूर्वनिर्धारित — 120ms (सिफारिस गरिएको)</string>
+    <string name="boost_duration_long">लामो — 200ms</string>
+    <string name="boost_duration_footer">टच घटना पछि CPU कति मिलिसेकेन्डसम्म बूस्ट गरिएको फ्रिक्वेन्सीमा रहन्छ भनेर नियन्त्रण गर्छ।\n\n<b>छोटो (40ms)</b> — न्यूनतम बूस्ट। ब्याट्री बचत गर्छ तर भारी एपहरूको लागि पूर्ण प्रतिक्रिया चक्र पूरा नगर्न सक्छ।\n\n<b>सामान्य (80ms)</b> — हल्का विकल्प जसले अझै पनि अधिकांश UI अन्तरक्रियाहरू समेट्छ।\n\n<b>पूर्वनिर्धारित (120ms)</b> — कर्नेल पूर्वनिर्धारित। अधिकांश एपहरूको लागि पूर्ण UI प्रतिक्रिया चक्र समेट्छ।\n\n<b>लामो (200ms)</b> — विस्तारित बूस्ट। ढिलो फ्रेम रेन्डरिङ भएका एपहरूको लागि उपयोगी, तर बारम्बार टच इनपुट हुँदा ब्याट्री खपत उल्लेखनीय रूपमा बढाउँछ।\n\nटच बूस्ट सक्षम हुँदा मात्र यो सेटिङ प्रभावकारी हुन्छ।\n\nरिबुट पछि स्वतः पुनः लागू हुन्छ।</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">पूर्वनिर्धारितमा रिसेट गर्नुहोस्</string>
+    <string name="reset_all_summary">सबै कार्यसम्पादन र टच सेटिङहरूलाई तिनीहरूको पूर्वनिर्धारित मानहरूमा पुनर्स्थापना गर्नुहोस्</string>
+    <string name="reset_all_dialog_title">सबै सेटिङहरू रिसेट गर्ने हो?</string>
+    <string name="reset_all_dialog_message">सबै कार्यसम्पादन र टच &amp; इनपुट सेटिङहरू पूर्वनिर्धारितमा पुनर्स्थापना गरिनेछन्। सहायक उपकरण, डिस्प्ले र ब्याट्री सेटिङहरू प्रभावित हुँदैनन्।</string>
+    <string name="reset_all_confirm">रिसेट गर्नुहोस्</string>
+    <string name="reset_all_done">सेटिङहरू पूर्वनिर्धारितमा पुनर्स्थापना गरियो</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">पूर्वावलोकन</string>
+    <string name="image_preview_next_page_content_description">अर्को</string>
+    <string name="image_preview_previous_page_content_description">अघिल्लो</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">मान: %s</string>
+    <string name="custom_seekbar_default_value">पूर्वनिर्धारित रूपमा</string>
+    <string name="custom_seekbar_default_value_to_set">पूर्वनिर्धारित मान: %s\nसेट गर्न लामो ट्याप गर्नुहोस्</string>
+    <string name="custom_seekbar_default_value_is_set">पूर्वनिर्धारित मान सेट गरिएको छ</string>
+
 </resources>

@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stylusul nu se încarcă</string>
     <string name="pen_charge_not_charging_text">Stylusul este atașat, dar nu se încarcă. Încercați să îi ajustați poziția.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Setări specifice dispozitivului</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Accesorii</string>
+    <string name="pipa_category_display">Afișaj</string>
+    <string name="pipa_category_performance">Performanță</string>
+    <string name="pipa_category_touch">Atingere și introducere</string>
+    <string name="pipa_category_battery">Baterie</string>
+    <string name="pipa_category_reset">Resetare</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Ocolire încărcare</string>
+    <string name="bypass_charging_summary">Suspendați alimentarea bateriei pentru a rula direct de la încărcător</string>
+    <string name="bypass_charging_status_on">Stare: Activ &#8212; Alimentarea bateriei este suspendată</string>
+    <string name="bypass_charging_status_off">Stare: Inactiv &#8212; Încărcare normală</string>
+    <string name="bypass_charging_not_supported">Ocolirea încărcării nu este suportată de kernelul curent</string>
+    <string name="bypass_charging_footer">Când este activată, energia circulă direct de la încărcător la dispozitiv, ocolind bateria. Bateria nu se va încărca cât timp această funcție este activă.\n\nFuncția se resetează automat la repornire.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Rată de reîmprospătare per aplicație</string>
+    <string name="refresh_summary">Setați rata maximă de reîmprospătare pentru o anumită aplicație</string>
+    <string name="refresh_default">Implicit</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturație afișaj</string>
+    <string name="saturation_summary">Controlați nivelul de saturație al afișajului</string>
+    <string name="saturation_footer_summary">Schimbarea modului de culoare în setările afișajului va suprascrie nivelul de saturație, fiind necesară reaplicarea acestuia.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioritate aplicație în prim-plan</string>
+    <string name="app_priority_summary">Accelerează planificarea CPU pentru aplicația activă</string>
+    <string name="app_priority_not_supported">Nesuportat de kernelul curent</string>
+    <string name="app_priority_high_warning_inline">poate crește rata de închidere a aplicațiilor din fundal</string>
+    <string name="app_priority_footer">Crește prioritatea de planificare CPU a aplicației afișate curent pe ecran și, la niveluri mai ridicate, a stivei de aplicații din prim-plan.\n\n<b>Oprit</b> — fără accelerare aplicată (implicit de sistem).\n<b>Scăzut</b> — accelerare ușoară doar pentru aplicația principală.\n<b>Mediu</b> — accelerare moderată atât pentru aplicația principală, cât și pentru aplicațiile din prim-plan.\n<b>Ridicat</b> — accelerare puternică. La acest nivel, kernelul poate recupera memoria de la aplicațiile din fundal mai devreme, ceea ce poate determina reîncărcarea aplicațiilor când comutați înapoi la ele.\n\nReaplicat automat după repornire.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Guvernator CPU</string>
+    <string name="cpu_governor_summary">Controlează modul în care CPU își scalează frecvența</string>
+    <string name="cpu_governor_not_supported">Nesuportat de kernelul curent</string>
+    <string name="cpu_governor_schedutil">Inteligent — schedutil (Recomandat)</string>
+    <string name="cpu_governor_performance">Performanță — întotdeauna frecvența maximă</string>
+    <string name="cpu_governor_powersave">Economisire energie — întotdeauna frecvența minimă</string>
+    <string name="cpu_governor_footer"><b>Inteligent (schedutil)</b> — Scalează frecvența CPU în funcție de sarcina reală a planificatorului. Cel mai bun echilibru între performanță și baterie pentru utilizarea zilnică.\n\n<b>Performanță</b> — Blochează toate nucleele CPU la frecvența maximă în permanență. Cea mai constantă performanță, dar consumă bateria mai repede și încălzește mai mult dispozitivul. Recomandat pentru sesiuni susținute de jocuri.\n\n<b>Economisire energie</b> — Blochează toate nucleele la frecvența minimă. Reduce semnificativ consumul bateriei, dar face dispozitivul să pară lent. Util doar pentru sarcini foarte ușoare.\n\nNotă: Guvernatorul poate fi suprascris temporar de sistem în timpul lansării aplicațiilor sau al evenimentelor tactile. Acest lucru este normal.\n\nReaplicat automat după repornire.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Limitare frecvență CPU</string>
+    <string name="cpu_freq_cap_summary">Limitează viteza maximă a nucleului principal CPU</string>
+    <string name="cpu_freq_cap_not_supported">Nesuportat de kernelul curent</string>
+    <string name="cpu_freq_cap_none">Fără limită (Implicit)</string>
+    <string name="cpu_freq_cap_high">Ridicată — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Medie — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Scăzută — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Limitează viteza maximă de tact a nucleului CPU PRIME (cpu7). Doar nucleul principal este limitat — nucleele LITTLE și BIG nu sunt afectate.\n\nUtil pentru reducerea temperaturii dispozitivului și a consumului bateriei în timpul sesiunilor lungi de jocuri sau video unde performanța de vârf nu este necesară.\n\n<b>Avertisment:</b> Setarea unei limite prea scăzute va cauza scăderi vizibile de performanță în aplicațiile și jocurile solicitante. Dacă dispozitivul pare lent, creșteți limita sau eliminați-o complet.\n\nReaplicat automat după repornire.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Guvernator GPU</string>
+    <string name="gpu_governor_summary">Controlează modul în care GPU Adreno își scalează frecvența</string>
+    <string name="gpu_governor_not_supported">Nesuportat de kernelul curent</string>
+    <string name="gpu_governor_adreno_tz">Inteligent — msm-adreno-tz (Recomandat)</string>
+    <string name="gpu_governor_performance">Performanță — întotdeauna frecvența maximă</string>
+    <string name="gpu_governor_powersave">Economisire energie — întotdeauna frecvența minimă</string>
+    <string name="gpu_governor_simple_ondemand">La cerere — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Inteligent (msm-adreno-tz)</b> — Guvernatorul GPU de la Qualcomm cu conștientizare termică. Scalează inteligent frecvența GPU în funcție de sarcină și temperatură. Cel mai bun pentru utilizarea zilnică și jocuri.\n\n<b>Performanță</b> — Blochează GPU la frecvența maximă (670 MHz) în permanență. Oferă cele mai constante rate de cadre, dar crește căldura și consumul bateriei. Cel mai bun pentru jocuri solicitante unde performanța stabilă a GPU contează mai mult decât temperatura.\n\n<b>Economisire energie</b> — Blochează GPU la frecvența minimă (305 MHz). Reduce drastic consumul bateriei, dar face ca orice sarcină intensivă GPU să pară lentă. Potrivit doar pentru sarcini 2D simple.\n\n<b>La cerere</b> — Un guvernator generic de scalare a frecvenței. Crește rapid frecvența GPU la sarcină, dar fără conștientizarea termică a msm-adreno-tz.\n\nReaplicat automat după repornire.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Limitare frecvență GPU</string>
+    <string name="gpu_freq_cap_summary">Limitează viteza maximă de tact a GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Nesuportat de kernelul curent</string>
+    <string name="gpu_freq_cap_none">Fără limită — 670 MHz (Implicit)</string>
+    <string name="gpu_freq_cap_high">Ridicată — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Medie — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Echilibrată — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Scăzută — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimă — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Limitează viteza maximă de tact a GPU Adreno. Util pentru reducerea căldurii și stabilizarea ratei de cadre în timpul sesiunilor lungi de jocuri — un GPU limitat care rulează constant la o frecvență mai scăzută se simte adesea mai fluid decât unul care reduce frecvența imprevizibil sub presiune termică.\n\n<b>Sfat pentru jocuri:</b> Încercați 490 MHz sau 525 MHz pentru un echilibru bun între rate de cadre stabile și temperaturi gestionabile.\n\n<b>Avertisment:</b> Setarea unei limite prea scăzute va cauza scăderi vizibile de cadre și sacadări în jocurile și aplicațiile intensive GPU. Dacă grafica pare lentă sau sacadată, creșteți limita.\n\nReaplicat automat după repornire.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Preferă nucleele mari</string>
+    <string name="prefer_big_cores_summary">Direcționează sarcinile către nucleele CPU mai mari</string>
+    <string name="prefer_big_cores_not_supported">Nesuportat de kernelul curent</string>
+    <string name="prefer_big_cores_footer">Când este activat, planificatorul kernelului direcționează activ sarcinile către nucleele CPU mai mari BIG și PRIME în loc să le lase să ruleze pe nucleele LITTLE.\n\nAcest lucru îmbunătățește performanța susținută și reduce șansa ca aplicația activă să pară lentă, dar crește consumul de energie deoarece nucleele mai mari consumă mai multă energie.\n\nReaplicat automat după repornire.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Viteză migrare nuclee</string>
+    <string name="core_migration_summary">Controlează cât de rapid se mută sarcinile între clusterele CPU</string>
+    <string name="core_migration_not_supported">Nesuportat de kernelul curent</string>
+    <string name="core_migration_conservative">Conservator</string>
+    <string name="core_migration_default">Implicit (Recomandat)</string>
+    <string name="core_migration_aggressive">Agresiv</string>
+    <string name="core_migration_footer"><b>Conservator</b> — Sarcinile rămân pe nucleele LITTLE mai mult timp. Economisește bateria, dar poate părea ușor mai lent în timpul vârfurilor de sarcină.\n\n<b>Implicit</b> — Praguri echilibrate. Bun pentru utilizarea zilnică.\n\n<b>Agresiv</b> — Sarcinile se mută pe nucleele BIG și PRIME mai rapid. Îmbunătățește reactivitatea și reduce micro-sacadările, dar crește consumul bateriei, în special din cauza aplicațiilor din fundal.\n\n<b>Avertisment:</b> Migrarea agresivă poate crește vizibil consumul bateriei în fundal.\n\nReaplicat automat după repornire.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Viteză de creștere CPU</string>
+    <string name="cpu_ramp_speed_summary">Cât de repede răspunde CPU la creșterile bruște de sarcină</string>
+    <string name="cpu_ramp_speed_not_supported">Nesuportat de kernelul curent</string>
+    <string name="cpu_ramp_speed_battery">Baterie</string>
+    <string name="cpu_ramp_speed_default">Implicit (Recomandat)</string>
+    <string name="cpu_ramp_speed_responsive">Reactiv</string>
+    <string name="cpu_ramp_speed_footer"><b>Baterie</b> — Ținte hispeed mai scăzute. CPU crește frecvența mai lent și economisește energie. Poate părea ușor lent în timpul vârfurilor scurte, cum ar fi deschiderea aplicațiilor.\n\n<b>Implicit</b> — Setări hispeed echilibrate. Funcționează bine pentru utilizare generală.\n\n<b>Reactiv</b> — Ținte hispeed mai ridicate și o rată de scădere mai lentă. CPU crește frecvența mai repede și rămâne la nivel ridicat mai mult timp după un vârf de sarcină. Reduce sacadările în timpul interacțiunilor rapide și al jocurilor, cu costul unui consum de energie ușor mai mare.\n\nAre efect doar când Guvernatorul CPU este setat la Inteligent (schedutil).\n\nReaplicat automat după repornire.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Accelerare la atingere</string>
+    <string name="touch_boost_summary">Crește pe scurt viteza CPU la atingerea ecranului</string>
+    <string name="touch_boost_not_supported">Nesuportat de kernelul curent</string>
+    <string name="touch_boost_footer">Când este activată, CPU crește pe scurt la o frecvență mai mare ori de câte ori ecranul este atins. Acest lucru face ca atingerile, glisările și derularea să pară mai rapide, asigurându-se că CPU este pregătit să proceseze imediat intrările.\n\nAccelerarea durează pe perioada setată în Durata accelerării, apoi CPU revine la scalarea normală.\n\nReaplicat automat după repornire.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritizează nucleele mari la atingere</string>
+    <string name="big_cores_touch_summary">Mută sarcinile pe nucleele mai mari în timpul evenimentelor tactile</string>
+    <string name="big_cores_touch_not_supported">Nesuportat de kernelul curent</string>
+    <string name="big_cores_touch_footer">Când este activat, planificatorul migrează de asemenea sarcinile în curs către nucleele CPU BIG și PRIME în timpul evenimentelor tactile, pe lângă orice accelerare de frecvență.\n\nFuncționează cel mai bine împreună cu Accelerare la atingere. Îmbunătățește reactivitatea tactilă în aplicațiile care au sarcini în așteptare în momentul în care interacționați cu ecranul.\n\nReaplicat automat după repornire.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Durata accelerării</string>
+    <string name="boost_duration_summary">Cât timp rămâne CPU accelerat după o atingere</string>
+    <string name="boost_duration_not_supported">Nesuportat de kernelul curent</string>
+    <string name="boost_duration_short">Scurtă — 40ms</string>
+    <string name="boost_duration_normal">Normală — 80ms</string>
+    <string name="boost_duration_default">Implicită — 120ms (Recomandat)</string>
+    <string name="boost_duration_long">Lungă — 200ms</string>
+    <string name="boost_duration_footer">Controlează câte milisecunde rămâne CPU la frecvența accelerată după un eveniment tactil.\n\n<b>Scurtă (40ms)</b> — Accelerare minimă. Economisește bateria, dar s-ar putea să nu acopere întregul ciclu de răspuns pentru aplicațiile mai grele.\n\n<b>Normală (80ms)</b> — O opțiune mai ușoară care acoperă totuși majoritatea interacțiunilor UI.\n\n<b>Implicită (120ms)</b> — Valoarea implicită a kernelului. Acoperă întregul ciclu de răspuns UI pentru majoritatea aplicațiilor.\n\n<b>Lungă (200ms)</b> — Accelerare extinsă. Utilă pentru aplicațiile cu randare lentă a cadrelor, dar crește vizibil consumul bateriei la atingeri frecvente.\n\nAceastă setare are efect doar când Accelerare la atingere este activată.\n\nReaplicat automat după repornire.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Resetare la valorile implicite</string>
+    <string name="reset_all_summary">Restabilește toate setările de Performanță și Atingere la valorile lor implicite</string>
+    <string name="reset_all_dialog_title">Resetați toate setările?</string>
+    <string name="reset_all_dialog_message">Toate setările de Performanță și Atingere și introducere vor fi restabilite la valorile implicite. Setările pentru Accesorii, Afișaj și Baterie nu sunt afectate.</string>
+    <string name="reset_all_confirm">Resetare</string>
+    <string name="reset_all_done">Setările au fost restabilite la valorile implicite</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Previzualizare</string>
+    <string name="image_preview_next_page_content_description">Următorul</string>
+    <string name="image_preview_previous_page_content_description">Anterior</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Valoare: %s</string>
+    <string name="custom_seekbar_default_value">implicit</string>
+    <string name="custom_seekbar_default_value_to_set">Valoare implicită: %s\nApăsați lung pentru a seta</string>
+    <string name="custom_seekbar_default_value_is_set">Valoarea implicită este setată</string>
+
 </resources>

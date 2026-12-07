@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">Stylus laadt niet op</string>
     <string name="pen_charge_not_charging_text">De stylus is bevestigd maar laadt niet op. Probeer de positie aan te passen.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Apparaatspecifieke instellingen</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Accessoires</string>
+    <string name="pipa_category_display">Scherm</string>
+    <string name="pipa_category_performance">Prestaties</string>
+    <string name="pipa_category_touch">Aanraking &amp; invoer</string>
+    <string name="pipa_category_battery">Batterij</string>
+    <string name="pipa_category_reset">Resetten</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass-opladen</string>
+    <string name="bypass_charging_summary">Onderbreek batterij-invoer om direct via de oplader te werken</string>
+    <string name="bypass_charging_status_on">Status: Actief &#8212; Batterij-invoer is onderbroken</string>
+    <string name="bypass_charging_status_off">Status: Inactief &#8212; Normaal opladen</string>
+    <string name="bypass_charging_not_supported">Bypass-opladen wordt niet ondersteund door de huidige kernel</string>
+    <string name="bypass_charging_footer">Indien ingeschakeld stroomt de energie rechtstreeks van de oplader naar het apparaat, waarbij de batterij wordt omzeild. De batterij laadt niet op zolang dit actief is.\n\nDeze functie wordt automatisch gereset na opnieuw opstarten.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Vernieuwingsfrequentie per app</string>
+    <string name="refresh_summary">Stel de maximale vernieuwingsfrequentie in voor een specifieke app</string>
+    <string name="refresh_default">Standaard</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Schermverzadiging</string>
+    <string name="saturation_summary">Bepaal het verzadigingsniveau van het scherm</string>
+    <string name="saturation_footer_summary">Het wijzigen van de kleurmodus in de scherminstellingen overschrijft het verzadigingsniveau, waardoor dit opnieuw moet worden toegepast.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioriteit voorgrond-app</string>
+    <string name="app_priority_summary">Verhoog de CPU-schedulingprioriteit voor de actieve app</string>
+    <string name="app_priority_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="app_priority_high_warning_inline">kan ertoe leiden dat achtergrond-apps sneller worden afgesloten</string>
+    <string name="app_priority_footer">Verhoogt de CPU-schedulingprioriteit van de app die momenteel op het scherm staat en, op hogere niveaus, van de voorgrond-appstack.\n\n<b>Uit</b> — geen boost toegepast (systeemstandaard).\n<b>Laag</b> — lichte boost, alleen voor de bovenste app.\n<b>Gemiddeld</b> — gematigde boost voor zowel de bovenste app als voorgrond-apps.\n<b>Hoog</b> — sterke boost. Op dit niveau kan de kernel eerder geheugen terugvorderen van achtergrond-apps, waardoor apps opnieuw kunnen laden wanneer u terugschakelt.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-governor</string>
+    <string name="cpu_governor_summary">Bepaalt hoe de CPU zijn frequentie schaalt</string>
+    <string name="cpu_governor_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="cpu_governor_schedutil">Slim — schedutil (Aanbevolen)</string>
+    <string name="cpu_governor_performance">Prestaties — altijd max. frequentie</string>
+    <string name="cpu_governor_powersave">Energiebesparing — altijd min. frequentie</string>
+    <string name="cpu_governor_footer"><b>Slim (schedutil)</b> — Schaalt de CPU-frequentie op basis van de werkelijke scheduler-belasting. Beste balans tussen prestaties en batterij voor dagelijks gebruik.\n\n<b>Prestaties</b> — Vergrendelt alle CPU-cores altijd op de maximale frequentie. Meest consistente prestaties, maar verbruikt sneller batterij en wordt warmer. Aanbevolen voor langdurig gamen.\n\n<b>Energiebesparing</b> — Vergrendelt alle cores op de minimale frequentie. Vermindert het batterijverbruik aanzienlijk, maar laat het apparaat traag aanvoelen. Alleen nuttig voor zeer lichte taken.\n\nOpmerking: de governor kan tijdens het starten van apps of aanrakingen tijdelijk door het systeem worden overschreven. Dit is normaal.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-frequentielimiet</string>
+    <string name="cpu_freq_cap_summary">Beperk de maximale snelheid van de hoofd-CPU-core</string>
+    <string name="cpu_freq_cap_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="cpu_freq_cap_none">Geen limiet (Standaard)</string>
+    <string name="cpu_freq_cap_high">Hoog — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Gemiddeld — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Laag — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Beperkt de maximale kloksnelheid van de PRIME CPU-core (cpu7). Alleen de top-core wordt begrensd — LITTLE- en BIG-cores blijven onaangetast.\n\nHandig om de apparaattemperatuur en het batterijverbruik te verlagen tijdens lange game- of videosessies waarbij piekprestaties niet nodig zijn.\n\n<b>Waarschuwing:</b> Een te lage instelling veroorzaakt merkbare prestatiedalingen in veeleisende apps en games. Als het apparaat traag aanvoelt, verhoog de limiet dan of verwijder deze volledig.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-governor</string>
+    <string name="gpu_governor_summary">Bepaalt hoe de Adreno GPU zijn frequentie schaalt</string>
+    <string name="gpu_governor_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="gpu_governor_adreno_tz">Slim — msm-adreno-tz (Aanbevolen)</string>
+    <string name="gpu_governor_performance">Prestaties — altijd max. frequentie</string>
+    <string name="gpu_governor_powersave">Energiebesparing — altijd min. frequentie</string>
+    <string name="gpu_governor_simple_ondemand">Op aanvraag — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Slim (msm-adreno-tz)</b> — Qualcomm\'s thermisch bewuste GPU-governor. Schaalt de GPU-frequentie intelligent op basis van belasting en temperatuur. Beste keuze voor dagelijks gebruik en gaming.\n\n<b>Prestaties</b> — Vergrendelt de GPU altijd op de maximale frequentie (670 MHz). Levert de meest consistente framerates, maar verhoogt warmte en batterijverbruik. Beste voor veeleisende games waarbij stabiele GPU-prestaties belangrijker zijn dan temperatuur.\n\n<b>Energiebesparing</b> — Vergrendelt de GPU op de minimale frequentie (305 MHz). Vermindert het batterijverbruik drastisch, maar maakt GPU-intensieve taken traag. Alleen geschikt voor eenvoudige 2D-taken.\n\n<b>Op aanvraag</b> — Een algemene frequentieschalende governor. Verhoogt de GPU-frequentie snel bij belasting, maar zonder de thermische bewustheid van msm-adreno-tz.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-frequentielimiet</string>
+    <string name="gpu_freq_cap_summary">Beperk de maximale kloksnelheid van de Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="gpu_freq_cap_none">Geen limiet — 670 MHz (Standaard)</string>
+    <string name="gpu_freq_cap_high">Hoog — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Gemiddeld — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Gebalanceerd — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Laag — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimum — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Beperkt de maximale kloksnelheid van de Adreno GPU. Handig om warmte te verminderen en framerates te stabiliseren tijdens lange gamesessies — een begrensde GPU die consistent op een lagere frequentie draait voelt vaak vloeiender aan dan een GPU die onvoorspelbaar wordt afgeremd door warmte.\n\n<b>Tip voor gaming:</b> Probeer 490 MHz of 525 MHz voor een goede balans tussen stabiele framerates en beheersbare temperaturen.\n\n<b>Waarschuwing:</b> Een te lage instelling veroorzaakt zichtbare frame-drops en haperingen in GPU-intensieve games en apps. Als graphics traag of schokkerig aanvoelen, verhoog dan de limiet.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Voorkeur voor grote cores</string>
+    <string name="prefer_big_cores_summary">Stuur taken naar grotere CPU-cores</string>
+    <string name="prefer_big_cores_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="prefer_big_cores_footer">Indien ingeschakeld stuurt de kernel-scheduler taken actief naar de grotere BIG- en PRIME-CPU-cores in plaats van ze op de LITTLE-cores te laten draaien.\n\nDit verbetert langdurige prestaties en verkleint de kans dat de actieve app traag aanvoelt, maar verhoogt het stroomverbruik omdat de grotere cores meer energie verbruiken.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Core-migratiesnelheid</string>
+    <string name="core_migration_summary">Bepaalt hoe snel taken tussen CPU-clusters verplaatsen</string>
+    <string name="core_migration_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="core_migration_conservative">Behoudend</string>
+    <string name="core_migration_default">Standaard (Aanbevolen)</string>
+    <string name="core_migration_aggressive">Agressief</string>
+    <string name="core_migration_footer"><b>Behoudend</b> — Taken blijven langer op LITTLE-cores. Bespaart batterij, maar kan iets trager aanvoelen tijdens piekbelasting.\n\n<b>Standaard</b> — Gebalanceerde drempelwaarden. Goed voor dagelijks gebruik.\n\n<b>Agressief</b> — Taken verplaatsen sneller naar BIG- en PRIME-cores. Verbetert de responsiviteit en vermindert micro-haperingen, maar verhoogt het batterijverbruik, vooral door achtergrond-apps.\n\n<b>Waarschuwing:</b> Agressieve migratie kan het batterijverbruik op de achtergrond merkbaar verhogen.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU-opschalingssnelheid</string>
+    <string name="cpu_ramp_speed_summary">Hoe snel de CPU reageert op plotselinge belastingspieken</string>
+    <string name="cpu_ramp_speed_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="cpu_ramp_speed_battery">Batterij</string>
+    <string name="cpu_ramp_speed_default">Standaard (Aanbevolen)</string>
+    <string name="cpu_ramp_speed_responsive">Responsief</string>
+    <string name="cpu_ramp_speed_footer"><b>Batterij</b> — Lagere hispeed-doelen. De CPU schaalt langzamer op en bespaart energie. Kan iets trager aanvoelen bij korte pieken zoals het openen van apps.\n\n<b>Standaard</b> — Gebalanceerde hispeed-instellingen. Werkt goed voor algemeen gebruik.\n\n<b>Responsief</b> — Hogere hispeed-doelen en een tragere afschaling. De CPU schaalt sneller op en blijft na een piek langer hoog. Vermindert haperingen tijdens snelle interacties en gaming ten koste van iets hoger stroomverbruik.\n\nAlleen van kracht wanneer CPU-governor is ingesteld op Slim (schedutil).\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Aanraakboost</string>
+    <string name="touch_boost_summary">Verhoog de CPU-snelheid kortstondig bij schermaanrakingen</string>
+    <string name="touch_boost_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="touch_boost_footer">Indien ingeschakeld schaalt de CPU bij elke schermaanraking kort op naar een hogere frequentie. Hierdoor voelen tikken, vegen en scrollen vlotter aan doordat de CPU direct klaarstaat om invoer te verwerken.\n\nDe boost duurt zo lang als ingesteld bij Boostduur, waarna de CPU terugkeert naar normale schaling.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Grote cores prioriteren bij aanraking</string>
+    <string name="big_cores_touch_summary">Verplaats taken naar grotere cores tijdens aanrakingen</string>
+    <string name="big_cores_touch_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="big_cores_touch_footer">Indien ingeschakeld verplaatst de scheduler lopende taken ook naar de BIG- en PRIME-CPU-cores tijdens aanrakingen, bovenop een eventuele frequentieboost.\n\nWerkt het beste in combinatie met Aanraakboost. Verbetert de aanraakresponsiviteit in apps die werk in de wachtrij hebben staan op het moment dat u het scherm aanraakt.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Boostduur</string>
+    <string name="boost_duration_summary">Hoe lang de CPU geboost blijft na een aanraking</string>
+    <string name="boost_duration_not_supported">Niet ondersteund door de huidige kernel</string>
+    <string name="boost_duration_short">Kort — 40ms</string>
+    <string name="boost_duration_normal">Normaal — 80ms</string>
+    <string name="boost_duration_default">Standaard — 120ms (Aanbevolen)</string>
+    <string name="boost_duration_long">Lang — 200ms</string>
+    <string name="boost_duration_footer">Bepaalt hoeveel milliseconden de CPU op de gebooste frequentie blijft na een aanraking.\n\n<b>Kort (40ms)</b> — Minimale boost. Bespaart batterij, maar dekt mogelijk niet de volledige responscyclus voor zwaardere apps.\n\n<b>Normaal (80ms)</b> — Een lichtere optie die nog steeds de meeste UI-interacties dekt.\n\n<b>Standaard (120ms)</b> — De kernelstandaard. Dekt de volledige UI-responscyclus voor de meeste apps.\n\n<b>Lang (200ms)</b> — Verlengde boost. Handig voor apps met trage framerendering, maar verhoogt het batterijverbruik merkbaar bij frequente aanraakinvoer.\n\nDeze instelling wordt alleen toegepast wanneer Aanraakboost is ingeschakeld.\n\nWordt automatisch opnieuw toegepast na opnieuw opstarten.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Standaardwaarden herstellen</string>
+    <string name="reset_all_summary">Herstel alle prestatie- en aanraakinstellingen naar hun standaardwaarden</string>
+    <string name="reset_all_dialog_title">Alle instellingen herstellen?</string>
+    <string name="reset_all_dialog_message">Alle instellingen voor Prestaties en Aanraking &amp; invoer worden hersteld naar de standaardwaarden. Instellingen voor Accessoires, Scherm en Batterij blijven ongewijzigd.</string>
+    <string name="reset_all_confirm">Herstellen</string>
+    <string name="reset_all_done">Instellingen hersteld naar standaardwaarden</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Voorbeeld</string>
+    <string name="image_preview_next_page_content_description">Volgende</string>
+    <string name="image_preview_previous_page_content_description">Vorige</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Waarde: %s</string>
+    <string name="custom_seekbar_default_value">standaard</string>
+    <string name="custom_seekbar_default_value_to_set">Standaardwaarde: %s\nLang indrukken om in te stellen</string>
+    <string name="custom_seekbar_default_value_is_set">Standaardwaarde is ingesteld</string>
+
 </resources>

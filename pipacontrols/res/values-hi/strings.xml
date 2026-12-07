@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">स्टाइलस चार्ज नहीं हो रहा है</string>
     <string name="pen_charge_not_charging_text">स्टाइलस जुड़ा हुआ है लेकिन चार्ज नहीं हो रहा है। इसकी स्थिति समायोजित करने का प्रयास करें।</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">डिवाइस-विशिष्ट सेटिंग्स</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">एक्सेसरीज़</string>
+    <string name="pipa_category_display">डिस्प्ले</string>
+    <string name="pipa_category_performance">प्रदर्शन</string>
+    <string name="pipa_category_touch">टच और इनपुट</string>
+    <string name="pipa_category_battery">बैटरी</string>
+    <string name="pipa_category_reset">रीसेट</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">बायपास चार्जिंग</string>
+    <string name="bypass_charging_summary">सीधे चार्जर से चलाने के लिए बैटरी इनपुट निलंबित करें</string>
+    <string name="bypass_charging_status_on">स्थिति: सक्रिय &#8212; बैटरी इनपुट निलंबित है</string>
+    <string name="bypass_charging_status_off">स्थिति: निष्क्रिय &#8212; सामान्य रूप से चार्ज हो रहा है</string>
+    <string name="bypass_charging_not_supported">वर्तमान कर्नेल द्वारा बायपास चार्जिंग समर्थित नहीं है</string>
+    <string name="bypass_charging_footer">सक्षम होने पर, बिजली बैटरी को बायपास करते हुए सीधे चार्जर से डिवाइस में जाती है। इसके सक्रिय रहने के दौरान बैटरी चार्ज नहीं होगी।\n\nरीबूट करने पर यह सुविधा स्वचालित रूप से रीसेट हो जाती है।</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">प्रति-ऐप रिफ्रेश रेट</string>
+    <string name="refresh_summary">किसी विशिष्ट ऐप के लिए अधिकतम रिफ्रेश रेट सेट करें</string>
+    <string name="refresh_default">डिफ़ॉल्ट</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">डिस्प्ले सैचुरेशन</string>
+    <string name="saturation_summary">डिस्प्ले के सैचुरेशन स्तर को नियंत्रित करें</string>
+    <string name="saturation_footer_summary">डिस्प्ले सेटिंग्स में रंग मोड बदलने से सैचुरेशन स्तर ओवरराइड हो जाएगा, जिसके बाद इसे फिर से लागू करना होगा।</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">फ़ोरग्राउंड ऐप प्राथमिकता</string>
+    <string name="app_priority_summary">सक्रिय ऐप के लिए CPU शेड्यूलिंग बढ़ाएँ</string>
+    <string name="app_priority_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="app_priority_high_warning_inline">बैकग्राउंड ऐप बंद होने की दर बढ़ सकती है</string>
+    <string name="app_priority_footer">स्क्रीन पर वर्तमान में खुले ऐप और उच्च स्तरों पर फ़ोरग्राउंड ऐप स्टैक की CPU शेड्यूलिंग प्राथमिकता बढ़ाता है।\n\n<b>बंद</b> — कोई बूस्ट लागू नहीं (सिस्टम डिफ़ॉल्ट)।\n<b>कम</b> — केवल शीर्ष ऐप के लिए हल्का बूस्ट।\n<b>मध्यम</b> — शीर्ष ऐप और फ़ोरग्राउंड ऐप्स दोनों के लिए मध्यम बूस्ट।\n<b>उच्च</b> — तेज़ बूस्ट। इस स्तर पर कर्नेल बैकग्राउंड ऐप्स से मेमोरी जल्दी वापस ले सकता है, जिससे उन पर वापस स्विच करने पर ऐप्स रीलोड हो सकते हैं।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU गवर्नर</string>
+    <string name="cpu_governor_summary">नियंत्रित करता है कि CPU अपनी फ़्रीक्वेंसी कैसे समायोजित करता है</string>
+    <string name="cpu_governor_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="cpu_governor_schedutil">स्मार्ट — schedutil (अनुशंसित)</string>
+    <string name="cpu_governor_performance">प्रदर्शन — हमेशा अधिकतम फ़्रीक्वेंसी</string>
+    <string name="cpu_governor_powersave">पावर सेव — हमेशा न्यूनतम फ़्रीक्वेंसी</string>
+    <string name="cpu_governor_footer"><b>स्मार्ट (schedutil)</b> — वास्तविक शेड्यूलर लोड के आधार पर CPU फ़्रीक्वेंसी समायोजित करता है। रोज़मर्रा के उपयोग के लिए प्रदर्शन और बैटरी का सबसे अच्छा संतुलन।\n\n<b>प्रदर्शन</b> — सभी CPU कोर को हर समय अधिकतम फ़्रीक्वेंसी पर लॉक करता है। सबसे स्थिर प्रदर्शन लेकिन बैटरी तेज़ी से खर्च होती है और डिवाइस अधिक गर्म होता है। लगातार गेमिंग के लिए अनुशंसित।\n\n<b>पावर सेव</b> — सभी कोर को न्यूनतम फ़्रीक्वेंसी पर लॉक करता है। बैटरी की खपत काफी कम करता है लेकिन डिवाइस धीमा महसूस हो सकता है। केवल बहुत हल्के कार्यों के लिए उपयोगी।\n\nनोट: ऐप लॉन्च या टच इवेंट के दौरान सिस्टम द्वारा गवर्नर को अस्थायी रूप से ओवरराइड किया जा सकता है। यह सामान्य है।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU फ़्रीक्वेंसी सीमा</string>
+    <string name="cpu_freq_cap_summary">मुख्य CPU कोर की अधिकतम गति सीमित करें</string>
+    <string name="cpu_freq_cap_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="cpu_freq_cap_none">कोई सीमा नहीं (डिफ़ॉल्ट)</string>
+    <string name="cpu_freq_cap_high">उच्च — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">मध्यम — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">कम — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU कोर (cpu7) की अधिकतम क्लॉक स्पीड सीमित करता है। केवल शीर्ष कोर सीमित होता है — LITTLE और BIG कोर अप्रभावित रहते हैं।\n\nलंबे गेमिंग या वीडियो सत्रों के दौरान डिवाइस का तापमान और बैटरी खपत कम करने के लिए उपयोगी, जहाँ शीर्ष प्रदर्शन की आवश्यकता नहीं होती।\n\n<b>चेतावनी:</b> इसे बहुत कम रखने से भारी ऐप्स और गेम्स में प्रदर्शन में स्पष्ट गिरावट आएगी। यदि डिवाइस धीमा लगे, तो सीमा बढ़ाएँ या इसे पूरी तरह हटा दें।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU गवर्नर</string>
+    <string name="gpu_governor_summary">नियंत्रित करता है कि Adreno GPU अपनी फ़्रीक्वेंसी कैसे समायोजित करता है</string>
+    <string name="gpu_governor_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="gpu_governor_adreno_tz">स्मार्ट — msm-adreno-tz (अनुशंसित)</string>
+    <string name="gpu_governor_performance">प्रदर्शन — हमेशा अधिकतम फ़्रीक्वेंसी</string>
+    <string name="gpu_governor_powersave">पावर सेव — हमेशा न्यूनतम फ़्रीक्वेंसी</string>
+    <string name="gpu_governor_simple_ondemand">ऑन डिमांड — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>स्मार्ट (msm-adreno-tz)</b> — Qualcomm का थर्मल-जागरूक GPU गवर्नर। लोड और तापमान के आधार पर GPU फ़्रीक्वेंसी को समझदारी से समायोजित करता है। रोज़मर्रा के उपयोग और गेमिंग के लिए सर्वश्रेष्ठ।\n\n<b>प्रदर्शन</b> — GPU को हर समय अधिकतम फ़्रीक्वेंसी (670 MHz) पर लॉक करता है। सबसे स्थिर फ़्रेम दर देता है लेकिन गर्मी और बैटरी खपत बढ़ाता है। भारी गेम्स के लिए सर्वश्रेष्ठ जहाँ तापमान से अधिक स्थिर GPU प्रदर्शन मायने रखता है।\n\n<b>पावर सेव</b> — GPU को न्यूनतम फ़्रीक्वेंसी (305 MHz) पर लॉक करता है। बैटरी की खपत को काफी कम करता है लेकिन GPU-भारी कार्यों को धीमा बना देता है। केवल सरल 2D कार्यों के लिए उपयुक्त।\n\n<b>ऑन डिमांड</b> — एक सामान्य फ़्रीक्वेंसी स्केलिंग गवर्नर। लोड पर GPU फ़्रीक्वेंसी को तेज़ी से बढ़ाता है लेकिन msm-adreno-tz जैसी थर्मल जागरूकता के बिना।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU फ़्रीक्वेंसी सीमा</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU की अधिकतम क्लॉक स्पीड सीमित करें</string>
+    <string name="gpu_freq_cap_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="gpu_freq_cap_none">कोई सीमा नहीं — 670 MHz (डिफ़ॉल्ट)</string>
+    <string name="gpu_freq_cap_high">उच्च — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">मध्यम — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">संतुलित — 490 MHz</string>
+    <string name="gpu_freq_cap_low">कम — 400 MHz</string>
+    <string name="gpu_freq_cap_min">न्यूनतम — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU की अधिकतम क्लॉक स्पीड सीमित करता है। लंबे गेमिंग सत्रों के दौरान गर्मी कम करने और फ़्रेम दर को स्थिर करने के लिए उपयोगी — कम फ़्रीक्वेंसी पर लगातार चलने वाला सीमित GPU अक्सर थर्मल दबाव में अप्रत्याशित रूप से थ्रॉटल होने वाले GPU की तुलना में अधिक स्मूथ महसूस होता है।\n\n<b>गेमिंग के लिए सुझाव:</b> स्थिर फ़्रेम दर और नियंत्रित तापमान के अच्छे संतुलन के लिए 490 MHz या 525 MHz आज़माएँ।\n\n<b>चेतावनी:</b> इसे बहुत कम रखने से GPU-भारी गेम्स और ऐप्स में स्पष्ट फ़्रेम ड्रॉप और स्टटरिंग हो सकता है। यदि ग्राफ़िक्स धीमे या अटकते हुए लगें, तो सीमा बढ़ाएँ।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">बड़े कोर को प्राथमिकता दें</string>
+    <string name="prefer_big_cores_summary">कार्यों को बड़े CPU कोर की ओर भेजें</string>
+    <string name="prefer_big_cores_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="prefer_big_cores_footer">सक्षम होने पर, कर्नेल शेड्यूलर कार्यों को LITTLE कोर पर चलाने के बजाय सक्रिय रूप से बड़े BIG और PRIME CPU कोर की ओर भेजता है।\n\nइससे निरंतर प्रदर्शन बेहतर होता है और सक्रिय ऐप के धीमे लगने की संभावना कम होती है, लेकिन बिजली की खपत बढ़ जाती है क्योंकि बड़े कोर अधिक ऊर्जा लेते हैं।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">कोर माइग्रेशन गति</string>
+    <string name="core_migration_summary">नियंत्रित करता है कि कार्य CPU क्लस्टर के बीच कितनी तेज़ी से स्थानांतरित होते हैं</string>
+    <string name="core_migration_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="core_migration_conservative">संरक्षी</string>
+    <string name="core_migration_default">डिफ़ॉल्ट (अनुशंसित)</string>
+    <string name="core_migration_aggressive">आक्रामक</string>
+    <string name="core_migration_footer"><b>संरक्षी</b> — कार्य LITTLE कोर पर अधिक समय तक रहते हैं। बैटरी बचाता है लेकिन अचानक लोड के दौरान थोड़ा धीमा लग सकता है।\n\n<b>डिफ़ॉल्ट</b> — संतुलित सीमाएँ। रोज़मर्रा के उपयोग के लिए अच्छा।\n\n<b>आक्रामक</b> — कार्य BIG और PRIME कोर पर अधिक आसानी से स्थानांतरित होते हैं। प्रतिक्रियाशीलता बेहतर होती है और माइक्रो-स्टटर कम होते हैं, लेकिन बैटरी की खपत बढ़ जाती है, विशेषकर बैकग्राउंड ऐप्स से।\n\n<b>चेतावनी:</b> आक्रामक माइग्रेशन से बैकग्राउंड बैटरी खपत स्पष्ट रूप से बढ़ सकती है।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU रैंप गति</string>
+    <string name="cpu_ramp_speed_summary">अचानक लोड बढ़ने पर CPU कितनी तेज़ी से प्रतिक्रिया देता है</string>
+    <string name="cpu_ramp_speed_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="cpu_ramp_speed_battery">बैटरी</string>
+    <string name="cpu_ramp_speed_default">डिफ़ॉल्ट (अनुशंसित)</string>
+    <string name="cpu_ramp_speed_responsive">त्वरित (रिस्पॉन्सिव)</string>
+    <string name="cpu_ramp_speed_footer"><b>बैटरी</b> — कम hispeed लक्ष्य। CPU अधिक धीरे-धीरे बढ़ता है और बिजली बचाता है। ऐप खोलने जैसे छोटे बर्स्ट के दौरान थोड़ा धीमा लग सकता है।\n\n<b>डिफ़ॉल्ट</b> — संतुलित hispeed सेटिंग्स। सामान्य उपयोग के लिए अच्छा काम करता है।\n\n<b>त्वरित (रिस्पॉन्सिव)</b> — उच्च hispeed लक्ष्य और धीमी डाउनस्केल दर। स्पाइक के बाद CPU तेज़ी से बढ़ता है और अधिक समय तक उच्च स्तर पर रहता है। थोड़ी अधिक बिजली खपत के बदले तेज़ इंटरैक्शन और गेमिंग के दौरान अटकन कम करता है।\n\nयह केवल तभी लागू होता है जब CPU गवर्नर स्मार्ट (schedutil) पर सेट हो।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">टच बूस्ट</string>
+    <string name="touch_boost_summary">स्क्रीन छूने पर CPU गति को संक्षेप में बढ़ाएँ</string>
+    <string name="touch_boost_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="touch_boost_footer">सक्षम होने पर, जब भी स्क्रीन को छुआ जाता है तो CPU संक्षेप में उच्च फ़्रीक्वेंसी पर चला जाता है। यह सुनिश्चित करके कि CPU इनपुट को तुरंत संभालने के लिए तैयार है, टैप, स्वाइप और स्क्रॉलिंग अधिक तेज़ महसूस होते हैं।\n\nबूस्ट अवधि में सेट किए गए समय तक बूस्ट रहता है, फिर CPU सामान्य स्केलिंग पर लौट आता है।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">टच पर बड़े कोर को प्राथमिकता दें</string>
+    <string name="big_cores_touch_summary">टच इवेंट के दौरान कार्यों को बड़े कोर पर स्थानांतरित करें</string>
+    <string name="big_cores_touch_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="big_cores_touch_footer">सक्षम होने पर, शेड्यूलर किसी भी फ़्रीक्वेंसी बूस्ट के अतिरिक्त टच इवेंट के दौरान चल रहे कार्यों को BIG और PRIME CPU कोर की ओर भी स्थानांतरित करता है।\n\nटच बूस्ट के साथ उपयोग करने पर सबसे अच्छा काम करता है। उन ऐप्स में टच प्रतिक्रियाशीलता सुधारता है जिनमें स्क्रीन से इंटरैक्ट करते समय कार्य कतारबद्ध होते हैं।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">बूस्ट अवधि</string>
+    <string name="boost_duration_summary">टच के बाद CPU कितनी देर तक बूस्ट रहता है</string>
+    <string name="boost_duration_not_supported">वर्तमान कर्नेल द्वारा समर्थित नहीं है</string>
+    <string name="boost_duration_short">छोटी — 40ms</string>
+    <string name="boost_duration_normal">सामान्य — 80ms</string>
+    <string name="boost_duration_default">डिफ़ॉल्ट — 120ms (अनुशंसित)</string>
+    <string name="boost_duration_long">लंबी — 200ms</string>
+    <string name="boost_duration_footer">नियंत्रित करता है कि टच इवेंट के बाद CPU कितने मिलीसेकंड तक बूस्टेड फ़्रीक्वेंसी पर रहता है।\n\n<b>छोटी (40ms)</b> — न्यूनतम बूस्ट। बैटरी बचाता है लेकिन भारी ऐप्स के लिए पूरा प्रतिक्रिया चक्र कवर नहीं कर सकता।\n\n<b>सामान्य (80ms)</b> — एक हल्का विकल्प जो अभी भी अधिकांश UI इंटरैक्शन को कवर करता है।\n\n<b>डिफ़ॉल्ट (120ms)</b> — कर्नेल डिफ़ॉल्ट। अधिकांश ऐप्स के लिए पूरा UI प्रतिक्रिया चक्र कवर करता है।\n\n<b>लंबी (200ms)</b> — विस्तारित बूस्ट। धीमी फ़्रेम रेंडरिंग वाले ऐप्स के लिए उपयोगी, लेकिन बार-बार टच इनपुट के साथ बैटरी की खपत स्पष्ट रूप से बढ़ाता है।\n\nयह सेटिंग केवल तभी प्रभावी होती है जब टच बूस्ट सक्षम हो।\n\nरीबूट के बाद स्वचालित रूप से पुनः लागू हो जाता है।</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">डिफ़ॉल्ट पर रीसेट करें</string>
+    <string name="reset_all_summary">सभी प्रदर्शन और टच सेटिंग्स को उनके डिफ़ॉल्ट मानों पर पुनर्स्थापित करें</string>
+    <string name="reset_all_dialog_title">सभी सेटिंग्स रीसेट करें?</string>
+    <string name="reset_all_dialog_message">सभी प्रदर्शन और टच और इनपुट सेटिंग्स डिफ़ॉल्ट पर पुनर्स्थापित हो जाएँगी। एक्सेसरीज़, डिस्प्ले और बैटरी सेटिंग्स प्रभावित नहीं होंगी।</string>
+    <string name="reset_all_confirm">रीसेट करें</string>
+    <string name="reset_all_done">सेटिंग्स डिफ़ॉल्ट पर पुनर्स्थापित की गईं</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">पूर्वावलोकन</string>
+    <string name="image_preview_next_page_content_description">अगला</string>
+    <string name="image_preview_previous_page_content_description">पिछला</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">मान: %s</string>
+    <string name="custom_seekbar_default_value">डिफ़ॉल्ट रूप से</string>
+    <string name="custom_seekbar_default_value_to_set">डिफ़ॉल्ट मान: %s\nसेट करने के लिए देर तक दबाएँ</string>
+    <string name="custom_seekbar_default_value_is_set">डिफ़ॉल्ट मान सेट है</string>
+
 </resources>

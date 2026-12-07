@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">ስታይለሱ እየሞላ አይደለም</string>
     <string name="pen_charge_not_charging_text">ስታይለሱ ተያይዟል ግን እየሞላ አይደለም። ቦታውን ለማስተካከል ይሞክሩ።</string>
 
+    <string name="pipa_controls_title">Pipa መቆጣጠሪያዎች</string>
+    <string name="pipa_controls_summary">ለመሳሪያው የተለዩ ቅንብሮች</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">መለዋወጫዎች</string>
+    <string name="pipa_category_display">ማሳያ</string>
+    <string name="pipa_category_performance">አፈጻጸም</string>
+    <string name="pipa_category_touch">ንክኪ እና ግቤት</string>
+    <string name="pipa_category_battery">ባትሪ</string>
+    <string name="pipa_category_reset">ዳግም አስጀምር</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">ባትሪን በማለፍ መሙላት</string>
+    <string name="bypass_charging_summary">በቀጥታ ከቻርጀሩ ለመስራት የባትሪ ግቤትን ለጊዜው ያቁሙ</string>
+    <string name="bypass_charging_status_on">ሁኔታ፡ ንቁ &#8212; የባትሪ ግቤት ታግዷል</string>
+    <string name="bypass_charging_status_off">ሁኔታ፡ እንቅስቃሴ-አልባ &#8212; በመደበኛ ሁኔታ እየሞላ ነው</string>
+    <string name="bypass_charging_not_supported">ባትሪን በማለፍ መሙላት በአሁኑ ከርነል አይደገፍም</string>
+    <string name="bypass_charging_footer">ሲነቃ ኃይል ባትሪውን በማለፍ በቀጥታ ከቻርጀሩ ወደ መሳሪያው ይፈሳል። ይህ ንቁ እያለ ባትሪው አይሞላም።\n\nመሳሪያው ዳግም ሲጀምር ባህሪው በራስ-ሰር ዳግም ይጀመራል።</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">የእያንዳንዱ መተግበሪያ የማደስ መጠን</string>
+    <string name="refresh_summary">ለተወሰነ መተግበሪያ ከፍተኛውን የማደስ መጠን ያዘጋጁ</string>
+    <string name="refresh_default">ነባሪ</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">የማሳያ የቀለም ሙሌት</string>
+    <string name="saturation_summary">የማሳያውን የቀለም ሙሌት መጠን ይቆጣጠሩ</string>
+    <string name="saturation_footer_summary">በማሳያ ቅንብሮች ውስጥ የቀለም ሁነታን መቀየር የሙሌት ደረጃውን ይሽራል፣ ይህም እንደገና እንዲተገበር ያስፈልጋል።</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">የፊት መተግበሪያ ቅድሚያ</string>
+    <string name="app_priority_summary">ለንቁው መተግበሪያ የCPU መርሐግብር አፈጻጸምን ያሳድጉ</string>
+    <string name="app_priority_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="app_priority_high_warning_inline">ከበስተጀርባ ያሉ መተግበሪያዎች የመዘጋት መጠንን ሊጨምር ይችላል</string>
+    <string name="app_priority_footer">በአሁኑ ጊዜ በማያ ገጹ ላይ ያለውን መተግበሪያ እና በከፍተኛ ደረጃዎች ደግሞ የፊት መተግበሪያዎችን ስብስብ የCPU መርሐግብር ቅድሚያ ይጨምራል።\n\n<b>ጠፍቷል</b> — ምንም ማበልጸጊያ አይተገበርም (የስርዓት ነባሪ)።\n<b>ዝቅተኛ</b> — ለዋናው መተግበሪያ ብቻ መጠነኛ ማበልጸጊያ።\n<b>መካከለኛ</b> — ለዋናው መተግበሪያ እና ለፊት መተግበሪያዎች መጠነኛ ማበልጸጊያ።\n<b>ከፍተኛ</b> — ጠንካራ ማበልጸጊያ። በዚህ ደረጃ ከርነሉ ከበስተጀርባ ካሉ መተግበሪያዎች ማህደረ ትውስታን ቀደም ብሎ ሊወስድ ይችላል፣ ይህም ወደ እነሱ ሲመለሱ መተግበሪያዎች እንደገና እንዲጫኑ ሊያደርግ ይችላል።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">የCPU ተቆጣጣሪ</string>
+    <string name="cpu_governor_summary">CPU ድግግሞሹን እንዴት እንደሚያስተካክል ይቆጣጠራል</string>
+    <string name="cpu_governor_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="cpu_governor_schedutil">ብልጥ — schedutil (የሚመከር)</string>
+    <string name="cpu_governor_performance">አፈጻጸም — ሁልጊዜ ከፍተኛ ድግግሞሽ</string>
+    <string name="cpu_governor_powersave">ኃይል ቆጣቢ — ሁልጊዜ ዝቅተኛ ድግግሞሽ</string>
+    <string name="cpu_governor_footer"><b>ብልጥ (schedutil)</b> — በእውነተኛው የመርሐግብር ጭነት ላይ በመመስረት የCPU ድግግሞሽን ያስተካክላል። ለዕለታዊ አጠቃቀም የአፈጻጸም እና የባትሪ ምርጥ ሚዛን።\n\n<b>አፈጻጸም</b> — ሁሉንም የCPU ኮሮች ሁልጊዜ በከፍተኛ ድግግሞሽ ላይ ይቆልፋል። እጅግ በጣም ወጥ የሆነ አፈጻጸም ይሰጣል ነገር ግን ባትሪ በፍጥነት ይጨርሳል እና የበለጠ ይሞቃል። ለተከታታይ ጨዋታዎች ይመከራል።\n\n<b>ኃይል ቆጣቢ</b> — ሁሉንም ኮሮች በዝቅተኛ ድግግሞሽ ላይ ይቆልፋል። የባትሪ ፍጆታን በእጅጉ ይቀንሳል ነገር ግን መሳሪያው እንዲዘገይ ያደርጋል። ለቀላል ስራዎች ብቻ ጠቃሚ ነው።\n\nማስታወሻ፡ መተግበሪያዎች ሲከፈቱ ወይም በንክኪ ጊዜ ተቆጣጣሪው በስርዓቱ ለጊዜው ሊሻር ይችላል። ይህ የተለመደ ነው።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">የCPU ድግግሞሽ ገደብ</string>
+    <string name="cpu_freq_cap_summary">የዋናው CPU ኮር ከፍተኛ ፍጥነት ይገድቡ</string>
+    <string name="cpu_freq_cap_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="cpu_freq_cap_none">ገደብ የለም (ነባሪ)</string>
+    <string name="cpu_freq_cap_high">ከፍተኛ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">መካከለኛ — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">ዝቅተኛ — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">የPRIME CPU ኮር (cpu7) ከፍተኛውን የሰዓት ፍጥነት ይገድባል። ከፍተኛው ኮር ብቻ ነው የሚገደበው — LITTLE እና BIG ኮሮች አይነኩም።\n\nከፍተኛ አፈጻጸም በማይፈለግባቸው ረጃጅም የጨዋታ ወይም የቪዲዮ ክፍለ ጊዜዎች የመሳሪያውን ሙቀት እና የባትሪ ፍጆታ ለመቀነስ ጠቃሚ ነው።\n\n<b>ማስጠንቀቂያ፡</b> ይህንን በጣም ዝቅተኛ ማድረግ በከባድ መተግበሪያዎች እና ጨዋታዎች ውስጥ የሚታይ የአፈጻጸም ቅነሳ ያስከትላል። መሳሪያው የዘገየ ከመሰለ ገደቡን ይጨምሩ ወይም ሙሉ በሙሉ ያስወግዱት።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">የGPU ተቆጣጣሪ</string>
+    <string name="gpu_governor_summary">Adreno GPU ድግግሞሹን እንዴት እንደሚያስተካክል ይቆጣጠራል</string>
+    <string name="gpu_governor_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="gpu_governor_adreno_tz">ብልጥ — msm-adreno-tz (የሚመከር)</string>
+    <string name="gpu_governor_performance">አፈጻጸም — ሁልጊዜ ከፍተኛ ድግግሞሽ</string>
+    <string name="gpu_governor_powersave">ኃይል ቆጣቢ — ሁልጊዜ ዝቅተኛ ድግግሞሽ</string>
+    <string name="gpu_governor_simple_ondemand">በፍላጎት — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ብልጥ (msm-adreno-tz)</b> — የQualcomm የሙቀት ሁኔታን የሚያውቅ የGPU ተቆጣጣሪ። በጭነት እና በሙቀት ላይ በመመስረት የGPU ድግግሞሽን በብልሃት ያስተካክላል። ለዕለታዊ አጠቃቀም እና ለጨዋታዎች ምርጥ ነው።\n\n<b>አፈጻጸም</b> — GPUን ሁልጊዜ በከፍተኛ ድግግሞሽ (670 MHz) ላይ ይቆልፋል። እጅግ በጣም ወጥ የሆነ የፍሬም መጠን ይሰጣል ነገር ግን ሙቀትን እና የባትሪ ፍጆታን ይጨምራል። ከሙቀት ይልቅ የተረጋጋ የGPU አፈጻጸም ለሚያስፈልጋቸው ከባድ ጨዋታዎች ምርጥ ነው።\n\n<b>ኃይል ቆጣቢ</b> — GPUን በዝቅተኛ ድግግሞሽ (305 MHz) ላይ ይቆልፋል። የባትሪ ፍጆታን በእጅጉ ይቀንሳል ነገር ግን ማንኛውንም ከባድ የGPU ስራዎች ቀርፋፋ ያደርጋቸዋል። ለቀላል የ2D ስራዎች ብቻ ተስማሚ ነው።\n\n<b>በፍላጎት</b> — አጠቃላይ የድግግሞሽ ማስተካከያ ተቆጣጣሪ። በጭነት ጊዜ የGPU ድግግሞሽን በፍጥነት ይጨምራል ነገር ግን እንደ msm-adreno-tz የሙቀት ግንዛቤ የለውም።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">የGPU ድግግሞሽ ገደብ</string>
+    <string name="gpu_freq_cap_summary">የAdreno GPU ከፍተኛ የሰዓት ፍጥነት ይገድቡ</string>
+    <string name="gpu_freq_cap_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="gpu_freq_cap_none">ገደብ የለም — 670 MHz (ነባሪ)</string>
+    <string name="gpu_freq_cap_high">ከፍተኛ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">መካከለኛ — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">ሚዛናዊ — 490 MHz</string>
+    <string name="gpu_freq_cap_low">ዝቅተኛ — 400 MHz</string>
+    <string name="gpu_freq_cap_min">አነስተኛ — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">የAdreno GPU ከፍተኛውን የሰዓት ፍጥነት ይገድባል። በረጃጅም የጨዋታ ክፍለ ጊዜዎች ሙቀትን ለመቀነስ እና የፍሬም መጠኖችን ለማረጋጋት ጠቃሚ ነው — በዝቅተኛ ድግግሞሽ ላይ በተከታታይ የሚሰራ የተገደበ GPU በሙቀት ግፊት ምክንያት ባልተጠበቀ ሁኔታ ከሚቀንስ GPU ይልቅ ብዙውን ጊዜ ለስላሳ ይመስላል።\n\n<b>ለጨዋታ ምክር፡</b> ለተረጋጋ የፍሬም መጠን እና ለተመጣጣኝ ሙቀት ጥሩ ሚዛን ለማግኘት 490 MHz ወይም 525 MHz ይሞክሩ።\n\n<b>ማስጠንቀቂያ፡</b> ይህንን በጣም ዝቅተኛ ማድረግ በከባድ የGPU ጨዋታዎች እና መተግበሪያዎች ውስጥ የሚታይ የፍሬም መውደቅ እና መቆራረጥ ያስከትላል። ግራፊክስ ቀርፋፋ ወይም የሚቆራረጥ ከመሰለ ገደቡን ይጨምሩ።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ትላልቅ ኮሮችን ምረጥ</string>
+    <string name="prefer_big_cores_summary">ስራዎችን ወደ ትላልቅ የCPU ኮሮች ይግፉ</string>
+    <string name="prefer_big_cores_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="prefer_big_cores_footer">ሲነቃ የከርነሉ መርሐግብር አውጪ ስራዎችን በLITTLE ኮሮች ላይ ከማስኬድ ይልቅ ወደ ትላልቆቹ BIG እና PRIME CPU ኮሮች በንቃት ይገፋል።\n\nይህ ቀጣይነት ያለው አፈጻጸምን ያሻሽላል እና ንቁው መተግበሪያ የመዘግየት እድሉን ይቀንሳል፣ ነገር ግን ትላልቆቹ ኮሮች ተጨማሪ ኃይል ስለሚጠቀሙ የኃይል ፍጆታን ይጨምራል።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">የኮር ሽግግር ፍጥነት</string>
+    <string name="core_migration_summary">ስራዎች በCPU ክላስተሮች መካከል በምን ያህል ፍጥነት እንደሚንቀሳቀሱ ይቆጣጠራል</string>
+    <string name="core_migration_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="core_migration_conservative">ቆጣቢ</string>
+    <string name="core_migration_default">ነባሪ (የሚመከር)</string>
+    <string name="core_migration_aggressive">ፈጣን</string>
+    <string name="core_migration_footer"><b>ቆጣቢ</b> — ስራዎች በLITTLE ኮሮች ላይ ለረጅም ጊዜ ይቆያሉ። ባትሪ ይቆጥባል ነገር ግን በድንገተኛ ጭነት ጊዜ በትንሹ ቀርፋፋ ሊመስል ይችላል።\n\n<b>ነባሪ</b> — የተመጣጠነ ገደቦች። ለዕለታዊ አጠቃቀም ጥሩ።\n\n<b>ፈጣን</b> — ስራዎች በቀላሉ ወደ BIG እና PRIME ኮሮች ይሸጋገራሉ። ምላሽ ሰጪነትን ያሻሽላል እና ጥቃቅን መቆራረጦችን ይቀንሳል ነገር ግን በተለይ ከበስተጀርባ ባሉ መተግበሪያዎች ምክንያት የባትሪ ፍጆታን ይጨምራል።\n\n<b>ማስጠንቀቂያ፡</b> ፈጣን ሽግግር ከበስተጀርባ ያለውን የባትሪ ፍጆታ በሚታይ ሁኔታ ሊጨምር ይችላል።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">የCPU መነሳት ፍጥነት</string>
+    <string name="cpu_ramp_speed_summary">CPU ለድንገተኛ የጭነት መጨመር ምን ያህል በፍጥነት ምላሽ እንደሚሰጥ</string>
+    <string name="cpu_ramp_speed_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="cpu_ramp_speed_battery">ባትሪ</string>
+    <string name="cpu_ramp_speed_default">ነባሪ (የሚመከር)</string>
+    <string name="cpu_ramp_speed_responsive">ፈጣን ምላሽ</string>
+    <string name="cpu_ramp_speed_footer"><b>ባትሪ</b> — ዝቅተኛ የከፍተኛ ፍጥነት ግቦች። CPU ቀስ ብሎ ይነሳል እና ኃይል ይቆጥባል። እንደ መተግበሪያዎችን መክፈት ባሉ አጭር ፍጥነቶች ጊዜ በትንሹ ቀርፋፋ ሊመስል ይችላል።\n\n<b>ነባሪ</b> — የተመጣጠነ የከፍተኛ ፍጥነት ቅንብሮች። ለአጠቃላይ አጠቃቀም በደንብ ይሰራል።\n\n<b>ፈጣን ምላሽ</b> — ከፍ ያለ የከፍተኛ ፍጥነት ግቦች እና ቀርፋፋ የመውረድ መጠን። CPU በፍጥነት ይነሳል እና ከጭነት መጨመር በኋላ ለረጅም ጊዜ ከፍ ብሎ ይቆያል። በትንሹ ተጨማሪ የኃይል አጠቃቀም ዋጋ በፈጣን ግንኙነቶች እና ጨዋታዎች ጊዜ መቆራረጥን ይቀንሳል።\n\nየሚሰራው የCPU ተቆጣጣሪ ወደ ብልጥ (schedutil) ሲዋቀር ብቻ ነው።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">የንክኪ ማበልጸጊያ</string>
+    <string name="touch_boost_summary">ማያ ገጹ ሲነካ የCPU ፍጥነትን ለአጭር ጊዜ ያሳድጉ</string>
+    <string name="touch_boost_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="touch_boost_footer">ሲነቃ ማያ ገጹ በተነካ ቁጥር CPU ለአጭር ጊዜ ወደ ከፍተኛ ድግግሞሽ ይወጣል። ይህ CPU ግቤትን ወዲያውኑ ለማስተናገድ ዝግጁ መሆኑን በማረጋገጥ መታ ማድረግ፣ ማንሸራተት እና ማሸብለል ፈጣን እንዲመስሉ ያደርጋል።\n\nማበልጸጊያው በማበልጸጊያ ቆይታ ውስጥ ለተዘጋጀው ጊዜ ይቆያል፣ ከዚያ CPU ወደ መደበኛ ማስተካከያ ይመለሳል።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">በንክኪ ጊዜ ለትላልቅ ኮሮች ቅድሚያ ስጥ</string>
+    <string name="big_cores_touch_summary">በንክኪ ክስተቶች ጊዜ ስራዎችን ወደ ትላልቅ ኮሮች ያዛውሩ</string>
+    <string name="big_cores_touch_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="big_cores_touch_footer">ሲነቃ መርሐግብር አውጪው ከማንኛውም የድግግሞሽ ማበልጸጊያ በተጨማሪ በንክኪ ክስተቶች ጊዜ የሚሰሩ ስራዎችን ወደ BIG እና PRIME CPU ኮሮች ያሸጋግራል።\n\nከንክኪ ማበልጸጊያ ጋር ሲጣመር በተሻለ ሁኔታ ይሰራል። ከማያ ገጹ ጋር በሚገናኙበት ጊዜ የተሰለፉ ስራዎች ባሏቸው መተግበሪያዎች ውስጥ የንክኪ ምላሽ ሰጪነትን ያሻሽላል።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">የማበልጸጊያ ቆይታ</string>
+    <string name="boost_duration_summary">ከንክኪ በኋላ CPU ለምን ያህል ጊዜ ተበልጽጎ እንደሚቆይ</string>
+    <string name="boost_duration_not_supported">በአሁኑ ከርነል አይደገፍም</string>
+    <string name="boost_duration_short">አጭር — 40ms</string>
+    <string name="boost_duration_normal">መደበኛ — 80ms</string>
+    <string name="boost_duration_default">ነባሪ — 120ms (የሚመከር)</string>
+    <string name="boost_duration_long">ረጅም — 200ms</string>
+    <string name="boost_duration_footer">ከንክኪ ክስተት በኋላ CPU በተበለጸገ ድግግሞሽ ላይ ለስንት ሚሊሰከንዶች እንደሚቆይ ይቆጣጠራል።\n\n<b>አጭር (40ms)</b> — አነስተኛ ማበልጸጊያ። ባትሪ ይቆጥባል ነገር ግን ለከባድ መተግበሪያዎች ሙሉ የምላሽ ዑደትን ላይሸፍን ይችላል።\n\n<b>መደበኛ (80ms)</b> — አብዛኛዎቹን የUI ግንኙነቶች አሁንም የሚሸፍን ቀለል ያለ አማራጭ።\n\n<b>ነባሪ (120ms)</b> — የከርነል ነባሪ። ለአብዛኛዎቹ መተግበሪያዎች ሙሉውን የUI ምላሽ ዑደት ይሸፍናል።\n\n<b>ረጅም (200ms)</b> — የተራዘመ ማበልጸጊያ። ቀርፋፋ የፍሬም አቀራረብ ላላቸው መተግበሪያዎች ጠቃሚ ነው፣ ነገር ግን በተደጋጋሚ የንክኪ ግቤት ጊዜ የባትሪ ፍጆታን በሚታይ ሁኔታ ይጨምራል።\n\nይህ ቅንብር የሚሰራው የንክኪ ማበልጸጊያ ሲነቃ ብቻ ነው።\n\nመሳሪያው ዳግም ከጀመረ በኋላ በራስ-ሰር እንደገና ይተገበራል።</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ወደ ነባሪ ዳግም አስጀምር</string>
+    <string name="reset_all_summary">ሁሉንም የአፈጻጸም እና የንክኪ ቅንብሮችን ወደ ነባሪ እሴቶቻቸው ይመልሱ</string>
+    <string name="reset_all_dialog_title">ሁሉም ቅንብሮች ዳግም ይጀመሩ?</string>
+    <string name="reset_all_dialog_message">ሁሉም የአፈጻጸም እና የንክኪ እና ግቤት ቅንብሮች ወደ ነባሪዎች ይመለሳሉ። የመለዋወጫዎች፣ የማሳያ እና የባትሪ ቅንብሮች አይነኩም።</string>
+    <string name="reset_all_confirm">ዳግም አስጀምር</string>
+    <string name="reset_all_done">ቅንብሮች ወደ ነባሪዎች ተመልሰዋል</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">ቅድመ-ዕይታ</string>
+    <string name="image_preview_next_page_content_description">ቀጣይ</string>
+    <string name="image_preview_previous_page_content_description">ቀዳሚ</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">እሴት፡ %s</string>
+    <string name="custom_seekbar_default_value">በነባሪነት</string>
+    <string name="custom_seekbar_default_value_to_set">ነባሪ እሴት፡ %s\nለማዘጋጀት ለረጅም ጊዜ መታ ያድርጉ</string>
+    <string name="custom_seekbar_default_value_is_set">ነባሪ እሴት ተዘጋጅቷል</string>
+
 </resources>

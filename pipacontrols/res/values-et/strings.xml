@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Pliiats ei lae</string>
     <string name="pen_charge_not_charging_text">Pliiats on kinnitatud, kuid ei lae. Proovige selle asendit reguleerida.</string>
 
+    <string name="pipa_controls_title">Pipa juhtseaded</string>
+    <string name="pipa_controls_summary">Seadmepõhised sätted</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Tarvikud</string>
+    <string name="pipa_category_display">Ekraan</string>
+    <string name="pipa_category_performance">Jõudlus</string>
+    <string name="pipa_category_touch">Puude ja sisend</string>
+    <string name="pipa_category_battery">Aku</string>
+    <string name="pipa_category_reset">Lähtestamine</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Möödalaadimine</string>
+    <string name="bypass_charging_summary">Peata aku laadimine ja toida seadet otse laadijast</string>
+    <string name="bypass_charging_status_on">Olek: Aktiivne &#8212; Aku sisend on peatatud</string>
+    <string name="bypass_charging_status_off">Olek: Mitteaktiivne &#8212; Tavaline laadimine</string>
+    <string name="bypass_charging_not_supported">Praegune kernel ei toeta möödalaadimist</string>
+    <string name="bypass_charging_footer">Kui see on lubatud, liigub vool otse laadijast seadmesse, möödudes akust. Akut ei laeta seni, kuni see on aktiivne.\n\nSee funktsioon lähtestatakse taaskäivitamisel automaatselt.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Rakendusepõhine värskendussagedus</string>
+    <string name="refresh_summary">Määra kindlale rakendusele maksimaalne värskendussagedus</string>
+    <string name="refresh_default">Vaikimisi</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Ekraani küllastus</string>
+    <string name="saturation_summary">Reguleeri ekraani värviküllastuse taset</string>
+    <string name="saturation_footer_summary">Värvirežiimi muutmine ekraani sätetes tühistab küllastuse taseme ja see tuleb uuesti rakendada.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Esiplaani rakenduse prioriteet</string>
+    <string name="app_priority_summary">Suurenda aktiivse rakenduse CPU ajastamise prioriteeti</string>
+    <string name="app_priority_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="app_priority_high_warning_inline">võib suurendada taustarakenduste sulgemise sagedust</string>
+    <string name="app_priority_footer">Tõstab hetkel ekraanil oleva rakenduse ja kõrgematel tasemetel kogu esiplaani rakenduste pinu CPU ajastamise prioriteeti.\n\n<b>Väljas</b> — võimendust ei rakendata (süsteemi vaikesäte).\n<b>Madal</b> — kerge võimendus ainult pealmisele rakendusele.\n<b>Keskmine</b> — mõõdukas võimendus nii pealmisele rakendusele kui ka esiplaani rakendustele.\n<b>Kõrge</b> — tugev võimendus. Sellel tasemel võib kernel taustarakendustelt mälu varem tagasi võtta, mis võib põhjustada rakenduste uuesti laadimise nende juurde naasmisel.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU regulaator</string>
+    <string name="cpu_governor_summary">Juhib, kuidas CPU oma sagedust skaleerib</string>
+    <string name="cpu_governor_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="cpu_governor_schedutil">Nutikas — schedutil (Soovitatav)</string>
+    <string name="cpu_governor_performance">Jõudlus — alati maksimaalne sagedus</string>
+    <string name="cpu_governor_powersave">Energiasääst — alati minimaalne sagedus</string>
+    <string name="cpu_governor_footer"><b>Nutikas (schedutil)</b> — Skaleerib CPU sagedust tegeliku ajasti koormuse põhjal. Parim tasakaal jõudluse ja aku vahel igapäevaseks kasutuseks.\n\n<b>Jõudlus</b> — Lukustab kõik CPU tuumad alati maksimaalsele sagedusele. Kõige ühtlasem jõudlus, kuid tühjendab akut kiiremini ja kuumutab seadet rohkem. Soovitatav pikemaks mängimiseks.\n\n<b>Energiasääst</b> — Lukustab kõik tuumad minimaalsele sagedusele. Vähendab oluliselt akukulu, kuid muudab seadme aeglaseks. Kasulik ainult väga lihtsate toimingute jaoks.\n\nMärkus. Süsteem võib regulaatorit rakenduste käivitamisel või puutesündmuste ajal ajutiselt muuta. See on normaalne.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU sageduse piirang</string>
+    <string name="cpu_freq_cap_summary">Piira peamise CPU tuuma maksimaalset kiirust</string>
+    <string name="cpu_freq_cap_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="cpu_freq_cap_none">Piiranguta (Vaikimisi)</string>
+    <string name="cpu_freq_cap_high">Kõrge — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Keskmine — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Madal — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Piirab PRIME CPU tuuma (cpu7) maksimaalset taktsagedust. Piiratakse ainult tipptuuma — LITTLE ja BIG tuumad jäävad mõjutamata.\n\nKasulik seadme temperatuuri ja akukulu vähendamiseks pikkade mängu- või videosessioonide ajal, kui tippjõudlust pole vaja.\n\n<b>Hoiatus:</b> Liiga madala piirangu määramine põhjustab nõudlikes rakendustes ja mängudes märgatavat jõudluse langust. Kui seade tundub uimane, tõstke piirangut või eemaldage see täielikult.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU regulaator</string>
+    <string name="gpu_governor_summary">Juhib, kuidas Adreno GPU oma sagedust skaleerib</string>
+    <string name="gpu_governor_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="gpu_governor_adreno_tz">Nutikas — msm-adreno-tz (Soovitatav)</string>
+    <string name="gpu_governor_performance">Jõudlus — alati maksimaalne sagedus</string>
+    <string name="gpu_governor_powersave">Energiasääst — alati minimaalne sagedus</string>
+    <string name="gpu_governor_simple_ondemand">Nõudmisel — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Nutikas (msm-adreno-tz)</b> — Qualcommi termoteadlik GPU regulaator. Skaleerib GPU sagedust nutikalt koormuse ja temperatuuri põhjal. Parim igapäevaseks kasutuseks ja mängimiseks.\n\n<b>Jõudlus</b> — Lukustab GPU alati maksimaalsele sagedusele (670 MHz). Tagab kõige ühtlasema kaadrisageduse, kuid suurendab kuumenemist ja akukulu. Parim nõudlike mängude jaoks, kus stabiilne GPU jõudlus on temperatuurist tähtsam.\n\n<b>Energiasääst</b> — Lukustab GPU minimaalsele sagedusele (305 MHz). Vähendab järsult akukulu, kuid muudab GPU-mahukad toimingud aeglaseks. Sobib ainult lihtsate 2D-ülesannete jaoks.\n\n<b>Nõudmisel</b> — Üldine sageduse skaleerimise regulaator. Tõstab GPU sagedust koormuse all kiiresti, kuid ilma msm-adreno-tz termoteadlikkuseta.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU sageduse piirang</string>
+    <string name="gpu_freq_cap_summary">Piira Adreno GPU maksimaalset taktsagedust</string>
+    <string name="gpu_freq_cap_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="gpu_freq_cap_none">Piiranguta — 670 MHz (Vaikimisi)</string>
+    <string name="gpu_freq_cap_high">Kõrge — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Keskmine — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Tasakaalustatud — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Madal — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimaalne — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Piirab Adreno GPU maksimaalset taktsagedust. Kasulik kuumenemise vähendamiseks ja kaadrisageduse stabiliseerimiseks pikkade mängusessioonide ajal — püsivalt madalamal sagedusel töötav piiratud GPU tundub sageli sujuvam kui see, mis termilise koormuse all ettearvamatult jõudlust piirab.\n\n<b>Nõuanne mängimiseks:</b> Proovige 490 MHz või 525 MHz, et saavutada hea tasakaal stabiilse kaadrisageduse ja mõõduka temperatuuri vahel.\n\n<b>Hoiatus:</b> Liiga madala piirangu määramine põhjustab GPU-mahukates mängudes ja rakendustes nähtavat kaadrite vahelejäämist ja hakkimist. Kui graafika tundub aeglane või katkendlik, tõstke piirangut.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Eelista suuri tuumasid</string>
+    <string name="prefer_big_cores_summary">Suuna ülesanded suurematele CPU tuumadele</string>
+    <string name="prefer_big_cores_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="prefer_big_cores_footer">Kui see on lubatud, suunab kerneli ajasti ülesanded aktiivselt suurematele BIG ja PRIME CPU tuumadele selle asemel, et lasta neil joosta LITTLE tuumadel.\n\nSee parandab püsivat jõudlust ja vähendab tõenäosust, et aktiivne rakendus tundub uimane, kuid suurendab energiakulu, kuna suuremad tuumad tarbivad rohkem energiat.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Tuumadevahelise siirde kiirus</string>
+    <string name="core_migration_summary">Juhib, kui agaralt ülesanded CPU klastrite vahel liiguvad</string>
+    <string name="core_migration_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="core_migration_conservative">Konservatiivne</string>
+    <string name="core_migration_default">Vaikimisi (Soovitatav)</string>
+    <string name="core_migration_aggressive">Agressiivne</string>
+    <string name="core_migration_footer"><b>Konservatiivne</b> — Ülesanded püsivad kauem LITTLE tuumadel. Säästab akut, kuid võib lühikeste koormuspuhangute ajal tunduda veidi aeglasem.\n\n<b>Vaikimisi</b> — Tasakaalustatud lävendid. Sobib hästi igapäevaseks kasutuseks.\n\n<b>Agressiivne</b> — Ülesanded liiguvad kergemini BIG ja PRIME tuumadele. Parandab reageerimiskiirust ja vähendab mikrohakkimisi, kuid suurendab akukulu, eriti taustarakenduste tõttu.\n\n<b>Hoiatus:</b> Agressiivne siire võib märgatavalt suurendada taustal toimuvat akukulu.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU kiirendamise kiirus</string>
+    <string name="cpu_ramp_speed_summary">Kui kiiresti CPU reageerib järskudele koormuse tõusudele</string>
+    <string name="cpu_ramp_speed_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="cpu_ramp_speed_battery">Aku</string>
+    <string name="cpu_ramp_speed_default">Vaikimisi (Soovitatav)</string>
+    <string name="cpu_ramp_speed_responsive">Reageeriv</string>
+    <string name="cpu_ramp_speed_footer"><b>Aku</b> — Madalamad hispeed-sihtmärgid. CPU kiirendab aeglasemalt ja säästab energiat. Võib lühikeste koormuste, näiteks rakenduste avamise ajal tunduda veidi uimane.\n\n<b>Vaikimisi</b> — Tasakaalustatud hispeed-sätted. Sobib hästi tavakasutuseks.\n\n<b>Reageeriv</b> — Kõrgemad hispeed-sihtmärgid ja aeglasem sageduse langetamine. CPU kiirendab kiiremini ja püsib pärast koormuse tõusu kauem kõrgemal sagedusel. Vähendab hakkimist kiirete toimingute ja mängimise ajal veidi suurema energiakulu hinnaga.\n\nToimib ainult siis, kui CPU regulaator on seatud olekusse Nutikas (schedutil).\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Puutevõimendus</string>
+    <string name="touch_boost_summary">Suurenda ekraani puudutamisel lühidalt CPU kiirust</string>
+    <string name="touch_boost_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="touch_boost_footer">Kui see on lubatud, tõstab CPU ekraani puudutamisel lühikeseks ajaks sagedust. See muudab puudutused, libistamised ja kerimise sujuvamaks, tagades, et CPU on valmis sisendit kohe töötlema.\n\nVõimendus kestab sätte Võimenduse kestus abil määratud aja, misjärel naaseb CPU tavapärase skaleerimise juurde.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Eelista puutel suuri tuumasid</string>
+    <string name="big_cores_touch_summary">Suuna ülesanded puutesündmuste ajal suurematele tuumadele</string>
+    <string name="big_cores_touch_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="big_cores_touch_footer">Kui see on lubatud, viib ajasti puutesündmuste ajal lisaks sageduse võimendamisele ka töötavad ülesanded BIG ja PRIME CPU tuumadele.\n\nToimib kõige paremini koos Puutevõimendusega. Parandab puutetundlikkust rakendustes, millel on ekraaniga suhtlemise hetkel järjekorras ootel tööd.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Võimenduse kestus</string>
+    <string name="boost_duration_summary">Kui kaua püsib CPU pärast puudet võimendatuna</string>
+    <string name="boost_duration_not_supported">Praegune kernel ei toeta seda</string>
+    <string name="boost_duration_short">Lühike — 40ms</string>
+    <string name="boost_duration_normal">Tavaline — 80ms</string>
+    <string name="boost_duration_default">Vaikimisi — 120ms (Soovitatav)</string>
+    <string name="boost_duration_long">Pikk — 200ms</string>
+    <string name="boost_duration_footer">Määrab, mitu millisekundit püsib CPU pärast puutesündmust võimendatud sagedusel.\n\n<b>Lühike (40ms)</b> — Minimaalne võimendus. Säästab akut, kuid ei pruugi raskemate rakenduste kogu reageerimistsüklit katta.\n\n<b>Tavaline (80ms)</b> — Kergem valik, mis katab siiski enamiku kasutajaliidese toimingutest.\n\n<b>Vaikimisi (120ms)</b> — Kerneli vaikeväärtus. Katab enamiku rakenduste kogu kasutajaliidese reageerimistsükli.\n\n<b>Pikk (200ms)</b> — Pikendatud võimendus. Kasulik aeglase kaadrirenderdusega rakenduste puhul, kuid suurendab sagedase puutesisendi korral märgatavalt akukulu.\n\nSee säte toimib ainult siis, kui Puutevõimendus on lubatud.\n\nRakendatakse pärast taaskäivitamist automaatselt uuesti.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Lähtesta vaikesätted</string>
+    <string name="reset_all_summary">Taasta kõigi jõudluse ja puute sätete vaikeväärtused</string>
+    <string name="reset_all_dialog_title">Kas lähtestada kõik sätted?</string>
+    <string name="reset_all_dialog_message">Kõik jõudluse ning puute ja sisendi sätted taastatakse vaikeväärtustele. Tarvikute, ekraani ja aku sätteid see ei mõjuta.</string>
+    <string name="reset_all_confirm">Lähtesta</string>
+    <string name="reset_all_done">Sätted taastati vaikeväärtustele</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Eelvaade</string>
+    <string name="image_preview_next_page_content_description">Järgmine</string>
+    <string name="image_preview_previous_page_content_description">Eelmine</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Väärtus: %s</string>
+    <string name="custom_seekbar_default_value">vaikimisi</string>
+    <string name="custom_seekbar_default_value_to_set">Vaikeväärtus: %s\nMääramiseks vajutage pikalt</string>
+    <string name="custom_seekbar_default_value_is_set">Vaikeväärtus on määratud</string>
+
 </resources>

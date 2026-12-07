@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Stilus quvvatlanmayapti</string>
     <string name="pen_charge_not_charging_text">Stilus ulangan, lekin quvvatlanmayapti. Uning joylashuvini to‘g‘rilab ko‘ring.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Qurilmaga xos sozlamalar</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Aksessuarlar</string>
+    <string name="pipa_category_display">Displey</string>
+    <string name="pipa_category_performance">Unumdorlik</string>
+    <string name="pipa_category_touch">Teginish va kiritish</string>
+    <string name="pipa_category_battery">Batareya</string>
+    <string name="pipa_category_reset">Tiklash</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Batareyani chetlab quvvatlash</string>
+    <string name="bypass_charging_summary">To\'g\'ridan-to\'g\'ri quvvatlagichdan ishlash uchun batareyaga quvvat uzatishni to\'xtatish</string>
+    <string name="bypass_charging_status_on">Holati: Faol &#8212; Batareyaga quvvat uzatish to\'xtatilgan</string>
+    <string name="bypass_charging_status_off">Holati: Faol emas &#8212; Odatdagidek quvvatlanmoqda</string>
+    <string name="bypass_charging_not_supported">Batareyani chetlab quvvatlash joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="bypass_charging_footer">Yoqilganda, quvvat batareyani chetlab o\'tib, to\'g\'ridan-to\'g\'ri quvvatlagichdan qurilmaga uzatiladi. Bu faol bo\'lganda batareya quvvatlanmaydi.\n\nQayta yuklanganda bu funksiya avtomatik ravishda asl holatiga qaytadi.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Ilova bo\'yicha yangilanish tezligi</string>
+    <string name="refresh_summary">Muayyan ilova uchun maksimal yangilanish tezligini belgilang</string>
+    <string name="refresh_default">Standart</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Displey to\'yinganligi</string>
+    <string name="saturation_summary">Displeyning rang to\'yinganlik darajasini boshqarish</string>
+    <string name="saturation_footer_summary">Displey sozlamalarida rang rejimini o\'zgartirish to\'yinganlik darajasini bekor qiladi va uni qayta qo\'llashni talab qiladi.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Oldingi rejadagi ilova ustuvorligi</string>
+    <string name="app_priority_summary">Faol ilova uchun CPU rejalashtirishini tezlashtirish</string>
+    <string name="app_priority_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="app_priority_high_warning_inline">fondagi ilovalarning yopilish ehtimolini oshirishi mumkin</string>
+    <string name="app_priority_footer">Hozir ekranda turgan ilovaning va yuqori darajalarda oldingi rejadagi ilovalar to\'plamining CPU rejalashtirish ustuvorligini oshiradi.\n\n<b>O\'chirilgan</b> — tezlashtirish qo\'llanilmaydi (tizim standarti).\n<b>Past</b> — faqat eng yuqori ilovaga yengil tezlashtirish.\n<b>O\'rtacha</b> — ham eng yuqori ilovaga, ham oldingi rejadagi ilovalarga o\'rtacha tezlashtirish.\n<b>Yuqori</b> — kuchli tezlashtirish. Bu darajada kernel fondagi ilovalardan xotirani ertaroq qaytarib olishi mumkin, bu esa ularga qaytganingizda ilovalarning qayta yuklanishiga olib kelishi mumkin.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU boshqaruvchisi</string>
+    <string name="cpu_governor_summary">CPU chastotasini qanday o\'zgartirishini boshqaradi</string>
+    <string name="cpu_governor_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="cpu_governor_schedutil">Aqlli — schedutil (Tavsiya etiladi)</string>
+    <string name="cpu_governor_performance">Unumdorlik — doimo maksimal chastota</string>
+    <string name="cpu_governor_powersave">Quvvatni tejash — doimo minimal chastota</string>
+    <string name="cpu_governor_footer"><b>Aqlli (schedutil)</b> — CPU chastotasini haqiqiy rejalashtiruvchi yuklamasiga qarab sozlaydi. Kundalik foydalanish uchun unumdorlik va batareya o\'rtasidagi eng yaxshi muvozanat.\n\n<b>Unumdorlik</b> — Barcha CPU yadrolarini doimo maksimal chastotada ushlab turadi. Eng barqaror unumdorlikni beradi, lekin batareyani tezroq sarflaydi va ko\'proq qiziydi. Uzoq davom etadigan o\'yinlar uchun tavsiya etiladi.\n\n<b>Quvvatni tejash</b> — Barcha yadrolarni minimal chastotada ushlab turadi. Batareya sarfini sezilarli darajada kamaytiradi, lekin qurilma sekinroq ishlashi mumkin. Faqat juda yengil vazifalar uchun foydali.\n\nIzoh: Ilovalarni ishga tushirish yoki teginish paytida tizim boshqaruvchini vaqtincha o\'zgartirishi mumkin. Bu normal holat.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU chastota chegarasi</string>
+    <string name="cpu_freq_cap_summary">Asosiy CPU yadrosining maksimal tezligini cheklash</string>
+    <string name="cpu_freq_cap_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="cpu_freq_cap_none">Chegarasiz (Standart)</string>
+    <string name="cpu_freq_cap_high">Yuqori — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">O\'rtacha — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Past — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU yadrosining (cpu7) maksimal takt tezligini cheklaydi. Faqat eng yuqori yadro cheklanadi — LITTLE va BIG yadrolarga ta\'sir qilmaydi.\n\nEng yuqori unumdorlik talab qilinmaydigan uzoq o\'yin yoki video tomosha qilish paytida qurilma harorati va batareya sarfini kamaytirish uchun foydali.\n\n<b>Ogohlantirish:</b> Buni juda past qilib belgilash talabchan ilovalar va o\'yinlarda sezilarli unumdorlik pasayishiga olib keladi. Agar qurilma sekinlashsa, chegarani oshiring yoki uni butunlay olib tashlang.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU boshqaruvchisi</string>
+    <string name="gpu_governor_summary">Adreno GPU chastotasini qanday o\'zgartirishini boshqaradi</string>
+    <string name="gpu_governor_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="gpu_governor_adreno_tz">Aqlli — msm-adreno-tz (Tavsiya etiladi)</string>
+    <string name="gpu_governor_performance">Unumdorlik — doimo maksimal chastota</string>
+    <string name="gpu_governor_powersave">Quvvatni tejash — doimo minimal chastota</string>
+    <string name="gpu_governor_simple_ondemand">Talab bo\'yicha — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Aqlli (msm-adreno-tz)</b> — Qualcomm\'ning haroratni hisobga oluvchi GPU boshqaruvchisi. GPU chastotasini yuklama va haroratga qarab oqilona sozlaydi. Kundalik foydalanish va o\'yinlar uchun eng yaxshisi.\n\n<b>Unumdorlik</b> — GPU\'ni doimo maksimal chastotada (670 MHz) ushlab turadi. Eng barqaror kadr tezligini ta\'minlaydi, lekin qizish va batareya sarfini oshiradi. Haroratdan ko\'ra barqaror GPU unumdorligi muhimroq bo\'lgan talabchan o\'yinlar uchun eng yaxshisi.\n\n<b>Quvvatni tejash</b> — GPU\'ni minimal chastotada (305 MHz) ushlab turadi. Batareya sarfini keskin kamaytiradi, lekin GPU\'ga bog\'liq har qanday vazifani sekinlashtiradi. Faqat oddiy 2D vazifalar uchun mos.\n\n<b>Talab bo\'yicha</b> — Umumiy chastota sozlovchi boshqaruvchi. Yuklama paytida GPU chastotasini tez oshiradi, lekin msm-adreno-tz kabi haroratni nazorat qilmaydi.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU chastota chegarasi</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU maksimal takt tezligini cheklash</string>
+    <string name="gpu_freq_cap_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="gpu_freq_cap_none">Chegarasiz — 670 MHz (Standart)</string>
+    <string name="gpu_freq_cap_high">Yuqori — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">O\'rtacha — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Muvozanatli — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Past — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimal — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU maksimal takt tezligini cheklaydi. Uzoq o\'yin seanslarida qizishni kamaytirish va kadr tezligini barqarorlashtirish uchun foydali — pastroq chastotada barqaror ishlaydigan cheklangan GPU harorat bosimi ostida oldindan aytib bo\'lmaydigan tarzda pasayadigan GPU\'dan ko\'ra silliqroq ishlaydi.\n\n<b>O\'yinlar uchun maslahat:</b> Barqaror kadr tezligi va maqbul harorat muvozanati uchun 490 MHz yoki 525 MHz ni sinab ko\'ring.\n\n<b>Ogohlantirish:</b> Buni juda past qilib belgilash GPU talabchan o\'yinlar va ilovalarda kadrlar tushib ketishi va qotishlarga olib keladi. Agar grafika sekin yoki uzuq-yuluq tuyulsa, chegarani oshiring.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Katta yadrolarni afzal ko\'rish</string>
+    <string name="prefer_big_cores_summary">Vazifalarni kattaroq CPU yadrolariga yo\'naltirish</string>
+    <string name="prefer_big_cores_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="prefer_big_cores_footer">Yoqilganda, kernel rejalashtiruvchisi vazifalarni LITTLE yadrolarida ishlatish o\'rniga ularni faol ravishda kattaroq BIG va PRIME CPU yadrolariga yo\'naltiradi.\n\nBu barqaror unumdorlikni yaxshilaydi va faol ilovaning sekinlashish ehtimolini kamaytiradi, lekin kattaroq yadrolar ko\'proq energiya sarflagani uchun quvvat sarfini oshiradi.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Yadro ko\'chirish tezligi</string>
+    <string name="core_migration_summary">Vazifalarning CPU klasterlari orasida qanchalik tez ko\'chishini boshqaradi</string>
+    <string name="core_migration_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="core_migration_conservative">Ehtiyotkor</string>
+    <string name="core_migration_default">Standart (Tavsiya etiladi)</string>
+    <string name="core_migration_aggressive">Agressiv</string>
+    <string name="core_migration_footer"><b>Ehtiyotkor</b> — Vazifalar LITTLE yadrolarida uzoqroq qoladi. Batareyani tejaydi, lekin qisqa yuklamalar paytida biroz sekinroq tuyulishi mumkin.\n\n<b>Standart</b> — Muvozanatli chegaralar. Kundalik foydalanish uchun yaxshi.\n\n<b>Agressiv</b> — Vazifalar BIG va PRIME yadrolariga tezroq ko\'chadi. Javob berish tezligini oshiradi va mayda qotishlarni kamaytiradi, lekin ayniqsa fondagi ilovalar tufayli batareya sarfini oshiradi.\n\n<b>Ogohlantirish:</b> Agressiv ko\'chirish fondagi batareya sarfini sezilarli darajada oshirishi mumkin.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU tezlashish sur\'ati</string>
+    <string name="cpu_ramp_speed_summary">CPU to\'satdan yuklama oshishiga qanchalik tez javob berishi</string>
+    <string name="cpu_ramp_speed_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="cpu_ramp_speed_battery">Batareya</string>
+    <string name="cpu_ramp_speed_default">Standart (Tavsiya etiladi)</string>
+    <string name="cpu_ramp_speed_responsive">Tezkor</string>
+    <string name="cpu_ramp_speed_footer"><b>Batareya</b> — Pastroq hispeed maqsadlari. CPU sekinroq tezlashadi va quvvatni tejaydi. Ilovalarni ochish kabi qisqa yuklamalar paytida biroz sekinroq tuyulishi mumkin.\n\n<b>Standart</b> — Muvozanatli hispeed sozlamalari. Umumiy foydalanish uchun yaxshi ishlaydi.\n\n<b>Tezkor</b> — Yuqoriroq hispeed maqsadlari va sekinroq pasayish tezligi. CPU tezroq ko\'tariladi va yuklamadan keyin uzoqroq yuqori chastotada qoladi. Biroz ko\'proq quvvat sarfi evaziga tezkor amallar va o\'yinlarda qotishni kamaytiradi.\n\nFaqat CPU boshqaruvchisi Aqlli (schedutil) ga o\'rnatilganda ishlaydi.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Teginishda tezlashtirish</string>
+    <string name="touch_boost_summary">Ekranga tegilganda CPU tezligini qisqa muddatga oshirish</string>
+    <string name="touch_boost_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="touch_boost_footer">Yoqilganda, ekranga har safar tegilganda CPU qisqa vaqtga yuqoriroq chastotaga ko\'tariladi. Bu CPU kirishni darhol qayta ishlashga tayyor bo\'lishini ta\'minlab, bosish, surish va aylantirishni yanada tezkor qiladi.\n\nTezlashtirish «Tezlashtirish davomiyligi»da belgilangan vaqtgacha davom etadi, so\'ngra CPU odatiy chastota sozlashiga qaytadi.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Teginishda katta yadrolarga ustuvorlik berish</string>
+    <string name="big_cores_touch_summary">Teginish hodisalari paytida vazifalarni kattaroq yadrolarga o\'tkazish</string>
+    <string name="big_cores_touch_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="big_cores_touch_footer">Yoqilganda, rejalashtiruvchi har qanday chastota oshirishiga qo\'shimcha ravishda teginish paytida ishlayotgan vazifalarni BIG va PRIME CPU yadrolariga ham ko\'chiradi.\n\n«Teginishda tezlashtirish» bilan birga ishlatilganda eng yaxshi natija beradi. Ekran bilan o\'zaro aloqa qilgan paytda navbatda turgan vazifalari bor ilovalarda teginishga javob berish tezligini oshiradi.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Tezlashtirish davomiyligi</string>
+    <string name="boost_duration_summary">Teginishdan keyin CPU qancha vaqt tezlashtirilgan holatda qolishi</string>
+    <string name="boost_duration_not_supported">Joriy kernel tomonidan qo\'llab-quvvatlanmaydi</string>
+    <string name="boost_duration_short">Qisqa — 40ms</string>
+    <string name="boost_duration_normal">Oddiy — 80ms</string>
+    <string name="boost_duration_default">Standart — 120ms (Tavsiya etiladi)</string>
+    <string name="boost_duration_long">Uzoq — 200ms</string>
+    <string name="boost_duration_footer">Teginish hodisasidan keyin CPU necha millisekund davomida yuqori chastotada qolishini boshqaradi.\n\n<b>Qisqa (40ms)</b> — Minimal tezlashtirish. Batareyani tejaydi, lekin og\'irroq ilovalarning to\'liq javob siklini qoplamasligi mumkin.\n\n<b>Oddiy (80ms)</b> — Ko\'pgina interfeys harakatlarini qoplaydigan yengilroq variant.\n\n<b>Standart (120ms)</b> — Kernel standarti. Ko\'pgina ilovalar uchun to\'liq interfeys javob siklini qoplaydi.\n\n<b>Uzoq (200ms)</b> — Uzaytirilgan tezlashtirish. Kadr chiqarishi sekin bo\'lgan ilovalar uchun foydali, lekin tez-tez teginilganda batareya sarfini sezilarli darajada oshiradi.\n\nBu sozlama faqat «Teginishda tezlashtirish» yoqilganda ishlaydi.\n\nQayta yuklangandan keyin avtomatik ravishda qayta qo\'llaniladi.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Standart holatga qaytarish</string>
+    <string name="reset_all_summary">Barcha Unumdorlik va Teginish sozlamalarini standart qiymatlariga qaytarish</string>
+    <string name="reset_all_dialog_title">Barcha sozlamalar tiklansinmi?</string>
+    <string name="reset_all_dialog_message">Barcha Unumdorlik hamda Teginish va kiritish sozlamalari standart holatga qaytariladi. Aksessuarlar, Displey va Batareya sozlamalariga ta\'sir qilmaydi.</string>
+    <string name="reset_all_confirm">Tiklash</string>
+    <string name="reset_all_done">Sozlamalar standart holatga qaytarildi</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Oldindan ko\'rish</string>
+    <string name="image_preview_next_page_content_description">Keyingi</string>
+    <string name="image_preview_previous_page_content_description">Oldingi</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Qiymat: %s</string>
+    <string name="custom_seekbar_default_value">standart bo\'yicha</string>
+    <string name="custom_seekbar_default_value_to_set">Standart qiymat: %s\nO\'rnatish uchun bosib turing</string>
+    <string name="custom_seekbar_default_value_is_set">Standart qiymat o\'rnatildi</string>
+
 </resources>

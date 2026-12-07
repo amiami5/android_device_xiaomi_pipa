@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">స్టైలస్ ఛార్జ్ కావడం లేదు</string>
     <string name="pen_charge_not_charging_text">స్టైలస్ జతచేయబడింది కానీ ఛార్జ్ కావడం లేదు. దాని స్థానాన్ని సర్దుబాటు చేయడానికి ప్రయత్నించండి.</string>
 
+    <string name="pipa_controls_title">Pipa కంట్రోల్స్</string>
+    <string name="pipa_controls_summary">పరికర-నిర్దిష్ట సెట్టింగ్‌లు</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">యాక్సెసరీలు</string>
+    <string name="pipa_category_display">డిస్ప్లే</string>
+    <string name="pipa_category_performance">పనితీరు</string>
+    <string name="pipa_category_touch">టచ్ &amp; ఇన్‌పుట్</string>
+    <string name="pipa_category_battery">బ్యాటరీ</string>
+    <string name="pipa_category_reset">రీసెట్</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">బైపాస్ ఛార్జింగ్</string>
+    <string name="bypass_charging_summary">నేరుగా ఛార్జర్ నుండి నడపడానికి బ్యాటరీ ఇన్‌పుట్‌ను నిలిపివేయండి</string>
+    <string name="bypass_charging_status_on">స్థితి: చురుకుగా &#8212; బ్యాటరీ ఇన్‌పుట్ నిలిపివేయబడింది</string>
+    <string name="bypass_charging_status_off">స్థితి: నిష్క్రియ &#8212; సాధారణంగా ఛార్జ్ అవుతోంది</string>
+    <string name="bypass_charging_not_supported">ప్రస్తుత కెర్నల్ ద్వారా బైపాస్ ఛార్జింగ్‌కు మద్దతు లేదు</string>
+    <string name="bypass_charging_footer">ప్రారంభించబడినప్పుడు, బ్యాటరీని దాటవేసి ఛార్జర్ నుండి నేరుగా పరికరానికి పవర్ ప్రవహిస్తుంది. ఇది చురుకుగా ఉన్నప్పుడు బ్యాటరీ ఛార్జ్ కాదు.\n\nరీబూట్ చేసిన తర్వాత ఈ ఫీచర్ స్వయంచాలకంగా రీసెట్ అవుతుంది.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">ప్రతి యాప్‌కు రిఫ్రెష్ రేట్</string>
+    <string name="refresh_summary">ఒక నిర్దిష్ట అప్లికేషన్ కోసం గరిష్ట రిఫ్రెష్ రేట్‌ను సెట్ చేయండి</string>
+    <string name="refresh_default">డిఫాల్ట్</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">డిస్ప్లే సాచురేషన్</string>
+    <string name="saturation_summary">డిస్ప్లే యొక్క సాచురేషన్ స్థాయిని నియంత్రించండి</string>
+    <string name="saturation_footer_summary">డిస్ప్లే సెట్టింగ్‌లలో రంగు మోడ్‌ను మార్చడం వలన సాచురేషన్ స్థాయి భర్తీ చేయబడుతుంది, దీనిని మళ్లీ వర్తింపజేయాల్సి ఉంటుంది.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ఫోర్‌గ్రౌండ్ యాప్ ప్రాధాన్యత</string>
+    <string name="app_priority_summary">చురుకైన యాప్ కోసం CPU షెడ్యూలింగ్‌ను బూస్ట్ చేయండి</string>
+    <string name="app_priority_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="app_priority_high_warning_inline">బ్యాక్‌గ్రౌండ్ యాప్‌లు మూసివేయబడే రేటును పెంచవచ్చు</string>
+    <string name="app_priority_footer">ప్రస్తుతం స్క్రీన్‌పై ఉన్న యాప్ యొక్క CPU షెడ్యూలింగ్ ప్రాధాన్యతను మరియు అధిక స్థాయిలలో ఫోర్‌గ్రౌండ్ యాప్ స్టాక్ ప్రాధాన్యతను పెంచుతుంది.\n\n<b>ఆఫ్</b> — ఎటువంటి బూస్ట్ వర్తించదు (సిస్టమ్ డిఫాల్ట్).\n<b>తక్కువ</b> — పైన ఉన్న యాప్‌కు మాత్రమే స్వల్ప బూస్ట్.\n<b>మధ్యస్థం</b> — పైన ఉన్న యాప్ మరియు ఫోర్‌గ్రౌండ్ యాప్‌లు రెండింటికీ మోస్తరు బూస్ట్.\n<b>అధికం</b> — బలమైన బూస్ట్. ఈ స్థాయిలో కెర్నల్ బ్యాక్‌గ్రౌండ్ యాప్‌ల నుండి మెమరీని త్వరగా తిరిగి పొందవచ్చు, దీనివల్ల మీరు వాటికి తిరిగి మారినప్పుడు యాప్‌లు మళ్లీ లోడ్ కావచ్చు.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU గవర్నర్</string>
+    <string name="cpu_governor_summary">CPU తన ఫ్రీక్వెన్సీని ఎలా స్కేల్ చేస్తుందో నియంత్రిస్తుంది</string>
+    <string name="cpu_governor_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="cpu_governor_schedutil">స్మార్ట్ — schedutil (సిఫార్సు చేయబడింది)</string>
+    <string name="cpu_governor_performance">పనితీరు — ఎల్లప్పుడూ గరిష్ట ఫ్రీక్వెన్సీ</string>
+    <string name="cpu_governor_powersave">పవర్ సేవ్ — ఎల్లప్పుడూ కనిష్ట ఫ్రీక్వెన్సీ</string>
+    <string name="cpu_governor_footer"><b>స్మార్ట్ (schedutil)</b> — వాస్తవ షెడ్యూలర్ లోడ్ ఆధారంగా CPU ఫ్రీక్వెన్సీని స్కేల్ చేస్తుంది. రోజువారీ వినియోగం కోసం పనితీరు మరియు బ్యాటరీ మధ్య ఉత్తమ సమతుల్యత.\n\n<b>పనితీరు</b> — అన్ని CPU కోర్‌లను ఎల్లప్పుడూ గరిష్ట ఫ్రీక్వెన్సీ వద్ద లాక్ చేస్తుంది. అత్యంత స్థిరమైన పనితీరును అందిస్తుంది కానీ బ్యాటరీని వేగంగా ఖర్చు చేస్తుంది మరియు పరికరం వేడెక్కుతుంది. నిరంతర గేమింగ్ కోసం సిఫార్సు చేయబడింది.\n\n<b>పవర్ సేవ్</b> — అన్ని కోర్‌లను కనిష్ట ఫ్రీక్వెన్సీ వద్ద లాక్ చేస్తుంది. బ్యాటరీ ఖర్చును గణనీయంగా తగ్గిస్తుంది కానీ పరికరం నెమ్మదిగా అనిపించవచ్చు. చాలా తేలికపాటి పనులకు మాత్రమే ఉపయోగకరంగా ఉంటుంది.\n\nగమనిక: యాప్ ప్రారంభాలు లేదా టచ్ ఈవెంట్‌ల సమయంలో సిస్టమ్ ద్వారా గవర్నర్ తాత్కాలికంగా భర్తీ చేయబడవచ్చు. ఇది సాధారణం.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU ఫ్రీక్వెన్సీ పరిమితి</string>
+    <string name="cpu_freq_cap_summary">ప్రధాన CPU కోర్ యొక్క గరిష్ట వేగాన్ని పరిమితం చేయండి</string>
+    <string name="cpu_freq_cap_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="cpu_freq_cap_none">పరిమితి లేదు (డిఫాల్ట్)</string>
+    <string name="cpu_freq_cap_high">అధికం — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">మధ్యస్థం — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">తక్కువ — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU కోర్ (cpu7) యొక్క గరిష్ట క్లాక్ వేగాన్ని పరిమితం చేస్తుంది. కేవలం అగ్ర కోర్ మాత్రమే పరిమితం చేయబడుతుంది — LITTLE మరియు BIG కోర్‌లపై ప్రభావం ఉండదు.\n\nఅత్యధిక పనితీరు అవసరం లేని సుదీర్ఘ గేమింగ్ లేదా వీడియో సెషన్‌లలో పరికర ఉష్ణోగ్రత మరియు బ్యాటరీ ఖర్చును తగ్గించడానికి ఉపయోగకరంగా ఉంటుంది.\n\n<b>హెచ్చరిక:</b> దీనిని మరీ తక్కువగా సెట్ చేయడం వలన అధిక వనరులు అవసరమయ్యే యాప్‌లు మరియు గేమ్‌లలో పనితీరు గణనీయంగా తగ్గుతుంది. పరికరం నెమ్మదిగా అనిపిస్తే, పరిమితిని పెంచండి లేదా పూర్తిగా తొలగించండి.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU గవర్నర్</string>
+    <string name="gpu_governor_summary">Adreno GPU తన ఫ్రీక్వెన్సీని ఎలా స్కేల్ చేస్తుందో నియంత్రిస్తుంది</string>
+    <string name="gpu_governor_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="gpu_governor_adreno_tz">స్మార్ట్ — msm-adreno-tz (సిఫార్సు చేయబడింది)</string>
+    <string name="gpu_governor_performance">పనితీరు — ఎల్లప్పుడూ గరిష్ట ఫ్రీక్వెన్సీ</string>
+    <string name="gpu_governor_powersave">పవర్ సేవ్ — ఎల్లప్పుడూ కనిష్ట ఫ్రీక్వెన్సీ</string>
+    <string name="gpu_governor_simple_ondemand">ఆన్ డిమాండ్ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>స్మార్ట్ (msm-adreno-tz)</b> — Qualcomm యొక్క థర్మల్-అవేర్ GPU గవర్నర్. లోడ్ మరియు ఉష్ణోగ్రత ఆధారంగా GPU ఫ్రీక్వెన్సీని తెలివిగా స్కేల్ చేస్తుంది. రోజువారీ వినియోగం మరియు గేమింగ్ కోసం ఉత్తమమైనది.\n\n<b>పనితీరు</b> — GPUని ఎల్లప్పుడూ గరిష్ట ఫ్రీక్వెన్సీ (670 MHz) వద్ద లాక్ చేస్తుంది. అత్యంత స్థిరమైన ఫ్రేమ్ రేట్‌లను అందిస్తుంది కానీ వేడి మరియు బ్యాటరీ ఖర్చును పెంచుతుంది. ఉష్ణోగ్రత కంటే స్థిరమైన GPU పనితీరు ముఖ్యమైన భారమైన గేమ్‌లకు ఉత్తమమైనది.\n\n<b>పవర్ సేవ్</b> — GPUని కనిష్ట ఫ్రీక్వెన్సీ (305 MHz) వద్ద లాక్ చేస్తుంది. బ్యాటరీ ఖర్చును గణనీయంగా తగ్గిస్తుంది కానీ GPU-భారమైన పనులను నెమ్మదిగా చేస్తుంది. సాధారణ 2D పనులకు మాత్రమే అనుకూలంగా ఉంటుంది.\n\n<b>ఆన్ డిమాండ్</b> — ఒక సాధారణ ఫ్రీక్వెన్సీ స్కేలింగ్ గవర్నర్. లోడ్ ఉన్నప్పుడు GPU ఫ్రీక్వెన్సీని వేగంగా పెంచుతుంది కానీ msm-adreno-tz యొక్క థర్మల్ అవగాహన లేకుండా పనిచేస్తుంది.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU ఫ్రీక్వెన్సీ పరిమితి</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU యొక్క గరిష్ట క్లాక్ వేగాన్ని పరిమితం చేయండి</string>
+    <string name="gpu_freq_cap_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="gpu_freq_cap_none">పరిమితి లేదు — 670 MHz (డిఫాల్ట్)</string>
+    <string name="gpu_freq_cap_high">అధికం — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">మధ్యస్థం — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">సమతుల్యం — 490 MHz</string>
+    <string name="gpu_freq_cap_low">తక్కువ — 400 MHz</string>
+    <string name="gpu_freq_cap_min">కనిష్టం — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU యొక్క గరిష్ట క్లాక్ వేగాన్ని పరిమితం చేస్తుంది. సుదీర్ఘ గేమింగ్ సెషన్‌లలో వేడిని తగ్గించడానికి మరియు ఫ్రేమ్ రేట్‌లను స్థిరీకరించడానికి ఉపయోగకరంగా ఉంటుంది — థర్మల్ ఒత్తిడి కారణంగా అనూహ్యంగా థ్రోటిల్ అయ్యే దానికంటే తక్కువ ఫ్రీక్వెన్సీ వద్ద స్థిరంగా నడిచే పరిమిత GPU తరచుగా మరింత మృదువుగా అనిపిస్తుంది.\n\n<b>గేమింగ్ కోసం చిట్కా:</b> స్థిరమైన ఫ్రేమ్ రేట్‌లు మరియు నియంత్రించగల ఉష్ణోగ్రతల మధ్య మంచి సమతుల్యత కోసం 490 MHz లేదా 525 MHz ప్రయత్నించండి.\n\n<b>హెచ్చరిక:</b> దీనిని మరీ తక్కువగా సెట్ చేయడం వలన GPU-భారమైన గేమ్‌లు మరియు యాప్‌లలో స్పష్టమైన ఫ్రేమ్ డ్రాప్‌లు మరియు తడబాటు ఏర్పడతాయి. గ్రాఫిక్స్ నెమ్మదిగా లేదా అసమానంగా అనిపిస్తే, పరిమితిని పెంచండి.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">బిగ్ కోర్‌లకు ప్రాధాన్యత ఇవ్వండి</string>
+    <string name="prefer_big_cores_summary">పనులను పెద్ద CPU కోర్‌ల వైపు పంపండి</string>
+    <string name="prefer_big_cores_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="prefer_big_cores_footer">ప్రారంభించబడినప్పుడు, కెర్నల్ షెడ్యూలర్ పనులను LITTLE కోర్‌లపై నడపడానికి బదులుగా పెద్ద BIG మరియు PRIME CPU కోర్‌ల వైపు చురుకుగా పంపుతుంది.\n\nఇది నిరంతర పనితీరును మెరుగుపరుస్తుంది మరియు చురుకైన యాప్ నెమ్మదిగా అనిపించే అవకాశాన్ని తగ్గిస్తుంది, అయితే పెద్ద కోర్‌లు ఎక్కువ శక్తిని వినియోగిస్తాయి కాబట్టి పవర్ వినియోగాన్ని పెంచుతుంది.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">కోర్ మైగ్రేషన్ వేగం</string>
+    <string name="core_migration_summary">CPU క్లస్టర్‌ల మధ్య పనులు ఎంత త్వరగా మారతాయో నియంత్రిస్తుంది</string>
+    <string name="core_migration_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="core_migration_conservative">మితమైన</string>
+    <string name="core_migration_default">డిఫాల్ట్ (సిఫార్సు చేయబడింది)</string>
+    <string name="core_migration_aggressive">దూకుడుగా</string>
+    <string name="core_migration_footer"><b>మితమైన</b> — పనులు LITTLE కోర్‌లపై ఎక్కువ సమయం ఉంటాయి. బ్యాటరీని ఆదా చేస్తుంది కానీ ఆకస్మిక లోడ్ సమయాల్లో కొద్దిగా నెమ్మదిగా అనిపించవచ్చు.\n\n<b>డిఫాల్ట్</b> — సమతుల్య పరిమితులు. రోజువారీ వినియోగానికి మంచిది.\n\n<b>దూకుడుగా</b> — పనులు BIG మరియు PRIME కోర్‌లకు మరింత త్వరగా మారతాయి. ప్రతిస్పందనను మెరుగుపరుస్తుంది మరియు సూక్ష్మ తడబాట్లను తగ్గిస్తుంది కానీ ముఖ్యంగా బ్యాక్‌గ్రౌండ్ యాప్‌ల నుండి బ్యాటరీ ఖర్చును పెంచుతుంది.\n\n<b>హెచ్చరిక:</b> దూకుడు మైగ్రేషన్ బ్యాక్‌గ్రౌండ్ బ్యాటరీ ఖర్చును గణనీయంగా పెంచవచ్చు.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU ర్యాంప్ వేగం</string>
+    <string name="cpu_ramp_speed_summary">ఆకస్మిక లోడ్ పెరుగుదలకు CPU ఎంత వేగంగా స్పందిస్తుంది</string>
+    <string name="cpu_ramp_speed_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="cpu_ramp_speed_battery">బ్యాటరీ</string>
+    <string name="cpu_ramp_speed_default">డిఫాల్ట్ (సిఫార్సు చేయబడింది)</string>
+    <string name="cpu_ramp_speed_responsive">వేగవంతమైన ప్రతిస్పందన</string>
+    <string name="cpu_ramp_speed_footer"><b>బ్యాటరీ</b> — తక్కువ hispeed లక్ష్యాలు. CPU మరింత నెమ్మదిగా వేగాన్ని పెంచుతుంది మరియు పవర్‌ను ఆదా చేస్తుంది. యాప్‌లను తెరవడం వంటి స్వల్ప లోడ్ సమయాల్లో కొద్దిగా నెమ్మదిగా అనిపించవచ్చు.\n\n<b>డిఫాల్ట్</b> — సమతుల్య hispeed సెట్టింగ్‌లు. సాధారణ వినియోగానికి బాగా పనిచేస్తుంది.\n\n<b>వేగవంతమైన ప్రతిస్పందన</b> — అధిక hispeed లక్ష్యాలు మరియు నెమ్మదైన డౌన్‌స్కేల్ రేటు. లోడ్ పెరిగిన తర్వాత CPU వేగంగా పెరుగుతుంది మరియు ఎక్కువ సమయం అధిక స్థాయిలో ఉంటుంది. కొద్దిగా ఎక్కువ పవర్ వినియోగంతో వేగవంతమైన పరస్పర చర్యలు మరియు గేమింగ్ సమయంలో తడబాటును తగ్గిస్తుంది.\n\nCPU గవర్నర్ స్మార్ట్ (schedutil)కు సెట్ చేయబడినప్పుడు మాత్రమే ఇది అమలవుతుంది.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">టచ్ బూస్ట్</string>
+    <string name="touch_boost_summary">స్క్రీన్‌ను తాకినప్పుడు CPU వేగాన్ని క్షణకాలం పెంచండి</string>
+    <string name="touch_boost_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="touch_boost_footer">ప్రారంభించబడినప్పుడు, స్క్రీన్‌ను తాకిన ప్రతిసారీ CPU క్షణకాలం అధిక ఫ్రీక్వెన్సీకి పెరుగుతుంది. ఇన్‌పుట్‌ను వెంటనే నిర్వహించడానికి CPU సిద్ధంగా ఉండేలా చేయడం ద్వారా ఇది ట్యాప్‌లు, స్వైప్‌లు మరియు స్క్రోలింగ్‌ను మరింత వేగంగా అనిపించేలా చేస్తుంది.\n\nబూస్ట్ వ్యవధిలో సెట్ చేసిన సమయం వరకు ఈ బూస్ట్ కొనసాగుతుంది, ఆపై CPU సాధారణ స్కేలింగ్‌కు తిరిగి వస్తుంది.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">టచ్ చేసినప్పుడు బిగ్ కోర్‌లకు ప్రాధాన్యత ఇవ్వండి</string>
+    <string name="big_cores_touch_summary">టచ్ ఈవెంట్‌ల సమయంలో పనులను పెద్ద కోర్‌లకు మార్చండి</string>
+    <string name="big_cores_touch_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="big_cores_touch_footer">ప్రారంభించబడినప్పుడు, ఏదైనా ఫ్రీక్వెన్సీ బూస్ట్‌తో పాటు టచ్ ఈవెంట్‌ల సమయంలో షెడ్యూలర్ నడుస్తున్న పనులను BIG మరియు PRIME CPU కోర్‌ల వైపుకు కూడా మారుస్తుంది.\n\nటచ్ బూస్ట్‌తో కలిపి ఉపయోగించినప్పుడు ఉత్తమంగా పనిచేస్తుంది. మీరు స్క్రీన్‌తో పరస్పర చర్య జరిపే సమయంలో పని క్యూలో ఉన్న యాప్‌లలో టచ్ ప్రతిస్పందనను మెరుగుపరుస్తుంది.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">బూస్ట్ వ్యవధి</string>
+    <string name="boost_duration_summary">తాకిన తర్వాత CPU ఎంతకాలం బూస్ట్ చేయబడి ఉంటుంది</string>
+    <string name="boost_duration_not_supported">ప్రస్తుత కెర్నల్ ద్వారా మద్దతు లేదు</string>
+    <string name="boost_duration_short">స్వల్పం — 40ms</string>
+    <string name="boost_duration_normal">సాధారణం — 80ms</string>
+    <string name="boost_duration_default">డిఫాల్ట్ — 120ms (సిఫార్సు చేయబడింది)</string>
+    <string name="boost_duration_long">దీర్ఘం — 200ms</string>
+    <string name="boost_duration_footer">టచ్ ఈవెంట్ తర్వాత CPU ఎన్ని మిల్లీసెకన్ల పాటు బూస్ట్ చేయబడిన ఫ్రీక్వెన్సీ వద్ద ఉంటుందో నియంత్రిస్తుంది.\n\n<b>స్వల్పం (40ms)</b> — కనిష్ట బూస్ట్. బ్యాటరీని ఆదా చేస్తుంది కానీ భారమైన యాప్‌ల కోసం పూర్తి ప్రతిస్పందన చక్రాన్ని కవర్ చేయకపోవచ్చు.\n\n<b>సాధారణం (80ms)</b> — చాలా UI పరస్పర చర్యలను కవర్ చేసే తేలికపాటి ఎంపిక.\n\n<b>డిఫాల్ట్ (120ms)</b> — కెర్నల్ డిఫాల్ట్. చాలా యాప్‌ల కోసం పూర్తి UI ప్రతిస్పందన చక్రాన్ని కవర్ చేస్తుంది.\n\n<b>దీర్ఘం (200ms)</b> — పొడిగించిన బూస్ట్. నెమ్మదైన ఫ్రేమ్ రెండరింగ్ ఉన్న యాప్‌లకు ఉపయోగకరంగా ఉంటుంది, కానీ తరచుగా టచ్ ఇన్‌పుట్‌తో బ్యాటరీ ఖర్చును గణనీయంగా పెంచుతుంది.\n\nటచ్ బూస్ట్ ప్రారంభించబడినప్పుడు మాత్రమే ఈ సెట్టింగ్ అమలవుతుంది.\n\nరీబూట్ తర్వాత స్వయంచాలకంగా మళ్లీ వర్తింపజేయబడుతుంది.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">డిఫాల్ట్‌లకు రీసెట్ చేయండి</string>
+    <string name="reset_all_summary">అన్ని పనితీరు మరియు టచ్ సెట్టింగ్‌లను వాటి డిఫాల్ట్ విలువలకు పునరుద్ధరించండి</string>
+    <string name="reset_all_dialog_title">అన్ని సెట్టింగ్‌లను రీసెట్ చేయాలా?</string>
+    <string name="reset_all_dialog_message">అన్ని పనితీరు మరియు టచ్ &amp; ఇన్‌పుట్ సెట్టింగ్‌లు డిఫాల్ట్‌లకు పునరుద్ధరించబడతాయి. యాక్సెసరీలు, డిస్ప్లే మరియు బ్యాటరీ సెట్టింగ్‌లపై ప్రభావం ఉండదు.</string>
+    <string name="reset_all_confirm">రీసెట్</string>
+    <string name="reset_all_done">సెట్టింగ్‌లు డిఫాల్ట్‌లకు పునరుద్ధరించబడ్డాయి</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">ప్రివ్యూ</string>
+    <string name="image_preview_next_page_content_description">తదుపరి</string>
+    <string name="image_preview_previous_page_content_description">మునుపటి</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">విలువ: %s</string>
+    <string name="custom_seekbar_default_value">డిఫాల్ట్‌గా</string>
+    <string name="custom_seekbar_default_value_to_set">డిఫాల్ట్ విలువ: %s\nసెట్ చేయడానికి ఎక్కువసేపు నొక్కి ఉంచండి</string>
+    <string name="custom_seekbar_default_value_is_set">డిఫాల్ట్ విలువ సెట్ చేయబడింది</string>
+
 </resources>

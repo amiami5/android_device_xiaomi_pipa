@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Hindi nagcha-charge ang stylus</string>
     <string name="pen_charge_not_charging_text">Nakakabit ang stylus ngunit hindi nagcha-charge. Subukang ayusin ang posisyon nito.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Mga setting na partikular sa device</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Mga Accessory</string>
+    <string name="pipa_category_display">Display</string>
+    <string name="pipa_category_performance">Pagganap</string>
+    <string name="pipa_category_touch">Pagpindot at Input</string>
+    <string name="pipa_category_battery">Baterya</string>
+    <string name="pipa_category_reset">I-reset</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass Charging</string>
+    <string name="bypass_charging_summary">Suspindihin ang input ng baterya upang direktang gumana mula sa charger</string>
+    <string name="bypass_charging_status_on">Katayuan: Aktibo &#8212; Nakasuspinde ang input ng baterya</string>
+    <string name="bypass_charging_status_off">Katayuan: Hindi aktibo &#8212; Normal na nagcha-charge</string>
+    <string name="bypass_charging_not_supported">Hindi sinusuportahan ng kasalukuyang kernel ang bypass charging</string>
+    <string name="bypass_charging_footer">Kapag pinagana, direktang dumadaloy ang kuryente mula sa charger patungo sa device, na nilalampasan ang baterya. Hindi magcha-charge ang baterya habang aktibo ito.\n\nAwtomatikong mare-reset ang feature kapag nag-reboot.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Refresh Rate Bawat App</string>
+    <string name="refresh_summary">Itakda ang pinakamataas na refresh rate para sa isang partikular na app</string>
+    <string name="refresh_default">Default</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturation ng Display</string>
+    <string name="saturation_summary">Kontrolin ang antas ng saturation ng display</string>
+    <string name="saturation_footer_summary">Ang pagbabago ng mode ng kulay sa mga setting ng display ay mag-o-override sa antas ng saturation, kaya kakailanganin itong ilapat muli.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Priyoridad ng Foreground App</string>
+    <string name="app_priority_summary">Palakasin ang pag-schedule ng CPU para sa aktibong app</string>
+    <string name="app_priority_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="app_priority_high_warning_inline">maaaring magpataas ng dalas ng pagsasara ng mga background app</string>
+    <string name="app_priority_footer">Pinapataas ang priyoridad sa pag-schedule ng CPU ng app na kasalukuyang nasa screen at, sa mas matataas na antas, ng foreground app stack.\n\n<b>Naka-off</b> — walang inilapat na pagpapalakas (default ng system).\n<b>Mababa</b> — banayad na pagpapalakas para sa nangungunang app lamang.\n<b>Katamtaman</b> — katamtamang pagpapalakas sa parehong nangungunang app at mga foreground app.\n<b>Mataas</b> — malakas na pagpapalakas. Sa antas na ito, maaaring mas maagang bawiin ng kernel ang memory mula sa mga background app, na maaaring magdulot ng pag-reload ng mga app kapag bumalik ka sa mga ito.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU Governor</string>
+    <string name="cpu_governor_summary">Kinokontrol kung paano inaayos ng CPU ang dalas nito</string>
+    <string name="cpu_governor_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="cpu_governor_schedutil">Smart — schedutil (Inirerekomenda)</string>
+    <string name="cpu_governor_performance">Performance — palaging pinakamataas na dalas</string>
+    <string name="cpu_governor_powersave">Power Save — palaging pinakamababang dalas</string>
+    <string name="cpu_governor_footer"><b>Smart (schedutil)</b> — Inaayos ang dalas ng CPU batay sa aktwal na load ng scheduler. Pinakamahusay na balanse ng pagganap at baterya para sa pang-araw-araw na paggamit.\n\n<b>Performance</b> — Nila-lock ang lahat ng CPU core sa pinakamataas na dalas sa lahat ng oras. Pinaka-pare-parehong pagganap ngunit mas mabilis makaubos ng baterya at mas umiinit. Inirerekomenda para sa tuloy-tuloy na paglalaro.\n\n<b>Power Save</b> — Nila-lock ang lahat ng core sa pinakamababang dalas. Lubos na binabawasan ang pagkaubos ng baterya ngunit nagiging mabagal ang pakiramdam ng device. Kapaki-pakinabang lamang para sa napakagaan na mga gawain.\n\nTandaan: Maaaring pansamantalang ma-override ng system ang governor habang nagbubukas ng mga app o sa mga pagpindot sa screen. Normal ito.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Limitasyon ng Dalas ng CPU</string>
+    <string name="cpu_freq_cap_summary">Limitahan ang pinakamataas na bilis ng pangunahing CPU core</string>
+    <string name="cpu_freq_cap_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="cpu_freq_cap_none">Walang Limitasyon (Default)</string>
+    <string name="cpu_freq_cap_high">Mataas — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Katamtaman — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Mababa — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Nililimitahan ang pinakamataas na bilis ng clock ng PRIME CPU core (cpu7). Ang pinakamataas na core lamang ang nililimitahan — hindi apektado ang mga LITTLE at BIG core.\n\nKapaki-pakinabang para sa pagbawas ng temperatura ng device at pagkaubos ng baterya sa mahabang paglalaro o panonood ng video kung saan hindi kailangan ang pinakamataas na pagganap.\n\n<b>Babala:</b> Ang pagtatakda nito nang masyadong mababa ay magdudulot ng kapansin-pansing pagbaba ng pagganap sa mabibigat na app at laro. Kung bumagal ang pakiramdam ng device, itaas ang limitasyon o alisin ito nang tuluyan.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU Governor</string>
+    <string name="gpu_governor_summary">Kinokontrol kung paano inaayos ng Adreno GPU ang dalas nito</string>
+    <string name="gpu_governor_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="gpu_governor_adreno_tz">Smart — msm-adreno-tz (Inirerekomenda)</string>
+    <string name="gpu_governor_performance">Performance — palaging pinakamataas na dalas</string>
+    <string name="gpu_governor_powersave">Power Save — palaging pinakamababang dalas</string>
+    <string name="gpu_governor_simple_ondemand">On Demand — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Smart (msm-adreno-tz)</b> — GPU governor ng Qualcomm na nakakaramdam ng init. Matalinong inaayos ang dalas ng GPU batay sa load at temperatura. Pinakamainam para sa pang-araw-araw na paggamit at paglalaro.\n\n<b>Performance</b> — Nila-lock ang GPU sa pinakamataas na dalas (670 MHz) sa lahat ng oras. Naghahatid ng pinaka-pare-parehong frame rate ngunit pinapataas ang init at pagkaubos ng baterya. Pinakamainam para sa mabibigat na laro kung saan mas mahalaga ang matatag na pagganap ng GPU kaysa sa temperatura.\n\n<b>Power Save</b> — Nila-lock ang GPU sa pinakamababang dalas (305 MHz). Lubos na binabawasan ang pagkaubos ng baterya ngunit pinapabagal ang anumang gawaing mabigat sa GPU. Angkop lamang para sa mga simpleng gawaing 2D.\n\n<b>On Demand</b> — Isang pangkalahatang governor sa pag-aayos ng dalas. Mabilis na pinapataas ang dalas ng GPU kapag may load ngunit walang pagsubaybay sa init tulad ng msm-adreno-tz.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Limitasyon ng Dalas ng GPU</string>
+    <string name="gpu_freq_cap_summary">Limitahan ang pinakamataas na bilis ng clock ng Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="gpu_freq_cap_none">Walang Limitasyon — 670 MHz (Default)</string>
+    <string name="gpu_freq_cap_high">Mataas — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Katamtaman — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Balanse — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Mababa — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Pinakamababa — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Nililimitahan ang pinakamataas na bilis ng clock ng Adreno GPU. Kapaki-pakinabang para sa pagbawas ng init at pagpapatatag ng mga frame rate sa mahabang paglalaro — ang GPU na may limitasyon at tuloy-tuloy na gumagana sa mas mababang dalas ay kadalasang mas maayos ang pakiramdam kaysa sa biglaang bumabagal dahil sa init.\n\n<b>Tip para sa paglalaro:</b> Subukan ang 490 MHz o 525 MHz para sa magandang balanse ng matatag na frame rate at nakokontrol na temperatura.\n\n<b>Babala:</b> Ang pagtatakda nito nang masyadong mababa ay magdudulot ng kapansin-pansing pagbaba ng frame at pagkautal sa mga laro at app na mabigat sa GPU. Kung mabagal o putol-putol ang graphics, itaas ang limitasyon.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Piliin ang Malalaking Core</string>
+    <string name="prefer_big_cores_summary">Itulak ang mga gawain patungo sa mas malalaking CPU core</string>
+    <string name="prefer_big_cores_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="prefer_big_cores_footer">Kapag pinagana, aktibong itinutulak ng kernel scheduler ang mga gawain patungo sa mas malalaking BIG at PRIME CPU core sa halip na hayaan ang mga ito na tumakbo sa mga LITTLE core.\n\nPinapabuti nito ang tuloy-tuloy na pagganap at binabawasan ang pagkakataong bumagal ang aktibong app, ngunit pinapataas ang konsumo ng kuryente dahil mas malakas kumonsumo ng enerhiya ang mas malalaking core.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Bilis ng Paglipat ng Core</string>
+    <string name="core_migration_summary">Kinokontrol kung gaano kabilis lumipat ang mga gawain sa pagitan ng mga CPU cluster</string>
+    <string name="core_migration_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="core_migration_conservative">Konserbatibo</string>
+    <string name="core_migration_default">Default (Inirerekomenda)</string>
+    <string name="core_migration_aggressive">Agresibo</string>
+    <string name="core_migration_footer"><b>Konserbatibo</b> — Mas matagal na nananatili ang mga gawain sa mga LITTLE core. Nakakatipid ng baterya ngunit maaaring bahagyang bumagal sa biglaang bigat ng gawain.\n\n<b>Default</b> — Balanseng mga limitasyon. Maganda para sa pang-araw-araw na paggamit.\n\n<b>Agresibo</b> — Mas mabilis na lumilipat ang mga gawain sa mga BIG at PRIME core. Pinapabuti ang bilis ng pagtugon at binabawasan ang maliliit na pagkautal ngunit pinapataas ang pagkaubos ng baterya, lalo na mula sa mga background app.\n\n<b>Babala:</b> Maaaring kapansin-pansing mapataas ng agresibong paglipat ang pagkaubos ng baterya sa background.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Bilis ng Pagtaas ng CPU</string>
+    <string name="cpu_ramp_speed_summary">Gaano kabilis tumugon ang CPU sa biglaang pagtaas ng load</string>
+    <string name="cpu_ramp_speed_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="cpu_ramp_speed_battery">Baterya</string>
+    <string name="cpu_ramp_speed_default">Default (Inirerekomenda)</string>
+    <string name="cpu_ramp_speed_responsive">Mabilis Tumugon</string>
+    <string name="cpu_ramp_speed_footer"><b>Baterya</b> — Mas mababang mga target na hispeed. Mas mabagal na tumataas ang CPU at nakakatipid ng kuryente. Maaaring bahagyang bumagal sa maiikling bugso tulad ng pagbubukas ng mga app.\n\n<b>Default</b> — Balanseng mga setting ng hispeed. Maayos para sa pangkalahatang paggamit.\n\n<b>Mabilis Tumugon</b> — Mas matataas na target na hispeed at mas mabagal na pagbaba ng dalas. Mas mabilis na tumataas ang CPU at mas matagal na nananatiling mataas pagkatapos ng biglaang load. Binabawasan ang pagkautal sa mabilisang interaksyon at paglalaro kapalit ng bahagyang mas mataas na paggamit ng kuryente.\n\nNagkakabisa lamang kapag ang CPU Governor ay nakatakda sa Smart (schedutil).\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Touch Boost</string>
+    <string name="touch_boost_summary">Pansamantalang palakasin ang bilis ng CPU kapag pinindot ang screen</string>
+    <string name="touch_boost_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="touch_boost_footer">Kapag pinagana, pansamantalang tumataas ang CPU sa mas mataas na dalas tuwing pinipindot ang screen. Ginagawa nitong mas mabilis ang pakiramdam ng mga pag-tap, pag-swipe, at pag-scroll sa pamamagitan ng pagtiyak na handa ang CPU na tugunan agad ang input.\n\nTumatagal ang pagpapalakas para sa tagal na itinakda sa Tagal ng Pagpapalakas, pagkatapos ay babalik ang CPU sa normal na pag-aayos ng dalas.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Unahin ang Malalaking Core sa Pagpindot</string>
+    <string name="big_cores_touch_summary">Ilipat ang mga gawain sa mas malalaking core habang pinipindot ang screen</string>
+    <string name="big_cores_touch_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="big_cores_touch_footer">Kapag pinagana, inililipat din ng scheduler ang mga tumatakbong gawain patungo sa mga BIG at PRIME CPU core habang pinipindot ang screen, bukod pa sa anumang pagpapalakas ng dalas.\n\nPinakamahusay na gumagana kapag sinamahan ng Touch Boost. Pinapabuti ang bilis ng pagtugon sa pagpindot sa mga app na may nakapilang gawain sa sandaling makipag-ugnayan ka sa screen.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Tagal ng Pagpapalakas</string>
+    <string name="boost_duration_summary">Gaano katagal nananatiling pinalakas ang CPU pagkatapos ng pagpindot</string>
+    <string name="boost_duration_not_supported">Hindi sinusuportahan ng kasalukuyang kernel</string>
+    <string name="boost_duration_short">Maikli — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Default — 120ms (Inirerekomenda)</string>
+    <string name="boost_duration_long">Mahaba — 200ms</string>
+    <string name="boost_duration_footer">Kinokontrol kung ilang millisecond nananatili ang CPU sa pinalakas na dalas pagkatapos ng isang pagpindot.\n\n<b>Maikli (40ms)</b> — Minimal na pagpapalakas. Nakakatipid ng baterya ngunit maaaring hindi masakop ang buong siklo ng pagtugon para sa mas mabibigat na app.\n\n<b>Normal (80ms)</b> — Mas magaan na opsyon na sumasakop pa rin sa karamihan ng mga interaksyon sa UI.\n\n<b>Default (120ms)</b> — Ang default ng kernel. Sumasakop sa buong siklo ng pagtugon ng UI para sa karamihan ng mga app.\n\n<b>Mahaba (200ms)</b> — Pinahabang pagpapalakas. Kapaki-pakinabang para sa mga app na mabagal ang pag-render ng frame, ngunit kapansin-pansing pinapataas ang pagkaubos ng baterya kapag madalas ang pagpindot.\n\nNagkakabisa lamang ang setting na ito kapag pinagana ang Touch Boost.\n\nAwtomatikong inilalapat muli pagkatapos ng pag-reboot.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">I-reset sa mga default</string>
+    <string name="reset_all_summary">Ibalik ang lahat ng setting ng Pagganap at Pagpindot sa mga default na halaga</string>
+    <string name="reset_all_dialog_title">I-reset ang lahat ng setting?</string>
+    <string name="reset_all_dialog_message">Ibabalik sa mga default ang lahat ng setting ng Pagganap at Pagpindot at Input. Hindi maaapektuhan ang mga setting ng Mga Accessory, Display, at Baterya.</string>
+    <string name="reset_all_confirm">I-reset</string>
+    <string name="reset_all_done">Naibalik sa mga default ang mga setting</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">I-preview</string>
+    <string name="image_preview_next_page_content_description">Susunod</string>
+    <string name="image_preview_previous_page_content_description">Nakaraan</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Halaga: %s</string>
+    <string name="custom_seekbar_default_value">bilang default</string>
+    <string name="custom_seekbar_default_value_to_set">Default na halaga: %s\nPindutin nang matagal upang itakda</string>
+    <string name="custom_seekbar_default_value_is_set">Nakatakda ang default na halaga</string>
+
 </resources>

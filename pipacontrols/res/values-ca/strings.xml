@@ -75,4 +75,151 @@
     <string name="pen_charge_not_charging_title">El llapis òptic no s\'està carregant</string>
     <string name="pen_charge_not_charging_text">El llapis òptic està acoblat però no es carrega. Prova d\'ajustar-ne la posició.</string>
 
+
+    <string name="pipa_controls_title">Controls de Pipa</string>
+    <string name="pipa_controls_summary">Configuració específica del dispositiu</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Accessoris</string>
+    <string name="pipa_category_display">Pantalla</string>
+    <string name="pipa_category_performance">Rendiment</string>
+    <string name="pipa_category_touch">Tàctil i entrada</string>
+    <string name="pipa_category_battery">Bateria</string>
+    <string name="pipa_category_reset">Restabliment</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Càrrega directa</string>
+    <string name="bypass_charging_summary">Suspèn l\'entrada de la bateria per funcionar directament des del carregador</string>
+    <string name="bypass_charging_status_on">Estat: Actiu &#8212; L\'entrada de la bateria està suspesa</string>
+    <string name="bypass_charging_status_off">Estat: Inactiu &#8212; Carregant normalment</string>
+    <string name="bypass_charging_not_supported">La càrrega directa no és compatible amb el nucli actual</string>
+    <string name="bypass_charging_footer">Quan està activada, l\'energia flueix directament del carregador al dispositiu, evitant la bateria. La bateria no es carregarà mentre aquesta funció estigui activa.\n\nAquesta funció es restableix automàticament en reiniciar.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Freqüència d\'actualització per aplicació</string>
+    <string name="refresh_summary">Defineix la freqüència d\'actualització màxima per a una aplicació específica</string>
+    <string name="refresh_default">Per defecte</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Saturació de la pantalla</string>
+    <string name="saturation_summary">Controla el nivell de saturació de la pantalla</string>
+    <string name="saturation_footer_summary">Canviar el mode de color a la configuració de pantalla sobreescriurà el nivell de saturació i caldrà tornar-lo a aplicar.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioritat de l\'aplicació en primer pla</string>
+    <string name="app_priority_summary">Potencia la planificació de la CPU per a l\'aplicació activa</string>
+    <string name="app_priority_not_supported">No compatible amb el nucli actual</string>
+    <string name="app_priority_high_warning_inline">pot augmentar el tancament d\'aplicacions en segon pla</string>
+    <string name="app_priority_footer">Augmenta la prioritat de planificació de la CPU de l\'aplicació que es mostra actualment a la pantalla i, en nivells superiors, de la pila d\'aplicacions en primer pla.\n\n<b>Desactivat</b> — sense impuls (per defecte del sistema).\n<b>Baix</b> — impuls suau només per a l\'aplicació superior.\n<b>Mitjà</b> — impuls moderat tant per a l\'aplicació superior com per a les aplicacions en primer pla.\n<b>Alt</b> — impuls fort. En aquest nivell, el nucli pot recuperar memòria de les aplicacions en segon pla abans, cosa que pot fer que les aplicacions es tornin a carregar quan hi tornis.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Governador de la CPU</string>
+    <string name="cpu_governor_summary">Controla com la CPU escala la seva freqüència</string>
+    <string name="cpu_governor_not_supported">No compatible amb el nucli actual</string>
+    <string name="cpu_governor_schedutil">Intel·ligent — schedutil (Recomanat)</string>
+    <string name="cpu_governor_performance">Rendiment — sempre a la freqüència màxima</string>
+    <string name="cpu_governor_powersave">Estalvi d\'energia — sempre a la freqüència mínima</string>
+    <string name="cpu_governor_footer"><b>Intel·ligent (schedutil)</b> — Escala la freqüència de la CPU segons la càrrega real del planificador. El millor equilibri entre rendiment i bateria per a l\'ús diari.\n\n<b>Rendiment</b> — Bloqueja tots els nuclis de la CPU a la freqüència màxima en tot moment. Rendiment més constant, però consumeix la bateria més ràpidament i s\'escalfa més. Recomanat per a sessions de joc sostingudes.\n\n<b>Estalvi d\'energia</b> — Bloqueja tots els nuclis a la freqüència mínima. Redueix significativament el consum de bateria, però fa que el dispositiu vagi lent. Només útil per a tasques molt lleugeres.\n\nNota: el sistema pot anul·lar temporalment el governador durant l\'obertura d\'aplicacions o esdeveniments tàctils. Això és normal.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Límit de freqüència de la CPU</string>
+    <string name="cpu_freq_cap_summary">Limita la velocitat màxima del nucli principal de la CPU</string>
+    <string name="cpu_freq_cap_not_supported">No compatible amb el nucli actual</string>
+    <string name="cpu_freq_cap_none">Sense límit (Per defecte)</string>
+    <string name="cpu_freq_cap_high">Alt — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Mitjà — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Baix — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Limita la velocitat màxima de rellotge del nucli PRIME de la CPU (cpu7). Només es limita el nucli superior — els nuclis LITTLE i BIG no es veuen afectats.\n\nÚtil per reduir la temperatura del dispositiu i el consum de bateria durant sessions llargues de joc o vídeo en què no cal el rendiment màxim.\n\n<b>Avís:</b> Establir aquest valor massa baix provocarà caigudes de rendiment notables en aplicacions i jocs exigents. Si el dispositiu va lent, apuja el límit o elimina\'l completament.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Governador de la GPU</string>
+    <string name="gpu_governor_summary">Controla com la GPU Adreno escala la seva freqüència</string>
+    <string name="gpu_governor_not_supported">No compatible amb el nucli actual</string>
+    <string name="gpu_governor_adreno_tz">Intel·ligent — msm-adreno-tz (Recomanat)</string>
+    <string name="gpu_governor_performance">Rendiment — sempre a la freqüència màxima</string>
+    <string name="gpu_governor_powersave">Estalvi d\'energia — sempre a la freqüència mínima</string>
+    <string name="gpu_governor_simple_ondemand">Sota demanda — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Intel·ligent (msm-adreno-tz)</b> — El governador de GPU de Qualcomm sensible a la temperatura. Escala la freqüència de la GPU de manera intel·ligent segons la càrrega i la temperatura. Ideal per a l\'ús diari i per jugar.\n\n<b>Rendiment</b> — Bloqueja la GPU a la freqüència màxima (670 MHz) en tot moment. Ofereix les taxes de fotogrames més constants, però augmenta la calor i el consum de bateria. Ideal per a jocs exigents on un rendiment estable de la GPU importa més que la temperatura.\n\n<b>Estalvi d\'energia</b> — Bloqueja la GPU a la freqüència mínima (305 MHz). Redueix dràsticament el consum de bateria, però fa que qualsevol tasca pesada de GPU vagi lenta. Només adequat per a tasques 2D senzilles.\n\n<b>Sota demanda</b> — Un governador genèric d\'escalat de freqüència. Augmenta ràpidament la freqüència de la GPU sota càrrega, però sense el control tèrmic de msm-adreno-tz.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Límit de freqüència de la GPU</string>
+    <string name="gpu_freq_cap_summary">Limita la velocitat màxima de rellotge de la GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">No compatible amb el nucli actual</string>
+    <string name="gpu_freq_cap_none">Sense límit — 670 MHz (Per defecte)</string>
+    <string name="gpu_freq_cap_high">Alt — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Mitjà — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Equilibrat — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Baix — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Mínim — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Limita la velocitat màxima de rellotge de la GPU Adreno. Útil per reduir la calor i estabilitzar les taxes de fotogrames durant sessions llargues de joc — una GPU limitada funcionant de manera constant a una freqüència més baixa sovint se sent més fluida que una que es limita de manera imprevisible per pressió tèrmica.\n\n<b>Consell per a jocs:</b> Prova 490 MHz o 525 MHz per obtenir un bon equilibri entre taxes de fotogrames estables i temperatures controlades.\n\n<b>Avís:</b> Establir aquest valor massa baix provocarà caigudes visibles de fotogrames i microtalls en jocs i aplicacions exigents amb la GPU. Si els gràfics van lents o entretallats, apuja el límit.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Prioritza els nuclis grans</string>
+    <string name="prefer_big_cores_summary">Envia les tasques cap als nuclis més grans de la CPU</string>
+    <string name="prefer_big_cores_not_supported">No compatible amb el nucli actual</string>
+    <string name="prefer_big_cores_footer">Quan està activat, el planificador del nucli envia activament les tasques cap als nuclis més grans BIG i PRIME de la CPU en lloc de deixar que s\'executin als nuclis LITTLE.\n\nAixò millora el rendiment sostingut i redueix la probabilitat que l\'aplicació activa vagi lenta, però augmenta el consum d\'energia, ja que els nuclis més grans consumeixen més.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Velocitat de migració entre nuclis</string>
+    <string name="core_migration_summary">Controla amb quina rapidesa es mouen les tasques entre els clústers de la CPU</string>
+    <string name="core_migration_not_supported">No compatible amb el nucli actual</string>
+    <string name="core_migration_conservative">Conservador</string>
+    <string name="core_migration_default">Per defecte (Recomanat)</string>
+    <string name="core_migration_aggressive">Agressiu</string>
+    <string name="core_migration_footer"><b>Conservador</b> — Les tasques romanen als nuclis LITTLE més temps. Estalvia bateria, però pot notar-se lleugerament més lent durant pics de càrrega.\n\n<b>Per defecte</b> — Llindars equilibrats. Adequat per a l\'ús diari.\n\n<b>Agressiu</b> — Les tasques es mouen als nuclis BIG i PRIME amb més facilitat. Millora la resposta i redueix els microtalls, però augmenta el consum de bateria, especialment de les aplicacions en segon pla.\n\n<b>Avís:</b> La migració agressiva pot augmentar notablement el consum de bateria en segon pla.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Velocitat d\'escalat de la CPU</string>
+    <string name="cpu_ramp_speed_summary">Amb quina rapidesa respon la CPU a pics sobtats de càrrega</string>
+    <string name="cpu_ramp_speed_not_supported">No compatible amb el nucli actual</string>
+    <string name="cpu_ramp_speed_battery">Bateria</string>
+    <string name="cpu_ramp_speed_default">Per defecte (Recomanat)</string>
+    <string name="cpu_ramp_speed_responsive">Reactiu</string>
+    <string name="cpu_ramp_speed_footer"><b>Bateria</b> — Objectius d\'alta velocitat (hispeed) més baixos. La CPU puja de freqüència més lentament i estalvia energia. Pot notar-se lleugerament lenta durant pics breus com obrir aplicacions.\n\n<b>Per defecte</b> — Configuració equilibrada de hispeed. Funciona bé per a l\'ús general.\n\n<b>Reactiu</b> — Objectius de hispeed més alts i una reducció de freqüència més lenta. La CPU puja més ràpid i es manté elevada més temps després d\'un pic. Redueix els microtalls durant interaccions ràpides i jocs a costa d\'un consum d\'energia lleugerament superior.\n\nNomés té efecte quan el governador de la CPU està establert a Intel·ligent (schedutil).\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Impuls tàctil</string>
+    <string name="touch_boost_summary">Augmenta breument la velocitat de la CPU en tocar la pantalla</string>
+    <string name="touch_boost_not_supported">No compatible amb el nucli actual</string>
+    <string name="touch_boost_footer">Quan està activat, la CPU puja breument a una freqüència més alta cada vegada que es toca la pantalla. Això fa que els tocs, lliscaments i desplaçaments se sentin més àgils assegurant que la CPU estigui llesta per gestionar l\'entrada immediatament.\n\nL\'impuls dura el temps establert a Durada de l\'impuls, i després la CPU torna a l\'escalat normal.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Prioritza els nuclis grans al toc</string>
+    <string name="big_cores_touch_summary">Mou les tasques als nuclis més grans durant els esdeveniments tàctils</string>
+    <string name="big_cores_touch_not_supported">No compatible amb el nucli actual</string>
+    <string name="big_cores_touch_footer">Quan està activat, el planificador també migra les tasques en execució cap als nuclis BIG i PRIME de la CPU durant els esdeveniments tàctils, a més de qualsevol impuls de freqüència.\n\nFunciona millor quan es combina amb l\'Impuls tàctil. Millora la resposta tàctil en aplicacions que tenen tasques en cua en el moment en què interactues amb la pantalla.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Durada de l\'impuls</string>
+    <string name="boost_duration_summary">Quant de temps es manté impulsada la CPU després d\'un toc</string>
+    <string name="boost_duration_not_supported">No compatible amb el nucli actual</string>
+    <string name="boost_duration_short">Curt — 40ms</string>
+    <string name="boost_duration_normal">Normal — 80ms</string>
+    <string name="boost_duration_default">Per defecte — 120ms (Recomanat)</string>
+    <string name="boost_duration_long">Llarg — 200ms</string>
+    <string name="boost_duration_footer">Controla quants mil·lisegons roman la CPU a la freqüència impulsada després d\'un esdeveniment tàctil.\n\n<b>Curt (40ms)</b> — Impuls mínim. Estalvia bateria, però potser no cobreix tot el cicle de resposta per a aplicacions més pesades.\n\n<b>Normal (80ms)</b> — Una opció més lleugera que tot i així cobreix la majoria d\'interaccions de la interfície.\n\n<b>Per defecte (120ms)</b> — El valor per defecte del nucli. Cobreix tot el cicle de resposta de la interfície per a la majoria d\'aplicacions.\n\n<b>Llarg (200ms)</b> — Impuls prolongat. Útil per a aplicacions amb renderització lenta de fotogrames, però augmenta notablement el consum de bateria amb entrades tàctils freqüents.\n\nAquesta configuració només té efecte quan l\'Impuls tàctil està activat.\n\nEs torna a aplicar automàticament després de reiniciar.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Restableix als valors per defecte</string>
+    <string name="reset_all_summary">Restaura tota la configuració de Rendiment i Tàctil als seus valors per defecte</string>
+    <string name="reset_all_dialog_title">Vols restablir tota la configuració?</string>
+    <string name="reset_all_dialog_message">Tota la configuració de Rendiment i Tàctil i entrada es restaurarà als valors per defecte. La configuració d\'Accessoris, Pantalla i Bateria no es veurà afectada.</string>
+    <string name="reset_all_confirm">Restableix</string>
+    <string name="reset_all_done">Configuració restaurada als valors per defecte</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Previsualització</string>
+    <string name="image_preview_next_page_content_description">Següent</string>
+    <string name="image_preview_previous_page_content_description">Anterior</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Valor: %s</string>
+    <string name="custom_seekbar_default_value">per defecte</string>
+    <string name="custom_seekbar_default_value_to_set">Valor per defecte: %s\nMantén premut per definir</string>
+    <string name="custom_seekbar_default_value_is_set">S\'ha definit el valor per defecte</string>
+
 </resources>

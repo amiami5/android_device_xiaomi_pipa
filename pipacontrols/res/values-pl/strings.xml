@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">Rysik nie ładuje się</string>
     <string name="pen_charge_not_charging_text">Rysik jest podłączony, ale nie ładuje się. Spróbuj dostosować jego pozycję.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Ustawienia specyficzne dla urządzenia</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Akcesoria</string>
+    <string name="pipa_category_display">Wyświetlacz</string>
+    <string name="pipa_category_performance">Wydajność</string>
+    <string name="pipa_category_touch">Dotyk i wprowadzanie</string>
+    <string name="pipa_category_battery">Bateria</string>
+    <string name="pipa_category_reset">Resetowanie</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Obejście ładowania</string>
+    <string name="bypass_charging_summary">Wstrzymaj ładowanie baterii, aby zasilać urządzenie bezpośrednio z ładowarki</string>
+    <string name="bypass_charging_status_on">Status: Aktywny &#8212; Zasilanie baterii wstrzymane</string>
+    <string name="bypass_charging_status_off">Status: Nieaktywny &#8212; Normalne ładowanie</string>
+    <string name="bypass_charging_not_supported">Obejście ładowania nie jest obsługiwane przez bieżące jądro</string>
+    <string name="bypass_charging_footer">Po włączeniu zasilanie płynie bezpośrednio z ładowarki do urządzenia, omijając baterię. Bateria nie będzie się ładować, gdy ta funkcja jest aktywna.\n\nFunkcja resetuje się automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Częstotliwość odświeżania dla aplikacji</string>
+    <string name="refresh_summary">Ustaw maksymalną częstotliwość odświeżania dla konkretnej aplikacji</string>
+    <string name="refresh_default">Domyślna</string>
+    <string name="refresh_standard">60 Hz</string>
+    <string name="refresh_high">90 Hz</string>
+    <string name="refresh_extreme">120 Hz</string>
+    <string name="refresh_ultra">144 Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Nasycenie wyświetlacza</string>
+    <string name="saturation_summary">Dostosuj poziom nasycenia wyświetlacza</string>
+    <string name="saturation_footer_summary">Zmiana trybu kolorów w ustawieniach wyświetlacza nadpisze poziom nasycenia, co będzie wymagało jego ponownego zastosowania.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Priorytet aplikacji pierwszoplanowej</string>
+    <string name="app_priority_summary">Zwiększ priorytet planowania CPU dla aktywnej aplikacji</string>
+    <string name="app_priority_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="app_priority_high_warning_inline">może zwiększyć częstotliwość zamykania aplikacji w tle</string>
+    <string name="app_priority_footer">Podnosi priorytet planowania CPU dla aplikacji aktualnie wyświetlanej na ekranie, a na wyższych poziomach także dla stosu aplikacji pierwszoplanowych.\n\n<b>Wyłączony</b> — brak podbicia (domyślne ustawienie systemu).\n<b>Niski</b> — lekkie podbicie tylko dla aplikacji na wierzchu.\n<b>Średni</b> — umiarkowane podbicie zarówno dla aplikacji na wierzchu, jak i aplikacji pierwszoplanowych.\n<b>Wysoki</b> — mocne podbicie. Na tym poziomie jądro może szybciej odzyskiwać pamięć z aplikacji w tle, co może powodować ich ponowne ładowanie po powrocie do nich.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Zarządca CPU</string>
+    <string name="cpu_governor_summary">Określa sposób skalowania częstotliwości CPU</string>
+    <string name="cpu_governor_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="cpu_governor_schedutil">Inteligentny — schedutil (Zalecany)</string>
+    <string name="cpu_governor_performance">Wydajność — zawsze maksymalna częstotliwość</string>
+    <string name="cpu_governor_powersave">Oszczędzanie energii — zawsze minimalna częstotliwość</string>
+    <string name="cpu_governor_footer"><b>Inteligentny (schedutil)</b> — Skaluje częstotliwość CPU na podstawie rzeczywistego obciążenia planisty. Najlepsza równowaga między wydajnością a baterią do codziennego użytku.\n\n<b>Wydajność</b> — Blokuje wszystkie rdzenie CPU na maksymalnej częstotliwości przez cały czas. Zapewnia najstabilniejszą wydajność, ale szybciej rozładowuje baterię i powoduje większe nagrzewanie. Zalecany do dłuższej gry.\n\n<b>Oszczędzanie energii</b> — Blokuje wszystkie rdzenie na minimalnej częstotliwości. Znacząco zmniejsza zużycie baterii, ale sprawia, że urządzenie działa ociężale. Przydatne tylko do bardzo lekkich zadań.\n\nUwaga: zarządca może być tymczasowo nadpisywany przez system podczas uruchamiania aplikacji lub zdarzeń dotyku. Jest to normalne zachowanie.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Limit częstotliwości CPU</string>
+    <string name="cpu_freq_cap_summary">Ogranicz maksymalną prędkość głównego rdzenia CPU</string>
+    <string name="cpu_freq_cap_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="cpu_freq_cap_none">Bez limitu (Domyślne)</string>
+    <string name="cpu_freq_cap_high">Wysoki — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Średni — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Niski — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Ogranicza maksymalne taktowanie głównego rdzenia CPU PRIME (cpu7). Ograniczenie dotyczy tylko najwyższego rdzenia — rdzenie LITTLE i BIG pozostają bez zmian.\n\nPrzydatne do obniżenia temperatury urządzenia i zużycia baterii podczas długich sesji grania lub oglądania wideo, gdy szczytowa wydajność nie jest potrzebna.\n\n<b>Ostrzeżenie:</b> ustawienie zbyt niskiego limitu spowoduje zauważalne spadki wydajności w wymagających aplikacjach i grach. Jeśli urządzenie działa wolno, zwiększ limit lub całkowicie go usuń.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Zarządca GPU</string>
+    <string name="gpu_governor_summary">Określa sposób skalowania częstotliwości GPU Adreno</string>
+    <string name="gpu_governor_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="gpu_governor_adreno_tz">Inteligentny — msm-adreno-tz (Zalecany)</string>
+    <string name="gpu_governor_performance">Wydajność — zawsze maksymalna częstotliwość</string>
+    <string name="gpu_governor_powersave">Oszczędzanie energii — zawsze minimalna częstotliwość</string>
+    <string name="gpu_governor_simple_ondemand">Na żądanie — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Inteligentny (msm-adreno-tz)</b> — Zarządca GPU firmy Qualcomm uwzględniający temperaturę. Inteligentnie skaluje częstotliwość GPU na podstawie obciążenia i temperatury. Najlepszy do codziennego użytku i gier.\n\n<b>Wydajność</b> — Blokuje GPU na maksymalnej częstotliwości (670 MHz) przez cały czas. Zapewnia najbardziej stabilną liczbę klatek, ale zwiększa nagrzewanie i zużycie baterii. Najlepszy do wymagających gier, w których stabilna wydajność GPU jest ważniejsza niż temperatura.\n\n<b>Oszczędzanie energii</b> — Blokuje GPU na minimalnej częstotliwości (305 MHz). Drastycznie zmniejsza zużycie baterii, ale spowalnia zadania intensywnie korzystające z GPU. Nadaje się tylko do prostych zadań 2D.\n\n<b>Na żądanie</b> — Ogólny zarządca skalowania częstotliwości. Szybko zwiększa częstotliwość GPU przy obciążeniu, ale bez kontroli termicznej, jaką oferuje msm-adreno-tz.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Limit częstotliwości GPU</string>
+    <string name="gpu_freq_cap_summary">Ogranicz maksymalne taktowanie GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="gpu_freq_cap_none">Bez limitu — 670 MHz (Domyślne)</string>
+    <string name="gpu_freq_cap_high">Wysoki — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Średni — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Zrównoważony — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Niski — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimalny — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Ogranicza maksymalne taktowanie GPU Adreno. Przydatne do zmniejszenia nagrzewania i ustabilizowania liczby klatek podczas długich sesji grania — GPU z limitem działające stale z niższą częstotliwością często zapewnia płynniejszy obraz niż układ, który nieprzewidywalnie obniża taktowanie pod wpływem temperatury.\n\n<b>Wskazówka do gier:</b> wypróbuj 490 MHz lub 525 MHz, aby uzyskać dobrą równowagę między stabilną liczbą klatek a akceptowalną temperaturą.\n\n<b>Ostrzeżenie:</b> ustawienie zbyt niskiego limitu spowoduje widoczne spadki liczby klatek i zacinanie w grach oraz aplikacjach mocno obciążających GPU. Jeśli grafika działa wolno lub rwie, zwiększ limit.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Preferuj duże rdzenie</string>
+    <string name="prefer_big_cores_summary">Kieruj zadania do większych rdzeni CPU</string>
+    <string name="prefer_big_cores_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="prefer_big_cores_footer">Po włączeniu planista jądra aktywnie kieruje zadania do większych rdzeni CPU BIG i PRIME, zamiast pozwalać im działać na rdzeniach LITTLE.\n\nPoprawia to długotrwałą wydajność i zmniejsza ryzyko spowolnienia aktywnej aplikacji, ale zwiększa pobór mocy, ponieważ większe rdzenie zużywają więcej energii.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Szybkość migracji rdzeni</string>
+    <string name="core_migration_summary">Określa, jak szybko zadania przenoszą się między klastrami CPU</string>
+    <string name="core_migration_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="core_migration_conservative">Oszczędna</string>
+    <string name="core_migration_default">Domyślna (Zalecana)</string>
+    <string name="core_migration_aggressive">Agresywna</string>
+    <string name="core_migration_footer"><b>Oszczędna</b> — Zadania pozostają dłużej na rdzeniach LITTLE. Oszczędza baterię, ale urządzenie może wydawać się nieco wolniejsze przy nagłych skokach obciążenia.\n\n<b>Domyślna</b> — Zrównoważone progi. Dobra do codziennego użytku.\n\n<b>Agresywna</b> — Zadania chętniej przenoszą się na rdzenie BIG i PRIME. Poprawia responsywność i zmniejsza mikroprzycięcia, ale zwiększa zużycie baterii, zwłaszcza przez aplikacje w tle.\n\n<b>Ostrzeżenie:</b> agresywna migracja może zauważalnie zwiększyć zużycie baterii w tle.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Szybkość narastania taktowania CPU</string>
+    <string name="cpu_ramp_speed_summary">Jak szybko CPU reaguje na nagłe skoki obciążenia</string>
+    <string name="cpu_ramp_speed_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="cpu_ramp_speed_battery">Bateria</string>
+    <string name="cpu_ramp_speed_default">Domyślna (Zalecana)</string>
+    <string name="cpu_ramp_speed_responsive">Responsywna</string>
+    <string name="cpu_ramp_speed_footer"><b>Bateria</b> — Niższe progi szybkiego podbicia. CPU zwiększa taktowanie wolniej i oszczędza energię. Może sprawiać wrażenie nieco wolniejszego podczas krótkich obciążeń, takich jak otwieranie aplikacji.\n\n<b>Domyślna</b> — Zrównoważone ustawienia szybkiego podbicia. Dobrze sprawdza się w codziennym użytkowaniu.\n\n<b>Responsywna</b> — Wyższe progi szybkiego podbicia i wolniejsze obniżanie taktowania. CPU przyspiesza szybciej i utrzymuje wyższe taktowanie dłużej po skoku obciążenia. Zmniejsza przycięcia podczas szybkich interakcji i gier kosztem nieco większego zużycia energii.\n\nDziała tylko wtedy, gdy Zarządca CPU jest ustawiony na Inteligentny (schedutil).\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Podbicie przy dotyku</string>
+    <string name="touch_boost_summary">Krótkotrwale zwiększ prędkość CPU przy dotknięciu ekranu</string>
+    <string name="touch_boost_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="touch_boost_footer">Po włączeniu CPU na krótko podnosi częstotliwość przy każdym dotknięciu ekranu. Sprawia to, że stuknięcia, przesunięcia i przewijanie są bardziej płynne dzięki natychmiastowej gotowości CPU do obsługi wejścia.\n\nPodbicie trwa przez czas ustawiony w opcji Czas trwania podbicia, po czym CPU wraca do normalnego skalowania.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Priorytetyzuj duże rdzenie przy dotyku</string>
+    <string name="big_cores_touch_summary">Przenoś zadania do większych rdzeni podczas zdarzeń dotyku</string>
+    <string name="big_cores_touch_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="big_cores_touch_footer">Po włączeniu planista dodatkowo przenosi działające zadania do rdzeni CPU BIG i PRIME podczas zdarzeń dotyku, oprócz samego podbicia częstotliwości.\n\nNajlepiej działa w połączeniu z opcją Podbicie przy dotyku. Poprawia responsywność dotyku w aplikacjach mających zadania w kolejce w momencie interakcji z ekranem.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Czas trwania podbicia</string>
+    <string name="boost_duration_summary">Jak długo CPU pozostaje podbite po dotknięciu</string>
+    <string name="boost_duration_not_supported">Nieobsługiwane przez bieżące jądro</string>
+    <string name="boost_duration_short">Krótki — 40ms</string>
+    <string name="boost_duration_normal">Normalny — 80ms</string>
+    <string name="boost_duration_default">Domyślny — 120ms (Zalecany)</string>
+    <string name="boost_duration_long">Długi — 200ms</string>
+    <string name="boost_duration_footer">Określa, przez ile milisekund CPU pozostaje na podbitej częstotliwości po zdarzeniu dotyku.\n\n<b>Krótki (40ms)</b> — Minimalne podbicie. Oszczędza baterię, ale może nie wystarczyć na pełny cykl reakcji w cięższych aplikacjach.\n\n<b>Normalny (80ms)</b> — Lżejsza opcja, która nadal wystarcza do większości interakcji z interfejsem.\n\n<b>Domyślny (120ms)</b> — Wartość domyślna jądra. Obejmuje pełny cykl reakcji interfejsu w większości aplikacji.\n\n<b>Długi (200ms)</b> — Wydłużone podbicie. Przydatne w aplikacjach z wolnym renderowaniem klatek, ale zauważalnie zwiększa zużycie baterii przy częstym dotyku.\n\nTo ustawienie działa tylko wtedy, gdy włączona jest opcja Podbicie przy dotyku.\n\nStosowane ponownie automatycznie po ponownym uruchomieniu.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Przywróć domyślne</string>
+    <string name="reset_all_summary">Przywróć wszystkie ustawienia wydajności i dotyku do wartości domyślnych</string>
+    <string name="reset_all_dialog_title">Zresetować wszystkie ustawienia?</string>
+    <string name="reset_all_dialog_message">Wszystkie ustawienia z kategorii Wydajność oraz Dotyk i wprowadzanie zostaną przywrócone do wartości domyślnych. Ustawienia kategorii Akcesoria, Wyświetlacz i Bateria pozostaną bez zmian.</string>
+    <string name="reset_all_confirm">Resetuj</string>
+    <string name="reset_all_done">Przywrócono ustawienia domyślne</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Podgląd</string>
+    <string name="image_preview_next_page_content_description">Następny</string>
+    <string name="image_preview_previous_page_content_description">Poprzedni</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Wartość: %s</string>
+    <string name="custom_seekbar_default_value">domyślnie</string>
+    <string name="custom_seekbar_default_value_to_set">Wartość domyślna: %s\nPrzytrzymaj, aby ustawić</string>
+    <string name="custom_seekbar_default_value_is_set">Ustawiono wartość domyślną</string>
+
 </resources>

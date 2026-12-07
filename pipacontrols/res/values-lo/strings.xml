@@ -75,4 +75,149 @@
     <string name="pen_charge_not_charging_title">ສະໄຕລັສບໍ່ໄດ້ສາກ</string>
     <string name="pen_charge_not_charging_text">ສະໄຕລັສຕິດຢູ່ແຕ່ບໍ່ໄດ້ສາກ. ລອງປັບຕຳແໜ່ງຂອງມັນ.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">ການຕັ້ງຄ່າສະເພາະອຸປະກອນ</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">ອຸປະກອນເສີມ</string>
+    <string name="pipa_category_display">ຈໍສະແດງຜົນ</string>
+    <string name="pipa_category_performance">ປະສິດທິພາບ</string>
+    <string name="pipa_category_touch">ການສຳຜັດ &amp; ການປ້ອນຂໍ້ມູນ</string>
+    <string name="pipa_category_battery">ແບັດເຕີຣີ</string>
+    <string name="pipa_category_reset">ຣີເຊັດ</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">ການສາກຂ້າມແບັດເຕີຣີ</string>
+    <string name="bypass_charging_summary">ຢຸດການຮັບໄຟເຂົ້າແບັດເຕີຣີເພື່ອໃຊ້ໄຟໂດຍກົງຈາກສາຍສາກ</string>
+    <string name="bypass_charging_status_on">ສະຖານະ: ເຄື່ອນໄຫວ &#8212; ຢຸດການຮັບໄຟເຂົ້າແບັດເຕີຣີແລ້ວ</string>
+    <string name="bypass_charging_status_off">ສະຖານະ: ບໍ່ເຄື່ອນໄຫວ &#8212; ກຳລັງສາກຕາມປົກກະຕິ</string>
+    <string name="bypass_charging_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບການສາກຂ້າມແບັດເຕີຣີ</string>
+    <string name="bypass_charging_footer">ເມື່ອເປີດໃຊ້ງານ, ໄຟຟ້າຈະໄຫຼໂດຍກົງຈາກສາຍສາກໄປຍັງອຸປະກອນໂດຍຂ້າມແບັດເຕີຣີ. ແບັດເຕີຣີຈະບໍ່ຖືກສາກໃນຂະນະທີ່ຄຸນສົມບັດນີ້ເປີດໃຊ້ງານຢູ່.\n\nຄຸນສົມບັດນີ້ຈະຖືກຣີເຊັດໂດຍອັດຕະໂນມັດເມື່ອຣີສະຕາດເຄື່ອງ.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">ອັດຕາການໂຫຼດຂໍ້ມູນຄືນໃໝ່ຕໍ່ແອັບ</string>
+    <string name="refresh_summary">ຕັ້ງຄ່າອັດຕາການໂຫຼດຂໍ້ມູນຄືນໃໝ່ສູງສຸດສຳລັບແອັບສະເພາະ</string>
+    <string name="refresh_default">ຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ຄວາມອີ່ມຕົວຂອງສີຈໍສະແດງຜົນ</string>
+    <string name="saturation_summary">ຄວບຄຸມລະດັບຄວາມອີ່ມຕົວຂອງສີຈໍສະແດງຜົນ</string>
+    <string name="saturation_footer_summary">ການປ່ຽນໂໝດສີໃນການຕັ້ງຄ່າຈໍສະແດງຜົນຈະຂຽນທັບລະດັບຄວາມອີ່ມຕົວຂອງສີ, ເຊິ່ງຕ້ອງໄດ້ນຳໃຊ້ຄືນໃໝ່.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ລຳດັບຄວາມສຳຄັນຂອງແອັບພື້ນໜ້າ</string>
+    <string name="app_priority_summary">ເພີ່ມການຈັດຕາຕະລາງ CPU ສຳລັບແອັບທີ່ກຳລັງໃຊ້ງານຢູ່</string>
+    <string name="app_priority_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="app_priority_high_warning_inline">ອາດຈະເພີ່ມອັດຕາການປິດແອັບພື້ນຫຼັງ</string>
+    <string name="app_priority_footer">ເພີ່ມລຳດັບຄວາມສຳຄັນໃນການຈັດຕາຕະລາງ CPU ຂອງແອັບທີ່ຢູ່ເທິງໜ້າຈໍໃນປັດຈຸບັນ ແລະ ໃນລະດັບທີ່ສູງຂຶ້ນ, ລວມທັງຊຸດແອັບພື້ນໜ້າ.\n\n<b>ປິດ</b> — ບໍ່ມີການເພີ່ມປະສິດທິພາບ (ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ).\n<b>ຕ່ຳ</b> — ເພີ່ມເລັກນ້ອຍສະເພາະແອັບດ້ານເທິງສຸດເທົ່ານັ້ນ.\n<b>ປານກາງ</b> — ເພີ່ມປານກາງທັງແອັບດ້ານເທິງສຸດ ແລະ ແອັບພື້ນໜ້າ.\n<b>ສູງ</b> — ເພີ່ມສູງ. ໃນລະດັບນີ້ kernel ອາດຈະດຶງຄືນໜ່ວຍຄວາມຈຳຈາກແອັບພື້ນຫຼັງໄວຂຶ້ນ, ເຊິ່ງອາດເຮັດໃຫ້ແອັບໂຫຼດໃໝ່ເມື່ອທ່ານສະຫຼັບກັບໄປຫາມັນ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">ຕົວຄວບຄຸມ CPU</string>
+    <string name="cpu_governor_summary">ຄວບຄຸມວິທີທີ່ CPU ປັບຄວາມຖີ່ຂອງມັນ</string>
+    <string name="cpu_governor_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="cpu_governor_schedutil">ອັດສະລິຍະ — schedutil (ແນະນຳ)</string>
+    <string name="cpu_governor_performance">ປະສິດທິພາບ — ຄວາມຖີ່ສູງສຸດສະເໝີ</string>
+    <string name="cpu_governor_powersave">ປະຢັດພະລັງງານ — ຄວາມຖີ່ຕ່ຳສຸດສະເໝີ</string>
+    <string name="cpu_governor_footer"><b>ອັດສະລິຍະ (schedutil)</b> — ປັບຄວາມຖີ່ CPU ໂດຍອີງໃສ່ພາລະງານຕົວຈິງຂອງຕົວຈັດຕາຕະລາງ. ສົມດຸນທີ່ສຸດລະຫວ່າງປະສິດທິພາບ ແລະ ແບັດເຕີຣີສຳລັບການໃຊ້ງານປະຈຳວັນ.\n\n<b>ປະສິດທິພາບ</b> — ລັອກທຸກແກນ CPU ໄວ້ທີ່ຄວາມຖີ່ສູງສຸດຕະຫຼອດເວລາ. ປະສິດທິພາບສະໝ່ຳສະເໝີທີ່ສຸດ ແຕ່ເຮັດໃຫ້ແບັດເຕີຣີໝົດໄວຂຶ້ນ ແລະ ເຄື່ອງຮ້ອນຂຶ້ນ. ແນະນຳສຳລັບການຫຼິ້ນເກມຕໍ່ເນື່ອງ.\n\n<b>ປະຢັດພະລັງງານ</b> — ລັອກທຸກແກນໄວ້ທີ່ຄວາມຖີ່ຕ່ຳສຸດ. ຫຼຸດຜ່ອນການສິ້ນເປືອງແບັດເຕີຣີໄດ້ຫຼາຍ ແຕ່ເຮັດໃຫ້ອຸປະກອນຮູ້ສຶກຊ້າລົງ. ເໝາະສຳລັບວຽກທີ່ເບົາຫຼາຍເທົ່ານັ້ນ.\n\nໝາຍເຫດ: ຕົວຄວບຄຸມອາດຖືກລະບົບຂຽນທັບຊົ່ວຄາວໃນລະຫວ່າງການເປີດແອັບ ຫຼື ການສຳຜັດ. ອັນນີ້ແມ່ນປົກກະຕິ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">ຈຳກັດຄວາມຖີ່ CPU</string>
+    <string name="cpu_freq_cap_summary">ຈຳກັດຄວາມໄວສູງສຸດຂອງແກນ CPU ຫຼັກ</string>
+    <string name="cpu_freq_cap_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="cpu_freq_cap_none">ບໍ່ຈຳກັດ (ຄ່າເລີ່ມຕົ້ນ)</string>
+    <string name="cpu_freq_cap_high">ສູງ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">ປານກາງ — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">ຕ່ຳ — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">ຈຳກັດຄວາມໄວສັນຍານໂມງສູງສຸດຂອງແກນ CPU PRIME (cpu7). ມີພຽງແກນສູງສຸດເທົ່ານັ້ນທີ່ຖືກຈຳກັດ — ແກນ LITTLE ແລະ BIG ຈະບໍ່ໄດ້ຮັບຜົນກະທົບ.\n\nເປັນປະໂຫຍດສຳລັບການຫຼຸດຜ່ອນອຸນຫະພູມຂອງອຸປະກອນ ແລະ ການສິ້ນເປືອງແບັດເຕີຣີໃນລະຫວ່າງການຫຼິ້ນເກມ ຫຼື ເບິ່ງວິດີໂອເປັນເວລາດົນ ເມື່ອບໍ່ຈຳເປັນຕ້ອງໃຊ້ປະສິດທິພາບສູງສຸດ.\n\n<b>ຄຳເຕືອນ:</b> ການຕັ້ງຄ່ານີ້ຕ່ຳເກີນໄປຈະເຮັດໃຫ້ປະສິດທິພາບຫຼຸດລົງຢ່າງເຫັນໄດ້ຊັດໃນແອັບ ແລະ ເກມທີ່ຕ້ອງການສະເປັກສູງ. ຖ້າອຸປະກອນຮູ້ສຶກຊ້າ, ໃຫ້ເພີ່ມຂີດຈຳກັດຂຶ້ນ ຫຼື ຍົກເລີກມັນອອກທັງໝົດ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">ຕົວຄວບຄຸມ GPU</string>
+    <string name="gpu_governor_summary">ຄວບຄຸມວິທີທີ່ Adreno GPU ປັບຄວາມຖີ່ຂອງມັນ</string>
+    <string name="gpu_governor_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="gpu_governor_adreno_tz">ອັດສະລິຍະ — msm-adreno-tz (ແນະນຳ)</string>
+    <string name="gpu_governor_performance">ປະສິດທິພາບ — ຄວາມຖີ່ສູງສຸດສະເໝີ</string>
+    <string name="gpu_governor_powersave">ປະຢັດພະລັງງານ — ຄວາມຖີ່ຕ່ຳສຸດສະເໝີ</string>
+    <string name="gpu_governor_simple_ondemand">ຕາມຄວາມຕ້ອງການ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ອັດສະລິຍະ (msm-adreno-tz)</b> — ຕົວຄວບຄຸມ GPU ທີ່ຮູ້ຈັກອຸນຫະພູມຂອງ Qualcomm. ປັບຄວາມຖີ່ GPU ຢ່າງສະຫຼາດໂດຍອີງໃສ່ພາລະງານ ແລະ ອຸນຫະພູມ. ດີທີ່ສຸດສຳລັບການໃຊ້ງານປະຈຳວັນ ແລະ ການຫຼິ້ນເກມ.\n\n<b>ປະສິດທິພາບ</b> — ລັອກ GPU ໄວ້ທີ່ຄວາມຖີ່ສູງສຸດ (670 MHz) ຕະຫຼອດເວລາ. ໃຫ້ອັດຕາເຟຣມທີ່ສະໝ່ຳສະເໝີທີ່ສຸດ ແຕ່ເພີ່ມຄວາມຮ້ອນ ແລະ ການສິ້ນເປືອງແບັດເຕີຣີ. ດີທີ່ສຸດສຳລັບເກມໜັກໆ ທີ່ປະສິດທິພາບ GPU ທີ່ໝັ້ນຄົງສຳຄັນກວ່າອຸນຫະພູມ.\n\n<b>ປະຢັດພະລັງງານ</b> — ລັອກ GPU ໄວ້ທີ່ຄວາມຖີ່ຕ່ຳສຸດ (305 MHz). ຫຼຸດຜ່ອນການສິ້ນເປືອງແບັດເຕີຣີຢ່າງຫຼວງຫຼາຍ ແຕ່ເຮັດໃຫ້ວຽກທີ່ໃຊ້ GPU ໜັກໆ ຮູ້ສຶກຊ້າ. ເໝາະສຳລັບວຽກ 2D ງ່າຍໆ ເທົ່ານັ້ນ.\n\n<b>ຕາມຄວາມຕ້ອງການ</b> — ຕົວຄວບຄຸມການປັບຄວາມຖີ່ທົ່ວໄປ. ເພີ່ມຄວາມຖີ່ GPU ຂຶ້ນຢ່າງໄວວາເມື່ອມີພາລະງານ ແຕ່ບໍ່ມີການຮັບຮູ້ອຸນຫະພູມຄືກັບ msm-adreno-tz.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">ຈຳກັດຄວາມຖີ່ GPU</string>
+    <string name="gpu_freq_cap_summary">ຈຳກັດຄວາມໄວສັນຍານໂມງສູງສຸດຂອງ Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="gpu_freq_cap_none">ບໍ່ຈຳກັດ — 670 MHz (ຄ່າເລີ່ມຕົ້ນ)</string>
+    <string name="gpu_freq_cap_high">ສູງ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">ປານກາງ — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">ສົມດຸນ — 490 MHz</string>
+    <string name="gpu_freq_cap_low">ຕ່ຳ — 400 MHz</string>
+    <string name="gpu_freq_cap_min">ຕ່ຳສຸດ — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">ຈຳກັດຄວາມໄວສັນຍານໂມງສູງສຸດຂອງ Adreno GPU. ເປັນປະໂຫຍດສຳລັບການຫຼຸດຜ່ອນຄວາມຮ້ອນ ແລະ ເຮັດໃຫ້ອັດຕາເຟຣມໝັ້ນຄົງໃນລະຫວ່າງການຫຼິ້ນເກມເປັນເວລາດົນ — GPU ທີ່ຖືກຈຳກັດຄວາມຖີ່ໃຫ້ເຮັດວຽກສະໝ່ຳສະເໝີໃນຄວາມຖີ່ທີ່ຕ່ຳກວ່າ ມັກຈະຮູ້ສຶກລື່ນໄຫຼກວ່າ GPU ທີ່ຖືກຫຼຸດຄວາມໄວແບບຄາດເດົາບໍ່ໄດ້ພາຍໃຕ້ຄວາມຮ້ອນສູງ.\n\n<b>ເຄັດລັບສຳລັບການຫຼິ້ນເກມ:</b> ລອງໃຊ້ 490 MHz ຫຼື 525 MHz ເພື່ອຄວາມສົມດຸນທີ່ດີລະຫວ່າງອັດຕາເຟຣມທີ່ໝັ້ນຄົງ ແລະ ອຸນຫະພູມທີ່ຄວບຄຸມໄດ້.\n\n<b>ຄຳເຕືອນ:</b> ການຕັ້ງຄ່ານີ້ຕ່ຳເກີນໄປຈະເຮັດໃຫ້ເຟຣມຕົກ ແລະ ກະຕຸກຢ່າງເຫັນໄດ້ຊັດໃນເກມ ແລະ ແອັບທີ່ໃຊ້ GPU ໜັກ. ຖ້າກຣາບຟິກຮູ້ສຶກຊ້າ ຫຼື ສະດຸດ, ໃຫ້ເພີ່ມຂີດຈຳກັດຂຶ້ນ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ໃຫ້ຄວາມສຳຄັນກັບແກນໃຫຍ່</string>
+    <string name="prefer_big_cores_summary">ສົ່ງວຽກໄປຍັງແກນ CPU ທີ່ໃຫຍ່ກວ່າ</string>
+    <string name="prefer_big_cores_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="prefer_big_cores_footer">ເມື່ອເປີດໃຊ້ງານ, ຕົວຈັດຕາຕະລາງຂອງ kernel ຈະສົ່ງວຽກໄປຍັງແກນ CPU BIG ແລະ PRIME ທີ່ໃຫຍ່ກວ່າຢ່າງຕໍ່ເນື່ອງ ແທນທີ່ຈະປ່ອຍໃຫ້ພວກມັນເຮັດວຽກຢູ່ໃນແກນ LITTLE.\n\nສິ່ງນີ້ຊ່ວຍປັບປຸງປະສິດທິພາບທີ່ຕໍ່ເນື່ອງ ແລະ ຫຼຸດໂອກາດທີ່ແອັບທີ່ກຳລັງໃຊ້ງານຈະຮູ້ສຶກຊ້າ, ແຕ່ເພີ່ມການໃຊ້ພະລັງງານເນື່ອງຈາກແກນທີ່ໃຫຍ່ກວ່າໃຊ້ພະລັງງານຫຼາຍກວ່າ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">ຄວາມໄວໃນການຍ້າຍແກນ</string>
+    <string name="core_migration_summary">ຄວບຄຸມຄວາມໄວໃນການຍ້າຍວຽກລະຫວ່າງກຸ່ມ CPU</string>
+    <string name="core_migration_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="core_migration_conservative">ແບບປະຢັດ</string>
+    <string name="core_migration_default">ຄ່າເລີ່ມຕົ້ນ (ແນະນຳ)</string>
+    <string name="core_migration_aggressive">ແບບເຂັ້ມຂຸ້ນ</string>
+    <string name="core_migration_footer"><b>ແບບປະຢັດ</b> — ວຽກຈະຢູ່ໃນແກນ LITTLE ດົນຂຶ້ນ. ປະຢັດແບັດເຕີຣີ ແຕ່ອາດຮູ້ສຶກຊ້າລົງເລັກນ້ອຍໃນລະຫວ່າງການໃຊ້ງານກະທັນຫັນ.\n\n<b>ຄ່າເລີ່ມຕົ້ນ</b> — ເກນທີ່ສົມດຸນ. ດີສຳລັບການໃຊ້ງານປະຈຳວັນ.\n\n<b>ແບບເຂັ້ມຂຸ້ນ</b> — ວຽກຈະຍ້າຍໄປຫາແກນ BIG ແລະ PRIME ໄດ້ງ່າຍຂຶ້ນ. ປັບປຸງການຕອບສະໜອງ ແລະ ຫຼຸດອາການກະຕຸກເລັກນ້ອຍ ແຕ່ເພີ່ມການສິ້ນເປືອງແບັດເຕີຣີ, ໂດຍສະເພາະຈາກແອັບພື້ນຫຼັງ.\n\n<b>ຄຳເຕືອນ:</b> ການຍ້າຍແບບເຂັ້ມຂຸ້ນອາດເພີ່ມການສິ້ນເປືອງແບັດເຕີຣີໃນພື້ນຫຼັງຢ່າງເຫັນໄດ້ຊັດ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">ຄວາມໄວໃນການເພີ່ມຄວາມຖີ່ CPU</string>
+    <string name="cpu_ramp_speed_summary">ຄວາມໄວທີ່ CPU ຕອບສະໜອງຕໍ່ພາລະງານທີ່ເພີ່ມຂຶ້ນຢ່າງກະທັນຫັນ</string>
+    <string name="cpu_ramp_speed_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="cpu_ramp_speed_battery">ແບັດເຕີຣີ</string>
+    <string name="cpu_ramp_speed_default">ຄ່າເລີ່ມຕົ້ນ (ແນະນຳ)</string>
+    <string name="cpu_ramp_speed_responsive">ຕອບສະໜອງໄວ</string>
+    <string name="cpu_ramp_speed_footer"><b>ແບັດເຕີຣີ</b> — ເປົ້າໝາຍຄວາມໄວສູງ (hispeed) ຕ່ຳລົງ. CPU ຈະເພີ່ມຄວາມໄວຂຶ້ນຊ້າລົງ ແລະ ປະຢັດພະລັງງານ. ອາດຮູ້ສຶກຊ້າລົງເລັກນ້ອຍໃນລະຫວ່າງການໃຊ້ງານສັ້ນໆ ເຊັ່ນ: ການເປີດແອັບ.\n\n<b>ຄ່າເລີ່ມຕົ້ນ</b> — ການຕັ້ງຄ່າຄວາມໄວສູງທີ່ສົມດຸນ. ເຮັດວຽກໄດ້ດີສຳລັບການໃຊ້ງານທົ່ວໄປ.\n\n<b>ຕອບສະໜອງໄວ</b> — ເປົ້າໝາຍຄວາມໄວສູງທີ່ສູງຂຶ້ນ ແລະ ອັດຕາການຫຼຸດຄວາມໄວທີ່ຊ້າລົງ. CPU ຈະເພີ່ມຄວາມໄວໄວຂຶ້ນ ແລະ ຄົງຢູ່ໃນລະດັບສູງດົນຂຶ້ນຫຼັງຈາກພາລະງານເພີ່ມຂຶ້ນ. ຫຼຸດອາການກະຕຸກໃນລະຫວ່າງການໂຕ້ຕອບທີ່ໄວ ແລະ ການຫຼິ້ນເກມ ໂດຍແລກກັບການໃຊ້ພະລັງງານເພີ່ມຂຶ້ນເລັກນ້ອຍ.\n\nມີຜົນບັງຄັບໃຊ້ສະເພາະເມື່ອຕັ້ງຄ່າຕົວຄວບຄຸມ CPU ເປັນ ອັດສະລິຍະ (schedutil) ເທົ່ານັ້ນ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ເພີ່ມຄວາມໄວເມື່ອສຳຜັດ</string>
+    <string name="touch_boost_summary">ເພີ່ມຄວາມໄວ CPU ຊົ່ວຄາວເມື່ອສຳຜັດໜ້າຈໍ</string>
+    <string name="touch_boost_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="touch_boost_footer">ເມື່ອເປີດໃຊ້ງານ, CPU ຈະເພີ່ມຄວາມຖີ່ຂຶ້ນສູງຊົ່ວຄາວທຸກຄັ້ງທີ່ສຳຜັດໜ້າຈໍ. ສິ່ງນີ້ເຮັດໃຫ້ການແຕະ, ການປັດ ແລະ ການເລື່ອນຮູ້ສຶກໄວຂຶ້ນ ໂດຍຮັບປະກັນວ່າ CPU ພ້ອມຮັບມືກັບການປ້ອນຂໍ້ມູນທັນທີ.\n\nການເພີ່ມຄວາມໄວຈະຄົງຢູ່ຕາມໄລຍະເວລາທີ່ຕັ້ງໄວ້ໃນ ໄລຍະເວລາເພີ່ມຄວາມໄວ, ຈາກນັ້ນ CPU ຈະກັບຄືນສູ່ການປັບຄວາມຖີ່ຕາມປົກກະຕິ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ໃຫ້ຄວາມສຳຄັນກັບແກນໃຫຍ່ເມື່ອສຳຜັດ</string>
+    <string name="big_cores_touch_summary">ຍ້າຍວຽກໄປຫາແກນທີ່ໃຫຍ່ກວ່າໃນລະຫວ່າງການສຳຜັດ</string>
+    <string name="big_cores_touch_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="big_cores_touch_footer">ເມື່ອເປີດໃຊ້ງານ, ຕົວຈັດຕາຕະລາງຍັງຈະຍ້າຍວຽກທີ່ກຳລັງເຮັດວຽກຢູ່ໄປຍັງແກນ CPU BIG ແລະ PRIME ໃນລະຫວ່າງການສຳຜັດ, ນອກເໜືອໄປຈາກການເພີ່ມຄວາມຖີ່.\n\nເຮັດວຽກໄດ້ດີທີ່ສຸດເມື່ອໃຊ້ຮ່ວມກັບ ເພີ່ມຄວາມໄວເມື່ອສຳຜັດ. ປັບປຸງການຕອບສະໜອງການສຳຜັດໃນແອັບທີ່ມີວຽກຄ້າງຢູ່ໃນຂະນະທີ່ທ່ານໂຕ້ຕອບກັບໜ້າຈໍ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ໄລຍະເວລາເພີ່ມຄວາມໄວ</string>
+    <string name="boost_duration_summary">ໄລຍະເວລາທີ່ CPU ຈະຄົງຄວາມໄວສູງຫຼັງຈາກການສຳຜັດ</string>
+    <string name="boost_duration_not_supported">kernel ປັດຈຸບັນບໍ່ຮອງຮັບ</string>
+    <string name="boost_duration_short">ສັ້ນ — 40ms</string>
+    <string name="boost_duration_normal">ປົກກະຕິ — 80ms</string>
+    <string name="boost_duration_default">ຄ່າເລີ່ມຕົ້ນ — 120ms (ແນະນຳ)</string>
+    <string name="boost_duration_long">ຍາວ — 200ms</string>
+    <string name="boost_duration_footer">ຄວບຄຸມຈຳນວນມິນລິວິນາທີທີ່ CPU ຈະຄົງຢູ່ໃນຄວາມຖີ່ທີ່ເພີ່ມຂຶ້ນຫຼັງຈາກການສຳຜັດ.\n\n<b>ສັ້ນ (40ms)</b> — ເພີ່ມໜ້ອຍທີ່ສຸດ. ປະຢັດແບັດເຕີຣີ ແຕ່ອາດຈະບໍ່ກວມເອົາຮອບການຕອບສະໜອງທັງໝົດສຳລັບແອັບທີ່ໜັກ.\n\n<b>ປົກກະຕິ (80ms)</b> — ຕົວເລືອກທີ່ເບົາກວ່າ ທີ່ຍັງກວມເອົາການໂຕ້ຕອບ UI ສ່ວນໃຫຍ່.\n\n<b>ຄ່າເລີ່ມຕົ້ນ (120ms)</b> — ຄ່າເລີ່ມຕົ້ນຂອງ kernel. ກວມເອົາຮອບການຕອບສະໜອງ UI ທັງໝົດສຳລັບແອັບສ່ວນໃຫຍ່.\n\n<b>ຍາວ (200ms)</b> — ເພີ່ມຄວາມໄວແບບຂະຫຍາຍເວລາ. ເປັນປະໂຫຍດສຳລັບແອັບທີ່ສະແດງຜົນເຟຣມຊ້າ, ແຕ່ເພີ່ມການສິ້ນເປືອງແບັດເຕີຣີຢ່າງເຫັນໄດ້ຊັດເມື່ອມີການສຳຜັດເລື້ອຍໆ.\n\nການຕັ້ງຄ່ານີ້ຈະມີຜົນສະເພາະເມື່ອເປີດໃຊ້ ເພີ່ມຄວາມໄວເມື່ອສຳຜັດ ເທົ່ານັ້ນ.\n\nນຳໃຊ້ຄືນໃໝ່ໂດຍອັດຕະໂນມັດຫຼັງຈາກຣີສະຕາດ.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="reset_all_summary">ກູ້ຄືນການຕັ້ງຄ່າປະສິດທິພາບ ແລະ ການສຳຜັດທັງໝົດເປັນຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="reset_all_dialog_title">ຣີເຊັດການຕັ້ງຄ່າທັງໝົດບໍ?</string>
+    <string name="reset_all_dialog_message">ການຕັ້ງຄ່າປະສິດທິພາບ ແລະ ການສຳຜັດ &amp; ການປ້ອນຂໍ້ມູນທັງໝົດຈະຖືກກູ້ຄືນເປັນຄ່າເລີ່ມຕົ້ນ. ການຕັ້ງຄ່າອຸປະກອນເສີມ, ຈໍສະແດງຜົນ ແລະ ແບັດເຕີຣີຈະບໍ່ໄດ້ຮັບຜົນກະທົບ.</string>
+    <string name="reset_all_confirm">ຣີເຊັດ</string>
+    <string name="reset_all_done">ກູ້ຄືນການຕັ້ງຄ່າເປັນຄ່າເລີ່ມຕົ້ນແລ້ວ</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">ເບິ່ງຕົວຢ່າງ</string>
+    <string name="image_preview_next_page_content_description">ຕໍ່ໄປ</string>
+    <string name="image_preview_previous_page_content_description">ກ່ອນໜ້າ</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">ຄ່າ: %s</string>
+    <string name="custom_seekbar_default_value">ຕາມຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="custom_seekbar_default_value_to_set">ຄ່າເລີ່ມຕົ້ນ: %s\nແຕະຄ້າງໄວ້ເພື່ອຕັ້ງຄ່າ</string>
+    <string name="custom_seekbar_default_value_is_set">ຕັ້ງຄ່າເລີ່ມຕົ້ນແລ້ວ</string>
 </resources>

@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">القلم لا يشحن</string>
     <string name="pen_charge_not_charging_text">القلم متصل ولكنه لا يشحن. حاول تعديل موضعه.</string>
 
+    <string name="pipa_controls_title">عناصر تحكم Pipa</string>
+    <string name="pipa_controls_summary">إعدادات خاصة بالجهاز</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">الملحقات</string>
+    <string name="pipa_category_display">الشاشة</string>
+    <string name="pipa_category_performance">الأداء</string>
+    <string name="pipa_category_touch">اللمس والإدخال</string>
+    <string name="pipa_category_battery">البطارية</string>
+    <string name="pipa_category_reset">إعادة ضبط</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">تجاوز الشحن</string>
+    <string name="bypass_charging_summary">تعليق شحن البطارية للتشغيل مباشرة من الشاحن</string>
+    <string name="bypass_charging_status_on">الحالة: نشط &#8212; تغذية البطارية معلّقة</string>
+    <string name="bypass_charging_status_off">الحالة: غير نشط &#8212; الشحن بشكل طبيعي</string>
+    <string name="bypass_charging_not_supported">تجاوز الشحن غير مدعوم في النواة الحالية</string>
+    <string name="bypass_charging_footer">عند التمكين، تتدفق الطاقة مباشرة من الشاحن إلى الجهاز متجاوزةً البطارية. لن يتم شحن البطارية أثناء تفعيل هذه الميزة.\n\nيُعاد ضبط هذه الميزة تلقائيًا عند إعادة التشغيل.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">معدل التحديث لكل تطبيق</string>
+    <string name="refresh_summary">تعيين الحد الأقصى لمعدل التحديث لتطبيق معين</string>
+    <string name="refresh_default">الافتراضي</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">تشبع ألوان الشاشة</string>
+    <string name="saturation_summary">التحكم في مستوى تشبع ألوان الشاشة</string>
+    <string name="saturation_footer_summary">تغيير وضع الألوان في إعدادات الشاشة سيتجاوز مستوى التشبع، مما يتطلب إعادة تطبيقه.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">أولوية التطبيق في المقدمة</string>
+    <string name="app_priority_summary">تعزيز جدولة CPU للتطبيق النشط</string>
+    <string name="app_priority_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="app_priority_high_warning_inline">قد يزيد من معدل إغلاق التطبيقات في الخلفية</string>
+    <string name="app_priority_footer">يرفع أولوية جدولة CPU للتطبيق المعروض حاليًا على الشاشة، وعند المستويات الأعلى، لمكدس التطبيقات في المقدمة.\n\n<b>إيقاف</b> — لا يتم تطبيق أي تعزيز (الافتراضي للنظام).\n<b>منخفض</b> — تعزيز خفيف للتطبيق الأعلى فقط.\n<b>متوسط</b> — تعزيز معتدل لكل من التطبيق الأعلى والتطبيقات في المقدمة.\n<b>مرتفع</b> — تعزيز قوي. عند هذا المستوى قد تستعيد النواة الذاكرة من تطبيقات الخلفية بشكل أسرع، مما قد يؤدي إلى إعادة تحميل التطبيقات عند العودة إليها.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">منظم CPU</string>
+    <string name="cpu_governor_summary">يتحكم في كيفية ضبط تردد CPU</string>
+    <string name="cpu_governor_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="cpu_governor_schedutil">ذكي — schedutil (موصى به)</string>
+    <string name="cpu_governor_performance">الأداء — أقصى تردد دائمًا</string>
+    <string name="cpu_governor_powersave">توفير الطاقة — أدنى تردد دائمًا</string>
+    <string name="cpu_governor_footer"><b>ذكي (schedutil)</b> — يضبط تردد CPU بناءً على الحمل الفعلي للمجدول. أفضل توازن بين الأداء والبطارية للاستخدام اليومي.\n\n<b>الأداء</b> — يثبت جميع أنوية CPU على أقصى تردد طوال الوقت. يوفر أداءً أكثر ثباتًا ولكنه يستنزف البطارية بشكل أسرع ويزيد الحرارة. موصى به للألعاب المستمرة.\n\n<b>توفير الطاقة</b> — يثبت جميع الأنوية على أدنى تردد. يقلل استهلاك البطارية بشكل كبير ولكنه يجعل الجهاز بطيئًا. مفيد فقط للمهام الخفيفة جدًا.\n\nملاحظة: قد يتجاوز النظام المنظم مؤقتًا أثناء تشغيل التطبيقات أو أحداث اللمس. هذا أمر طبيعي.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">حد تردد CPU</string>
+    <string name="cpu_freq_cap_summary">تحديد السرعة القصوى لنواة CPU الرئيسية</string>
+    <string name="cpu_freq_cap_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="cpu_freq_cap_none">بدون حد (الافتراضي)</string>
+    <string name="cpu_freq_cap_high">مرتفع — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">متوسط — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">منخفض — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">يحد من السرعة القصوى لنواة PRIME CPU (cpu7). يتم تحديد النواة العليا فقط — أنوية LITTLE وBIG لا تتأثر.\n\nمفيد لتقليل حرارة الجهاز واستنزاف البطارية أثناء جلسات اللعب الطويلة أو مشاهدة الفيديو عندما لا تكون هناك حاجة لأقصى أداء.\n\n<b>تحذير:</b> قد يؤدي ضبط هذا الحد على قيمة منخفضة جدًا إلى انخفاض ملحوظ في الأداء في التطبيقات والألعاب الثقيلة. إذا شعرت ببطء الجهاز، ارفع الحد أو أزله بالكامل.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">منظم GPU</string>
+    <string name="gpu_governor_summary">يتحكم في كيفية ضبط تردد Adreno GPU</string>
+    <string name="gpu_governor_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="gpu_governor_adreno_tz">ذكي — msm-adreno-tz (موصى به)</string>
+    <string name="gpu_governor_performance">الأداء — أقصى تردد دائمًا</string>
+    <string name="gpu_governor_powersave">توفير الطاقة — أدنى تردد دائمًا</string>
+    <string name="gpu_governor_simple_ondemand">عند الطلب — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ذكي (msm-adreno-tz)</b> — منظم GPU من Qualcomm المراعي للحرارة. يضبط تردد GPU بذكاء بناءً على الحمل ودرجة الحرارة. الأفضل للاستخدام اليومي والألعاب.\n\n<b>الأداء</b> — يثبت GPU على أقصى تردد (670 MHz) طوال الوقت. يقدم أكثر معدلات إطارات ثباتًا ولكنه يزيد الحرارة واستنزاف البطارية. الأفضل للألعاب الثقيلة حيث يكون ثبات أداء GPU أهم من درجة الحرارة.\n\n<b>توفير الطاقة</b> — يثبت GPU على أدنى تردد (305 MHz). يقلل استهلاك البطارية بشكل كبير ولكنه يجعل أي مهام تعتمد على GPU بطيئة. مناسب فقط لمهام 2D البسيطة.\n\n<b>عند الطلب</b> — منظم عام لضبط التردد. يرفع تردد GPU بسرعة عند زيادة الحمل ولكن بدون مراعاة الحرارة الموجودة في msm-adreno-tz.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">حد تردد GPU</string>
+    <string name="gpu_freq_cap_summary">تحديد سرعة الساعة القصوى لـ Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="gpu_freq_cap_none">بدون حد — 670 MHz (الافتراضي)</string>
+    <string name="gpu_freq_cap_high">مرتفع — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">متوسط — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">متوازن — 490 MHz</string>
+    <string name="gpu_freq_cap_low">منخفض — 400 MHz</string>
+    <string name="gpu_freq_cap_min">الحد الأدنى — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">يحد من سرعة الساعة القصوى لـ Adreno GPU. مفيد لتقليل الحرارة وتثبيت معدلات الإطارات أثناء جلسات اللعب الطويلة — غالبًا ما يبدو GPU المحدد بتردد أقل ثابت أكثر سلاسة من GPU يختنق بشكل غير متوقع تحت الضغط الحراري.\n\n<b>نصيحة للألعاب:</b> جرب 490 MHz أو 525 MHz للحصول على توازن جيد بين ثبات معدل الإطارات ودرجات حرارة معقولة.\n\n<b>تحذير:</b> قد يؤدي ضبط هذا الحد على قيمة منخفضة جدًا إلى هبوط ملحوظ في الإطارات وتقطع في الألعاب والتطبيقات الثقيلة على الرسوميات. إذا بدت الرسوميات بطيئة أو متقطعة، ارفع الحد.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">تفضيل الأنوية الكبيرة</string>
+    <string name="prefer_big_cores_summary">دفع المهام نحو أنوية CPU الأكبر</string>
+    <string name="prefer_big_cores_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="prefer_big_cores_footer">عند التمكين، يدفع مجدول النواة المهام بنشاط نحو أنوية BIG وPRIME الأكبر بدلاً من تركها تعمل على أنوية LITTLE.\n\nيحسن هذا الأداء المستمر ويقلل من احتمال شعورك ببطء التطبيق النشط، ولكنه يزيد من استهلاك الطاقة لأن الأنوية الأكبر تستهلك طاقة أكثر.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">سرعة ترحيل الأنوية</string>
+    <string name="core_migration_summary">يتحكم في مدى سرعة انتقال المهام بين مجموعات CPU</string>
+    <string name="core_migration_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="core_migration_conservative">تحفظي</string>
+    <string name="core_migration_default">الافتراضي (موصى به)</string>
+    <string name="core_migration_aggressive">هجومي</string>
+    <string name="core_migration_footer"><b>تحفظي</b> — تبقى المهام على أنوية LITTLE لفترة أطول. يوفر البطارية ولكنه قد يبدو أبطأ قليلًا أثناء ذروة الحمل.\n\n<b>الافتراضي</b> — عتبات متوازنة. جيد للاستخدام اليومي.\n\n<b>هجومي</b> — تنتقل المهام إلى أنوية BIG وPRIME بسهولة أكبر. يحسن الاستجابة ويقلل التقطعات الطفيفة ولكنه يزيد استنزاف البطارية، خاصة من تطبيقات الخلفية.\n\n<b>تحذير:</b> قد يزيد الترحيل الهجومي من استنزاف البطارية في الخلفية بشكل ملحوظ.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">سرعة تصاعد CPU</string>
+    <string name="cpu_ramp_speed_summary">مدى سرعة استجابة CPU للارتفاعات المفاجئة في الحمل</string>
+    <string name="cpu_ramp_speed_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="cpu_ramp_speed_battery">البطارية</string>
+    <string name="cpu_ramp_speed_default">الافتراضي (موصى به)</string>
+    <string name="cpu_ramp_speed_responsive">سريع الاستجابة</string>
+    <string name="cpu_ramp_speed_footer"><b>البطارية</b> — أهداف سرعة عالية أقل. يتصاعد تردد CPU ببطء أكبر ويوفر الطاقة. قد يبدو أبطأ قليلًا أثناء الدفعات القصيرة مثل فتح التطبيقات.\n\n<b>الافتراضي</b> — إعدادات متوازنة. يعمل جيدًا للاستخدام العام.\n\n<b>سريع الاستجابة</b> — أهداف سرعة عالية أعلى ومعدل هبوط أبطأ. يتصاعد تردد CPU بشكل أسرع ويبقى مرتفعًا لفترة أطول بعد ذروة الحمل. يقلل التقطع أثناء التفاعلات السريعة والألعاب على حساب استهلاك طاقة أعلى قليلًا.\n\nيسري مفعوله فقط عندما يكون منظم CPU مضبوطًا على ذكي (schedutil).\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">تعزيز اللمس</string>
+    <string name="touch_boost_summary">تعزيز سرعة CPU لفترة وجيزة عند لمس الشاشة</string>
+    <string name="touch_boost_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="touch_boost_footer">عند التمكين، يرفع CPU تردده لفترة وجيزة عند لمس الشاشة. يجعل ذلك النقرات والسحب والتمرير أكثر سلاسة عبر ضمان جاهزية CPU للتعامل مع الإدخال فورًا.\n\nيستمر التعزيز للمدة المحددة في مدة التعزيز، ثم يعود CPU إلى الضبط الطبيعي.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">إعطاء الأولوية للأنوية الكبيرة عند اللمس</string>
+    <string name="big_cores_touch_summary">نقل المهام إلى الأنوية الأكبر أثناء أحداث اللمس</string>
+    <string name="big_cores_touch_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="big_cores_touch_footer">عند التمكين، يقوم المجدول أيضًا بترحيل المهام الجارية نحو أنوية CPU BIG وPRIME أثناء أحداث اللمس، بالإضافة إلى أي تعزيز للتردد.\n\nيعمل بشكل أفضل عند دمجه مع تعزيز اللمس. يحسن استجابة اللمس في التطبيقات التي لديها مهام منتظرة في لحظة تفاعلك مع الشاشة.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">مدة التعزيز</string>
+    <string name="boost_duration_summary">المدة التي يبقى فيها CPU معززًا بعد اللمس</string>
+    <string name="boost_duration_not_supported">غير مدعوم في النواة الحالية</string>
+    <string name="boost_duration_short">قصيرة — 40ms</string>
+    <string name="boost_duration_normal">عادية — 80ms</string>
+    <string name="boost_duration_default">افتراضية — 120ms (موصى بها)</string>
+    <string name="boost_duration_long">طويلة — 200ms</string>
+    <string name="boost_duration_footer">يتحكم في عدد المللي ثانية التي يبقى فيها CPU عند التردد المعزز بعد حدث اللمس.\n\n<b>قصيرة (40ms)</b> — تعزيز بالحد الأدنى. يوفر البطارية ولكنه قد لا يغطي دورة الاستجابة الكاملة للتطبيقات الأثقل.\n\n<b>عادية (80ms)</b> — خيار أخف لا يزال يغطي معظم تفاعلات واجهة المستخدم.\n\n<b>افتراضية (120ms)</b> — الإعداد الافتراضي للنواة. يغطي دورة الاستجابة الكاملة لواجهة المستخدم لمعظم التطبيقات.\n\n<b>طويلة (200ms)</b> — تعزيز ممتد. مفيد للتطبيقات ذات التصيير البطيء للإطارات، ولكنه يزيد استنزاف البطارية بشكل ملحوظ مع إدخال اللمس المتكرر.\n\nيسري مفعول هذا الإعداد فقط عند تمكين تعزيز اللمس.\n\nيُعاد تطبيقه تلقائيًا بعد إعادة التشغيل.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">إعادة الضبط إلى الافتراضيات</string>
+    <string name="reset_all_summary">استعادة جميع إعدادات الأداء واللمس إلى قيمها الافتراضية</string>
+    <string name="reset_all_dialog_title">إعادة ضبط جميع الإعدادات؟</string>
+    <string name="reset_all_dialog_message">ستتم استعادة جميع إعدادات الأداء واللمس والإدخال إلى الإعدادات الافتراضية. لن تتأثر إعدادات الملحقات والشاشة والبطارية.</string>
+    <string name="reset_all_confirm">إعادة ضبط</string>
+    <string name="reset_all_done">تمت استعادة الإعدادات إلى الافتراضيات</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">معاينة</string>
+    <string name="image_preview_next_page_content_description">التالي</string>
+    <string name="image_preview_previous_page_content_description">السابق</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">القيمة: %s</string>
+    <string name="custom_seekbar_default_value">افتراضيًا</string>
+    <string name="custom_seekbar_default_value_to_set">القيمة الافتراضية: %s\nاضغط مطولًا للتعيين</string>
+    <string name="custom_seekbar_default_value_is_set">تم تعيين القيمة الافتراضية</string>
+
 </resources>

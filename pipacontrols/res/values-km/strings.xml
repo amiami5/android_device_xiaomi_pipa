@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">ស្ទីលូសមិនកំពុងសាកទេ</string>
     <string name="pen_charge_not_charging_text">ស្ទីលូសត្រូវបានភ្ជាប់ ប៉ុន្តែមិនកំពុងសាកទេ។ សូមព្យាយាមកែតម្រូវទីតាំងរបស់វា។</string>
 
+    <string name="pipa_controls_title">ការគ្រប់គ្រង Pipa</string>
+    <string name="pipa_controls_summary">ការកំណត់ជាក់លាក់សម្រាប់ឧបករណ៍</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">គ្រឿងបន្ថែម</string>
+    <string name="pipa_category_display">អេក្រង់</string>
+    <string name="pipa_category_performance">ដំណើរការ</string>
+    <string name="pipa_category_touch">ការប៉ះ និងការបញ្ចូល</string>
+    <string name="pipa_category_battery">ថ្ម</string>
+    <string name="pipa_category_reset">កំណត់ឡើងវិញ</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">ការសាកដោយរំលងថ្ម</string>
+    <string name="bypass_charging_summary">ផ្អាកការបញ្ចូលថ្មដើម្បីដំណើរការដោយផ្ទាល់ពីឆ្នាំងសាក</string>
+    <string name="bypass_charging_status_on">ស្ថានភាព៖ សកម្ម &#8212; ការបញ្ចូលថ្មត្រូវបានផ្អាក</string>
+    <string name="bypass_charging_status_off">ស្ថានភាព៖ អសកម្ម &#8212; កំពុងសាកជាធម្មតា</string>
+    <string name="bypass_charging_not_supported">ការសាកដោយរំលងថ្មមិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="bypass_charging_footer">នៅពេលបើកដំណើរការ ថាមពលនឹងហូរដោយផ្ទាល់ពីឆ្នាំងសាកទៅកាន់ឧបករណ៍ ដោយរំលងថ្ម។ ថ្មនឹងមិនសាកទេខណៈពេលមុខងារនេះសកម្ម។\n\nមុខងារនេះនឹងកំណត់ឡើងវិញដោយស្វ័យប្រវត្តិនៅពេលចាប់ផ្តើមឧបករណ៍ឡើងវិញ។</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">អត្រាធ្វើឱ្យស្រស់តាមកម្មវិធី</string>
+    <string name="refresh_summary">កំណត់អត្រាធ្វើឱ្យស្រស់អតិបរមាសម្រាប់កម្មវិធីជាក់លាក់មួយ</string>
+    <string name="refresh_default">លំនាំដើម</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">កម្រិតឆ្អែតពណ៌អេក្រង់</string>
+    <string name="saturation_summary">គ្រប់គ្រងកម្រិតឆ្អែតពណ៌នៃអេក្រង់</string>
+    <string name="saturation_footer_summary">ការផ្លាស់ប្តូររបៀបពណ៌នៅក្នុងការកំណត់អេក្រង់នឹងជំនួសកម្រិតឆ្អែតពណ៌ ដែលតម្រូវឱ្យអនុវត្តវាម្តងទៀត។</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">អាទិភាពកម្មវិធីខាងមុខ</string>
+    <string name="app_priority_summary">បង្កើនកាលវិភាគ CPU សម្រាប់កម្មវិធីដែលកំពុងសកម្ម</string>
+    <string name="app_priority_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="app_priority_high_warning_inline">អាចបង្កើនអត្រាបិទកម្មវិធីនៅផ្ទៃខាងក្រោយ</string>
+    <string name="app_priority_footer">បង្កើនអាទិភាពកាលវិភាគ CPU នៃកម្មវិធីដែលកំពុងបង្ហាញលើអេក្រង់ និងនៅកម្រិតខ្ពស់ជាងនេះ សម្រាប់ជង់កម្មវិធីខាងមុខ។\n\n<b>បិទ</b> — គ្មានការបង្កើនត្រូវបានអនុវត្តទេ (លំនាំដើមប្រព័ន្ធ)។\n<b>ទាប</b> — បង្កើនបន្តិចបន្តួចសម្រាប់តែកម្មវិធីខាងលើបំផុតប៉ុណ្ណោះ។\n<b>មធ្យម</b> — បង្កើនកម្រិតមធ្យមសម្រាប់ទាំងកម្មវិធីខាងលើបំផុត និងកម្មវិធីខាងមុខ។\n<b>ខ្ពស់</b> — បង្កើនខ្លាំង។ នៅកម្រិតនេះ ខឺណែលអាចទាមទារអង្គចងចាំពីកម្មវិធីផ្ទៃខាងក្រោយវិញលឿនជាងមុន ដែលអាចបណ្តាលឱ្យកម្មវិធីផ្ទុកឡើងវិញនៅពេលអ្នកប្តូរត្រឡប់ទៅពួកវាវិញ។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">កម្មវិធីគ្រប់គ្រង CPU</string>
+    <string name="cpu_governor_summary">គ្រប់គ្រងរបៀបដែល CPU កែតម្រូវប្រេកង់របស់វា</string>
+    <string name="cpu_governor_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="cpu_governor_schedutil">ឆ្លាតវៃ — schedutil (ណែនាំ)</string>
+    <string name="cpu_governor_performance">ដំណើរការខ្ពស់ — ប្រេកង់អតិបរមាជានិច្ច</string>
+    <string name="cpu_governor_powersave">សន្សំថាមពល — ប្រេកង់អប្បបរមាជានិច្ច</string>
+    <string name="cpu_governor_footer"><b>ឆ្លាតវៃ (schedutil)</b> — កែតម្រូវប្រេកង់ CPU ដោយផ្អែកលើបន្ទុកកាលវិភាគជាក់ស្តែង។ តុល្យភាពល្អបំផុតរវាងដំណើរការ និងថ្មសម្រាប់ការប្រើប្រាស់ប្រចាំថ្ងៃ។\n\n<b>ដំណើរការខ្ពស់</b> — ចាក់សោស្នូល CPU ទាំងអស់ទៅប្រេកង់អតិបរមាគ្រប់ពេល។ ដំណើរការស្ថិរភាពបំផុត ប៉ុន្តែអស់ថ្មលឿន និងក្តៅជាងមុន។ ណែនាំសម្រាប់ការលេងហ្គេមរយៈពេលយូរ។\n\n<b>សន្សំថាមពល</b> — ចាក់សោស្នូលទាំងអស់ទៅប្រេកង់អប្បបរមា។ កាត់បន្ថយការអស់ថ្មយ៉ាងខ្លាំង ប៉ុន្តែធ្វើឱ្យឧបករណ៍ដំណើរការយឺត។ មានប្រយោជន៍សម្រាប់តែកិច្ចការស្រាលៗប៉ុណ្ណោះ។\n\nចំណាំ៖ កម្មវិធីគ្រប់គ្រងអាចត្រូវបានបដិសេធបណ្តោះអាសន្នដោយប្រព័ន្ធក្នុងអំឡុងពេលបើកកម្មវិធី ឬការប៉ះអេក្រង់។ នេះជារឿងធម្មតាទេ។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">កម្រិតកំណត់ប្រេកង់ CPU</string>
+    <string name="cpu_freq_cap_summary">កំណត់ល្បឿនអតិបរមានៃស្នូល CPU ចម្បង</string>
+    <string name="cpu_freq_cap_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="cpu_freq_cap_none">គ្មានកម្រិតកំណត់ (លំនាំដើម)</string>
+    <string name="cpu_freq_cap_high">ខ្ពស់ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">មធ្យម — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">ទាប — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">កំណត់ល្បឿននាឡិកាអតិបរមានៃស្នូល PRIME CPU (cpu7)។ មានតែស្នូលកំពូលប៉ុណ្ណោះដែលត្រូវបានកំណត់ — ស្នូល LITTLE និង BIG មិនរងផលប៉ះពាល់ទេ។\n\nមានប្រយោជន៍សម្រាប់កាត់បន្ថយសីតុណ្ហភាពឧបករណ៍ និងការអស់ថ្មក្នុងអំឡុងពេលលេងហ្គេម ឬមើលវីដេអូយូរដែលមិនត្រូវការដំណើរការខ្ពស់បំផុត។\n\n<b>ការព្រមាន៖</b> ការកំណត់ទាបពេកនឹងបណ្តាលឱ្យដំណើរការធ្លាក់ចុះគួរឱ្យកត់សម្គាល់នៅក្នុងកម្មវិធី និងហ្គេមធ្ងន់ៗ។ ប្រសិនបើឧបករណ៍មានអារម្មណ៍យឺត សូមដំឡើងកម្រិតកំណត់ ឬដកវាចេញទាំងស្រុង។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">កម្មវិធីគ្រប់គ្រង GPU</string>
+    <string name="gpu_governor_summary">គ្រប់គ្រងរបៀបដែល Adreno GPU កែតម្រូវប្រេកង់របស់វា</string>
+    <string name="gpu_governor_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="gpu_governor_adreno_tz">ឆ្លាតវៃ — msm-adreno-tz (ណែនាំ)</string>
+    <string name="gpu_governor_performance">ដំណើរការខ្ពស់ — ប្រេកង់អតិបរមាជានិច្ច</string>
+    <string name="gpu_governor_powersave">សន្សំថាមពល — ប្រេកង់អប្បបរមាជានិច្ច</string>
+    <string name="gpu_governor_simple_ondemand">តាមតម្រូវការ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ឆ្លាតវៃ (msm-adreno-tz)</b> — កម្មវិធីគ្រប់គ្រង GPU ដែលដឹងពីកម្ដៅរបស់ Qualcomm។ កែតម្រូវប្រេកង់ GPU ដោយឆ្លាតវៃដោយផ្អែកលើបន្ទុក និងសីតុណ្ហភាព។ ល្អបំផុតសម្រាប់ការប្រើប្រាស់ប្រចាំថ្ងៃ និងការលេងហ្គេម។\n\n<b>ដំណើរការខ្ពស់</b> — ចាក់សោ GPU នៅប្រេកង់អតិបរមា (670 MHz) គ្រប់ពេល។ ផ្តល់អត្រាហ្វ្រេមស្ថិរភាពបំផុត ប៉ុន្តែបង្កើនកម្ដៅ និងការអស់ថ្ម។ ល្អបំផុតសម្រាប់ហ្គេមធ្ងន់ៗដែលដំណើរការ GPU មានស្ថិរភាពសំខាន់ជាងសីតុណ្ហភាព។\n\n<b>សន្សំថាមពល</b> — ចាក់សោ GPU នៅប្រេកង់អប្បបរមា (305 MHz)។ កាត់បន្ថយការអស់ថ្មយ៉ាងខ្លាំង ប៉ុន្តែធ្វើឱ្យកិច្ចការធ្ងន់ៗសម្រាប់ GPU ដំណើរការយឺត។ ស័ក្តិសមសម្រាប់តែកិច្ចការ 2D សាមញ្ញប៉ុណ្ណោះ។\n\n<b>តាមតម្រូវការ</b> — កម្មវិធីគ្រប់គ្រងការកែតម្រូវប្រេកង់ទូទៅ។ បង្កើនប្រេកង់ GPU យ៉ាងលឿននៅពេលមានបន្ទុក ប៉ុន្តែគ្មានការដឹងពីកម្ដៅដូច msm-adreno-tz ទេ។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">កម្រិតកំណត់ប្រេកង់ GPU</string>
+    <string name="gpu_freq_cap_summary">កំណត់ល្បឿននាឡិកាអតិបរមានៃ Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="gpu_freq_cap_none">គ្មានកម្រិតកំណត់ — 670 MHz (លំនាំដើម)</string>
+    <string name="gpu_freq_cap_high">ខ្ពស់ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">មធ្យម — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">តុល្យភាព — 490 MHz</string>
+    <string name="gpu_freq_cap_low">ទាប — 400 MHz</string>
+    <string name="gpu_freq_cap_min">អប្បបរមា — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">កំណត់ល្បឿននាឡិកាអតិបរមានៃ Adreno GPU។ មានប្រយោជន៍សម្រាប់កាត់បន្ថយកម្ដៅ និងធ្វើឱ្យអត្រាហ្វ្រេមមានស្ថិរភាពក្នុងអំឡុងពេលលេងហ្គេមយូរ — GPU ដែលត្រូវបានកំណត់ហើយដំណើរការជាប់លាប់នៅប្រេកង់ទាបជាង ច្រើនតែមានភាពរលូនជាង GPU ដែលបន្ថយល្បឿនដោយមិនអាចទាយទុកជាមុនបានក្រោមសម្ពាធកម្ដៅ។\n\n<b>គន្លឹះសម្រាប់ការលេងហ្គេម៖</b> សាកល្បង 490 MHz ឬ 525 MHz ដើម្បីទទួលបានតុល្យភាពល្អរវាងអត្រាហ្វ្រេមស្ថិរភាព និងសីតុណ្ហភាពដែលអាចគ្រប់គ្រងបាន។\n\n<b>ការព្រមាន៖</b> ការកំណត់ទាបពេកនឹងបណ្តាលឱ្យអត្រាហ្វ្រេមធ្លាក់ចុះ និងរអាក់រអួលនៅក្នុងហ្គេម និងកម្មវិធីដែលប្រើ GPU ខ្លាំង។ ប្រសិនបើក្រាហ្វិកដំណើរការយឺត ឬរអាក់រអួល សូមដំឡើងកម្រិតកំណត់។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ផ្តល់អាទិភាពដល់ស្នូលធំ</string>
+    <string name="prefer_big_cores_summary">រុញកិច្ចការទៅកាន់ស្នូល CPU ធំជាង</string>
+    <string name="prefer_big_cores_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="prefer_big_cores_footer">នៅពេលបើកដំណើរការ កម្មវិធីកំណត់កាលវិភាគខឺណែលនឹងរុញកិច្ចការយ៉ាងសកម្មទៅកាន់ស្នូល BIG និង PRIME CPU ដែលធំជាង ជំនួសឱ្យការទុកឱ្យពួកវាដំណើរការលើស្នូល LITTLE។\n\nវាជួយកែលម្អដំណើរការជាប់លាប់ និងកាត់បន្ថយឱកាសដែលកម្មវិធីកំពុងសកម្មមានអារម្មណ៍យឺត ប៉ុន្តែបង្កើនការប្រើប្រាស់ថាមពល ដោយសារស្នូលធំប្រើប្រាស់ថាមពលច្រើនជាង។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">ល្បឿនផ្លាស់ទីស្នូល</string>
+    <string name="core_migration_summary">គ្រប់គ្រងភាពរហ័សនៃការផ្លាស់ទីកិច្ចការរវាងចង្កោម CPU</string>
+    <string name="core_migration_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="core_migration_conservative">សន្សំសំចៃ</string>
+    <string name="core_migration_default">លំនាំដើម (ណែនាំ)</string>
+    <string name="core_migration_aggressive">សកម្មខ្លាំង</string>
+    <string name="core_migration_footer"><b>សន្សំសំចៃ</b> — កិច្ចការនៅលើស្នូល LITTLE យូរជាងមុន។ សន្សំសំចៃថ្ម ប៉ុន្តែអាចមានអារម្មណ៍យឺតបន្តិចក្នុងអំឡុងពេលបន្ទុកកើនឡើងភ្លាមៗ។\n\n<b>លំនាំដើម</b> — កម្រិតមានតុល្យភាព។ ល្អសម្រាប់ការប្រើប្រាស់ប្រចាំថ្ងៃ។\n\n<b>សកម្មខ្លាំង</b> — កិច្ចការផ្លាស់ទីទៅស្នូល BIG និង PRIME កាន់តែងាយស្រួល។ កែលម្អការឆ្លើយតប និងកាត់បន្ថយការរអាក់រអួលតិចតួច ប៉ុន្តែបង្កើនការអស់ថ្ម ជាពិសេសពីកម្មវិធីផ្ទៃខាងក្រោយ។\n\n<b>ការព្រមាន៖</b> ការផ្លាស់ទីសកម្មខ្លាំងអាចបង្កើនការអស់ថ្មនៅផ្ទៃខាងក្រោយគួរឱ្យកត់សម្គាល់។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">ល្បឿនបង្កើន CPU</string>
+    <string name="cpu_ramp_speed_summary">ល្បឿនដែល CPU ឆ្លើយតបទៅនឹងការកើនឡើងបន្ទុកភ្លាមៗ</string>
+    <string name="cpu_ramp_speed_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="cpu_ramp_speed_battery">ថ្ម</string>
+    <string name="cpu_ramp_speed_default">លំនាំដើម (ណែនាំ)</string>
+    <string name="cpu_ramp_speed_responsive">ឆ្លើយតបរហ័ស</string>
+    <string name="cpu_ramp_speed_footer"><b>ថ្ម</b> — គោលដៅល្បឿនខ្ពស់ទាបជាង។ CPU បង្កើនល្បឿនយឺតជាងមុន និងសន្សំថាមពល។ អាចមានអារម្មណ៍យឺតបន្តិចក្នុងអំឡុងពេលបន្ទុកខ្លីៗដូចជាការបើកកម្មវិធី។\n\n<b>លំនាំដើម</b> — ការកំណត់ល្បឿនខ្ពស់មានតុល្យភាព។ ដំណើរការល្អសម្រាប់ការប្រើប្រាស់ទូទៅ។\n\n<b>ឆ្លើយតបរហ័ស</b> — គោលដៅល្បឿនខ្ពស់ខ្ពស់ជាង និងអត្រាបន្ថយយឺតជាង។ CPU បង្កើនល្បឿនលឿនជាង និងរក្សាកម្រិតខ្ពស់យូរជាងបន្ទាប់ពីការកើនឡើងបន្ទុក។ កាត់បន្ថយការរអាក់រអួលក្នុងអំឡុងពេលអន្តរកម្មរហ័ស និងការលេងហ្គេម ដោយប្រើប្រាស់ថាមពលច្រើនជាងបន្តិច។\n\nមានប្រសិទ្ធភាពតែនៅពេលកម្មវិធីគ្រប់គ្រង CPU ត្រូវបានកំណត់ទៅ ឆ្លាតវៃ (schedutil) ប៉ុណ្ណោះ។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ការជំរុញពេលប៉ះ</string>
+    <string name="touch_boost_summary">បង្កើនល្បឿន CPU មួយភ្លែតនៅពេលប៉ះអេក្រង់</string>
+    <string name="touch_boost_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="touch_boost_footer">នៅពេលបើកដំណើរការ CPU នឹងបង្កើនទៅប្រេកង់ខ្ពស់ជាងមួយភ្លែតរាល់ពេលដែលអេក្រង់ត្រូវបានប៉ះ។ វាធ្វើឱ្យការចុច ការអូស និងការរមូរមានអារម្មណ៍រហ័សជាងមុន ដោយធានាថា CPU រួចរាល់ដើម្បីដោះស្រាយការបញ្ចូលភ្លាមៗ។\n\nការជំរុញមានរយៈពេលតាមការកំណត់នៅក្នុង រយៈពេលជំរុញ បន្ទាប់មក CPU នឹងត្រឡប់ទៅការកែតម្រូវធម្មតាវិញ។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ផ្តល់អាទិភាពដល់ស្នូលធំពេលប៉ះ</string>
+    <string name="big_cores_touch_summary">ប្តូរកិច្ចការទៅស្នូលធំជាងក្នុងអំឡុងពេលប៉ះ</string>
+    <string name="big_cores_touch_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="big_cores_touch_footer">នៅពេលបើកដំណើរការ កម្មវិធីកំណត់កាលវិភាគក៏ផ្លាស់ទីកិច្ចការដែលកំពុងដំណើរការទៅកាន់ស្នូល BIG និង PRIME CPU ក្នុងអំឡុងពេលប៉ះ បន្ថែមលើការជំរុញប្រេកង់ណាមួយ។\n\nដំណើរការល្អបំផុតនៅពេលផ្សំជាមួយការជំរុញពេលប៉ះ។ កែលម្អការឆ្លើយតបការប៉ះនៅក្នុងកម្មវិធីដែលមានកិច្ចការតម្រង់ជួរនៅពេលអ្នកធ្វើអន្តរកម្មជាមួយអេក្រង់។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">រយៈពេលជំរុញ</string>
+    <string name="boost_duration_summary">រយៈពេលដែល CPU រក្សាការជំរុញបន្ទាប់ពីការប៉ះ</string>
+    <string name="boost_duration_not_supported">មិនត្រូវបានគាំទ្រដោយខឺណែលបច្ចុប្បន្នទេ</string>
+    <string name="boost_duration_short">ខ្លី — 40ms</string>
+    <string name="boost_duration_normal">ធម្មតា — 80ms</string>
+    <string name="boost_duration_default">លំនាំដើម — 120ms (ណែនាំ)</string>
+    <string name="boost_duration_long">វែង — 200ms</string>
+    <string name="boost_duration_footer">គ្រប់គ្រងចំនួនមិល្លីវិនាទីដែល CPU រក្សានៅប្រេកង់ជំរុញបន្ទាប់ពីការប៉ះ។\n\n<b>ខ្លី (40ms)</b> — ការជំរុញតិចតួចបំផុត។ សន្សំសំចៃថ្ម ប៉ុន្តែអាចមិនគ្របដណ្តប់វដ្តឆ្លើយតបពេញលេញសម្រាប់កម្មវិធីធ្ងន់ៗទេ។\n\n<b>ធម្មតា (80ms)</b> — ជម្រើសស្រាលជាងដែលនៅតែគ្របដណ្តប់អន្តរកម្ម UI ភាគច្រើន។\n\n<b>លំនាំដើម (120ms)</b> — លំនាំដើមរបស់ខឺណែល។ គ្របដណ្តប់វដ្តឆ្លើយតប UI ពេញលេញសម្រាប់កម្មវិធីភាគច្រើន។\n\n<b>វែង (200ms)</b> — ការជំរុញពន្យារពេល។ មានប្រយោជន៍សម្រាប់កម្មវិធីដែលមានការបង្ហាញហ្វ្រេមយឺត ប៉ុន្តែបង្កើនការអស់ថ្មគួរឱ្យកត់សម្គាល់ជាមួយនឹងការប៉ះញឹកញាប់។\n\nការកំណត់នេះមានប្រសិទ្ធភាពតែនៅពេលបើកការជំរុញពេលប៉ះប៉ុណ្ណោះ។\n\nអនុវត្តឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីចាប់ផ្តើមឡើងវិញ។</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">កំណត់ទៅលំនាំដើមវិញ</string>
+    <string name="reset_all_summary">ស្តារការកំណត់ដំណើរការ និងការប៉ះទាំងអស់ទៅតម្លៃលំនាំដើមវិញ</string>
+    <string name="reset_all_dialog_title">កំណត់ការកំណត់ទាំងអស់ឡើងវិញឬ?</string>
+    <string name="reset_all_dialog_message">ការកំណត់ដំណើរការ និងការប៉ះ និងការបញ្ចូលទាំងអស់នឹងត្រូវបានស្តារទៅលំនាំដើមវិញ។ ការកំណត់គ្រឿងបន្ថែម អេក្រង់ និងថ្មមិនត្រូវបានប៉ះពាល់ទេ។</string>
+    <string name="reset_all_confirm">កំណត់ឡើងវិញ</string>
+    <string name="reset_all_done">បានស្តារការកំណត់ទៅលំនាំដើមវិញ</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">មើលជាមុន</string>
+    <string name="image_preview_next_page_content_description">បន្ទាប់</string>
+    <string name="image_preview_previous_page_content_description">មុន</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">តម្លៃ៖ %s</string>
+    <string name="custom_seekbar_default_value">តាមលំនាំដើម</string>
+    <string name="custom_seekbar_default_value_to_set">តម្លៃលំនាំដើម៖ %s\nចុចឱ្យជាប់ដើម្បីកំណត់</string>
+    <string name="custom_seekbar_default_value_is_set">តម្លៃលំនាំដើមត្រូវបានកំណត់</string>
+
 </resources>

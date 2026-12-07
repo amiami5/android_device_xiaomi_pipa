@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Olovka se ne puni</string>
     <string name="pen_charge_not_charging_text">Olovka je pričvršćena, ali se ne puni. Pokušajte prilagoditi njen položaj.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Postavke specifične za uređaj</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Dodaci</string>
+    <string name="pipa_category_display">Ekran</string>
+    <string name="pipa_category_performance">Performanse</string>
+    <string name="pipa_category_touch">Dodir i unos</string>
+    <string name="pipa_category_battery">Baterija</string>
+    <string name="pipa_category_reset">Resetovanje</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Zaobilazno punjenje</string>
+    <string name="bypass_charging_summary">Obustavi punjenje baterije za rad direktno s punjača</string>
+    <string name="bypass_charging_status_on">Status: Aktivan &#8212; Ulaz baterije je obustavljen</string>
+    <string name="bypass_charging_status_off">Status: Neaktivan &#8212; Normalno punjenje</string>
+    <string name="bypass_charging_not_supported">Zaobilazno punjenje nije podržano od strane trenutnog kernela</string>
+    <string name="bypass_charging_footer">Kada je omogućeno, napajanje teče direktno s punjača na uređaj, zaobilazeći bateriju. Baterija se neće puniti dok je ovo aktivno.\n\nOva opcija se automatski resetuje pri ponovnom pokretanju.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Brzina osvježavanja po aplikaciji</string>
+    <string name="refresh_summary">Postavite maksimalnu brzinu osvježavanja za određenu aplikaciju</string>
+    <string name="refresh_default">Zadano</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Zasićenost ekrana</string>
+    <string name="saturation_summary">Kontrolišite nivo zasićenosti ekrana</string>
+    <string name="saturation_footer_summary">Promjena režima boja u postavkama ekrana nadjačat će nivo zasićenosti, što zahtijeva ponovnu primjenu.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Prioritet aplikacije u prvom planu</string>
+    <string name="app_priority_summary">Pojačaj CPU raspoređivanje za aktivnu aplikaciju</string>
+    <string name="app_priority_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="app_priority_high_warning_inline">može povećati stopu zatvaranja pozadinskih aplikacija</string>
+    <string name="app_priority_footer">Povećava prioritet CPU raspoređivanja aplikacije koja je trenutno na ekranu, a na višim nivoima i skupa aplikacija u prvom planu.\n\n<b>Isključeno</b> — bez pojačanja (sistemski zadano).\n<b>Nisko</b> — blago pojačanje samo za gornju aplikaciju.\n<b>Srednje</b> — umjereno pojačanje za gornju aplikaciju i aplikacije u prvom planu.\n<b>Visoko</b> — snažno pojačanje. Na ovom nivou kernel može ranije osloboditi memoriju iz pozadinskih aplikacija, što može uzrokovati njihovo ponovno učitavanje kada se vratite na njih.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU regulator</string>
+    <string name="cpu_governor_summary">Kontroliše kako CPU skalira svoju frekvenciju</string>
+    <string name="cpu_governor_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="cpu_governor_schedutil">Pametni — schedutil (Preporučeno)</string>
+    <string name="cpu_governor_performance">Performanse — uvijek maksimalna frekvencija</string>
+    <string name="cpu_governor_powersave">Ušteda energije — uvijek minimalna frekvencija</string>
+    <string name="cpu_governor_footer"><b>Pametni (schedutil)</b> — Skalira CPU frekvenciju na osnovu stvarnog opterećenja raspoređivača. Najbolji balans performansi i baterije za svakodnevnu upotrebu.\n\n<b>Performanse</b> — Zaključava sva CPU jezgra na maksimalnu frekvenciju u svakom trenutku. Najdosljednije performanse, ali brže troši bateriju i više zagrijava uređaj. Preporučeno za duže igranje.\n\n<b>Ušteda energije</b> — Zaključava sva jezgra na minimalnu frekvenciju. Značajno smanjuje potrošnju baterije, ali čini uređaj sporijim. Korisno samo za vrlo lagane zadatke.\n\nNapomena: Sistem može privremeno nadjačati regulator tokom pokretanja aplikacija ili događaja dodira. Ovo je normalno.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Ograničenje CPU frekvencije</string>
+    <string name="cpu_freq_cap_summary">Ograničite maksimalnu brzinu glavnog CPU jezgra</string>
+    <string name="cpu_freq_cap_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="cpu_freq_cap_none">Bez ograničenja (Zadano)</string>
+    <string name="cpu_freq_cap_high">Visoko — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Srednje — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Nisko — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Ograničava maksimalnu brzinu takta PRIME CPU jezgra (cpu7). Ograničeno je samo glavno jezgro — LITTLE i BIG jezgra ostaju nepromijenjena.\n\nKorisno za smanjenje temperature uređaja i potrošnje baterije tokom dugih sesija igranja ili gledanja videa kada vršne performanse nisu potrebne.\n\n<b>Upozorenje:</b> Postavljanje preniske vrijednosti uzrokovat će primjetan pad performansi u zahtjevnim aplikacijama i igrama. Ako uređaj djeluje sporo, povećajte ograničenje ili ga potpuno uklonite.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU regulator</string>
+    <string name="gpu_governor_summary">Kontroliše kako Adreno GPU skalira svoju frekvenciju</string>
+    <string name="gpu_governor_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="gpu_governor_adreno_tz">Pametni — msm-adreno-tz (Preporučeno)</string>
+    <string name="gpu_governor_performance">Performanse — uvijek maksimalna frekvencija</string>
+    <string name="gpu_governor_powersave">Ušteda energije — uvijek minimalna frekvencija</string>
+    <string name="gpu_governor_simple_ondemand">Na zahtjev — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Pametni (msm-adreno-tz)</b> — Qualcommov termalno svjesni GPU regulator. Inteligentno skalira GPU frekvenciju na osnovu opterećenja i temperature. Najbolje za svakodnevnu upotrebu i igranje.\n\n<b>Performanse</b> — Zaključava GPU na maksimalnu frekvenciju (670 MHz) u svakom trenutku. Pruža najdosljedniji broj sličica u sekundi, ali povećava zagrijavanje i potrošnju baterije. Najbolje za zahtjevne igre gdje su stabilne GPU performanse važnije od temperature.\n\n<b>Ušteda energije</b> — Zaključava GPU na minimalnu frekvenciju (305 MHz). Drastično smanjuje potrošnju baterije, ali čini sve GPU-zahtjevne zadatke sporima. Pogodno samo za jednostavne 2D zadatke.\n\n<b>Na zahtjev</b> — Generički regulator skaliranja frekvencije. Brzo podiže GPU frekvenciju pri opterećenju, ali bez termalne svjesnosti koju ima msm-adreno-tz.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Ograničenje GPU frekvencije</string>
+    <string name="gpu_freq_cap_summary">Ograničite maksimalnu brzinu takta Adreno GPU-a</string>
+    <string name="gpu_freq_cap_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="gpu_freq_cap_none">Bez ograničenja — 670 MHz (Zadano)</string>
+    <string name="gpu_freq_cap_high">Visoko — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Srednje — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Uravnoteženo — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Nisko — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimalno — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Ograničava maksimalnu brzinu takta Adreno GPU-a. Korisno za smanjenje zagrijavanja i stabilizaciju broja sličica u sekundi tokom dugih sesija igranja — ograničen GPU koji stabilno radi na nižoj frekvenciji često djeluje glađe od onog koji nepredvidivo obara takt pod termalnim opterećenjem.\n\n<b>Savjet za igranje:</b> Isprobajte 490 MHz ili 525 MHz za dobar balans stabilnog broja sličica i podnošljivih temperatura.\n\n<b>Upozorenje:</b> Postavljanje preniske vrijednosti uzrokovat će vidljiv pad broja sličica i zastajkivanje u GPU-zahtjevnim igrama i aplikacijama. Ako grafika djeluje sporo ili isprekidano, povećajte ograničenje.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Preferiraj velika jezgra</string>
+    <string name="prefer_big_cores_summary">Usmjeri zadatke ka većim CPU jezgrima</string>
+    <string name="prefer_big_cores_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="prefer_big_cores_footer">Kada je omogućeno, raspoređivač kernela aktivno usmjerava zadatke ka većim BIG i PRIME CPU jezgrima umjesto da ih ostavlja na LITTLE jezgrima.\n\nOvo poboljšava dugotrajne performanse i smanjuje šansu da aktivna aplikacija djeluje sporo, ali povećava potrošnju energije jer veća jezgra troše više struje.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Brzina migracije jezgara</string>
+    <string name="core_migration_summary">Kontroliše koliko brzo zadaci prelaze između CPU klastera</string>
+    <string name="core_migration_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="core_migration_conservative">Konzervativno</string>
+    <string name="core_migration_default">Zadano (Preporučeno)</string>
+    <string name="core_migration_aggressive">Agresivno</string>
+    <string name="core_migration_footer"><b>Konzervativno</b> — Zadaci ostaju duže na LITTLE jezgrima. Štedi bateriju, ali može djelovati malo sporije tokom naglih opterećenja.\n\n<b>Zadano</b> — Uravnoteženi pragovi. Dobro za svakodnevnu upotrebu.\n\n<b>Agresivno</b> — Zadaci lakše prelaze na BIG i PRIME jezgra. Poboljšava odziv i smanjuje mikro-zastajkivanja, ali povećava potrošnju baterije, posebno kod pozadinskih aplikacija.\n\n<b>Upozorenje:</b> Agresivna migracija može primjetno povećati potrošnju baterije u pozadini.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Brzina podizanja takta CPU-a</string>
+    <string name="cpu_ramp_speed_summary">Koliko brzo CPU reaguje na iznenadne skokove opterećenja</string>
+    <string name="cpu_ramp_speed_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="cpu_ramp_speed_battery">Baterija</string>
+    <string name="cpu_ramp_speed_default">Zadano (Preporučeno)</string>
+    <string name="cpu_ramp_speed_responsive">Brzi odziv</string>
+    <string name="cpu_ramp_speed_footer"><b>Baterija</b> — Niže ciljne vrijednosti visokih brzina (hispeed). CPU sporije podiže takt i štedi energiju. Može djelovati malo sporije tokom kratkih opterećenja poput otvaranja aplikacija.\n\n<b>Zadano</b> — Uravnotežene hispeed postavke. Dobro funkcioniše za opću upotrebu.\n\n<b>Brzi odziv</b> — Više ciljne vrijednosti visokih brzina i sporije spuštanje takta. CPU brže podiže takt i duže ostaje na višem nivou nakon skoka opterećenja. Smanjuje zastajkivanje tokom brzih interakcija i igranja po cijenu nešto veće potrošnje energije.\n\nIma efekta samo kada je CPU regulator postavljen na Pametni (schedutil).\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Pojačanje pri dodiru</string>
+    <string name="touch_boost_summary">Kratkotrajno pojačaj brzinu CPU-a pri dodiru ekrana</string>
+    <string name="touch_boost_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="touch_boost_footer">Kada je omogućeno, CPU nakratko podiže frekvenciju na viši nivo svaki put kada dodirnete ekran. Ovo čini dodire, prevlačenja i skrolovanje bržim jer osigurava da je CPU odmah spreman za obradu unosa.\n\nPojačanje traje onoliko dugo koliko je postavljeno u Trajanju pojačanja, nakon čega se CPU vraća na normalno skaliranje.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Daj prednost velikim jezgrima pri dodiru</string>
+    <string name="big_cores_touch_summary">Prebaci zadatke na veća jezgra tokom događaja dodira</string>
+    <string name="big_cores_touch_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="big_cores_touch_footer">Kada je omogućeno, raspoređivač također prebacuje aktivne zadatke ka BIG i PRIME CPU jezgrima tokom događaja dodira, pored bilo kakvog pojačanja frekvencije.\n\nNajbolje radi u kombinaciji s Pojačanjem pri dodiru. Poboljšava odziv na dodir u aplikacijama koje imaju zadatke na čekanju u trenutku interakcije s ekranom.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Trajanje pojačanja</string>
+    <string name="boost_duration_summary">Koliko dugo CPU ostaje pojačan nakon dodira</string>
+    <string name="boost_duration_not_supported">Nije podržano od strane trenutnog kernela</string>
+    <string name="boost_duration_short">Kratko — 40ms</string>
+    <string name="boost_duration_normal">Normalno — 80ms</string>
+    <string name="boost_duration_default">Zadano — 120ms (Preporučeno)</string>
+    <string name="boost_duration_long">Dugo — 200ms</string>
+    <string name="boost_duration_footer">Kontroliše koliko milisekundi CPU ostaje na pojačanoj frekvenciji nakon događaja dodira.\n\n<b>Kratko (40ms)</b> — Minimalno pojačanje. Štedi bateriju, ali možda neće pokriti cijeli ciklus odziva kod težih aplikacija.\n\n<b>Normalno (80ms)</b> — Lakša opcija koja i dalje pokriva većinu UI interakcija.\n\n<b>Zadano (120ms)</b> — Zadana vrijednost kernela. Pokriva cijeli ciklus odziva korisničkog interfejsa za većinu aplikacija.\n\n<b>Dugo (200ms)</b> — Produženo pojačanje. Korisno za aplikacije sa sporim iscrtavanjem sličica, ali primjetno povećava potrošnju baterije pri čestom dodirivanju.\n\nOva postavka ima efekta samo kada je Pojačanje pri dodiru omogućeno.\n\nAutomatski se ponovo primjenjuje nakon ponovnog pokretanja.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Vrati na zadane postavke</string>
+    <string name="reset_all_summary">Vrati sve postavke za Performanse i Dodir na njihove zadane vrijednosti</string>
+    <string name="reset_all_dialog_title">Resetovati sve postavke?</string>
+    <string name="reset_all_dialog_message">Sve postavke za Performanse i Dodir i unos bit će vraćene na zadane vrijednosti. Postavke za Dodatke, Ekran i Bateriju ostaju nepromijenjene.</string>
+    <string name="reset_all_confirm">Resetuj</string>
+    <string name="reset_all_done">Postavke su vraćene na zadane vrijednosti</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Pregled</string>
+    <string name="image_preview_next_page_content_description">Sljedeća</string>
+    <string name="image_preview_previous_page_content_description">Prethodna</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Vrijednost: %s</string>
+    <string name="custom_seekbar_default_value">zadano</string>
+    <string name="custom_seekbar_default_value_to_set">Zadana vrijednost: %s\nDugi dodir za postavljanje</string>
+    <string name="custom_seekbar_default_value_is_set">Zadana vrijednost je postavljena</string>
+
 </resources>

@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">I-stylus ayishaji</string>
     <string name="pen_charge_not_charging_text">I-stylus ixhunyiwe kodwa ayishaji. Zama ukulungisa indawo yayo.</string>
 
+    <string name="pipa_controls_title">Izilawuli ze-Pipa</string>
+    <string name="pipa_controls_summary">Izilungiselelo ezikhethekile zedivayisi</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Izesekeli</string>
+    <string name="pipa_category_display">Isibonisi</string>
+    <string name="pipa_category_performance">Ukusebenza</string>
+    <string name="pipa_category_touch">Ukuthinta &amp; Okokufaka</string>
+    <string name="pipa_category_battery">Ibhethri</string>
+    <string name="pipa_category_reset">Setha kabusha</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Ukweqa Ukushaja</string>
+    <string name="bypass_charging_summary">Misa ukufakwa kukagesi ebhethrini ukuze isebenze ngqo ngeshaja</string>
+    <string name="bypass_charging_status_on">Isimo: Iyasebenza &#8212; Ukufakwa kwebhethri kumisiwe</string>
+    <string name="bypass_charging_status_off">Isimo: Ayisebenzi &#8212; Ishaja ngokujwayelekile</string>
+    <string name="bypass_charging_not_supported">Ukushaja okweqa ibhethri akusekelwa yi-kernel yamanje</string>
+    <string name="bypass_charging_footer">Uma kunikwe amandla, amandla kagesi ageleza ngqo esuka eshajeni aye kudivayisi, eqe ibhethri. Ibhethri ngeke lishaje ngenkathi lokhu kusebenza.\n\nLesi sici sisethwa kabusha ngokuzenzakalelayo uma uqalisa kabusha.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Izinga Lokuvuselela Ngohlelo Ngakunye</string>
+    <string name="refresh_summary">Setha izinga eliphezulu lokuvuselela lohlelo lokusebenza oluthile</string>
+    <string name="refresh_default">Okuzenzakalelayo</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Ukugcwala Kwemibala Yesibonisi</string>
+    <string name="saturation_summary">Lawula izinga lokugcwala kwemibala yesibonisi</string>
+    <string name="saturation_footer_summary">Ukushintsha imodi yombala ezilungiselelweni zesibonisi kuzokweqa izinga lokugcwala kwemibala, okudinga ukuthi liphinde lisetshenziswe.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Ukubaluleka Kohlelo Olusebenzayo</string>
+    <string name="app_priority_summary">Thuthukisa ukuhlela kwe-CPU kohlelo lokusebenza olusebenzayo</string>
+    <string name="app_priority_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="app_priority_high_warning_inline">kungakhuphula izinga lokuvalwa kwezinhlelo zokusebenza ezisebenza ngemuva</string>
+    <string name="app_priority_footer">Kukhuphula ukubaluleka kokuhlelwa kwe-CPU kohlelo lokusebenza olusesikrinini njengamanje, kanye nasezingeni eliphezulu, inqwaba yezinhlelo ezisebenza ngaphambili.\n\n<b>Kuvaliwe</b> — akukho ukuthuthukiswa okusetshenzisiwe (okuzenzakalelayo kwesistimu).\n<b>Okuphansi</b> — ukuthuthukiswa okuncane kohlelo oluphezulu kuphela.\n<b>Okuphakathi</b> — ukuthuthukiswa okulingene kukho kokubili uhlelo oluphezulu nezinhlelo ezisebenza ngaphambili.\n<b>Okuphezulu</b> — ukuthuthukiswa okunamandla. Kuleli zinga i-kernel ingase ibuyise inkumbulo ezinhlelweni ezisebenza ngemuva ngokushesha, okungabangela ukuthi izinhlelo ziphinde zilayishe uma ubuyela kuzo.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Umlawuli we-CPU</string>
+    <string name="cpu_governor_summary">Ilawula indlela i-CPU eshintsha ngayo imvamisa yayo</string>
+    <string name="cpu_governor_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="cpu_governor_schedutil">Okuhlakaniphile — schedutil (Kunconyiwe)</string>
+    <string name="cpu_governor_performance">Ukusebenza — imvamisa ephezulu njalo</string>
+    <string name="cpu_governor_powersave">Ukonga Amandla — imvamisa ephansi njalo</string>
+    <string name="cpu_governor_footer"><b>Okuhlakaniphile (schedutil)</b> — Ishintsha imvamisa ye-CPU ngokusekelwe kumthwalo wangempela wohlelo lokuhlela. Ukulinganisela okuhle kakhulu kokusebenza nebhethri ekusetshenzisweni kwansuku zonke.\n\n<b>Ukusebenza</b> — Ikhiya wonke ama-core e-CPU kumvamisa ephezulu ngaso sonke isikhathi. Ukusebenza okungaguquguquki kakhulu kodwa kuqeda ibhethri ngokushesha futhi kwenza idivayisi ishise kakhulu. Kunconyelwa ukudlala imidlalo isikhathi eside.\n\n<b>Ukonga Amandla</b> — Ikhiya wonke ama-core kumvamisa ephansi. Kunciphisa kakhulu ukuphela kwebhethri kodwa kwenza idivayisi izwakale inensa. Kusiza kuphela emisebenzini elula kakhulu.\n\nQaphela: Umlawuli angase eqiwe okwesikhashana yisistimu ngesikhathi kuvulwa izinhlelo zokusebenza noma izenzakalo zokuthinta. Lokhu kuvamile.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Umkhawulo Wemvamisa ye-CPU</string>
+    <string name="cpu_freq_cap_summary">Nciphisa isivinini esiphezulu se-core eyinhloko ye-CPU</string>
+    <string name="cpu_freq_cap_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="cpu_freq_cap_none">Akukho Mkhawulo (Okuzenzakalelayo)</string>
+    <string name="cpu_freq_cap_high">Okuphezulu — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Okuphakathi — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Okuphansi — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Ikhawulela isivinini esiphezulu sewashi le-PRIME CPU core (cpu7). I-core ephezulu kuphela enomkhawulo — ama-core e-LITTLE ne-BIG awathinteki.\n\nIwusizo ekunciphiseni izinga lokushisa ledivayisi nokuphela kwebhethri ngesikhathi sokudlala imidlalo noma ukubuka amavidiyo isikhathi eside lapho ukusebenza okusezingeni eliphezulu kungadingeki khona.\n\n<b>Isixwayiso:</b> Ukubeka lokhu kube phansi kakhulu kuzodala ukwehla okubonakalayo kokusebenza ezinhlelweni nasemidlalweni edinga amandla amakhulu. Uma idivayisi izwakala inensa, khuphula umkhawulo noma uwususe ngokuphelele.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Umlawuli we-GPU</string>
+    <string name="gpu_governor_summary">Ilawula indlela i-Adreno GPU eshintsha ngayo imvamisa yayo</string>
+    <string name="gpu_governor_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="gpu_governor_adreno_tz">Okuhlakaniphile — msm-adreno-tz (Kunconyiwe)</string>
+    <string name="gpu_governor_performance">Ukusebenza — imvamisa ephezulu njalo</string>
+    <string name="gpu_governor_powersave">Ukonga Amandla — imvamisa ephansi njalo</string>
+    <string name="gpu_governor_simple_ondemand">Ngokufunwa — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Okuhlakaniphile (msm-adreno-tz)</b> — Umlawuli we-GPU oqaphela ukushisa we-Qualcomm. Ushintsha imvamisa ye-GPU ngokuhlakanipha ngokusekelwe kumthwalo nezinga lokushisa. Okuhle kakhulu ekusetshenzisweni kwansuku zonke nasemidlalweni.\n\n<b>Ukusebenza</b> — Ikhiya i-GPU kumvamisa ephezulu (670 MHz) ngaso sonke isikhathi. Iletha izilinganiso zohlaka ezingaguquguquki kakhulu kodwa yandisa ukushisa nokuphela kwebhethri. Okuhle kakhulu emidlalweni edinga amandla lapho ukusebenza kwe-GPU okuzinzile kubaluleke kakhulu kunokushisa.\n\n<b>Ukonga Amandla</b> — Ikhiya i-GPU kumvamisa ephansi (305 MHz). Kunciphisa kakhulu ukuphela kwebhethri kodwa kwenza noma yimiphi imisebenzi enzima ye-GPU izwakale inensa. Kufaneleka kuphela emisebenzini elula ye-2D.\n\n<b>Ngokufunwa</b> — Umlawuli ojwayelekile wokushintsha imvamisa. Ukhuphula imvamisa ye-GPU ngokushesha lapho kunomthwalo kodwa ngaphandle kokuqaphela ukushisa kwe-msm-adreno-tz.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Umkhawulo Wemvamisa ye-GPU</string>
+    <string name="gpu_freq_cap_summary">Khawulela isivinini esiphezulu sewashi le-Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="gpu_freq_cap_none">Akukho Mkhawulo — 670 MHz (Okuzenzakalelayo)</string>
+    <string name="gpu_freq_cap_high">Okuphezulu — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Okuphakathi — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Okulinganiselwe — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Okuphansi — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Okuphansi kakhulu — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Ikhawulela isivinini esiphezulu sewashi le-Adreno GPU. Iwusizo ekunciphiseni ukushisa nasekuzinziseni izilinganiso zohlaka ngesikhathi sokudlala imidlalo isikhathi eside — i-GPU enomkhawulo esebenza ngokuzinzile kumvamisa ephansi ivamise ukuzwakala ishelela kangcono kunaleyo enciphisa isivinini ngokungabikezeleki ngaphansi kwengcindezi yokushisa.\n\n<b>Ithiphu yokudlala imidlalo:</b> Zama u-490 MHz noma u-525 MHz ukuze uthole ukulinganisela okuhle kwezilinganiso zohlaka ezizinzile namazinga okushisa alawulekayo.\n\n<b>Isixwayiso:</b> Ukubeka lokhu kube phansi kakhulu kuzodala ukwehla kohlaka okubonakalayo nokunensa emidlalweni nasezinhlelweni ezisebenzisa kakhulu i-GPU. Uma ihluzo zizwakala zinensa noma zingasheshi kahle, khuphula umkhawulo.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Khetha Ama-Big Core</string>
+    <string name="prefer_big_cores_summary">Phushela imisebenzi kuma-core e-CPU amakhulu</string>
+    <string name="prefer_big_cores_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="prefer_big_cores_footer">Uma kunikwe amandla, umhleli we-kernel uphushela imisebenzi ngokusebenzayo kuma-core e-CPU amakhulu e-BIG ne-PRIME esikhundleni sokuyivumela ukuthi isebenze kuma-core e-LITTLE.\n\nLokhu kuthuthukisa ukusebenza okuqhubekayo futhi kunciphisa amathuba okuthi uhlelo olusebenzayo luzwakale lunensa, kodwa kwandisa ukusetshenziswa kwamandla ngoba ama-core amakhulu adla amandla amaningi.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Isivinini Sokuthutha Kwe-Core</string>
+    <string name="core_migration_summary">Ilawula ukuthi imisebenzi ihamba ngokushesha kangakanani phakathi kwamaqoqo e-CPU</string>
+    <string name="core_migration_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="core_migration_conservative">Okulondolozayo</string>
+    <string name="core_migration_default">Okuzenzakalelayo (Kunconyiwe)</string>
+    <string name="core_migration_aggressive">Okunolaka</string>
+    <string name="core_migration_footer"><b>Okulondolozayo</b> — Imisebenzi ihlala kuma-core e-LITTLE isikhathi eside. Kulondoloza ibhethri kodwa kungase kuzwakale kunensa kancane ngesikhathi sokusebenza okusheshayo.\n\n<b>Okuzenzakalelayo</b> — Imingcele elinganiselwe. Kuhle ekusetshenzisweni kwansuku zonke.\n\n<b>Okunolaka</b> — Imisebenzi idlulela kuma-core e-BIG ne-PRIME kalula kakhulu. Kuthuthukisa ukusabela futhi kunciphisa ukubambeka okuncane kodwa kwandisa ukuphela kwebhethri, ikakhulukazi okuvela ezinhlelweni ezisebenza ngemuva.\n\n<b>Isixwayiso:</b> Ukuthutha okunolaka kungakhuphula ngokusobala ukuphela kwebhethri okungemuva.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Isivinini Sokukhuphuka kwe-CPU</string>
+    <string name="cpu_ramp_speed_summary">Ukuthi i-CPU isabela ngokushesha kangakanani ekukhuphukeni okungazelelwe komthwalo</string>
+    <string name="cpu_ramp_speed_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="cpu_ramp_speed_battery">Ibhethri</string>
+    <string name="cpu_ramp_speed_default">Okuzenzakalelayo (Kunconyiwe)</string>
+    <string name="cpu_ramp_speed_responsive">Okusabela ngokushesha</string>
+    <string name="cpu_ramp_speed_footer"><b>Ibhethri</b> — Okuhlosiwe kwe-hispeed okuphansi. I-CPU ikhuphuka kancane futhi ilondoloza amandla. Kungase kuzwakale kunensa kancane ngesikhathi sokusebenza okufushane njengokuvula izinhlelo zokusebenza.\n\n<b>Okuzenzakalelayo</b> — Izilungiselelo ze-hispeed ezilinganiselwe. Kusebenza kahle ekusetshenzisweni okuvamile.\n\n<b>Okusabela ngokushesha</b> — Okuhlosiwe kwe-hispeed okuphezulu nezinga lokwehla elincane. I-CPU ikhuphuka ngokushesha futhi ihlala iphakeme isikhathi eside ngemva kokukhuphuka komthwalo. Kunciphisa ukubambeka ngesikhathi sokuxhumana okusheshayo nokudlala imidlalo ngokusebenzisa amandla amaningana kancane.\n\nKusebenza kuphela lapho Umlawuli we-CPU esethwe ku-Okuhlakaniphile (schedutil).\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Ukuthuthukisa Kokuthinta</string>
+    <string name="touch_boost_summary">Khuphula kafushane isivinini se-CPU lapho isikrini sithintwa</string>
+    <string name="touch_boost_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="touch_boost_footer">Uma kunikwe amandla, i-CPU ikhuphukela kafushane kumvamisa ephezulu njalo lapho isikrini sithintwa. Lokhu kwenza ukuthepha, ukuswayipha nokuskrola kuzwakale kushesha ngokuqinisekisa ukuthi i-CPU ikulungele ukubhekana nokufakwa ngokushesha.\n\nUkuthuthukisa kuthatha ubude besikhathi obusethwe ku-Ubude Besikhathi Bokuthuthukisa, bese i-CPU ibuyela ekushintsheni okuvamile.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Beka Phambili Ama-Big Core Ekuthinteni</string>
+    <string name="big_cores_touch_summary">Shintshela imisebenzi kuma-core amakhulu ngesikhathi sezenzakalo zokuthinta</string>
+    <string name="big_cores_touch_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="big_cores_touch_footer">Uma kunikwe amandla, umhleli uphinde athuthele imisebenzi esebenzayo kuma-core e-CPU e-BIG ne-PRIME ngesikhathi sezenzakalo zokuthinta, ngaphezu kwanoma yikuphi ukukhuphuka kwemvamisa.\n\nKusebenza kahle kakhulu uma kuhlanganiswe ne-Ukuthuthukisa Kokuthinta. Kuthuthukisa ukusabela kokuthinta ezinhlelweni ezinomsebenzi ohlaliwe ngomzuzu oxhumana ngawo nesikrini.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Ubude Besikhathi Bokuthuthukisa</string>
+    <string name="boost_duration_summary">Ukuthi i-CPU ihlala ithuthukisiwe isikhathi esingakanani ngemva kokuthintwa</string>
+    <string name="boost_duration_not_supported">Akusekelwa yi-kernel yamanje</string>
+    <string name="boost_duration_short">Okufushane — 40ms</string>
+    <string name="boost_duration_normal">Okuvamile — 80ms</string>
+    <string name="boost_duration_default">Okuzenzakalelayo — 120ms (Kunconyiwe)</string>
+    <string name="boost_duration_long">Okude — 200ms</string>
+    <string name="boost_duration_footer">Ilawula ukuthi mangaki ama-millisecond i-CPU ehlala kumvamisa ethuthukisiwe ngemva kwesenzakalo sokuthinta.\n\n<b>Okufushane (40ms)</b> — Ukuthuthukiswa okuncane kakhulu. Kulondoloza ibhethri kodwa kungase kungahlanganisi umjikelezo ogcwele wokusabela wezinhlelo ezinzima.\n\n<b>Okuvamile (80ms)</b> — Inketho elula esahlanganisa iningi lokuxhumana kwe-UI.\n\n<b>Okuzenzakalelayo (120ms)</b> — Okuzenzakalelayo kwe-kernel. Kuhlanganisa umjikelezo ogcwele wokusabela we-UI wezinhlelo eziningi.\n\n<b>Okude (200ms)</b> — Ukuthuthukiswa okunwetshiwe. Kuwusizo ezinhlelweni ezinenikezelo lohlaka oluhamba kancane, kodwa kwandisa ngokusobala ukuphela kwebhethri ngokuthinta okuningi.\n\nLesi silungiselelo sisebenza kuphela lapho Ukuthuthukisa Kokuthinta kunikwe amandla.\n\nKuphinde kusetshenziswe ngokuzenzakalelayo ngemva kokuqalisa kabusha.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Setha kabusha kokuzenzakalelayo</string>
+    <string name="reset_all_summary">Buyisela zonke izilungiselelo Zokusebenza Nokuthinta kumanani azo azenzakalelayo</string>
+    <string name="reset_all_dialog_title">Setha kabusha zonke izilungiselelo?</string>
+    <string name="reset_all_dialog_message">Zonke izilungiselelo Zokusebenza kanye Nezokuthinta &amp; Okokufaka zizobuyiselwa kokuzenzakalelayo. Izilungiselelo Zezesekeli, Isibonisi kanye Nebhethri azithinteki.</string>
+    <string name="reset_all_confirm">Setha kabusha</string>
+    <string name="reset_all_done">Izilungiselelo zibuyiselwe kokuzenzakalelayo</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Ukubuka kuqala</string>
+    <string name="image_preview_next_page_content_description">Okulandelayo</string>
+    <string name="image_preview_previous_page_content_description">Okwangaphambilini</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Inani: %s</string>
+    <string name="custom_seekbar_default_value">ngokuzenzakalelayo</string>
+    <string name="custom_seekbar_default_value_to_set">Inani elizenzakalelayo: %s\nThepha isikhathi eside ukuze usethe</string>
+    <string name="custom_seekbar_default_value_is_set">Inani elizenzakalelayo lisethiwe</string>
+
 </resources>

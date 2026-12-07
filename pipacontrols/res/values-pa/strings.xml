@@ -74,5 +74,150 @@
     <string name="pen_charge_in_progress">ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="pen_charge_not_charging_title">ਸਟਾਈਲਸ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ</string>
     <string name="pen_charge_not_charging_text">ਸਟਾਈਲਸ ਜੁੜਿਆ ਹੋਇਆ ਹੈ ਪਰ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ। ਇਸਦੀ ਸਥਿਤੀ ਨੂੰ ਠੀਕ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="pipa_controls_title">Pipa ਕੰਟਰੋਲ</string>
+    <string name="pipa_controls_summary">ਡਿਵਾਈਸ-ਵਿਸ਼ੇਸ਼ ਸੈਟਿੰਗਾਂ</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">ਐਕਸੈਸਰੀਜ਼</string>
+    <string name="pipa_category_display">ਡਿਸਪਲੇਅ</string>
+    <string name="pipa_category_performance">ਪ੍ਰਦਰਸ਼ਨ</string>
+    <string name="pipa_category_touch">ਟੱਚ ਅਤੇ ਇਨਪੁੱਟ</string>
+    <string name="pipa_category_battery">ਬੈਟਰੀ</string>
+    <string name="pipa_category_reset">ਰੀਸੈੱਟ</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ</string>
+    <string name="bypass_charging_summary">ਸਿੱਧਾ ਚਾਰਜਰ ਤੋਂ ਚਲਾਉਣ ਲਈ ਬੈਟਰੀ ਇਨਪੁੱਟ ਨੂੰ ਰੋਕੋ</string>
+    <string name="bypass_charging_status_on">ਸਥਿਤੀ: ਕਿਰਿਆਸ਼ੀਲ &#8212; ਬੈਟਰੀ ਇਨਪੁੱਟ ਰੁਕਿਆ ਹੋਇਆ ਹੈ</string>
+    <string name="bypass_charging_status_off">ਸਥਿਤੀ: ਅਕਿਰਿਆਸ਼ੀਲ &#8212; ਆਮ ਵਾਂਗ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="bypass_charging_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="bypass_charging_footer">ਜਦੋਂ ਸਮਰੱਥ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਬੈਟਰੀ ਨੂੰ ਬਾਈਪਾਸ ਕਰਦੇ ਹੋਏ ਪਾਵਰ ਸਿੱਧੀ ਚਾਰਜਰ ਤੋਂ ਡਿਵਾਈਸ ਵਿੱਚ ਜਾਂਦੀ ਹੈ। ਇਸਦੇ ਕਿਰਿਆਸ਼ੀਲ ਹੋਣ ਦੌਰਾਨ ਬੈਟਰੀ ਚਾਰਜ ਨਹੀਂ ਹੋਵੇਗੀ।\n\nਰੀਬੂਟ ਕਰਨ \'ਤੇ ਇਹ ਵਿਸ਼ੇਸ਼ਤਾ ਆਪਣੇ ਆਪ ਰੀਸੈੱਟ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">ਪ੍ਰਤੀ-ਐਪ ਤਾਜ਼ਾ ਦਰ</string>
+    <string name="refresh_summary">ਕਿਸੇ ਖਾਸ ਐਪਲੀਕੇਸ਼ਨ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਤਾਜ਼ਾ ਦਰ ਸੈੱਟ ਕਰੋ</string>
+    <string name="refresh_default">ਡਿਫੌਲਟ</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ਡਿਸਪਲੇਅ ਸੈਚੁਰੇਸ਼ਨ</string>
+    <string name="saturation_summary">ਡਿਸਪਲੇਅ ਦੇ ਸੈਚੁਰੇਸ਼ਨ ਪੱਧਰ ਨੂੰ ਕੰਟਰੋਲ ਕਰੋ</string>
+    <string name="saturation_footer_summary">ਡਿਸਪਲੇਅ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਰੰਗ ਮੋਡ ਬਦਲਣ ਨਾਲ ਸੈਚੁਰੇਸ਼ਨ ਪੱਧਰ ਓਵਰਰਾਈਡ ਹੋ ਜਾਵੇਗਾ, ਜਿਸ ਕਾਰਨ ਇਸਨੂੰ ਦੁਬਾਰਾ ਲਾਗੂ ਕਰਨ ਦੀ ਲੋੜ ਪਵੇਗੀ।</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ਫੋਰਗ੍ਰਾਊਂਡ ਐਪ ਤਰਜੀਹ</string>
+    <string name="app_priority_summary">ਕਿਰਿਆਸ਼ੀਲ ਐਪ ਲਈ CPU ਸ਼ਡਿਊਲਿੰਗ ਨੂੰ ਬੂਸਟ ਕਰੋ</string>
+    <string name="app_priority_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="app_priority_high_warning_inline">ਬੈਕਗ੍ਰਾਊਂਡ ਐਪ ਬੰਦ ਹੋਣ ਦੀ ਦਰ ਨੂੰ ਵਧਾ ਸਕਦਾ ਹੈ</string>
+    <string name="app_priority_footer">ਮੌਜੂਦਾ ਸਮੇਂ ਵਿੱਚ ਸਕ੍ਰੀਨ \'ਤੇ ਮੌਜੂਦ ਐਪ ਅਤੇ ਉੱਚ ਪੱਧਰਾਂ \'ਤੇ ਫੋਰਗ੍ਰਾਊਂਡ ਐਪ ਸਟੈਕ ਦੀ CPU ਸ਼ਡਿਊਲਿੰਗ ਤਰਜੀਹ ਨੂੰ ਵਧਾਉਂਦਾ ਹੈ।\n\n<b>ਬੰਦ</b> — ਕੋਈ ਬੂਸਟ ਲਾਗੂ ਨਹੀਂ (ਸਿਸਟਮ ਡਿਫੌਲਟ)।\n<b>ਘੱਟ</b> — ਸਿਰਫ਼ ਸਿਖਰਲੀ ਐਪ ਲਈ ਹਲਕਾ ਬੂਸਟ।\n<b>ਦਰਮਿਆਨਾ</b> — ਸਿਖਰਲੀ ਐਪ ਅਤੇ ਫੋਰਗ੍ਰਾਊਂਡ ਐਪਸ ਦੋਵਾਂ ਲਈ ਦਰਮਿਆਨਾ ਬੂਸਟ।\n<b>ਉੱਚ</b> — ਮਜ਼ਬੂਤ ਬੂਸਟ। ਇਸ ਪੱਧਰ \'ਤੇ ਕਰਨਲ ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਸ ਤੋਂ ਮੈਮੋਰੀ ਜਲਦੀ ਵਾਪਸ ਲੈ ਸਕਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਉਨ੍ਹਾਂ \'ਤੇ ਵਾਪਸ ਜਾਣ ਵੇਲੇ ਐਪਸ ਦੁਬਾਰਾ ਲੋਡ ਹੋ ਸਕਦੀਆਂ ਹਨ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU ਗਵਰਨਰ</string>
+    <string name="cpu_governor_summary">ਕੰਟਰੋਲ ਕਰਦਾ ਹੈ ਕਿ CPU ਆਪਣੀ ਫ੍ਰੀਕੁਐਂਸੀ ਨੂੰ ਕਿਵੇਂ ਸਕੇਲ ਕਰਦਾ ਹੈ</string>
+    <string name="cpu_governor_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="cpu_governor_schedutil">ਸਮਾਰਟ — schedutil (ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ)</string>
+    <string name="cpu_governor_performance">ਪ੍ਰਦਰਸ਼ਨ — ਹਮੇਸ਼ਾ ਵੱਧ ਤੋਂ ਵੱਧ ਫ੍ਰੀਕੁਐਂਸੀ</string>
+    <string name="cpu_governor_powersave">ਪਾਵਰ ਬਚਤ — ਹਮੇਸ਼ਾ ਘੱਟੋ-ਘੱਟ ਫ੍ਰੀਕੁਐਂਸੀ</string>
+    <string name="cpu_governor_footer"><b>ਸਮਾਰਟ (schedutil)</b> — ਅਸਲ ਸ਼ਡਿਊਲਰ ਲੋਡ ਦੇ ਆਧਾਰ \'ਤੇ CPU ਫ੍ਰੀਕੁਐਂਸੀ ਨੂੰ ਸਕੇਲ ਕਰਦਾ ਹੈ। ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਲਈ ਪ੍ਰਦਰਸ਼ਨ ਅਤੇ ਬੈਟਰੀ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਸੰਤੁਲਨ।\n\n<b>ਪ੍ਰਦਰਸ਼ਨ</b> — ਹਰ ਸਮੇਂ ਸਾਰੇ CPU ਕੋਰਾਂ ਨੂੰ ਵੱਧ ਤੋਂ ਵੱਧ ਫ੍ਰੀਕੁਐਂਸੀ \'ਤੇ ਲੌਕ ਕਰਦਾ ਹੈ। ਸਭ ਤੋਂ ਇਕਸਾਰ ਪ੍ਰਦਰਸ਼ਨ ਪਰ ਬੈਟਰੀ ਤੇਜ਼ੀ ਨਾਲ ਖਤਮ ਹੁੰਦੀ ਹੈ ਅਤੇ ਡਿਵਾਈਸ ਜ਼ਿਆਦਾ ਗਰਮ ਹੁੰਦਾ ਹੈ। ਲਗਾਤਾਰ ਗੇਮਿੰਗ ਲਈ ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।\n\n<b>ਪਾਵਰ ਬਚਤ</b> — ਸਾਰੇ ਕੋਰਾਂ ਨੂੰ ਘੱਟੋ-ਘੱਟ ਫ੍ਰੀਕੁਐਂਸੀ \'ਤੇ ਲੌਕ ਕਰਦਾ ਹੈ। ਬੈਟਰੀ ਦੀ ਖਪਤ ਨੂੰ ਕਾਫ਼ੀ ਘਟਾਉਂਦਾ ਹੈ ਪਰ ਡਿਵਾਈਸ ਸੁਸਤ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ। ਸਿਰਫ਼ ਬਹੁਤ ਹੀ ਹਲਕੇ ਕੰਮਾਂ ਲਈ ਉਪਯੋਗੀ।\n\nਨੋਟ: ਐਪ ਲਾਂਚ ਜਾਂ ਟੱਚ ਇਵੈਂਟਾਂ ਦੌਰਾਨ ਸਿਸਟਮ ਦੁਆਰਾ ਗਵਰਨਰ ਨੂੰ ਅਸਥਾਈ ਤੌਰ \'ਤੇ ਓਵਰਰਾਈਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਇਹ ਆਮ ਗੱਲ ਹੈ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU ਫ੍ਰੀਕੁਐਂਸੀ ਸੀਮਾ</string>
+    <string name="cpu_freq_cap_summary">ਮੁੱਖ CPU ਕੋਰ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਤੀ ਨੂੰ ਸੀਮਤ ਕਰੋ</string>
+    <string name="cpu_freq_cap_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="cpu_freq_cap_none">ਕੋਈ ਸੀਮਾ ਨਹੀਂ (ਡਿਫੌਲਟ)</string>
+    <string name="cpu_freq_cap_high">ਉੱਚ — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">ਦਰਮਿਆਨੀ — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">ਘੱਟ — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">PRIME CPU ਕੋਰ (cpu7) ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਕਲਾਕ ਗਤੀ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ। ਸਿਰਫ਼ ਸਿਖਰਲਾ ਕੋਰ ਸੀਮਤ ਹੁੰਦਾ ਹੈ — LITTLE ਅਤੇ BIG ਕੋਰ ਪ੍ਰਭਾਵਿਤ ਨਹੀਂ ਹੁੰਦੇ।\n\nਲੰਬੇ ਗੇਮਿੰਗ ਜਾਂ ਵੀਡੀਓ ਸੈਸ਼ਨਾਂ ਦੌਰਾਨ ਡਿਵਾਈਸ ਦਾ ਤਾਪਮਾਨ ਅਤੇ ਬੈਟਰੀ ਦੀ ਖਪਤ ਘਟਾਉਣ ਲਈ ਉਪਯੋਗੀ ਹੈ ਜਿੱਥੇ ਸਿਖਰ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।\n\n<b>ਚੇਤਾਵਨੀ:</b> ਇਸਨੂੰ ਬਹੁਤ ਘੱਟ ਸੈੱਟ ਕਰਨ ਨਾਲ ਭਾਰੀ ਐਪਸ ਅਤੇ ਗੇਮਾਂ ਵਿੱਚ ਪ੍ਰਦਰਸ਼ਨ ਵਿੱਚ ਸਪੱਸ਼ਟ ਗਿਰਾਵਟ ਆਵੇਗੀ। ਜੇਕਰ ਡਿਵਾਈਸ ਸੁਸਤ ਮਹਿਸੂਸ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸੀਮਾ ਵਧਾਓ ਜਾਂ ਇਸਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਹਟਾ ਦਿਓ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU ਗਵਰਨਰ</string>
+    <string name="gpu_governor_summary">ਕੰਟਰੋਲ ਕਰਦਾ ਹੈ ਕਿ Adreno GPU ਆਪਣੀ ਫ੍ਰੀਕੁਐਂਸੀ ਨੂੰ ਕਿਵੇਂ ਸਕੇਲ ਕਰਦਾ ਹੈ</string>
+    <string name="gpu_governor_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="gpu_governor_adreno_tz">ਸਮਾਰਟ — msm-adreno-tz (ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ)</string>
+    <string name="gpu_governor_performance">ਪ੍ਰਦਰਸ਼ਨ — ਹਮੇਸ਼ਾ ਵੱਧ ਤੋਂ ਵੱਧ ਫ੍ਰੀਕੁਐਂਸੀ</string>
+    <string name="gpu_governor_powersave">ਪਾਵਰ ਬਚਤ — ਹਮੇਸ਼ਾ ਘੱਟੋ-ਘੱਟ ਫ੍ਰੀਕੁਐਂਸੀ</string>
+    <string name="gpu_governor_simple_ondemand">ਲੋੜ ਅਨੁਸਾਰ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>ਸਮਾਰਟ (msm-adreno-tz)</b> — Qualcomm ਦਾ ਥਰਮਲ-ਅਵੇਅਰ GPU ਗਵਰਨਰ। ਲੋਡ ਅਤੇ ਤਾਪਮਾਨ ਦੇ ਆਧਾਰ \'ਤੇ ਸਮਝਦਾਰੀ ਨਾਲ GPU ਫ੍ਰੀਕੁਐਂਸੀ ਨੂੰ ਸਕੇਲ ਕਰਦਾ ਹੈ। ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਅਤੇ ਗੇਮਿੰਗ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ।\n\n<b>ਪ੍ਰਦਰਸ਼ਨ</b> — ਹਰ ਸਮੇਂ GPU ਨੂੰ ਵੱਧ ਤੋਂ ਵੱਧ ਫ੍ਰੀਕੁਐਂਸੀ (670 MHz) \'ਤੇ ਲੌਕ ਕਰਦਾ ਹੈ। ਸਭ ਤੋਂ ਇਕਸਾਰ ਫ੍ਰੇਮ ਰੇਟ ਦਿੰਦਾ ਹੈ ਪਰ ਗਰਮੀ ਅਤੇ ਬੈਟਰੀ ਦੀ ਖਪਤ ਵਧਾਉਂਦਾ ਹੈ। ਭਾਰੀ ਗੇਮਾਂ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਜਿੱਥੇ ਤਾਪਮਾਨ ਨਾਲੋਂ ਸਥਿਰ GPU ਪ੍ਰਦਰਸ਼ਨ ਜ਼ਿਆਦਾ ਮਹੱਤਵਪੂਰਨ ਹੁੰਦਾ ਹੈ।\n\n<b>ਪਾਵਰ ਬਚਤ</b> — GPU ਨੂੰ ਘੱਟੋ-ਘੱਟ ਫ੍ਰੀਕੁਐਂਸੀ (305 MHz) \'ਤੇ ਲੌਕ ਕਰਦਾ ਹੈ। ਬੈਟਰੀ ਦੀ ਖਪਤ ਨੂੰ ਕਾਫ਼ੀ ਘਟਾਉਂਦਾ ਹੈ ਪਰ ਕਿਸੇ ਵੀ GPU-ਭਾਰੀ ਕੰਮ ਨੂੰ ਹੌਲੀ ਮਹਿਸੂਸ ਕਰਾਉਂਦਾ ਹੈ। ਸਿਰਫ਼ ਸਧਾਰਨ 2D ਕੰਮਾਂ ਲਈ ਢੁਕਵਾਂ ਹੈ।\n\n<b>ਲੋੜ ਅਨੁਸਾਰ</b> — ਇੱਕ ਆਮ ਫ੍ਰੀਕੁਐਂਸੀ ਸਕੇਲਿੰਗ ਗਵਰਨਰ। ਲੋਡ ਪੈਣ \'ਤੇ GPU ਫ੍ਰੀਕੁਐਂਸੀ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਵਧਾਉਂਦਾ ਹੈ ਪਰ msm-adreno-tz ਦੀ ਥਰਮਲ ਸਮਝ ਤੋਂ ਬਿਨਾਂ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU ਫ੍ਰੀਕੁਐਂਸੀ ਸੀਮਾ</string>
+    <string name="gpu_freq_cap_summary">Adreno GPU ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਕਲਾਕ ਗਤੀ ਨੂੰ ਸੀਮਤ ਕਰੋ</string>
+    <string name="gpu_freq_cap_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="gpu_freq_cap_none">ਕੋਈ ਸੀਮਾ ਨਹੀਂ — 670 MHz (ਡਿਫੌਲਟ)</string>
+    <string name="gpu_freq_cap_high">ਉੱਚ — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">ਦਰਮਿਆਨੀ — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">ਸੰਤੁਲਿਤ — 490 MHz</string>
+    <string name="gpu_freq_cap_low">ਘੱਟ — 400 MHz</string>
+    <string name="gpu_freq_cap_min">ਘੱਟੋ-ਘੱਟ — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Adreno GPU ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਕਲਾਕ ਗਤੀ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ। ਲੰਬੇ ਗੇਮਿੰਗ ਸੈਸ਼ਨਾਂ ਦੌਰਾਨ ਗਰਮੀ ਘਟਾਉਣ ਅਤੇ ਫ੍ਰੇਮ ਰੇਟ ਨੂੰ ਸਥਿਰ ਕਰਨ ਲਈ ਉਪਯੋਗੀ — ਘੱਟ ਫ੍ਰੀਕੁਐਂਸੀ \'ਤੇ ਲਗਾਤਾਰ ਚੱਲਣ ਵਾਲਾ ਸੀਮਤ GPU ਅਕਸਰ ਥਰਮਲ ਦਬਾਅ ਹੇਠ ਅਚਾਨਕ ਥ੍ਰੋਟਲ ਹੋਣ ਵਾਲੇ GPU ਨਾਲੋਂ ਜ਼ਿਆਦਾ ਨਿਰਵਿਘਨ ਮਹਿਸੂਸ ਹੁੰਦਾ ਹੈ।\n\n<b>ਗੇਮਿੰਗ ਲਈ ਸੁਝਾਅ:</b> ਸਥਿਰ ਫ੍ਰੇਮ ਰੇਟ ਅਤੇ ਪ੍ਰਬੰਧਨਯੋਗ ਤਾਪਮਾਨ ਦੇ ਵਧੀਆ ਸੰਤੁਲਨ ਲਈ 490 MHz ਜਾਂ 525 MHz ਅਜ਼ਮਾਓ।\n\n<b>ਚੇਤਾਵਨੀ:</b> ਇਸਨੂੰ ਬਹੁਤ ਘੱਟ ਸੈੱਟ ਕਰਨ ਨਾਲ GPU-ਭਾਰੀ ਗੇਮਾਂ ਅਤੇ ਐਪਸ ਵਿੱਚ ਫ੍ਰੇਮ ਡ੍ਰੌਪ ਅਤੇ ਰੁਕਾਵਟਾਂ ਆਉਣਗੀਆਂ। ਜੇਕਰ ਗ੍ਰਾਫਿਕਸ ਹੌਲੀ ਜਾਂ ਅਟਕਦੇ ਮਹਿਸੂਸ ਹੁੰਦੇ ਹਨ, ਤਾਂ ਸੀਮਾ ਵਧਾਓ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">ਵੱਡੇ ਕੋਰਾਂ ਨੂੰ ਤਰਜੀਹ ਦਿਓ</string>
+    <string name="prefer_big_cores_summary">ਕੰਮਾਂ ਨੂੰ ਵੱਡੇ CPU ਕੋਰਾਂ ਵੱਲ ਭੇਜੋ</string>
+    <string name="prefer_big_cores_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="prefer_big_cores_footer">ਜਦੋਂ ਸਮਰੱਥ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਕਰਨਲ ਸ਼ਡਿਊਲਰ ਕੰਮਾਂ ਨੂੰ LITTLE ਕੋਰਾਂ \'ਤੇ ਚਲਾਉਣ ਦੀ ਬਜਾਏ ਸਰਗਰਮੀ ਨਾਲ ਵੱਡੇ BIG ਅਤੇ PRIME CPU ਕੋਰਾਂ ਵੱਲ ਭੇਜਦਾ ਹੈ।\n\nਇਹ ਲਗਾਤਾਰ ਪ੍ਰਦਰਸ਼ਨ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਕਿਰਿਆਸ਼ੀਲ ਐਪ ਦੇ ਸੁਸਤ ਮਹਿਸੂਸ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਨੂੰ ਘਟਾਉਂਦਾ ਹੈ, ਪਰ ਪਾਵਰ ਦੀ ਖਪਤ ਵਧਾਉਂਦਾ ਹੈ ਕਿਉਂਕਿ ਵੱਡੇ ਕੋਰ ਜ਼ਿਆਦਾ ਊਰਜਾ ਵਰਤਦੇ ਹਨ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">ਕੋਰ ਮਾਈਗ੍ਰੇਸ਼ਨ ਗਤੀ</string>
+    <string name="core_migration_summary">ਕੰਟਰੋਲ ਕਰਦਾ ਹੈ ਕਿ ਕੰਮ CPU ਕਲੱਸਟਰਾਂ ਵਿਚਕਾਰ ਕਿੰਨੀ ਤੇਜ਼ੀ ਨਾਲ ਜਾਂਦੇ ਹਨ</string>
+    <string name="core_migration_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="core_migration_conservative">ਕੰਜ਼ਰਵੇਟਿਵ</string>
+    <string name="core_migration_default">ਡਿਫੌਲਟ (ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ)</string>
+    <string name="core_migration_aggressive">ਹਮਲਾਵਰ</string>
+    <string name="core_migration_footer"><b>ਕੰਜ਼ਰਵੇਟਿਵ</b> — ਕੰਮ LITTLE ਕੋਰਾਂ \'ਤੇ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਰਹਿੰਦੇ ਹਨ। ਬੈਟਰੀ ਬਚਾਉਂਦਾ ਹੈ ਪਰ ਅਚਾਨਕ ਲੋਡ ਵੇਲੇ ਥੋੜ੍ਹਾ ਹੌਲੀ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ।\n\n<b>ਡਿਫੌਲਟ</b> — ਸੰਤੁਲਿਤ ਥ੍ਰੈਸ਼ਹੋਲਡ। ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਲਈ ਵਧੀਆ।\n\n<b>ਹਮਲਾਵਰ</b> — ਕੰਮ BIG ਅਤੇ PRIME ਕੋਰਾਂ \'ਤੇ ਜ਼ਿਆਦਾ ਆਸਾਨੀ ਨਾਲ ਜਾਂਦੇ ਹਨ। ਪ੍ਰਤੀਕਿਰਿਆਸ਼ੀਲਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਮਾਈਕ੍ਰੋ-ਸਟਟਰ ਘਟਾਉਂਦਾ ਹੈ ਪਰ ਬੈਟਰੀ ਦੀ ਖਪਤ ਵਧਾਉਂਦਾ ਹੈ, ਖਾਸ ਕਰਕੇ ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਸ ਤੋਂ।\n\n<b>ਚੇਤਾਵਨੀ:</b> ਹਮਲਾਵਰ ਮਾਈਗ੍ਰੇਸ਼ਨ ਬੈਕਗ੍ਰਾਊਂਡ ਬੈਟਰੀ ਦੀ ਖਪਤ ਨੂੰ ਕਾਫ਼ੀ ਵਧਾ ਸਕਦੀ ਹੈ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU ਰੈਂਪ ਗਤੀ</string>
+    <string name="cpu_ramp_speed_summary">CPU ਅਚਾਨਕ ਲੋਡ ਵਧਣ \'ਤੇ ਕਿੰਨੀ ਤੇਜ਼ੀ ਨਾਲ ਪ੍ਰਤੀਕਿਰਿਆ ਕਰਦਾ ਹੈ</string>
+    <string name="cpu_ramp_speed_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="cpu_ramp_speed_battery">ਬੈਟਰੀ</string>
+    <string name="cpu_ramp_speed_default">ਡਿਫੌਲਟ (ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ)</string>
+    <string name="cpu_ramp_speed_responsive">ਪ੍ਰਤੀਕਿਰਿਆਸ਼ੀਲ</string>
+    <string name="cpu_ramp_speed_footer"><b>ਬੈਟਰੀ</b> — ਘੱਟ ਹਾਈਸਪੀਡ ਟੀਚੇ। CPU ਹੌਲੀ-ਹੌਲੀ ਵਧਦਾ ਹੈ ਅਤੇ ਪਾਵਰ ਬਚਾਉਂਦਾ ਹੈ। ਐਪਸ ਖੋਲ੍ਹਣ ਵਰਗੇ ਛੋਟੇ ਬਰਸਟਾਂ ਦੌਰਾਨ ਥੋੜ੍ਹਾ ਸੁਸਤ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ।\n\n<b>ਡਿਫੌਲਟ</b> — ਸੰਤੁਲਿਤ ਹਾਈਸਪੀਡ ਸੈਟਿੰਗਾਂ। ਆਮ ਵਰਤੋਂ ਲਈ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈ।\n\n<b>ਪ੍ਰਤੀਕਿਰਿਆਸ਼ੀਲ</b> — ਉੱਚ ਹਾਈਸਪੀਡ ਟੀਚੇ ਅਤੇ ਹੌਲੀ ਡਾਊਨਸਕੇਲ ਦਰ। CPU ਤੇਜ਼ੀ ਨਾਲ ਵਧਦਾ ਹੈ ਅਤੇ ਲੋਡ ਵਧਣ ਤੋਂ ਬਾਅਦ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਉੱਚਾ ਰਹਿੰਦਾ ਹੈ। ਥੋੜ੍ਹੀ ਜ਼ਿਆਦਾ ਪਾਵਰ ਦੀ ਖਪਤ \'ਤੇ ਤੇਜ਼ ਇੰਟਰੈਕਸ਼ਨਾਂ ਅਤੇ ਗੇਮਿੰਗ ਦੌਰਾਨ ਰੁਕਾਵਟ ਨੂੰ ਘਟਾਉਂਦਾ ਹੈ।\n\nਇਹ ਸਿਰਫ਼ ਉਦੋਂ ਪ੍ਰਭਾਵੀ ਹੁੰਦਾ ਹੈ ਜਦੋਂ CPU ਗਵਰਨਰ ਸਮਾਰਟ (schedutil) \'ਤੇ ਸੈੱਟ ਹੋਵੇ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">ਟੱਚ ਬੂਸਟ</string>
+    <string name="touch_boost_summary">ਸਕ੍ਰੀਨ ਛੂਹਣ \'ਤੇ CPU ਗਤੀ ਨੂੰ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਵਧਾਓ</string>
+    <string name="touch_boost_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="touch_boost_footer">ਜਦੋਂ ਸਮਰੱਥ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਜਦੋਂ ਵੀ ਸਕ੍ਰੀਨ ਨੂੰ ਛੂਹਿਆ ਜਾਂਦਾ ਹੈ ਤਾਂ CPU ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਉੱਚੀ ਫ੍ਰੀਕੁਐਂਸੀ \'ਤੇ ਪਹੁੰਚ ਜਾਂਦਾ ਹੈ। ਇਹ ਯਕੀਨੀ ਬਣਾ ਕੇ ਕਿ CPU ਤੁਰੰਤ ਇਨਪੁੱਟ ਨੂੰ ਸੰਭਾਲਣ ਲਈ ਤਿਆਰ ਹੈ, ਟੈਪ, ਸਵਾਈਪ ਅਤੇ ਸਕ੍ਰੌਲਿੰਗ ਨੂੰ ਤੇਜ਼ ਮਹਿਸੂਸ ਕਰਾਉਂਦਾ ਹੈ।\n\nਬੂਸਟ ਬੂਸਟ ਮਿਆਦ ਵਿੱਚ ਸੈੱਟ ਕੀਤੇ ਸਮੇਂ ਤੱਕ ਰਹਿੰਦਾ ਹੈ, ਫਿਰ CPU ਆਮ ਸਕੇਲਿੰਗ \'ਤੇ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">ਛੂਹਣ \'ਤੇ ਵੱਡੇ ਕੋਰਾਂ ਨੂੰ ਤਰਜੀਹ ਦਿਓ</string>
+    <string name="big_cores_touch_summary">ਟੱਚ ਇਵੈਂਟਾਂ ਦੌਰਾਨ ਕੰਮਾਂ ਨੂੰ ਵੱਡੇ ਕੋਰਾਂ \'ਤੇ ਭੇਜੋ</string>
+    <string name="big_cores_touch_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="big_cores_touch_footer">ਜਦੋਂ ਸਮਰੱਥ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਸ਼ਡਿਊਲਰ ਟੱਚ ਇਵੈਂਟਾਂ ਦੌਰਾਨ ਕਿਸੇ ਵੀ ਫ੍ਰੀਕੁਐਂਸੀ ਬੂਸਟ ਦੇ ਨਾਲ-ਨਾਲ ਚੱਲ ਰਹੇ ਕੰਮਾਂ ਨੂੰ BIG ਅਤੇ PRIME CPU ਕੋਰਾਂ ਵੱਲ ਵੀ ਭੇਜਦਾ ਹੈ।\n\nਟੱਚ ਬੂਸਟ ਦੇ ਨਾਲ ਮਿਲਾਉਣ \'ਤੇ ਸਭ ਤੋਂ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਐਪਸ ਵਿੱਚ ਟੱਚ ਪ੍ਰਤੀਕਿਰਿਆਸ਼ੀਲਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਕ੍ਰੀਨ ਨਾਲ ਇੰਟਰੈਕਟ ਕਰਨ ਵੇਲੇ ਕੰਮ ਕਤਾਰ ਵਿੱਚ ਲੱਗਾ ਹੁੰਦਾ ਹੈ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ਬੂਸਟ ਮਿਆਦ</string>
+    <string name="boost_duration_summary">ਛੂਹਣ ਤੋਂ ਬਾਅਦ CPU ਕਿੰਨੀ ਦੇਰ ਤੱਕ ਬੂਸਟ ਰਹਿੰਦਾ ਹੈ</string>
+    <string name="boost_duration_not_supported">ਮੌਜੂਦਾ ਕਰਨਲ ਦੁਆਰਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ</string>
+    <string name="boost_duration_short">ਛੋਟਾ — 40ms</string>
+    <string name="boost_duration_normal">ਆਮ — 80ms</string>
+    <string name="boost_duration_default">ਡਿਫੌਲਟ — 120ms (ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ)</string>
+    <string name="boost_duration_long">ਲੰਬਾ — 200ms</string>
+    <string name="boost_duration_footer">ਕੰਟਰੋਲ ਕਰਦਾ ਹੈ ਕਿ ਟੱਚ ਇਵੈਂਟ ਤੋਂ ਬਾਅਦ CPU ਕਿੰਨੇ ਮਿਲੀਸਕਿੰਟਾਂ ਤੱਕ ਬੂਸਟ ਕੀਤੀ ਫ੍ਰੀਕੁਐਂਸੀ \'ਤੇ ਰਹਿੰਦਾ ਹੈ।\n\n<b>ਛੋਟਾ (40ms)</b> — ਘੱਟੋ-ਘੱਟ ਬੂਸਟ। ਬੈਟਰੀ ਬਚਾਉਂਦਾ ਹੈ ਪਰ ਭਾਰੀ ਐਪਸ ਲਈ ਪੂਰੇ ਪ੍ਰਤੀਕਿਰਿਆ ਚੱਕਰ ਨੂੰ ਕਵਰ ਨਹੀਂ ਕਰ ਸਕਦਾ।\n\n<b>ਆਮ (80ms)</b> — ਇੱਕ ਹਲਕਾ ਵਿਕਲਪ ਜੋ ਅਜੇ ਵੀ ਜ਼ਿਆਦਾਤਰ UI ਇੰਟਰੈਕਸ਼ਨਾਂ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ।\n\n<b>ਡਿਫੌਲਟ (120ms)</b> — ਕਰਨਲ ਡਿਫੌਲਟ। ਜ਼ਿਆਦਾਤਰ ਐਪਸ ਲਈ ਪੂਰੇ UI ਪ੍ਰਤੀਕਿਰਿਆ ਚੱਕਰ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ।\n\n<b>ਲੰਬਾ (200ms)</b> — ਵਧਾਇਆ ਹੋਇਆ ਬੂਸਟ। ਹੌਲੀ ਫ੍ਰੇਮ ਰੈਂਡਰਿੰਗ ਵਾਲੀਆਂ ਐਪਸ ਲਈ ਉਪਯੋਗੀ, ਪਰ ਵਾਰ-ਵਾਰ ਟੱਚ ਇਨਪੁੱਟ ਨਾਲ ਬੈਟਰੀ ਦੀ ਖਪਤ ਨੂੰ ਕਾਫ਼ੀ ਵਧਾਉਂਦਾ ਹੈ।\n\nਇਹ ਸੈਟਿੰਗ ਸਿਰਫ਼ ਉਦੋਂ ਪ੍ਰਭਾਵੀ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਟੱਚ ਬੂਸਟ ਸਮਰੱਥ ਹੋਵੇ।\n\nਰੀਬੂਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">ਡਿਫੌਲਟ \'ਤੇ ਰੀਸੈੱਟ ਕਰੋ</string>
+    <string name="reset_all_summary">ਸਾਰੀਆਂ ਪ੍ਰਦਰਸ਼ਨ ਅਤੇ ਟੱਚ ਸੈਟਿੰਗਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਡਿਫੌਲਟ ਮੁੱਲਾਂ \'ਤੇ ਬਹਾਲ ਕਰੋ</string>
+    <string name="reset_all_dialog_title">ਸਾਰੀਆਂ ਸੈਟਿੰਗਾਂ ਰੀਸੈੱਟ ਕਰਨੀਆਂ ਹਨ?</string>
+    <string name="reset_all_dialog_message">ਸਾਰੀਆਂ ਪ੍ਰਦਰਸ਼ਨ ਅਤੇ ਟੱਚ ਅਤੇ ਇਨਪੁੱਟ ਸੈਟਿੰਗਾਂ ਨੂੰ ਡਿਫੌਲਟ \'ਤੇ ਬਹਾਲ ਕੀਤਾ ਜਾਵੇਗਾ। ਐਕਸੈਸਰੀਜ਼, ਡਿਸਪਲੇਅ ਅਤੇ ਬੈਟਰੀ ਸੈਟਿੰਗਾਂ ਪ੍ਰਭਾਵਿਤ ਨਹੀਂ ਹੁੰਦੀਆਂ।</string>
+    <string name="reset_all_confirm">ਰੀਸੈੱਟ ਕਰੋ</string>
+    <string name="reset_all_done">ਸੈਟਿੰਗਾਂ ਡਿਫੌਲਟ \'ਤੇ ਬਹਾਲ ਹੋ ਗਈਆਂ</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">ਝਲਕ</string>
+    <string name="image_preview_next_page_content_description">ਅਗਲਾ</string>
+    <string name="image_preview_previous_page_content_description">ਪਿਛਲਾ</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">ਮੁੱਲ: %s</string>
+    <string name="custom_seekbar_default_value">ਡਿਫੌਲਟ ਰੂਪ ਵਿੱਚ</string>
+    <string name="custom_seekbar_default_value_to_set">ਡਿਫੌਲਟ ਮੁੱਲ: %s\nਸੈੱਟ ਕਰਨ ਲਈ ਲੰਬਾ ਟੈਪ ਕਰੋ</string>
+    <string name="custom_seekbar_default_value_is_set">ਡਿਫੌਲਟ ਮੁੱਲ ਸੈੱਟ ਹੈ</string>
 
 </resources>

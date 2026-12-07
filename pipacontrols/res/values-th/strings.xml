@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">สไตลัสไม่ชาร์จ</string>
     <string name="pen_charge_not_charging_text">สไตลัสติดอยู่แต่ไม่ชาร์จ ลองปรับตำแหน่งใหม่</string>
 
+    <string name="pipa_controls_title">การควบคุม Pipa</string>
+    <string name="pipa_controls_summary">การตั้งค่าเฉพาะอุปกรณ์</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">อุปกรณ์เสริม</string>
+    <string name="pipa_category_display">การแสดงผล</string>
+    <string name="pipa_category_performance">ประสิทธิภาพ</string>
+    <string name="pipa_category_touch">การสัมผัสและการป้อนข้อมูล</string>
+    <string name="pipa_category_battery">แบตเตอรี่</string>
+    <string name="pipa_category_reset">รีเซ็ต</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">การชาร์จแบบบายพาส</string>
+    <string name="bypass_charging_summary">ระงับการจ่ายไฟเข้าแบตเตอรี่เพื่อใช้ไฟจากที่ชาร์จโดยตรง</string>
+    <string name="bypass_charging_status_on">สถานะ: ทำงานอยู่ &#8212; ระงับการจ่ายไฟเข้าแบตเตอรี่แล้ว</string>
+    <string name="bypass_charging_status_off">สถานะ: ไม่ได้ใช้งาน &#8212; กำลังชาร์จตามปกติ</string>
+    <string name="bypass_charging_not_supported">เคอร์เนลปัจจุบันไม่รองรับการชาร์จแบบบายพาส</string>
+    <string name="bypass_charging_footer">เมื่อเปิดใช้งาน พลังงานจะไหลจากที่ชาร์จไปยังอุปกรณ์โดยตรงโดยไม่ผ่านแบตเตอรี่ แบตเตอรี่จะไม่ถูกชาร์จในขณะที่ฟีเจอร์นี้ทำงานอยู่\n\nฟีเจอร์นี้จะรีเซ็ตโดยอัตโนมัติเมื่อรีบูตเครื่อง</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">อัตราการรีเฟรชต่อแอป</string>
+    <string name="refresh_summary">ตั้งค่าอัตราการรีเฟรชสูงสุดสำหรับแอปพลิเคชันที่ระบุ</string>
+    <string name="refresh_default">ค่าเริ่มต้น</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">ความอิ่มตัวของสีหน้าจอ</string>
+    <string name="saturation_summary">ควบคุมระดับความอิ่มตัวของสีของหน้าจอ</string>
+    <string name="saturation_footer_summary">การเปลี่ยนโหมดสีในการตั้งค่าการแสดงผลจะเขียนทับระดับความอิ่มตัวของสี ทำให้ต้องตั้งค่าใหม่อีกครั้ง</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">ลำดับความสำคัญของแอปเบื้องหน้า</string>
+    <string name="app_priority_summary">เพิ่มความสำคัญในการจัดตารางเวลา CPU สำหรับแอปที่ใช้งานอยู่</string>
+    <string name="app_priority_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="app_priority_high_warning_inline">อาจเพิ่มอัตราการปิดแอปเบื้องหลัง</string>
+    <string name="app_priority_footer">เพิ่มลำดับความสำคัญในการจัดตารางเวลา CPU ของแอปที่แสดงอยู่บนหน้าจอในขณะนั้น และในระดับที่สูงขึ้นจะรวมถึงกลุ่มแอปเบื้องหน้าด้วย\n\n<b>ปิด</b> — ไม่มีการเพิ่มความสำคัญ (ค่าเริ่มต้นของระบบ)\n<b>ต่ำ</b> — เพิ่มความสำคัญเล็กน้อยให้เฉพาะแอปที่อยู่บนสุดเท่านั้น\n<b>ปานกลาง</b> — เพิ่มความสำคัญปานกลางให้ทั้งแอปที่อยู่บนสุดและแอปเบื้องหน้า\n<b>สูง</b> — เพิ่มความสำคัญระดับสูง ในระดับนี้เคอร์เนลอาจเรียกคืนหน่วยความจำจากแอปเบื้องหลังเร็วขึ้น ซึ่งอาจทำให้แอปต้องโหลดใหม่เมื่อคุณสลับกลับไปใช้งาน\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">ตัวควบคุม CPU</string>
+    <string name="cpu_governor_summary">ควบคุมวิธีที่ CPU ปรับความถี่การทำงาน</string>
+    <string name="cpu_governor_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="cpu_governor_schedutil">อัจฉริยะ — schedutil (แนะนำ)</string>
+    <string name="cpu_governor_performance">ประสิทธิภาพสูงสุด — ใช้ความถี่สูงสุดเสมอ</string>
+    <string name="cpu_governor_powersave">ประหยัดพลังงาน — ใช้ความถี่ต่ำสุดเสมอ</string>
+    <string name="cpu_governor_footer"><b>อัจฉริยะ (schedutil)</b> — ปรับความถี่ CPU ตามภาระงานจริงของตัวจัดตารางเวลา ให้สมดุลที่ดีที่สุดระหว่างประสิทธิภาพและแบตเตอรี่สำหรับการใช้งานทั่วไป\n\n<b>ประสิทธิภาพสูงสุด</b> — ล็อกคอร์ CPU ทั้งหมดไว้ที่ความถี่สูงสุดตลอดเวลา ให้ประสิทธิภาพที่สม่ำเสมอที่สุด แต่ใช้แบตเตอรี่เร็วขึ้นและเกิดความร้อนมากขึ้น แนะนำสำหรับการเล่นเกมต่อเนื่อง\n\n<b>ประหยัดพลังงาน</b> — ล็อกคอร์ทั้งหมดไว้ที่ความถี่ต่ำสุด ช่วยลดการใช้แบตเตอรี่ลงอย่างมาก แต่อาจทำให้อุปกรณ์ทำงานช้าลง เหมาะสำหรับงานที่เบาเท่านั้น\n\nหมายเหตุ: ระบบอาจปรับเปลี่ยนตัวควบคุมชั่วคราวระหว่างการเปิดแอปหรือการสัมผัสหน้าจอ ซึ่งเป็นเรื่องปกติ\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">ขีดจำกัดความถี่ CPU</string>
+    <string name="cpu_freq_cap_summary">จำกัดความเร็วสูงสุดของคอร์ CPU หลัก</string>
+    <string name="cpu_freq_cap_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="cpu_freq_cap_none">ไม่จำกัด (ค่าเริ่มต้น)</string>
+    <string name="cpu_freq_cap_high">สูง — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">ปานกลาง — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">ต่ำ — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">จำกัดความเร็วสัญญาณนาฬิกาสูงสุดของคอร์ CPU PRIME (cpu7) จะจำกัดเฉพาะคอร์หลักเท่านั้น — คอร์ LITTLE และ BIG จะไม่ได้รับผลกระทบ\n\nมีประโยชน์ในการลดอุณหภูมิของอุปกรณ์และการใช้แบตเตอรี่ระหว่างการเล่นเกมหรือดูวิดีโอเป็นเวลานานที่ไม่ต้องการประสิทธิภาพสูงสุด\n\n<b>คำเตือน:</b> การตั้งค่าต่ำเกินไปจะทำให้ประสิทธิภาพลดลงอย่างเห็นได้ชัดในแอปและเกมที่ต้องการพลังประมวลผลสูง หากอุปกรณ์ทำงานช้าลง ให้เพิ่มขีดจำกัดหรือยกเลิกการจำกัด\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">ตัวควบคุม GPU</string>
+    <string name="gpu_governor_summary">ควบคุมวิธีที่ Adreno GPU ปรับความถี่การทำงาน</string>
+    <string name="gpu_governor_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="gpu_governor_adreno_tz">อัจฉริยะ — msm-adreno-tz (แนะนำ)</string>
+    <string name="gpu_governor_performance">ประสิทธิภาพสูงสุด — ใช้ความถี่สูงสุดเสมอ</string>
+    <string name="gpu_governor_powersave">ประหยัดพลังงาน — ใช้ความถี่ต่ำสุดเสมอ</string>
+    <string name="gpu_governor_simple_ondemand">ตามต้องการ — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>อัจฉริยะ (msm-adreno-tz)</b> — ตัวควบคุม GPU ที่คำนึงถึงความร้อนของ Qualcomm ปรับความถี่ GPU อย่างชาญฉลาดตามภาระงานและอุณหภูมิ เหมาะที่สุดสำหรับการใช้งานทั่วไปและการเล่นเกม\n\n<b>ประสิทธิภาพสูงสุด</b> — ล็อก GPU ไว้ที่ความถี่สูงสุด (670 MHz) ตลอดเวลา ให้เฟรมเรตที่สม่ำเสมอที่สุด แต่เพิ่มความร้อนและการใช้แบตเตอรี่ เหมาะสำหรับเกมหนักที่ต้องการประสิทธิภาพ GPU ที่เสถียรมากกว่าการคุมอุณหภูมิ\n\n<b>ประหยัดพลังงาน</b> — ล็อก GPU ไว้ที่ความถี่ต่ำสุด (305 MHz) ช่วยลดการใช้แบตเตอรี่ลงอย่างมาก แต่ทำให้งานที่ใช้ GPU หนักทำงานช้าลง เหมาะสำหรับงาน 2D ทั่วไปเท่านั้น\n\n<b>ตามต้องการ</b> — ตัวควบคุมการปรับความถี่ทั่วไป ที่เร่งความถี่ GPU ขึ้นอย่างรวดเร็วเมื่อมีภาระงาน แต่ไม่มีการคำนึงถึงความร้อนเหมือน msm-adreno-tz\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">ขีดจำกัดความถี่ GPU</string>
+    <string name="gpu_freq_cap_summary">จำกัดความเร็วสัญญาณนาฬิกาสูงสุดของ Adreno GPU</string>
+    <string name="gpu_freq_cap_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="gpu_freq_cap_none">ไม่จำกัด — 670 MHz (ค่าเริ่มต้น)</string>
+    <string name="gpu_freq_cap_high">สูง — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">ปานกลาง — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">สมดุล — 490 MHz</string>
+    <string name="gpu_freq_cap_low">ต่ำ — 400 MHz</string>
+    <string name="gpu_freq_cap_min">ต่ำสุด — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">จำกัดความเร็วสัญญาณนาฬิกาสูงสุดของ Adreno GPU มีประโยชน์ในการลดความร้อนและทำให้เฟรมเรตเสถียรระหว่างการเล่นเกมเป็นเวลานาน — GPU ที่ถูกจำกัดให้ทำงานอย่างสม่ำเสมอที่ความถี่ต่ำกว่ามักจะให้ความรู้สึกที่ลื่นไหลกว่า GPU ที่ลดความเร็วลงอย่างคาดเดาไม่ได้เมื่อร้อนจัด\n\n<b>เคล็ดลับสำหรับการเล่นเกม:</b> ลองใช้ 490 MHz หรือ 525 MHz เพื่อความสมดุลที่ดีระหว่างเฟรมเรตที่เสถียรและอุณหภูมิที่ควบคุมได้\n\n<b>คำเตือน:</b> การตั้งค่าต่ำเกินไปจะทำให้เฟรมเรตตกและกระตุกอย่างเห็นได้ชัดในเกมและแอปที่ใช้ GPU หนัก หากกราฟิกช้าหรือสะดุด ให้เพิ่มขีดจำกัดขึ้น\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">เน้นใช้คอร์ใหญ่</string>
+    <string name="prefer_big_cores_summary">ผลักดันงานไปยังคอร์ CPU ที่มีขนาดใหญ่กว่า</string>
+    <string name="prefer_big_cores_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="prefer_big_cores_footer">เมื่อเปิดใช้งาน ตัวจัดตารางเวลาของเคอร์เนลจะผลักดันงานไปยังคอร์ CPU BIG และ PRIME ที่มีขนาดใหญ่กว่าแทนที่จะปล่อยให้ทำงานบนคอร์ LITTLE\n\nวิธีนี้ช่วยปรับปรุงประสิทธิภาพต่อเนื่องและลดโอกาสที่แอปที่ใช้งานอยู่จะทำงานช้าลง แต่จะเพิ่มการใช้พลังงานเนื่องจากคอร์ขนาดใหญ่ใช้พลังงานมากกว่า\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">ความเร็วในการย้ายคอร์</string>
+    <string name="core_migration_summary">ควบคุมความเร็วในการย้ายงานระหว่างคลัสเตอร์ CPU</string>
+    <string name="core_migration_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="core_migration_conservative">เน้นประหยัด</string>
+    <string name="core_migration_default">ค่าเริ่มต้น (แนะนำ)</string>
+    <string name="core_migration_aggressive">เร่งด่วน</string>
+    <string name="core_migration_footer"><b>เน้นประหยัด</b> — งานจะอยู่บนคอร์ LITTLE นานขึ้น ช่วยประหยัดแบตเตอรี่ แต่อาจรู้สึกช้าลงเล็กน้อยเมื่อมีการประมวลผลหนักเป็นช่วงสั้นๆ\n\n<b>ค่าเริ่มต้น</b> — เกณฑ์ที่สมดุล เหมาะสำหรับการใช้งานทั่วไป\n\n<b>เร่งด่วน</b> — งานจะย้ายไปยังคอร์ BIG และ PRIME ได้ง่ายขึ้น ช่วยเพิ่มการตอบสนองและลดอาการกระตุกเล็กน้อย แต่จะใช้แบตเตอรี่มากขึ้น โดยเฉพาะจากแอปเบื้องหลัง\n\n<b>คำเตือน:</b> การย้ายคอร์แบบเร่งด่วนอาจเพิ่มการใช้แบตเตอรี่ในเบื้องหลังอย่างเห็นได้ชัด\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">ความเร็วในการเร่ง CPU</string>
+    <string name="cpu_ramp_speed_summary">ความเร็วในการตอบสนองของ CPU ต่อภาระงานที่พุ่งสูงขึ้นอย่างกะทันหัน</string>
+    <string name="cpu_ramp_speed_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="cpu_ramp_speed_battery">ประหยัดแบตเตอรี่</string>
+    <string name="cpu_ramp_speed_default">ค่าเริ่มต้น (แนะนำ)</string>
+    <string name="cpu_ramp_speed_responsive">ตอบสนองไว</string>
+    <string name="cpu_ramp_speed_footer"><b>ประหยัดแบตเตอรี่</b> — ตั้งค่าเป้าหมายความเร็วสูงที่ต่ำลง CPU จะเร่งความเร็วช้าลงและประหยัดพลังงานมากขึ้น อาจรู้สึกช้าลงเล็กน้อยในช่วงการทำงานสั้นๆ เช่น การเปิดแอป\n\n<b>ค่าเริ่มต้น</b> — การตั้งค่าความเร็วสูงที่สมดุล ทำงานได้ดีสำหรับการใช้งานทั่วไป\n\n<b>ตอบสนองไว</b> — ตั้งค่าเป้าหมายความเร็วสูงที่สูงขึ้นและลดความเร็วลงช้าลง CPU จะเร่งความเร็วได้เร็วขึ้นและคงความถี่สูงไว้นานขึ้นหลังจากมีภาระงานพุ่งสูง ช่วยลดอาการกระตุกระหว่างการโต้ตอบที่รวดเร็วและการเล่นเกม โดยใช้พลังงานเพิ่มขึ้นเล็กน้อย\n\nจะมีผลเฉพาะเมื่อตั้งค่าตัวควบคุม CPU เป็น อัจฉริยะ (schedutil) เท่านั้น\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">บูสต์เมื่อสัมผัส</string>
+    <string name="touch_boost_summary">เพิ่มความเร็ว CPU ชั่วครู่เมื่อสัมผัสหน้าจอ</string>
+    <string name="touch_boost_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="touch_boost_footer">เมื่อเปิดใช้งาน CPU จะเร่งความเร็วขึ้นสู่ความถี่ที่สูงขึ้นชั่วครู่ทุกครั้งที่มีการสัมผัสหน้าจอ ช่วยให้การแตะ การปัด และการเลื่อนหน้าจอดูตอบสนองฉับไวขึ้นโดยทำให้ CPU พร้อมจัดการอินพุตทันที\n\nการบูสต์จะคงอยู่ตามระยะเวลาที่ตั้งไว้ใน ระยะเวลาการบูสต์ จากนั้น CPU จะกลับสู่การปรับความถี่ตามปกติ\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">เน้นคอร์ใหญ่เมื่อสัมผัส</string>
+    <string name="big_cores_touch_summary">ย้ายงานไปยังคอร์ขนาดใหญ่ขึ้นระหว่างการสัมผัสหน้าจอ</string>
+    <string name="big_cores_touch_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="big_cores_touch_footer">เมื่อเปิดใช้งาน ตัวจัดตารางเวลาจะย้ายงานที่กำลังทำงานอยู่ไปยังคอร์ CPU BIG และ PRIME ระหว่างเหตุการณ์การสัมผัสหน้าจอด้วย นอกเหนือจากการเพิ่มความถี่\n\nทำงานได้ดีที่สุดเมื่อใช้ร่วมกับ บูสต์เมื่อสัมผัส ช่วยปรับปรุงการตอบสนองการสัมผัสในแอปที่มีงานรอคิวอยู่ในขณะที่โต้ตอบกับหน้าจอ\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">ระยะเวลาการบูสต์</string>
+    <string name="boost_duration_summary">ระยะเวลาที่ CPU จะคงความเร็วบูสต์ไว้หลังการสัมผัส</string>
+    <string name="boost_duration_not_supported">เคอร์เนลปัจจุบันไม่รองรับ</string>
+    <string name="boost_duration_short">สั้น — 40ms</string>
+    <string name="boost_duration_normal">ปกติ — 80ms</string>
+    <string name="boost_duration_default">ค่าเริ่มต้น — 120ms (แนะนำ)</string>
+    <string name="boost_duration_long">นาน — 200ms</string>
+    <string name="boost_duration_footer">ควบคุมจำนวนมิลลิวินาทีที่ CPU จะคงอยู่ที่ความถี่บูสต์หลังจากเกิดเหตุการณ์การสัมผัส\n\n<b>สั้น (40ms)</b> — บูสต์น้อยที่สุด ช่วยประหยัดแบตเตอรี่ แต่อาจไม่ครอบคลุมรอบการตอบสนองทั้งหมดสำหรับแอปที่หนักกว่า\n\n<b>ปกติ (80ms)</b> — ตัวเลือกที่เบากว่าซึ่งยังคงครอบคลุมการโต้ตอบ UI ส่วนใหญ่\n\n<b>ค่าเริ่มต้น (120ms)</b> — ค่าเริ่มต้นของเคอร์เนล ครอบคลุมรอบการตอบสนอง UI ทั้งหมดสำหรับแอปส่วนใหญ่\n\n<b>นาน (200ms)</b> — ขยายเวลาการบูสต์ มีประโยชน์สำหรับแอปที่เรนเดอร์เฟรมช้า แต่จะเพิ่มการใช้แบตเตอรี่อย่างเห็นได้ชัดเมื่อมีการสัมผัสบ่อยครั้ง\n\nการตั้งค่านี้จะมีผลเฉพาะเมื่อเปิดใช้งาน บูสต์เมื่อสัมผัส เท่านั้น\n\nนำไปใช้อัตโนมัติอีกครั้งหลังจากรีบูต</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">รีเซ็ตเป็นค่าเริ่มต้น</string>
+    <string name="reset_all_summary">คืนค่าการตั้งค่าประสิทธิภาพและการสัมผัสทั้งหมดเป็นค่าเริ่มต้น</string>
+    <string name="reset_all_dialog_title">รีเซ็ตการตั้งค่าทั้งหมดหรือไม่?</string>
+    <string name="reset_all_dialog_message">การตั้งค่าประสิทธิภาพและการสัมผัสและการป้อนข้อมูลทั้งหมดจะถูกคืนค่าเป็นค่าเริ่มต้น การตั้งค่าอุปกรณ์เสริม การแสดงผล และแบตเตอรี่จะไม่ได้รับผลกระทบ</string>
+    <string name="reset_all_confirm">รีเซ็ต</string>
+    <string name="reset_all_done">คืนค่าการตั้งค่าเป็นค่าเริ่มต้นแล้ว</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">ตัวอย่าง</string>
+    <string name="image_preview_next_page_content_description">ถัดไป</string>
+    <string name="image_preview_previous_page_content_description">ก่อนหน้า</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">ค่า: %s</string>
+    <string name="custom_seekbar_default_value">ตามค่าเริ่มต้น</string>
+    <string name="custom_seekbar_default_value_to_set">ค่าเริ่มต้น: %s\nแตะค้างเพื่อตั้งค่า</string>
+    <string name="custom_seekbar_default_value_is_set">ตั้งค่าเริ่มต้นแล้ว</string>
+
 </resources>

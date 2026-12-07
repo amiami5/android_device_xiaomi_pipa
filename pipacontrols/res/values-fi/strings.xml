@@ -75,4 +75,150 @@
     <string name="pen_charge_not_charging_title">Kosketuskynä ei lataudu</string>
     <string name="pen_charge_not_charging_text">Kosketuskynä on kiinnitetty, mutta se ei lataudu. Yritä säätää sen asentoa.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Laitekohtaiset asetukset</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Lisävarusteet</string>
+    <string name="pipa_category_display">Näyttö</string>
+    <string name="pipa_category_performance">Suorituskyky</string>
+    <string name="pipa_category_touch">Kosketus ja syöttö</string>
+    <string name="pipa_category_battery">Akku</string>
+    <string name="pipa_category_reset">Nollaus</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Ohituslataus</string>
+    <string name="bypass_charging_summary">Keskeytä akun lataus ja käytä virtaa suoraan laturista</string>
+    <string name="bypass_charging_status_on">Tila: Aktiivinen &#8212; Akun virransyöttö on keskeytetty</string>
+    <string name="bypass_charging_status_off">Tila: Ei-aktiivinen &#8212; Ladataan normaalisti</string>
+    <string name="bypass_charging_not_supported">Nykyinen kernel ei tue ohituslatausta</string>
+    <string name="bypass_charging_footer">Kun tämä on käytössä, virta kulkee suoraan laturista laitteeseen ohittaen akun. Akku ei lataudu tämän ollessa aktiivisena.\n\nOminaisuus nollautuu automaattisesti uudelleenkäynnistyksen yhteydessä.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Sovelluskohtainen päivitystaajuus</string>
+    <string name="refresh_summary">Aseta enimmäispäivitystaajuus tietylle sovellukselle</string>
+    <string name="refresh_default">Oletus</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Näytön värikylläisyys</string>
+    <string name="saturation_summary">Säädä näytön värikylläisyyden tasoa</string>
+    <string name="saturation_footer_summary">Väritilan vaihtaminen näyttöasetuksissa ohittaa värikylläisyyden tason, jolloin se täytyy ottaa uudelleen käyttöön.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Etualan sovelluksen prioriteetti</string>
+    <string name="app_priority_summary">Tehosta aktiivisen sovelluksen CPU-ajoitusta</string>
+    <string name="app_priority_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="app_priority_high_warning_inline">voi lisätä taustasovellusten sulkemista</string>
+    <string name="app_priority_footer">Nostaa näytöllä olevan sovelluksen ja korkeammilla tasoilla etualan sovelluspinon CPU-ajoitusprioriteettia.\n\n<b>Pois</b> — ei tehostusta (järjestelmän oletus).\n<b>Matala</b> — lievä tehostus vain ylimmälle sovellukselle.\n<b>Keskitaso</b> — kohtalainen tehostus sekä ylimmälle sovellukselle että etualan sovelluksille.\n<b>Korkea</b> — voimakas tehostus. Tällä tasolla kernel saattaa vapauttaa muistia taustasovelluksilta nopeammin, mikä voi aiheuttaa sovellusten uudelleenlatautumisen niihin palattaessa.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">CPU-säädin</string>
+    <string name="cpu_governor_summary">Ohjaa, miten CPU skaalaa taajuuttaan</string>
+    <string name="cpu_governor_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="cpu_governor_schedutil">Älykäs — schedutil (Suositeltu)</string>
+    <string name="cpu_governor_performance">Suorituskyky — aina enimmäistaajuus</string>
+    <string name="cpu_governor_powersave">Virransäästö — aina vähimmäistaajuus</string>
+    <string name="cpu_governor_footer"><b>Älykäs (schedutil)</b> — Skaalaa CPU-taajuutta todellisen ajoituskuorman perusteella. Paras tasapaino suorituskyvyn ja akunkeston välillä jokapäiväiseen käyttöön.\n\n<b>Suorituskyky</b> — Lukitsee kaikki CPU-ytimet aina enimmäistaajuudelle. Tasaisin suorituskyky, mutta kuluttaa akkua nopeammin ja kuumenee enemmän. Suositellaan pitkäkestoiseen pelaamiseen.\n\n<b>Virransäästö</b> — Lukitsee kaikki ytimet vähimmäistaajuudelle. Vähentää akun kulutusta merkittävästi, mutta saa laitteen tuntumaan hitaalta. Hyödyllinen vain erittäin kevyissä tehtävissä.\n\nHuomaa: Järjestelmä voi tilapäisesti ohittaa säätimen sovellusten käynnistyksen tai kosketusten aikana. Tämä on normaalia.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">CPU-taajuusrajoitus</string>
+    <string name="cpu_freq_cap_summary">Rajoita pää-CPU-ytimen enimmäisnopeutta</string>
+    <string name="cpu_freq_cap_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="cpu_freq_cap_none">Ei rajoitusta (Oletus)</string>
+    <string name="cpu_freq_cap_high">Korkea — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Keskitaso — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Matala — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Rajoittaa PRIME-CPU-ytimen (cpu7) enimmäiskellotaajuutta. Vain ylin ydin rajoitetaan — LITTLE- ja BIG-ytimet eivät muutu.\n\nHyödyllinen laitteen lämpötilan ja akun kulutuksen vähentämiseen pitkien peli- tai videosessioiden aikana, kun huippusuorituskykyä ei tarvita.\n\n<b>Varoitus:</b> Liian alhainen asetus aiheuttaa huomattavaa suorituskyvyn laskua vaativissa sovelluksissa ja peleissä. Jos laite tuntuu hitaalta, nosta rajoitusta tai poista se kokonaan.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">GPU-säädin</string>
+    <string name="gpu_governor_summary">Ohjaa, miten Adreno-GPU skaalaa taajuuttaan</string>
+    <string name="gpu_governor_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="gpu_governor_adreno_tz">Älykäs — msm-adreno-tz (Suositeltu)</string>
+    <string name="gpu_governor_performance">Suorituskyky — aina enimmäistaajuus</string>
+    <string name="gpu_governor_powersave">Virransäästö — aina vähimmäistaajuus</string>
+    <string name="gpu_governor_simple_ondemand">Tarpeen mukaan — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Älykäs (msm-adreno-tz)</b> — Qualcommin lämpötilatietoinen GPU-säädin. Skaalaa GPU-taajuutta älykkäästi kuorman ja lämpötilan perusteella. Paras jokapäiväiseen käyttöön ja pelaamiseen.\n\n<b>Suorituskyky</b> — Lukitsee GPU:n aina enimmäistaajuudelle (670 MHz). Tarjoaa tasaisimman kuvataajuuden, mutta lisää lämpenemistä ja akun kulutusta. Paras vaativiin peleihin, joissa vakaa GPU-suorituskyky on lämpötilaa tärkeämpää.\n\n<b>Virransäästö</b> — Lukitsee GPU:n vähimmäistaajuudelle (305 MHz). Vähentää akun kulutusta huomattavasti, mutta tekee kaikista GPU-raskaista tehtävistä hitaita. Sopii vain yksinkertaisiin 2D-tehtäviin.\n\n<b>Tarpeen mukaan</b> — Yleinen taajuudenskaalaussäädin. Nostaa GPU-taajuutta nopeasti kuorman kasvaessa, mutta ilman msm-adreno-tz:n lämpötilatietoisuutta.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">GPU-taajuusrajoitus</string>
+    <string name="gpu_freq_cap_summary">Rajoita Adreno-GPU:n enimmäiskellotaajuutta</string>
+    <string name="gpu_freq_cap_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="gpu_freq_cap_none">Ei rajoitusta — 670 MHz (Oletus)</string>
+    <string name="gpu_freq_cap_high">Korkea — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Keskitaso — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Tasapainotettu — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Matala — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Minimi — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Rajoittaa Adreno-GPU:n enimmäiskellotaajuutta. Hyödyllinen lämmön vähentämiseen ja kuvataajuuden vakauttamiseen pitkien pelisessioiden aikana — tasaisesti alemmalla taajuudella toimiva rajoitettu GPU tuntuu usein sulavammalta kuin sellainen, joka kuristuu arvaamattomasti lämpöpaineen alla.\n\n<b>Vinkki pelaamiseen:</b> Kokeile arvoa 490 MHz tai 525 MHz hyvän tasapainon saavuttamiseksi vakaan kuvataajuuden ja hallittavan lämpötilan välillä.\n\n<b>Varoitus:</b> Liian alhainen asetus aiheuttaa näkyvää kuvataajuuden laskua ja nykimistä GPU-raskaissa peleissä ja sovelluksissa. Jos grafiikka tuntuu hitaalta tai nykivältä, nosta rajoitusta.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Suosi suuria ytimiä</string>
+    <string name="prefer_big_cores_summary">Ohjaa tehtäviä suuremmille CPU-ytimille</string>
+    <string name="prefer_big_cores_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="prefer_big_cores_footer">Kun tämä on käytössä, kernelin ajastin ohjaa tehtäviä aktiivisesti suuremmille BIG- ja PRIME-CPU-ytimille sen sijaan, että ne ajettaisiin LITTLE-ytimillä.\n\nTämä parantaa jatkuvaa suorituskykyä ja vähentää aktiivisen sovelluksen hidastelun riskiä, mutta lisää virrankulutusta, koska suuremmat ytimet kuluttavat enemmän energiaa.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Ytimien siirtonopeus</string>
+    <string name="core_migration_summary">Ohjaa, kuinka hanakasti tehtävät siirtyvät CPU-klustereiden välillä</string>
+    <string name="core_migration_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="core_migration_conservative">Konservatiivinen</string>
+    <string name="core_migration_default">Oletus (Suositeltu)</string>
+    <string name="core_migration_aggressive">Aggressiivinen</string>
+    <string name="core_migration_footer"><b>Konservatiivinen</b> — Tehtävät pysyvät LITTLE-ytimillä pidempään. Säästää akkua, mutta saattaa tuntua hieman hitaammalta kuormituspiikeissä.\n\n<b>Oletus</b> — Tasapainotetut kynnysarvot. Hyvä jokapäiväiseen käyttöön.\n\n<b>Aggressiivinen</b> — Tehtävät siirtyvät BIG- ja PRIME-ytimille herkemmin. Parantaa reagointikykyä ja vähentää pientä nykimistä, mutta lisää akun kulutusta erityisesti taustasovelluksista.\n\n<b>Varoitus:</b> Aggressiivinen siirto voi lisätä taustalla tapahtuvaa akun kulutusta huomattavasti.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">CPU:n nousunopeus</string>
+    <string name="cpu_ramp_speed_summary">Kuinka nopeasti CPU reagoi äkillisiin kuormituspiikkeihin</string>
+    <string name="cpu_ramp_speed_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="cpu_ramp_speed_battery">Akku</string>
+    <string name="cpu_ramp_speed_default">Oletus (Suositeltu)</string>
+    <string name="cpu_ramp_speed_responsive">Reagoiva</string>
+    <string name="cpu_ramp_speed_footer"><b>Akku</b> — Alhaisemmat hispeed-tavoitteet. CPU nostaa taajuutta hitaammin ja säästää virtaa. Saattaa tuntua hieman hitaalta lyhyissä piikeissä, kuten sovelluksia avattaessa.\n\n<b>Oletus</b> — Tasapainotetut hispeed-asetukset. Toimii hyvin yleiskäytössä.\n\n<b>Reagoiva</b> — Korkeammat hispeed-tavoitteet ja hitaampi alasskaalausnopeus. CPU nostaa taajuutta nopeammin ja pysyy korkeammalla pidempään piikin jälkeen. Vähentää nykimistä nopeassa käytössä ja pelaamisessa hieman suuremman virrankulutuksen kustannuksella.\n\nVaikuttaa vain, kun CPU-säädin on asetettu tilaan Älykäs (schedutil).\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Kosketustehostus</string>
+    <string name="touch_boost_summary">Nosta CPU:n nopeutta hetkellisesti näyttöä kosketettaessa</string>
+    <string name="touch_boost_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="touch_boost_footer">Kun tämä on käytössä, CPU nostaa taajuuttaan hetkellisesti aina, kun näyttöä kosketetaan. Tämä tekee napautuksista, pyyhkäisyistä ja vierityksestä sulavampaa varmistamalla, että CPU on heti valmis käsittelemään syötettä.\n\nTehostus kestää Tehostuksen kesto -asetuksessa määritetyn ajan, minkä jälkeen CPU palaa normaaliin skaalaukseen.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Priorisoi suuria ytimiä kosketuksessa</string>
+    <string name="big_cores_touch_summary">Siirrä tehtäviä suuremmille ytimille kosketustapahtumien aikana</string>
+    <string name="big_cores_touch_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="big_cores_touch_footer">Kun tämä on käytössä, ajastin siirtää käynnissä olevia tehtäviä BIG- ja PRIME-CPU-ytimille kosketustapahtumien aikana taajuustehostuksen lisäksi.\n\nToimii parhaiten yhdessä Kosketustehostuksen kanssa. Parantaa kosketusvastetta sovelluksissa, joissa on töitä jonossa juuri sillä hetkellä, kun kosketat näyttöä.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Tehostuksen kesto</string>
+    <string name="boost_duration_summary">Kuinka kauan CPU pysyy tehostettuna kosketuksen jälkeen</string>
+    <string name="boost_duration_not_supported">Nykyinen kernel ei tue tätä</string>
+    <string name="boost_duration_short">Lyhyt — 40ms</string>
+    <string name="boost_duration_normal">Normaali — 80ms</string>
+    <string name="boost_duration_default">Oletus — 120ms (Suositeltu)</string>
+    <string name="boost_duration_long">Pitkä — 200ms</string>
+    <string name="boost_duration_footer">Määrittää, kuinka monta millisekuntia CPU pysyy tehostetulla taajuudella kosketustapahtuman jälkeen.\n\n<b>Lyhyt (40ms)</b> — Minimaalinen tehostus. Säästää akkua, mutta ei välttämättä kata koko vastejaksoa raskaammissa sovelluksissa.\n\n<b>Normaali (80ms)</b> — Kevyempi vaihtoehto, joka kattaa silti useimmat käyttöliittymätoiminnot.\n\n<b>Oletus (120ms)</b> — Kernelin oletusarvo. Kattaa koko käyttöliittymän vastejakson useimmissa sovelluksissa.\n\n<b>Pitkä (200ms)</b> — Pidennetty tehostus. Hyödyllinen sovelluksissa, joissa ruudunpäivitys on hidasta, mutta lisää akun kulutusta huomattavasti toistuvassa kosketuskäytössä.\n\nTämä asetus vaikuttaa vain, kun Kosketustehostus on käytössä.\n\nOtetaan automaattisesti uudelleen käyttöön käynnistyksen jälkeen.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Palauta oletusasetukset</string>
+    <string name="reset_all_summary">Palauta kaikki Suorituskyky- ja Kosketus-asetukset oletusarvoihinsa</string>
+    <string name="reset_all_dialog_title">Palautetaanko kaikki asetukset?</string>
+    <string name="reset_all_dialog_message">Kaikki Suorituskyky- sekä Kosketus ja syöttö -asetukset palautetaan oletusarvoihin. Lisävarusteet-, Näyttö- ja Akku-asetuksiin ei kosketa.</string>
+    <string name="reset_all_confirm">Palauta</string>
+    <string name="reset_all_done">Asetukset palautettu oletusarvoihin</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Esikatselu</string>
+    <string name="image_preview_next_page_content_description">Seuraava</string>
+    <string name="image_preview_previous_page_content_description">Edellinen</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Arvo: %s</string>
+    <string name="custom_seekbar_default_value">oletuksena</string>
+    <string name="custom_seekbar_default_value_to_set">Oletusarvo: %s\nPaina pitkään asettaaksesi</string>
+    <string name="custom_seekbar_default_value_is_set">Oletusarvo on asetettu</string>
+
 </resources>

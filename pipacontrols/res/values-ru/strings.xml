@@ -76,4 +76,150 @@
     <string name="pen_charge_not_charging_title">Стилус не заряжается</string>
     <string name="pen_charge_not_charging_text">Стилус прикреплён, но не заряжается. Попробуйте изменить его положение.</string>
 
+    <string name="pipa_controls_title">Pipa Controls</string>
+    <string name="pipa_controls_summary">Настройки устройства</string>
+
+    <!-- Category headers -->
+    <string name="pipa_category_accessories">Аксессуары</string>
+    <string name="pipa_category_display">Дисплей</string>
+    <string name="pipa_category_performance">Производительность</string>
+    <string name="pipa_category_touch">Касания и ввод</string>
+    <string name="pipa_category_battery">Аккумулятор</string>
+    <string name="pipa_category_reset">Сброс</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Обходная зарядка</string>
+    <string name="bypass_charging_summary">Отключить питание от аккумулятора для работы напрямую от зарядного устройства</string>
+    <string name="bypass_charging_status_on">Статус: Активно &#8212; подача питания на аккумулятор приостановлена</string>
+    <string name="bypass_charging_status_off">Статус: Неактивно &#8212; обычная зарядка</string>
+    <string name="bypass_charging_not_supported">Обходная зарядка не поддерживается текущим ядром</string>
+    <string name="bypass_charging_footer">При включении питание поступает напрямую от зарядного устройства к устройству в обход аккумулятора. Пока эта функция активна, аккумулятор не заряжается.\n\nЭта функция автоматически сбрасывается после перезагрузки.</string>
+
+    <!-- Per-app Refresh Rate -->
+    <string name="refresh_title">Частота обновления для приложений</string>
+    <string name="refresh_summary">Установить максимальную частоту обновления для конкретного приложения</string>
+    <string name="refresh_default">По умолчанию</string>
+    <string name="refresh_standard">60Hz</string>
+    <string name="refresh_high">90Hz</string>
+    <string name="refresh_extreme">120Hz</string>
+    <string name="refresh_ultra">144Hz</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Насыщенность дисплея</string>
+    <string name="saturation_summary">Управление уровнем насыщенности дисплея</string>
+    <string name="saturation_footer_summary">Изменение цветового режима в настройках дисплея перезапишет уровень насыщенности, и его потребуется применить повторно.</string>
+
+    <!-- App Priority -->
+    <string name="app_priority_title">Приоритет активного приложения</string>
+    <string name="app_priority_summary">Повышение приоритета планировщика CPU для активного приложения</string>
+    <string name="app_priority_not_supported">Не поддерживается текущим ядром</string>
+    <string name="app_priority_high_warning_inline">может чаще выгружать фоновые приложения</string>
+    <string name="app_priority_footer">Повышает приоритет планирования CPU для приложения, находящегося сейчас на экране, а на более высоких уровнях — и для стека приложений переднего плана.\n\n<b>Выкл.</b> — ускорение не применяется (по умолчанию в системе).\n<b>Низкий</b> — лёгкое повышение приоритета только для верхнего приложения.\n<b>Средний</b> — умеренное повышение как для верхнего приложения, так и для приложений переднего плана.\n<b>Высокий</b> — сильное повышение. На этом уровне ядро может раньше освобождать память от фоновых приложений, из-за чего они могут перезагружаться при возврате к ним.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- CPU Governor -->
+    <string name="cpu_governor_title">Регулятор CPU</string>
+    <string name="cpu_governor_summary">Управляет тем, как CPU масштабирует частоту</string>
+    <string name="cpu_governor_not_supported">Не поддерживается текущим ядром</string>
+    <string name="cpu_governor_schedutil">Умный — schedutil (рекомендуется)</string>
+    <string name="cpu_governor_performance">Производительность — всегда максимальная частота</string>
+    <string name="cpu_governor_powersave">Энергосбережение — всегда минимальная частота</string>
+    <string name="cpu_governor_footer"><b>Умный (schedutil)</b> — изменяет частоту CPU на основе фактической нагрузки планировщика. Лучший баланс производительности и автономности для повседневного использования.\n\n<b>Производительность</b> — постоянно фиксирует все ядра CPU на максимальной частоте. Обеспечивает наиболее стабильную производительность, но быстрее разряжает аккумулятор и сильнее нагревает устройство. Рекомендуется для продолжительных игр.\n\n<b>Энергосбережение</b> — фиксирует все ядра на минимальной частоте. Существенно снижает расход заряда, но делает работу устройства менее плавной. Подходит только для самых лёгких задач.\n\nПримечание: система может временно переопределять регулятор при запуске приложений или касаниях экрана. Это нормально.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- CPU Frequency Cap -->
+    <string name="cpu_freq_cap_title">Ограничение частоты CPU</string>
+    <string name="cpu_freq_cap_summary">Ограничить максимальную частоту главного ядра CPU</string>
+    <string name="cpu_freq_cap_not_supported">Не поддерживается текущим ядром</string>
+    <string name="cpu_freq_cap_none">Без ограничения (по умолчанию)</string>
+    <string name="cpu_freq_cap_high">Высокое — 2.4 GHz</string>
+    <string name="cpu_freq_cap_medium">Среднее — 1.6 GHz</string>
+    <string name="cpu_freq_cap_low">Низкое — 1.3 GHz</string>
+    <string name="cpu_freq_cap_footer">Ограничивает максимальную тактовую частоту ядра PRIME CPU (cpu7). Ограничение применяется только к старшему ядру — ядра LITTLE и BIG не затрагиваются.\n\nПолезно для снижения нагрева устройства и расхода заряда во время долгих игр или просмотра видео, когда пиковая производительность не требуется.\n\n<b>Внимание:</b> слишком низкое ограничение вызовет заметное падение производительности в требовательных приложениях и играх. Если устройство работает медленно, увеличьте лимит или полностью снимите его.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- GPU Governor -->
+    <string name="gpu_governor_title">Регулятор GPU</string>
+    <string name="gpu_governor_summary">Управляет тем, как GPU Adreno масштабирует частоту</string>
+    <string name="gpu_governor_not_supported">Не поддерживается текущим ядром</string>
+    <string name="gpu_governor_adreno_tz">Умный — msm-adreno-tz (рекомендуется)</string>
+    <string name="gpu_governor_performance">Производительность — всегда максимальная частота</string>
+    <string name="gpu_governor_powersave">Энергосбережение — всегда минимальная частота</string>
+    <string name="gpu_governor_simple_ondemand">По требованию — simple_ondemand</string>
+    <string name="gpu_governor_footer"><b>Умный (msm-adreno-tz)</b> — регулятор GPU от Qualcomm с учётом температуры. Интеллектуально масштабирует частоту GPU в зависимости от нагрузки и температуры. Лучший выбор для повседневного использования и игр.\n\n<b>Производительность</b> — постоянно фиксирует GPU на максимальной частоте (670 MHz). Обеспечивает наиболее стабильную частоту кадров, но увеличивает нагрев и расход заряда. Подходит для требовательных игр, где стабильность GPU важнее температуры.\n\n<b>Энергосбережение</b> — фиксирует GPU на минимальной частоте (305 MHz). Значительно снижает расход заряда, но замедляет любые задачи с высокой нагрузкой на GPU. Подходит только для простых 2D-задач.\n\n<b>По требованию</b> — универсальный регулятор масштабирования частоты. Быстро повышает частоту GPU при нагрузке, но не учитывает температуру, как msm-adreno-tz.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- GPU Frequency Cap -->
+    <string name="gpu_freq_cap_title">Ограничение частоты GPU</string>
+    <string name="gpu_freq_cap_summary">Ограничить максимальную тактовую частоту GPU Adreno</string>
+    <string name="gpu_freq_cap_not_supported">Не поддерживается текущим ядром</string>
+    <string name="gpu_freq_cap_none">Без ограничения — 670 MHz (по умолчанию)</string>
+    <string name="gpu_freq_cap_high">Высокое — 587 MHz</string>
+    <string name="gpu_freq_cap_medium">Среднее — 525 MHz</string>
+    <string name="gpu_freq_cap_balanced">Сбалансированное — 490 MHz</string>
+    <string name="gpu_freq_cap_low">Низкое — 400 MHz</string>
+    <string name="gpu_freq_cap_min">Минимальное — 305 MHz</string>
+    <string name="gpu_freq_cap_footer">Ограничивает максимальную тактовую частоту GPU Adreno. Полезно для снижения нагрева и стабилизации частоты кадров во время долгих игровых сессий — GPU с ограничением, стабильно работающий на более низкой частоте, часто ощущается плавнее, чем при непредсказуемом троттлинге от перегрева.\n\n<b>Совет для игр:</b> попробуйте 490 MHz или 525 MHz для хорошего баланса стабильной частоты кадров и умеренной температуры.\n\n<b>Внимание:</b> слишком низкое ограничение приведёт к заметным просадкам кадров и подтормаживаниям в требовательных к GPU играх и приложениях. Если графика работает медленно или рывками, увеличьте лимит.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- Prefer Big Cores -->
+    <string name="prefer_big_cores_title">Предпочитать большие ядра</string>
+    <string name="prefer_big_cores_summary">Направлять задачи на более крупные ядра CPU</string>
+    <string name="prefer_big_cores_not_supported">Не поддерживается текущим ядром</string>
+    <string name="prefer_big_cores_footer">При включении планировщик ядра активно перенаправляет задачи на более крупные ядра CPU BIG и PRIME вместо выполнения их на ядрах LITTLE.\n\nЭто повышает стабильную производительность и снижает вероятность подтормаживаний активного приложения, но увеличивает энергопотребление, так как более крупные ядра расходуют больше энергии.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- Core Migration Speed -->
+    <string name="core_migration_title">Скорость миграции между ядрами</string>
+    <string name="core_migration_summary">Определяет, насколько активно задачи перемещаются между кластерами CPU</string>
+    <string name="core_migration_not_supported">Не поддерживается текущим ядром</string>
+    <string name="core_migration_conservative">Консервативная</string>
+    <string name="core_migration_default">По умолчанию (рекомендуется)</string>
+    <string name="core_migration_aggressive">Агрессивная</string>
+    <string name="core_migration_footer"><b>Консервативная</b> — задачи дольше остаются на ядрах LITTLE. Экономит заряд аккумулятора, но при резких всплесках нагрузки возможна небольшая задержка.\n\n<b>По умолчанию</b> — сбалансированные пороги. Подходит для повседневного использования.\n\n<b>Агрессивная</b> — задачи охотнее переносятся на ядра BIG и PRIME. Повышает отзывчивость и уменьшает микрофризы, но увеличивает расход заряда, особенно из-за фоновых приложений.\n\n<b>Внимание:</b> агрессивная миграция может заметно увеличить фоновый расход заряда.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- CPU Ramp Speed -->
+    <string name="cpu_ramp_speed_title">Скорость разгона CPU</string>
+    <string name="cpu_ramp_speed_summary">Насколько быстро CPU реагирует на резкие скачки нагрузки</string>
+    <string name="cpu_ramp_speed_not_supported">Не поддерживается текущим ядром</string>
+    <string name="cpu_ramp_speed_battery">Экономия заряда</string>
+    <string name="cpu_ramp_speed_default">По умолчанию (рекомендуется)</string>
+    <string name="cpu_ramp_speed_responsive">Отзывчивая</string>
+    <string name="cpu_ramp_speed_footer"><b>Экономия заряда</b> — более низкие целевые частоты hispeed. CPU разгоняется медленнее и экономит энергию. При кратковременных всплесках нагрузки, например при открытии приложений, отклик может ощущаться чуть медленнее.\n\n<b>По умолчанию</b> — сбалансированные параметры hispeed. Хорошо подходит для обычного использования.\n\n<b>Отзывчивая</b> — более высокие целевые частоты hispeed и более медленное снижение частоты. CPU быстрее разгоняется и дольше остаётся на высокой частоте после скачка нагрузки. Уменьшает подтормаживания при быстрых действиях и в играх ценой чуть большего расхода энергии.\n\nДействует только при выборе регулятора CPU «Умный (schedutil)».\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- Touch Boost -->
+    <string name="touch_boost_title">Ускорение при касании</string>
+    <string name="touch_boost_summary">Кратковременно повышать частоту CPU при касании экрана</string>
+    <string name="touch_boost_not_supported">Не поддерживается текущим ядром</string>
+    <string name="touch_boost_footer">При включении CPU кратковременно повышает частоту при каждом касании экрана. Это делает нажатия, свайпы и прокрутку более плавными и отзывчивыми, так как CPU сразу готов к обработке ввода.\n\nУскорение длится время, заданное в параметре «Длительность ускорения», после чего CPU возвращается к обычному масштабированию частоты.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- Big Cores on Touch -->
+    <string name="big_cores_touch_title">Приоритет больших ядер при касании</string>
+    <string name="big_cores_touch_summary">Переносить задачи на более крупные ядра при касаниях экрана</string>
+    <string name="big_cores_touch_not_supported">Не поддерживается текущим ядром</string>
+    <string name="big_cores_touch_footer">При включении планировщик также переносит выполняющиеся задачи на ядра CPU BIG и PRIME во время касаний экрана в дополнение к повышению частоты.\n\nЛучше всего работает в сочетании с «Ускорением при касании». Повышает отзывчивость на касания в приложениях с очередью задач в момент взаимодействия с экраном.\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- Boost Duration -->
+    <string name="boost_duration_title">Длительность ускорения</string>
+    <string name="boost_duration_summary">Как долго CPU остаётся ускоренным после касания</string>
+    <string name="boost_duration_not_supported">Не поддерживается текущим ядром</string>
+    <string name="boost_duration_short">Короткая — 40ms</string>
+    <string name="boost_duration_normal">Обычная — 80ms</string>
+    <string name="boost_duration_default">По умолчанию — 120ms (рекомендуется)</string>
+    <string name="boost_duration_long">Длинная — 200ms</string>
+    <string name="boost_duration_footer">Определяет, сколько миллисекунд CPU остаётся на повышенной частоте после касания экрана.\n\n<b>Короткая (40ms)</b> — минимальное ускорение. Экономит заряд, но может не охватывать полный цикл отклика в тяжёлых приложениях.\n\n<b>Обычная (80ms)</b> — более лёгкий вариант, которого достаточно для большинства взаимодействий с интерфейсом.\n\n<b>По умолчанию (120ms)</b> — значение ядра по умолчанию. Охватывает полный цикл отклика интерфейса для большинства приложений.\n\n<b>Длинная (200ms)</b> — увеличенное ускорение. Полезно для приложений с медленной отрисовкой кадров, но заметно увеличивает расход заряда при частых касаниях.\n\nЭтот параметр действует только при включённом «Ускорении при касании».\n\nПрименяется автоматически после перезагрузки.</string>
+
+    <!-- Global Reset -->
+    <string name="reset_all_title">Сбросить настройки</string>
+    <string name="reset_all_summary">Сбросить все настройки производительности и касаний до значений по умолчанию</string>
+    <string name="reset_all_dialog_title">Сбросить все настройки?</string>
+    <string name="reset_all_dialog_message">Все настройки разделов «Производительность» и «Касания и ввод» будут сброшены до значений по умолчанию. Настройки разделов «Аксессуары», «Дисплей» и «Аккумулятор» затронуты не будут.</string>
+    <string name="reset_all_confirm">Сбросить</string>
+    <string name="reset_all_done">Настройки сброшены до значений по умолчанию</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Предпросмотр</string>
+    <string name="image_preview_next_page_content_description">Далее</string>
+    <string name="image_preview_previous_page_content_description">Назад</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Значение: %s</string>
+    <string name="custom_seekbar_default_value">по умолчанию</string>
+    <string name="custom_seekbar_default_value_to_set">Значение по умолчанию: %s\nУдерживайте для установки</string>
+    <string name="custom_seekbar_default_value_is_set">Установлено значение по умолчанию</string>
+
 </resources>
