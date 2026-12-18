@@ -10,6 +10,8 @@ on post-fs-data
     write /sys/class/remoteproc/remoteproc2/state start
     write /sys/class/remoteproc/remoteproc1/state start
     write /sys/class/remoteproc/remoteproc0/state start
+    # Bind Venus after firmware_class search paths are configured
+    write /sys/bus/platform/drivers/qcom-venus/bind aa00000.video-codec
 
 on boot
     # WiFi country code
