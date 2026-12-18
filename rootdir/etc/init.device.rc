@@ -4,6 +4,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+on post-fs-data
+    # 6.18 remoteproc firmware search paths and DSP startup (adsp, cdsp, slpi)
+    write /sys/module/firmware_class/parameters/path /vendor/firmware,/vendor/firmware_mnt/image,/vendor/bt_firmware/image,/vendor/dsp
+    write /sys/class/remoteproc/remoteproc2/state start
+    write /sys/class/remoteproc/remoteproc1/state start
+    write /sys/class/remoteproc/remoteproc0/state start
+
 on boot
     # WiFi country code
     setprop ro.boot.wificountrycode US
