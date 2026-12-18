@@ -510,11 +510,11 @@
 
     <!-- Add the new path begin -->
     <path name="deep-buffer-playback speaker">
-        <ctl name="TERT_MI2S_RX Audio Mixer MultiMedia1" value="1" />
+        <ctl name="TERT_TDM_RX_0 Audio Mixer MultiMedia1" value="1" />
     </path>
 
     <path name="low-latency-playback speaker">
-        <ctl name="TERT_MI2S_RX Audio Mixer MultiMedia5" value="1" />
+        <ctl name="TERT_TDM_RX_0 Audio Mixer MultiMedia2" value="1" />
     </path>
 
     <path name="audio-ull-playback speaker">
