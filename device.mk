@@ -71,7 +71,12 @@ PRODUCT_SHIPPING_API_LEVEL := 30
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    external/v4l2_codec2
+
+# Media (Mainline Venus V4L2 Codec2)
+PRODUCT_PACKAGES += \
+    android.hardware.media.c2-service-v4l2
 
 # WiFi
 PRODUCT_PACKAGES += \

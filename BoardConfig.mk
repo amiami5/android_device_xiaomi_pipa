@@ -44,6 +44,15 @@ TARGET_KERNEL_ADDITIONAL_FLAGS += LLVM=1 LLVM_IAS=1
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_KERNEL_SEPARATED_DTBO := false
 BOARD_USES_QCOM_MERGE_DTBS_SCRIPT := false
+BOARD_VENDOR_KERNEL_MODULES_LOAD := \
+    bluetooth.ko \
+    btqca.ko \
+    hci_uart.ko \
+    videocc-sm8250.ko \
+    venus-core.ko \
+    venus-dec.ko \
+    venus-enc.ko \
+    ax_dragonite.ko
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
