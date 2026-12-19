@@ -3,3 +3,32 @@ cc_library_shared {
     srcs: ["libmodemenhance_aidl_client.c"],
     compile_multilib: "64",
 }
+
+cc_library_shared {
+    name: "camera.pipa",
+    relative_install_path: "hw",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: [
+        "camera_hal.cpp",
+        "camss_pipeline.cpp",
+    ],
+    shared_libs: [
+        "libcamera_metadata",
+        "libcutils",
+        "libjpeg",
+        "liblog",
+        "libsync",
+        "libui",
+        "libutils",
+    ],
+    header_libs: [
+        "libhardware_headers",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Wno-unused-parameter",
+        "-O2",
+    ],
+}

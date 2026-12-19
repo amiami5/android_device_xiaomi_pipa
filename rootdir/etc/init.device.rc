@@ -54,14 +54,6 @@ on property:persist.vendor.parts.keyboard=0
 on property:persist.vendor.parts.pen=*
     start xiaomi-pen
 
-# Disable 4.19 CamX camera provider crash-loop until 6.18 CAMSS/libcamera is ready
-service vendor.camera-provider-2-4 /vendor/bin/hw/android.hardware.camera.provider@2.4-service_64
-    override
-    class hal
-    user cameraserver
-    group audio camera input drmrpc
-    disabled
-
 # Disable 4.19 hvdcp_opti & chg_policy trigger on 6.18 (TCPM + pipa_fg_monitor own charging)
 service vendor.hvdcp_opti /vendor/bin/hvdcp_opti
     override
