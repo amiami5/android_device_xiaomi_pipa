@@ -49,10 +49,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     bluetooth.ko \
     btqca.ko \
     hci_uart.ko \
-    videocc-sm8250.ko \
-    venus-core.ko \
-    venus-dec.ko \
-    venus-enc.ko \
     ax_dragonite.ko
 
 # Properties
