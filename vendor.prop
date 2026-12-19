@@ -56,9 +56,6 @@ debug.sf.use_phase_offsets_as_durations=0
 # Sensors
 persist.vendor.sensors.debug.hal=0
 
-# Widevine
-vendor.wv.oemcrypto.debug.enable_ce_smmu=0
-
 # Axion Specifics
 # Enable or disable ScrollOptimizer globally
 persist.sys.perf.scroll_opt=true
