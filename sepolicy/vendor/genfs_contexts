@@ -6,6 +6,11 @@ genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-02/c440000.spmi:pmic@
 # 6.18 Backlight
 genfscon sysfs /devices/platform/soc/ac0000.geniqup/a8c000.i2c/i2c-11/11-0011/backlight/panel0-backlight               u:object_r:sysfs_leds:s0
 
+# 6.18 Stylus Pen Charging (nu1665-pipa-hall + xm_power/wireless_master)
+genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-02/c440000.spmi:pmic@2:fuel-gauge@4000/xm_power/wireless_master u:object_r:vendor_sysfs_pen_charge:s0
+genfscon sysfs /devices/platform/soc/ac0000.geniqup/a80000.i2c/i2c-8/8-0041/reverse_chg_hall3                             u:object_r:vendor_sysfs_pen_charge:s0
+genfscon sysfs /devices/platform/soc/ac0000.geniqup/a80000.i2c/i2c-8/8-0041/reverse_chg_hall4                             u:object_r:vendor_sysfs_pen_charge:s0
+
 # Bypass Charging (4.19 legacy path)
 genfscon sysfs /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-02/c440000.qcom,spmi:qcom,pm8150b@2:qcom,qpnp-smb5/power_supply/battery/input_suspend    u:object_r:vendor_sysfs_battery_supply:s0
 

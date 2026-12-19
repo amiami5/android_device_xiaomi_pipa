@@ -42,13 +42,28 @@ public class PenChargeMonitor {
 
     private static final String TAG = "PenChargeMonitor";
 
-    private static final String WIRELESS = "/sys/class/power_supply/wireless/";
-    private static final String FUDA     = "/sys/class/power_supply/fuda/";
+    private static final String WIRELESS_618 = "/sys/class/xm_power/wireless_master/";
+    private static final String HALL_618     =
+            "/sys/devices/platform/soc/ac0000.geniqup/a80000.i2c/i2c-8/8-0041/";
+    private static final String WIRELESS_419 = "/sys/class/power_supply/wireless/";
+    private static final String FUDA_419     = "/sys/class/power_supply/fuda/";
 
-    private static final String PATH_STATE = WIRELESS + "reverse_pen_chg_state";
-    private static final String PATH_SOC   = WIRELESS + "reverse_pen_soc";
-    private static final String PATH_HALL3 = FUDA + "reverse_chg_hall3";
-    private static final String PATH_HALL4 = FUDA + "reverse_chg_hall4";
+    private static final String PATH_STATE = firstExisting(
+            WIRELESS_618 + "reverse_pen_chg_state",
+            WIRELESS_419 + "reverse_pen_chg_state");
+    private static final String PATH_SOC   = firstExisting(
+            WIRELESS_618 + "reverse_pen_soc",
+            WIRELESS_419 + "reverse_pen_soc");
+    private static final String PATH_HALL3 = firstExisting(
+            HALL_618 + "reverse_chg_hall3",
+            FUDA_419 + "reverse_chg_hall3");
+    private static final String PATH_HALL4 = firstExisting(
+            HALL_618 + "reverse_chg_hall4",
+            FUDA_419 + "reverse_chg_hall4");
+
+    private static String firstExisting(String primary, String fallback) {
+        return new java.io.File(primary).exists() ? primary : fallback;
+    }
 
     // reverse_pen_chg_state
     private static final int STATE_CHARGING = 4;

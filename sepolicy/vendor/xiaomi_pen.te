@@ -6,3 +6,8 @@ type xiaomi_pen_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(xiaomi_pen)
 
 allow xiaomi_pen xiaomi_touch_device:chr_file { ioctl open read write };
+
+# Stylus pen charging telemetry for pipacontrols (PenChargeMonitor)
+type vendor_sysfs_pen_charge, sysfs_type, fs_type;
+allow system_app vendor_sysfs_pen_charge:dir { open read search };
+allow system_app vendor_sysfs_pen_charge:file { open read getattr };
