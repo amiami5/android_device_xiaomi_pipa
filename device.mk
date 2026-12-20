@@ -65,7 +65,8 @@ PRODUCT_COPY_FILES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    init.device.rc
+    init.device.rc \
+    init.pipa.netd.rc
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30

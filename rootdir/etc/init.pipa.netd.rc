@@ -1,0 +1,12 @@
+# Mitigate 60s Private DNS (DoT) freeze after s2idle wake (e.g. AdGuard DNS)
+on property:sys.boot_completed=1
+    setprop persist.device_config.netd_native.dot_query_timeout_ms 3000
+    setprop persist.device_config.netd_native.dot_connect_timeout_ms 3000
+    setprop persist.device_config.netd_native.dot_quick_fallback 1
+
+# Re-apply if GMS DeviceConfig sync resets the timeout back to -1
+on property:persist.device_config.netd_native.dot_query_timeout_ms=-1
+    setprop persist.device_config.netd_native.dot_query_timeout_ms 3000
+
+on property:persist.device_config.netd_native.dot_connect_timeout_ms=-1
+    setprop persist.device_config.netd_native.dot_connect_timeout_ms 3000
