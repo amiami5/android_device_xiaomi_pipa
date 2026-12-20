@@ -1,0 +1,28 @@
+diff --git a/v4l2/V4L2Decoder.cpp b/v4l2/V4L2Decoder.cpp
+index 09799eb..a588a1c 100644
+--- a/v4l2/V4L2Decoder.cpp
++++ b/v4l2/V4L2Decoder.cpp
+@@ -202,7 +202,7 @@ bool V4L2Decoder::setupInputFormat(const uint32_t inputPixelFormat, const size_t
+     }
+ 
+     // Setup the input format.
+-    auto format = mInputQueue->setFormat(inputPixelFormat, ui::Size(), inputBufferSize, 0);
++    auto format = mInputQueue->setFormat(inputPixelFormat, ui::Size(0, 0), inputBufferSize, 0);
+     if (!format) {
+         ALOGE("Failed to call IOCTL to set input format.");
+         return false;
+diff --git a/v4l2/V4L2Device.cpp b/v4l2/V4L2Device.cpp
+index ed470e7..e323325 100644
+--- a/v4l2/V4L2Device.cpp
++++ b/v4l2/V4L2Device.cpp
+@@ -74,8 +74,8 @@ struct v4l2_format buildV4L2Format(const enum v4l2_buf_type type, uint32_t fourc
+     memset(&format, 0, sizeof(format));
+     format.type = type;
+     format.fmt.pix_mp.pixelformat = fourcc;
+-    format.fmt.pix_mp.width = size.width;
+-    format.fmt.pix_mp.height = size.height;
++    format.fmt.pix_mp.width = size.width > 0 ? size.width : 0;
++    format.fmt.pix_mp.height = size.height > 0 ? size.height : 0;
+     format.fmt.pix_mp.num_planes = V4L2Device::getNumPlanesOfV4L2PixFmt(fourcc);
+     format.fmt.pix_mp.plane_fmt[0].sizeimage = buffer_size;
+ 

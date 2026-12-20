@@ -296,6 +296,7 @@ apply_repo_patches "hardware/google/pixel"
 apply_repo_patches "packages/apps/AxionParts"
 apply_repo_patches "axion_sdk"
 apply_repo_patches "vendor/xiaomi/camera"
+apply_repo_patches "external/v4l2_codec2"
 
 echo "-------------------------------------"
 echo "           Setup complete!           "
