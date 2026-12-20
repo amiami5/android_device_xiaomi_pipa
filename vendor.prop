@@ -70,6 +70,7 @@ persist.sys.perf.scroll_opt.heavy_app=2
 ro.hardware.camera=pipa
 
 # Media (6.18 mainline Venus V4L2 Codec2)
+media.c2.hal.selection=aidl
 ro.vendor.v4l2_codec2.decoder.supported.h264=true
 ro.vendor.v4l2_codec2.decoder.supported.hevc=true
 ro.vendor.v4l2_codec2.decoder.supported.vp8=true
