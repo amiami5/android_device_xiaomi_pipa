@@ -32,8 +32,6 @@ PRODUCT_PACKAGES += \
     libmodemenhance_aidl_client \
     libpiex_shim
 
-$(call inherit-product-if-exists, device/xiaomi/camera/miuicamera.mk)
-
 # Input
 PRODUCT_PACKAGES += \
     Xiaomi_Smart_Pen_Keyboard.kl
