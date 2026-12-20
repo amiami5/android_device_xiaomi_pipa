@@ -26,6 +26,9 @@ on boot
     chmod 0664 /dev/xiaomi-touch
     chown system system /dev/nanodev0
     chmod 0664 /dev/nanodev0
+    chown system camera /sys/class/leds/white:flash/brightness
+    chmod 0664 /sys/class/leds/white:flash/brightness
+    restorecon /sys/class/leds/white:flash/brightness
     
 # Don't auto-start keyboard service
 # it will be started via property trigger when user enables it in settings
