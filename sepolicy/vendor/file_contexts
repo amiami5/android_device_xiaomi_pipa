@@ -12,3 +12,6 @@
 
 # DRM HWC3 Composer
 /vendor/bin/hw/android\.hardware\.composer\.hwc3-service\.drm	u:object_r:hal_graphics_composer_default_exec:s0
+
+# V4L2 Codec2 HAL (6.18 mainline Venus)
+/vendor/bin/hw/android\.hardware\.media\.c2-service-v4l2	u:object_r:mediacodec_exec:s0

@@ -105,3 +105,21 @@ service cnss-daemon /system/vendor/bin/cnss-daemon -n -l
     user system
     group system inet wifi net_admin
     disabled
+
+# Disable 4.19 QTI Codec2 HAL on 6.18 mainline Venus (use v4l2_codec2 instead)
+service vendor-qti-media-c2-hal-1-0 /vendor/bin/hw/vendor.qti.media.c2@1.0-service
+    override
+    class hal
+    user mediacodec
+    group mediadrm camera drmrpc system
+    disabled
+
+# Give mainline v4l2_codec2 HAL access to Venus /dev/video* (system:camera)
+service android-hardware-media-c2-v4l2-hal /vendor/bin/hw/android.hardware.media.c2-service-v4l2
+    override
+    class hal
+    user media
+    group camera mediadrm drmrpc
+    ioprio rt 4
+    task_profiles ProcessCapacityHigh
+    setenv MESA_GLSL_CACHE_DISABLE 1
