@@ -1,0 +1,14 @@
+diff --git a/components/VideoFramePool.cpp b/components/VideoFramePool.cpp
+index b3d3625..a7f8c12 100644
+--- a/components/VideoFramePool.cpp
++++ b/components/VideoFramePool.cpp
+@@ -98,7 +98,8 @@ std::unique_ptr<VideoFramePool> VideoFramePool::Create(
+         scoped_refptr<::base::SequencedTaskRunner> taskRunner) {
+     ALOG_ASSERT(blockPool != nullptr);
+ 
+-    uint64_t usage = static_cast<uint64_t>(BufferUsage::VIDEO_DECODER);
++    uint64_t usage = static_cast<uint64_t>(BufferUsage::VIDEO_DECODER) |
++                     static_cast<uint64_t>(BufferUsage::VIDEO_ENCODER);
+     if (isSecure) {
+         usage |= C2MemoryUsage::READ_PROTECTED;
+     } else if (blockPool->getAllocatorId() == C2PlatformAllocatorStore::GRALLOC) {
