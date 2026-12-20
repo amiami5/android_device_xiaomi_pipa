@@ -16,6 +16,8 @@ on post-fs-data
 on boot
     # WiFi country code
     setprop ro.boot.wificountrycode US
+    # Persist targeted ath11k debug mask (WMI-free: MAC|BOOT|QMI|PCI = 0x1070) for sleep/wake investigation
+    write /sys/module/ath11k/parameters/debug_mask 0x1070
 
     chown system system /dev/xiaomi-touch
     chmod 0664 /dev/xiaomi-touch
@@ -94,4 +96,12 @@ service vendor.cdsprpcd /vendor/bin/cdsprpcd
     class main
     user system
     group system
+    disabled
+
+# Disable 4.19 cnss-daemon on 6.18 mainline ath11k_pci
+service cnss-daemon /system/vendor/bin/cnss-daemon -n -l
+    override
+    class late_start
+    user system
+    group system inet wifi net_admin
     disabled
