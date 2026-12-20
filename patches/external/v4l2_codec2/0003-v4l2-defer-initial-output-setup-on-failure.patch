@@ -1,0 +1,14 @@
+diff --git a/v4l2/V4L2Decoder.cpp b/v4l2/V4L2Decoder.cpp
+index a588a1c..b4f21c8 100644
+--- a/v4l2/V4L2Decoder.cpp
++++ b/v4l2/V4L2Decoder.cpp
+@@ -173,8 +173,7 @@ bool V4L2Decoder::initialize(const VideoCodec codec, const size_t inputBufferSiz
+         return false;
+     }
+     if (!setupInitialOutput()) {
+-        ALOGE("Unable to setup initial output");
+-        return false;
++        ALOGW("Unable to setup initial output; deferring capture setup until DRC.");
+     }
+ 
+     if (!mDevice->startPolling(mTaskRunner,
