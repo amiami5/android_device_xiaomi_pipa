@@ -54,7 +54,7 @@ static const SensorSpec kSensors[] = {
 };
 
 static constexpr int kNumCameras = 2;
-static constexpr int32_t kMaxJpegSize = 4 * 1024 * 1024;
+static constexpr int32_t kMaxJpegSize = 8 * 1024 * 1024;
 
 static void addTag(camera_metadata_t *meta, uint32_t tag, const void *data, size_t count) {
     if (add_camera_metadata_entry(meta, tag, data, count) != 0) {
@@ -141,8 +141,8 @@ static camera_metadata_t *buildStaticCharacteristics(int id) {
     addTag(m, ANDROID_CONTROL_MAX_REGIONS, max_regions, 3);
 
     // Sensor array info
-    const int32_t sensor_w = (id == 0) ? 2104 : 1280;
-    const int32_t sensor_h = (id == 0) ? 1560 : 720;
+    const int32_t sensor_w = (id == 0) ? 4160 : 1280;
+    const int32_t sensor_h = (id == 0) ? 3120 : 720;
     const int32_t active_array[] = { 0, 0, sensor_w, sensor_h };
     addTag(m, ANDROID_SENSOR_INFO_ACTIVE_ARRAY_SIZE, active_array, 4);
     const int32_t pixel_array[] = { sensor_w, sensor_h };
@@ -194,6 +194,11 @@ static camera_metadata_t *buildStaticCharacteristics(int id) {
     for (int32_t fmt : fmts) {
         int64_t stall = (fmt == HAL_PIXEL_FORMAT_BLOB) ? 50000000LL : 0LL;
         if (id == 0) {
+            if (fmt == HAL_PIXEL_FORMAT_BLOB) {
+                pushSize(fmt, 4160, 3120, dur30, stall);
+                pushSize(fmt, 4160, 2340, dur30, stall);
+            }
+            pushSize(fmt, 2104, 1560, dur30, stall);
             pushSize(fmt, 1280, 960, dur30, stall);
         }
         pushSize(fmt, 1280, 720, dur30, stall);
@@ -320,6 +325,7 @@ private:
         pipeline_.stop();
 
         bool need_4x3 = false;
+        uint32_t max_w = 0;
         for (uint32_t i = 0; i < list->num_streams; i++) {
             camera3_stream_t *s = list->streams[i];
             if (s->stream_type != CAMERA3_STREAM_OUTPUT) {
@@ -344,12 +350,20 @@ private:
             s->max_buffers = 4;
             if (s->width * 3 == s->height * 4)
                 need_4x3 = true;
+            if (s->width > max_w)
+                max_w = s->width;
         }
 
-        // Choose fast verified sensor mode matching aspect ratio.
+        // Choose verified sensor mode matching requested resolution and aspect ratio.
         uint32_t sw = 1280, sh = 720;
         if (id_ == 0) {
-            if (need_4x3) {
+            if (max_w > 2104) {
+                if (need_4x3) {
+                    sw = 4160; sh = 3120; // ov13b10 13MP 4:3 @ 30fps
+                } else {
+                    sw = 4160; sh = 2340; // ov13b10 9.7MP 16:9 @ 30fps
+                }
+            } else if (need_4x3) {
                 sw = 2104; sh = 1560; // ov13b10 4:3 @ 60fps
             } else {
                 sw = 1364; sh = 768;  // ov13b10 16:9 @ 120fps
@@ -460,18 +474,31 @@ private:
     void completeWithError(const PendingRequest &p) {
         if (!callbacks_)
             return;
+        // Notify CAMERA3_MSG_ERROR_REQUEST so Camera3Device does not hang in
+        // waitUntilDrainedLocked() waiting for missing result metadata.
+        camera3_notify_msg_t msg;
+        memset(&msg, 0, sizeof(msg));
+        msg.type = CAMERA3_MSG_ERROR;
+        msg.message.error.frame_number = p.frame_number;
+        msg.message.error.error_stream = nullptr;
+        msg.message.error.error_code = CAMERA3_MSG_ERROR_REQUEST;
+        callbacks_->notify(callbacks_, &msg);
+
         std::vector<camera3_stream_buffer_t> out = p.outputs;
         for (auto &b : out) {
+            if (b.acquire_fence >= 0) {
+                close(b.acquire_fence);
+                b.acquire_fence = -1;
+            }
             b.status = CAMERA3_BUFFER_STATUS_ERROR;
             b.release_fence = -1;
-            b.acquire_fence = -1;
         }
         camera3_capture_result_t res;
         memset(&res, 0, sizeof(res));
         res.frame_number = p.frame_number;
         res.num_output_buffers = static_cast<uint32_t>(out.size());
         res.output_buffers = out.data();
-        res.partial_result = 1;
+        res.partial_result = 0;
         callbacks_->process_capture_result(callbacks_, &res);
     }
 
@@ -586,9 +613,18 @@ private:
                         sb.status = CAMERA3_BUFFER_STATUS_OK;
                     }
                 } else if (fmt == HAL_PIXEL_FORMAT_BLOB) {
-                    void *ptr = nullptr;
                     const android::Rect blob_bounds(kMaxJpegSize, 1);
-                    if (mapper.lock(*sb.buffer, GRALLOC_USAGE_SW_WRITE_OFTEN, blob_bounds, &ptr) == 0 && ptr) {
+                    auto locked = mapper.lock(
+                        *sb.buffer, static_cast<int64_t>(GRALLOC_USAGE_SW_WRITE_OFTEN), blob_bounds);
+                    void *ptr = locked.has_value() ? locked->address : nullptr;
+                    if (!ptr) {
+                        android::status_t lret = mapper.lock(
+                            *sb.buffer, GRALLOC_USAGE_SW_WRITE_OFTEN, blob_bounds, &ptr);
+                        if (lret != 0 || !ptr) {
+                            ALOGE("cam%d BLOB lock failed: ret=%d %ux%u", id_, lret, w, h);
+                        }
+                    }
+                    if (ptr) {
                         rgb.resize(static_cast<size_t>(w) * h * 3);
                         pipeline_.convertRawToRgb24(raw.data(), rgb.data(), w, h);
                         size_t max_payload = kMaxJpegSize - sizeof(camera3_jpeg_blob_t);
@@ -600,6 +636,10 @@ private:
                             blob->jpeg_blob_id = CAMERA3_JPEG_BLOB_ID;
                             blob->jpeg_size = static_cast<uint32_t>(jpg_len);
                             sb.status = CAMERA3_BUFFER_STATUS_OK;
+                            ALOGI("cam%d BLOB JPEG encoded: %ux%u q=%u size=%zu",
+                                  id_, w, h, p.jpeg_quality, jpg_len);
+                        } else {
+                            ALOGE("cam%d BLOB JPEG encode failed: %ux%u q=%u", id_, w, h, p.jpeg_quality);
                         }
                         mapper.unlock(*sb.buffer);
                     }
