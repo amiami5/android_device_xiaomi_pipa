@@ -335,6 +335,11 @@ private:
             }
             ALOGI("cam%d stream[%u]: fmt=0x%x %ux%u usage=0x%x",
                   id_, i, s->format, s->width, s->height, s->usage);
+            if (s->format == HAL_PIXEL_FORMAT_IMPLEMENTATION_DEFINED) {
+                // Ensure qdgralloc maps IMPLEMENTATION_DEFINED (0x22) to a concrete
+                // camera preview format even when COMPOSER_OVERLAY is not set.
+                s->usage |= GRALLOC_USAGE_HW_CAMERA_WRITE;
+            }
             s->usage |= GRALLOC_USAGE_SW_WRITE_OFTEN;
             s->max_buffers = 4;
             if (s->width * 3 == s->height * 4)

@@ -67,16 +67,25 @@ private:
     bool setLink(int mfd, uint32_t src, uint16_t sp, uint32_t dst, uint16_t dp, bool en);
     bool setSubdevFmt(const std::string &path, uint32_t pad,
                       uint32_t w, uint32_t h, uint32_t code);
+    void initSensorControls();
+    void setSensorAnalogueGain(int32_t val);
     void initGammaLut();
 
     int mfd_ = -1;
     int vfd_ = -1;
+    int sensor_fd_ = -1;
     bool running_ = false;
     volatile bool abort_ = false;
     uint32_t csiphy_id_ = 0;
     uint32_t csid_id_ = 0;
     uint32_t rdi_id_ = 0;
     bool links_enabled_ = false;
+
+    bool has_again_ = false;
+    int32_t again_min_ = 0;
+    int32_t again_max_ = 0;
+    int32_t again_cur_ = 0;
+    uint32_t ae_frame_cnt_ = 0;
 
     uint32_t width_ = 0;
     uint32_t height_ = 0;
