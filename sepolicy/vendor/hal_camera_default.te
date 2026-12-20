@@ -1,5 +1,7 @@
-# Allow 6.18 camera HAL to enumerate /sys/class/video4linux
+# Allow 6.18 camera HAL to enumerate /sys/class/video4linux and DT firmware paths
 allow hal_camera_default sysfs:dir r_dir_perms;
+allow hal_camera_default sysfs:file r_file_perms;
+allow hal_camera_default vendor_sysfs_devicetree_soc:dir r_dir_perms;
 
 # Dedicated domain for libcamera SoftISP IPA proxy (hal_camera neverallows execute_no_trans)
 type libcamera_ipa_proxy, domain;
