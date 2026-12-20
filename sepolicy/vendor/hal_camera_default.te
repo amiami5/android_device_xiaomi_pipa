@@ -1,2 +1,10 @@
 # Allow 6.18 camera HAL to enumerate /sys/class/video4linux
 allow hal_camera_default sysfs:dir r_dir_perms;
+
+# Allow libcamera SimplePipeline + SoftwareISP IPA proxy & tuning configs
+allow hal_camera_default hal_camera_default_exec:file { execute execute_no_trans map open read getattr };
+allow hal_camera_default vendor_configs_file:dir r_dir_perms;
+allow hal_camera_default vendor_configs_file:file r_file_perms;
+allow hal_camera_default vendor_file:dir r_dir_perms;
+allow hal_camera_default vendor_file:file { execute map open read getattr };
+allow hal_camera_default self:unix_stream_socket { create connect accept bind listen read write getattr setattr shutdown getopt setopt };

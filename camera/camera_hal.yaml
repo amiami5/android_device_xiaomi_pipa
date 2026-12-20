@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+# Xiaomi Pad 6 (pipa) libcamera Android Camera3 HAL configuration
+
+cameras:
+  # Rear camera: OmniVision ov13b10 on cci0_i2c0 (0x10)
+  "/base/soc@0/cci@ac4f000/i2c-bus@0/camera@10":
+    location: back
+    rotation: 90
+
+  # Front camera: SK hynix hi846 on cci1_i2c1 (0x20)
+  "/base/soc@0/cci@ac50000/i2c-bus@1/camera@20":
+    location: front
+    rotation: 270

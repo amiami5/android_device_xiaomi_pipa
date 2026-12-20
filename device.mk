@@ -85,6 +85,7 @@ PRODUCT_PACKAGES += \
     softisp_ipa_proxy
 
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/camera/camera_hal.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/camera_hal.yaml \
     external/libcamera-upstream/src/ipa/softisp/data/uncalibrated.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/uncalibrated.yaml
 
 # Media (Mainline Venus V4L2 Codec2)
