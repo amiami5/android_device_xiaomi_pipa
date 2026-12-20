@@ -17,6 +17,6 @@
 /vendor/bin/hw/android\.hardware\.media\.c2-service-v4l2	u:object_r:mediacodec_exec:s0
 
 # libcamera SoftISP IPA proxy & modules (6.18 mainline CAMSS)
-/vendor/bin/libcamera/proxy/softisp_ipa_proxy			u:object_r:hal_camera_default_exec:s0
+/vendor/bin/libcamera/proxy/softisp_ipa_proxy			u:object_r:libcamera_ipa_proxy_exec:s0
 /vendor/lib64/libcamera/ipa(/.*)?				u:object_r:vendor_file:s0
 /vendor/etc/camera/libcamera(/.*)?				u:object_r:vendor_configs_file:s0
