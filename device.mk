@@ -82,6 +82,9 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     android.hardware.media.c2-service-v4l2
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/seccomp/android.hardware.media.c2-extended-seccomp_policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2-extended-seccomp_policy
+
 # WiFi
 PRODUCT_PACKAGES += \
     TargetWifiOverlay

@@ -1,0 +1,2 @@
+# Additional syscalls required by mainline Venus V4L2 Codec2 HAL (V4L2DevicePoller)
+eventfd2: 1
