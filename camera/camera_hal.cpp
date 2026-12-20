@@ -333,10 +333,9 @@ private:
                 ALOGE("Unsupported format 0x%x", s->format);
                 return -EINVAL;
             }
-            if (s->format == HAL_PIXEL_FORMAT_IMPLEMENTATION_DEFINED) {
-                s->format = HAL_PIXEL_FORMAT_YCbCr_420_888;
-            }
-            s->usage |= GRALLOC_USAGE_SW_WRITE_OFTEN | GRALLOC_USAGE_SW_READ_OFTEN;
+            ALOGI("cam%d stream[%u]: fmt=0x%x %ux%u usage=0x%x",
+                  id_, i, s->format, s->width, s->height, s->usage);
+            s->usage |= GRALLOC_USAGE_SW_WRITE_OFTEN;
             s->max_buffers = 4;
             if (s->width * 3 == s->height * 4)
                 need_4x3 = true;
@@ -355,8 +354,12 @@ private:
         }
 
         if (!pipeline_.start(kSensors[id_], sw, sh)) {
-            ALOGE("Failed to start CAMSS pipeline for camera %d (%ux%u)", id_, sw, sh);
-            return -ENODEV;
+            ALOGW("CAMSS start failed for camera %d (%ux%u), retrying after 150ms", id_, sw, sh);
+            usleep(150000);
+            if (!pipeline_.start(kSensors[id_], sw, sh)) {
+                ALOGE("Failed to start CAMSS pipeline for camera %d (%ux%u)", id_, sw, sh);
+                return -ENODEV;
+            }
         }
 
         startWorker();
@@ -492,7 +495,8 @@ private:
                 const int fmt = sb.stream->format;
                 const android::Rect bounds(w, h);
 
-                if (fmt == HAL_PIXEL_FORMAT_YCbCr_420_888) {
+                if (fmt == HAL_PIXEL_FORMAT_YCbCr_420_888 ||
+                    fmt == HAL_PIXEL_FORMAT_IMPLEMENTATION_DEFINED) {
                     android_ycbcr ycbcr;
                     memset(&ycbcr, 0, sizeof(ycbcr));
                     android::status_t lret = mapper.lockYCbCr(
