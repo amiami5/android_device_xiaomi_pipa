@@ -396,6 +396,7 @@ private:
     }
 
     void flush() {
+        pipeline_.requestAbort();
         std::lock_guard<std::mutex> lk(mu_);
         while (!queue_.empty()) {
             PendingRequest p = std::move(queue_.front());
@@ -405,11 +406,13 @@ private:
     }
 
     void startWorker() {
+        pipeline_.clearAbort();
         worker_running_ = true;
         worker_ = std::thread([this]() { workerLoop(); });
     }
 
     void stopWorker() {
+        pipeline_.requestAbort();
         {
             std::lock_guard<std::mutex> lk(mu_);
             worker_running_ = false;
@@ -442,6 +445,8 @@ private:
     void workerLoop() {
         std::vector<uint8_t> raw;
         std::vector<uint8_t> rgb;
+        bool logged_ycbcr = false;
+        bool logged_fb = false;
         auto &mapper = android::GraphicBufferMapper::get();
 
         while (true) {
@@ -493,10 +498,9 @@ private:
                     android::status_t lret = mapper.lockYCbCr(
                         *sb.buffer, GRALLOC_USAGE_SW_WRITE_OFTEN, bounds, &ycbcr);
                     if (lret == 0 && ycbcr.y != nullptr) {
-                        static bool logged_ycbcr = false;
                         if (!logged_ycbcr) {
-                            ALOGI("YCbCr locked: %ux%u y=%p cb=%p cr=%p ys=%zu cs=%zu step=%zu",
-                                  w, h, ycbcr.y, ycbcr.cb, ycbcr.cr,
+                            ALOGI("cam%d YCbCr locked: %ux%u y=%p cb=%p cr=%p ys=%zu cs=%zu step=%zu",
+                                  id_, w, h, ycbcr.y, ycbcr.cb, ycbcr.cr,
                                   ycbcr.ystride, ycbcr.cstride, ycbcr.chroma_step);
                             logged_ycbcr = true;
                         }
@@ -512,10 +516,9 @@ private:
                         if (lret == 0) {
                             mapper.unlock(*sb.buffer);
                         }
-                        static bool logged_fb = false;
                         if (!logged_fb) {
-                            ALOGW("lockYCbCr unusable (ret=%d y=%p), falling back to RGBA lock",
-                                  lret, ycbcr.y);
+                            ALOGW("cam%d lockYCbCr unusable (ret=%d y=%p), falling back to RGBA lock",
+                                  id_, lret, ycbcr.y);
                             logged_fb = true;
                         }
                         auto locked = mapper.lock(

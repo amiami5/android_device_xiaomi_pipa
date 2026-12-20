@@ -41,6 +41,8 @@ public:
     // Captures a single packed RAW10 frame into caller-supplied buffer.
     // Returns monotonic timestamp in ns, or 0 on error.
     uint64_t captureRawFrame(std::vector<uint8_t> &out);
+    void requestAbort() { abort_ = true; }
+    void clearAbort() { abort_ = false; }
 
     // Converts packed RAW10 frame (width_ x height_, bpl=bytesperline_)
     // to NV21 / YCbCr_420_888 or RGBA_8888 with simple AE + AWB + gamma.
@@ -70,6 +72,7 @@ private:
     int mfd_ = -1;
     int vfd_ = -1;
     bool running_ = false;
+    volatile bool abort_ = false;
     uint32_t csiphy_id_ = 0;
     uint32_t csid_id_ = 0;
     uint32_t rdi_id_ = 0;
@@ -89,12 +92,16 @@ private:
     };
     std::vector<MmapBuf> bufs_;
 
-    // Simple smoothed AE/AWB gains
+    // Simple smoothed AE/AWB gains and precomputed channel LUTs
     float ae_gain_ = 1.8f;
     float r_gain_ = 1.15f;
     float g_gain_ = 1.0f;
     float b_gain_ = 1.25f;
     uint8_t gamma_lut_[256];
+    uint8_t r_lut_[256];
+    uint8_t g_lut_[256];
+    uint8_t b_lut_[256];
+    void rebuildChannelLuts();
 };
 
 } // namespace pipa

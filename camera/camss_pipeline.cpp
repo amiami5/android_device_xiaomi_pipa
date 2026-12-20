@@ -67,6 +67,19 @@ void CamssPipeline::initGammaLut() {
         float y = std::pow(x, inv_gamma);
         gamma_lut_[i] = clamp_u8(static_cast<int>(y * 255.0f + 0.5f));
     }
+    rebuildChannelLuts();
+}
+
+void CamssPipeline::rebuildChannelLuts() {
+    const float rg = ae_gain_ * r_gain_;
+    const float gg = ae_gain_ * g_gain_;
+    const float bg = ae_gain_ * b_gain_;
+    for (int i = 0; i < 256; i++) {
+        int v = i > 12 ? (i - 12) : 0;
+        r_lut_[i] = gamma_lut_[clamp_u8(static_cast<int>(v * rg))];
+        g_lut_[i] = gamma_lut_[clamp_u8(static_cast<int>(v * gg))];
+        b_lut_[i] = gamma_lut_[clamp_u8(static_cast<int>(v * bg))];
+    }
 }
 
 bool CamssPipeline::findEntity(int mfd, const char *name, uint32_t &id, std::string &devnode) {
@@ -273,6 +286,7 @@ bool CamssPipeline::start(const SensorSpec &spec, uint32_t w, uint32_t h) {
         return false;
     }
 
+    abort_ = false;
     running_ = true;
     ALOGI("Started %s (%ux%u bpl=%u size=%u) via %s",
           spec.entity_name, width_, height_, bytesperline_, sizeimage_, video_dev.c_str());
@@ -306,13 +320,14 @@ void CamssPipeline::stop() {
 }
 
 uint64_t CamssPipeline::captureRawFrame(std::vector<uint8_t> &out) {
-    if (!running_ || vfd_ < 0)
+    if (!running_ || vfd_ < 0 || abort_)
         return 0;
 
     struct pollfd pfd = { .fd = vfd_, .events = POLLIN, .revents = 0 };
-    int pr = poll(&pfd, 1, 2000);
-    if (pr <= 0) {
-        ALOGW("captureRawFrame poll returned %d (%s)", pr, strerror(errno));
+    int pr = poll(&pfd, 1, 250);
+    if (pr <= 0 || abort_) {
+        if (pr < 0 && !abort_)
+            ALOGW("captureRawFrame poll returned %d (%s)", pr, strerror(errno));
         return 0;
     }
 
@@ -396,40 +411,47 @@ void CamssPipeline::updateAutoExposureAndWb(const uint8_t *raw) {
     float target_b = std::clamp(avg_g / avg_b, 0.7f, 2.2f);
     r_gain_ = r_gain_ * 0.85f + target_r * 0.15f;
     b_gain_ = b_gain_ * 0.85f + target_b * 0.15f;
+    rebuildChannelLuts();
 }
 
 static inline void sample_bayer_rgb(const uint8_t *raw, uint32_t bpl,
                                     uint32_t sx, uint32_t sy, BayerOrder order,
-                                    float rg, float gg, float bg,
-                                    const uint8_t *gamma_lut,
+                                    const uint8_t *r_lut, const uint8_t *g_lut,
+                                    const uint8_t *b_lut,
                                     uint8_t &out_r, uint8_t &out_g, uint8_t &out_b) {
-    // Align to 2x2 Bayer cell (superpixel demosaic: fast & clean!)
-    const uint32_t bx = sx & ~1u;
-    const uint32_t by = sy & ~1u;
-    const uint8_t *r0 = raw + by * bpl;
-    const uint8_t *r1 = r0 + bpl;
-    int p00 = read_raw10_top8(r0, bx);
-    int p01 = read_raw10_top8(r0, bx + 1);
-    int p10 = read_raw10_top8(r1, bx);
-    int p11 = read_raw10_top8(r1, bx + 1);
+    // Fast LUT-based bilinear demosaic centered at (sx, sy)
+    const uint32_t px = sx & 1u;
+    const uint32_t py = sy & 1u;
+    const uint8_t *rc = raw + sy * bpl;
+    const uint8_t *ru = rc - bpl;
+    const uint8_t *rd = rc + bpl;
 
     int r, g, b;
-    if (order == BayerOrder::GRBG) {
-        g = (p00 + p11) >> 1;
-        r = p01;
-        b = p10;
+    const bool is_grbg = (order == BayerOrder::GRBG);
+    // GRBG: (0,0)=G (1,0)=R (0,1)=B (1,1)=G
+    // GBRG: (0,0)=G (1,0)=B (0,1)=R (1,1)=G
+    if (px == py) {
+        // Green site
+        g = read_raw10_top8(rc, sx);
+        int h = (read_raw10_top8(rc, sx - 1) + read_raw10_top8(rc, sx + 1)) >> 1;
+        int v = (read_raw10_top8(ru, sx) + read_raw10_top8(rd, sx)) >> 1;
+        bool row_has_r = is_grbg ? (py == 0) : (py == 1);
+        r = row_has_r ? h : v;
+        b = row_has_r ? v : h;
     } else {
-        g = (p00 + p11) >> 1;
-        b = p01;
-        r = p10;
+        // Red or Blue site
+        int c = read_raw10_top8(rc, sx);
+        g = (read_raw10_top8(rc, sx - 1) + read_raw10_top8(rc, sx + 1) +
+             read_raw10_top8(ru, sx) + read_raw10_top8(rd, sx)) >> 2;
+        int diag = (read_raw10_top8(ru, sx - 1) + read_raw10_top8(ru, sx + 1) +
+                    read_raw10_top8(rd, sx - 1) + read_raw10_top8(rd, sx + 1)) >> 2;
+        bool is_r = is_grbg ? (py == 0 && px == 1) : (py == 1 && px == 0);
+        r = is_r ? c : diag;
+        b = is_r ? diag : c;
     }
-    // Subtract small black level (~16 in 8-bit RAW10 top bits) and apply gains.
-    int rl = clamp_u8(static_cast<int>((r - 12) * rg));
-    int gl = clamp_u8(static_cast<int>((g - 12) * gg));
-    int bl = clamp_u8(static_cast<int>((b - 12) * bg));
-    out_r = gamma_lut[rl];
-    out_g = gamma_lut[gl];
-    out_b = gamma_lut[bl];
+    out_r = r_lut[r & 255];
+    out_g = g_lut[g & 255];
+    out_b = b_lut[b & 255];
 }
 
 void CamssPipeline::convertRawToYCbCr(const uint8_t *raw,
@@ -437,27 +459,24 @@ void CamssPipeline::convertRawToYCbCr(const uint8_t *raw,
                                       uint8_t *cb_plane, uint8_t *cr_plane,
                                       uint32_t chroma_stride, uint32_t chroma_step,
                                       uint32_t dst_w, uint32_t dst_h) const {
-    if (!raw || !y_plane || width_ < 2 || height_ < 2 || dst_w == 0 || dst_h == 0)
+    if (!raw || !y_plane || width_ < 4 || height_ < 4 || dst_w == 0 || dst_h == 0)
         return;
 
-    const float rg = ae_gain_ * r_gain_;
-    const float gg = ae_gain_ * g_gain_;
-    const float bg = ae_gain_ * b_gain_;
     const uint32_t max_sx = width_ - 2;
     const uint32_t max_sy = height_ - 2;
 
     for (uint32_t dy = 0; dy < dst_h; dy++) {
-        uint32_t sy = std::min(max_sy, (dy * height_) / dst_h);
+        uint32_t sy = std::clamp((dy * height_) / dst_h, 1u, max_sy);
         uint8_t *y_row = y_plane + dy * y_stride;
         bool do_uv = ((dy & 1) == 0) && cb_plane && cr_plane;
         uint8_t *cb_row = do_uv ? (cb_plane + (dy >> 1) * chroma_stride) : nullptr;
         uint8_t *cr_row = do_uv ? (cr_plane + (dy >> 1) * chroma_stride) : nullptr;
 
         for (uint32_t dx = 0; dx < dst_w; dx++) {
-            uint32_t sx = std::min(max_sx, (dx * width_) / dst_w);
+            uint32_t sx = std::clamp((dx * width_) / dst_w, 1u, max_sx);
             uint8_t r, g, b;
             sample_bayer_rgb(raw, bytesperline_, sx, sy, bayer_,
-                             rg, gg, bg, gamma_lut_, r, g, b);
+                             r_lut_, g_lut_, b_lut_, r, g, b);
             int y = (77 * r + 150 * g + 29 * b) >> 8;
             y_row[dx] = clamp_u8(y);
             if (do_uv && (dx & 1) == 0) {
@@ -474,23 +493,20 @@ void CamssPipeline::convertRawToYCbCr(const uint8_t *raw,
 void CamssPipeline::convertRawToRgba(const uint8_t *raw,
                                      uint8_t *rgba, uint32_t rgba_stride_bytes,
                                      uint32_t dst_w, uint32_t dst_h) const {
-    if (width_ < 2 || height_ < 2 || dst_w == 0 || dst_h == 0)
+    if (!raw || !rgba || width_ < 4 || height_ < 4 || dst_w == 0 || dst_h == 0)
         return;
 
-    const float rg = ae_gain_ * r_gain_;
-    const float gg = ae_gain_ * g_gain_;
-    const float bg = ae_gain_ * b_gain_;
     const uint32_t max_sx = width_ - 2;
     const uint32_t max_sy = height_ - 2;
 
     for (uint32_t dy = 0; dy < dst_h; dy++) {
-        uint32_t sy = std::min(max_sy, (dy * height_) / dst_h);
+        uint32_t sy = std::clamp((dy * height_) / dst_h, 1u, max_sy);
         uint8_t *row = rgba + dy * rgba_stride_bytes;
         for (uint32_t dx = 0; dx < dst_w; dx++) {
-            uint32_t sx = std::min(max_sx, (dx * width_) / dst_w);
+            uint32_t sx = std::clamp((dx * width_) / dst_w, 1u, max_sx);
             uint8_t r, g, b;
             sample_bayer_rgb(raw, bytesperline_, sx, sy, bayer_,
-                             rg, gg, bg, gamma_lut_, r, g, b);
+                             r_lut_, g_lut_, b_lut_, r, g, b);
             row[dx * 4 + 0] = r;
             row[dx * 4 + 1] = g;
             row[dx * 4 + 2] = b;
@@ -501,22 +517,19 @@ void CamssPipeline::convertRawToRgba(const uint8_t *raw,
 
 void CamssPipeline::convertRawToRgb24(const uint8_t *raw, uint8_t *rgb,
                                       uint32_t dst_w, uint32_t dst_h) const {
-    if (width_ < 2 || height_ < 2 || dst_w == 0 || dst_h == 0)
+    if (!raw || !rgb || width_ < 4 || height_ < 4 || dst_w == 0 || dst_h == 0)
         return;
 
-    const float rg = ae_gain_ * r_gain_;
-    const float gg = ae_gain_ * g_gain_;
-    const float bg = ae_gain_ * b_gain_;
     const uint32_t max_sx = width_ - 2;
     const uint32_t max_sy = height_ - 2;
 
     for (uint32_t dy = 0; dy < dst_h; dy++) {
-        uint32_t sy = std::min(max_sy, (dy * height_) / dst_h);
+        uint32_t sy = std::clamp((dy * height_) / dst_h, 1u, max_sy);
         uint8_t *row = rgb + dy * dst_w * 3;
         for (uint32_t dx = 0; dx < dst_w; dx++) {
-            uint32_t sx = std::min(max_sx, (dx * width_) / dst_w);
+            uint32_t sx = std::clamp((dx * width_) / dst_w, 1u, max_sx);
             sample_bayer_rgb(raw, bytesperline_, sx, sy, bayer_,
-                             rg, gg, bg, gamma_lut_,
+                             r_lut_, g_lut_, b_lut_,
                              row[dx * 3 + 0], row[dx * 3 + 1], row[dx * 3 + 2]);
         }
     }
