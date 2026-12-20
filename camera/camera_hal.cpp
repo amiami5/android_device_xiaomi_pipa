@@ -400,17 +400,31 @@ private:
 
     void flush() {
         pipeline_.requestAbort();
-        std::lock_guard<std::mutex> lk(mu_);
-        while (!queue_.empty()) {
-            PendingRequest p = std::move(queue_.front());
-            queue_.pop();
+        std::vector<PendingRequest> to_err;
+        {
+            std::unique_lock<std::mutex> lk(mu_);
+            while (!queue_.empty()) {
+                to_err.push_back(std::move(queue_.front()));
+                queue_.pop();
+            }
+        }
+        for (const auto &p : to_err) {
             completeWithError(p);
         }
+        {
+            std::unique_lock<std::mutex> lk(mu_);
+            idle_cv_.wait(lk, [this]() { return !in_flight_; });
+        }
+        pipeline_.clearAbort();
     }
 
     void startWorker() {
         pipeline_.clearAbort();
-        worker_running_ = true;
+        {
+            std::lock_guard<std::mutex> lk(mu_);
+            worker_running_ = true;
+            in_flight_ = false;
+        }
         worker_ = std::thread([this]() { workerLoop(); });
     }
 
@@ -424,7 +438,18 @@ private:
         if (worker_.joinable()) {
             worker_.join();
         }
-        flush();
+        std::vector<PendingRequest> to_err;
+        {
+            std::lock_guard<std::mutex> lk(mu_);
+            while (!queue_.empty()) {
+                to_err.push_back(std::move(queue_.front()));
+                queue_.pop();
+            }
+            in_flight_ = false;
+        }
+        for (const auto &p : to_err) {
+            completeWithError(p);
+        }
     }
 
     void completeWithError(const PendingRequest &p) {
@@ -461,11 +486,17 @@ private:
                     break;
                 p = std::move(queue_.front());
                 queue_.pop();
+                in_flight_ = true;
             }
 
             uint64_t ts_ns = pipeline_.captureRawFrame(raw);
             if (ts_ns == 0 || raw.empty()) {
                 completeWithError(p);
+                {
+                    std::lock_guard<std::mutex> lk(mu_);
+                    in_flight_ = false;
+                }
+                idle_cv_.notify_all();
                 continue;
             }
             pipeline_.updateAutoExposureAndWb(raw.data());
@@ -594,6 +625,11 @@ private:
             callbacks_->process_capture_result(callbacks_, &res);
             if (res_meta)
                 free_camera_metadata(res_meta);
+            {
+                std::lock_guard<std::mutex> lk(mu_);
+                in_flight_ = false;
+            }
+            idle_cv_.notify_all();
         }
     }
 
@@ -632,9 +668,11 @@ private:
 
     std::mutex mu_;
     std::condition_variable cv_;
+    std::condition_variable idle_cv_;
     std::queue<PendingRequest> queue_;
     std::thread worker_;
     bool worker_running_ = false;
+    bool in_flight_ = false;
 };
 
 camera3_device_ops_t PipaCameraDevice::kOps = {

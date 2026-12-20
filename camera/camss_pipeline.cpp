@@ -60,8 +60,8 @@ CamssPipeline::~CamssPipeline() {
 }
 
 void CamssPipeline::initGammaLut() {
-    // Mild sRGB-like gamma curve to lift shadows on linear RAW data.
-    constexpr float inv_gamma = 1.0f / 2.2f;
+    // sRGB-like gamma curve tuned for clean blacks and contrast on linear RAW.
+    constexpr float inv_gamma = 1.0f / 1.8f;
     for (int i = 0; i < 256; i++) {
         float x = static_cast<float>(i) / 255.0f;
         float y = std::pow(x, inv_gamma);
@@ -75,7 +75,8 @@ void CamssPipeline::rebuildChannelLuts() {
     const float gg = ae_gain_ * g_gain_;
     const float bg = ae_gain_ * b_gain_;
     for (int i = 0; i < 256; i++) {
-        int v = i > 12 ? (i - 12) : 0;
+        // Optical black level in 8-bit RAW10 top bits is ~16.
+        int v = i > 16 ? (i - 16) : 0;
         r_lut_[i] = gamma_lut_[clamp_u8(static_cast<int>(v * rg))];
         g_lut_[i] = gamma_lut_[clamp_u8(static_cast<int>(v * gg))];
         b_lut_[i] = gamma_lut_[clamp_u8(static_cast<int>(v * bg))];
@@ -402,9 +403,9 @@ void CamssPipeline::updateAutoExposureAndWb(const uint8_t *raw) {
     float avg_g = std::max(1.0f, static_cast<float>(sum_g) / cnt);
     float avg_b = std::max(1.0f, static_cast<float>(sum_b) / cnt);
 
-    // Target linear average ~52 (becomes ~118 after gamma 2.2)
-    float cur_luma = 0.299f * avg_r + 0.587f * avg_g + 0.114f * avg_b;
-    float target_ae = std::clamp(52.0f / std::max(4.0f, cur_luma), 0.7f, 6.0f);
+    // Target linear average ~46 with black-level 16 subtracted.
+    float cur_luma = std::max(4.0f, (0.299f * avg_r + 0.587f * avg_g + 0.114f * avg_b) - 16.0f);
+    float target_ae = std::clamp(46.0f / cur_luma, 0.7f, 4.5f);
     ae_gain_ = ae_gain_ * 0.8f + target_ae * 0.2f;
 
     float target_r = std::clamp(avg_g / avg_r, 0.7f, 2.2f);
