@@ -16,8 +16,8 @@ on post-fs-data
 on boot
     # WiFi country code
     setprop ro.boot.wificountrycode US
-    # Persist targeted ath11k debug mask (WMI-free: MAC|BOOT|QMI|PCI = 0x1070) for sleep/wake investigation
-    write /sys/module/ath11k/parameters/debug_mask 0x1070
+    # Persist targeted ath11k debug mask (BOOT|QMI = 0x60, no IRQ/RSSI spam) for sleep/wake investigation
+    write /sys/module/ath11k/parameters/debug_mask 0x60
 
     chown system system /dev/xiaomi-touch
     chmod 0664 /dev/xiaomi-touch
