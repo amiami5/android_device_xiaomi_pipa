@@ -75,7 +75,17 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
-    external/v4l2_codec2
+    external/v4l2_codec2 \
+    external/libcamera-upstream
+
+# libcamera (upstream SimplePipeline + SoftwareISP)
+PRODUCT_PACKAGES += \
+    camera.pipa_libcamera \
+    ipa_softisp \
+    softisp_ipa_proxy
+
+PRODUCT_COPY_FILES += \
+    external/libcamera-upstream/src/ipa/softisp/data/uncalibrated.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/uncalibrated.yaml
 
 # Media (Mainline Venus V4L2 Codec2)
 PRODUCT_PACKAGES += \
