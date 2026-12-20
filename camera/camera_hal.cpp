@@ -49,7 +49,7 @@ static const SensorSpec kSensors[] = {
         .pixfmt_packed = V4L2_PIX_FMT_SGBRG10P,
         .bayer = BayerOrder::GBRG,
         .facing = CAMERA_FACING_FRONT,
-        .orientation = 270,
+        .orientation = 90,
     },
 };
 

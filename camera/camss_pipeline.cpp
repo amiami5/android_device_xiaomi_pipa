@@ -110,8 +110,12 @@ void CamssPipeline::initSensorControls() {
         has_again_ = true;
         again_min_ = qc.minimum;
         again_max_ = qc.maximum;
-        // Start at 2x min gain so indoor preview isn't pitch-black on frame 0.
-        int32_t init_gain = std::clamp(again_min_ * 2, again_min_, again_max_);
+        // Some sensors (e.g. hi846) report minimum=0 (1x gain) with range 0..240.
+        // Avoid multiplying 0 by 2, which would leave AE stuck at 0 forever.
+        int32_t span = again_max_ - again_min_;
+        int32_t init_gain = (again_min_ > 0)
+                                ? std::clamp(again_min_ * 2, again_min_, again_max_)
+                                : std::clamp(again_min_ + span / 6, again_min_, again_max_);
         again_cur_ = init_gain;
         setSensorAnalogueGain(init_gain);
         ALOGI("Sensor analogue gain range %d..%d, init=%d", again_min_, again_max_, again_cur_);
@@ -447,6 +451,9 @@ void CamssPipeline::updateAutoExposureAndWb(const uint8_t *raw) {
                 b = p01;
                 r = p10;
             }
+            // Skip heavily clipped highlights (e.g. ceiling lights) so they don't skew AWB.
+            if (r >= 245 || g >= 245 || b >= 245)
+                continue;
             sum_r += r;
             sum_g += g;
             sum_b += b;
@@ -468,9 +475,14 @@ void CamssPipeline::updateAutoExposureAndWb(const uint8_t *raw) {
     // Prefer real hardware analogue gain to keep shadow noise low.
     ae_frame_cnt_++;
     if (has_again_ && (ae_frame_cnt_ % 3 == 0) && (ratio > 1.15f || ratio < 0.85f)) {
-        float next_gain = static_cast<float>(again_cur_) * std::clamp(ratio, 0.7f, 1.5f);
-        int32_t target_hw = std::clamp(static_cast<int32_t>(next_gain + 0.5f),
-                                       again_min_, again_max_);
+        int32_t target_hw = again_cur_;
+        if (again_cur_ > 0) {
+            float next_gain = static_cast<float>(again_cur_) * std::clamp(ratio, 0.7f, 1.5f);
+            target_hw = static_cast<int32_t>(next_gain + 0.5f);
+        } else if (ratio > 1.15f) {
+            target_hw = again_min_ + std::max(1, (again_max_ - again_min_) / 16);
+        }
+        target_hw = std::clamp(target_hw, again_min_, again_max_);
         if (target_hw != again_cur_) {
             setSensorAnalogueGain(target_hw);
         }
@@ -480,8 +492,8 @@ void CamssPipeline::updateAutoExposureAndWb(const uint8_t *raw) {
     float target_ae = std::clamp(ratio, 0.8f, has_again_ ? 2.2f : 4.0f);
     ae_gain_ = ae_gain_ * 0.75f + target_ae * 0.25f;
 
-    float target_r = std::clamp(avg_g / avg_r, 0.7f, 2.5f);
-    float target_b = std::clamp(avg_g / avg_b, 0.7f, 2.5f);
+    float target_r = std::clamp(avg_g / avg_r, 0.7f, 3.0f);
+    float target_b = std::clamp(avg_g / avg_b, 0.7f, 3.0f);
     r_gain_ = r_gain_ * 0.85f + target_r * 0.15f;
     b_gain_ = b_gain_ * 0.85f + target_b * 0.15f;
     rebuildChannelLuts();
