@@ -5,10 +5,8 @@
 #include <algorithm>
 #include <cmath>
 #include <cstring>
-#include <dirent.h>
 #include <errno.h>
 #include <fcntl.h>
-#include <fstream>
 #include <jpeglib.h>
 #include <linux/media.h>
 #include <linux/v4l2-subdev.h>
@@ -17,6 +15,8 @@
 #include <poll.h>
 #include <sys/ioctl.h>
 #include <sys/mman.h>
+#include <sys/stat.h>
+#include <sys/sysmacros.h>
 #include <time.h>
 #include <unistd.h>
 
@@ -34,28 +34,21 @@ static inline uint8_t read_raw10_top8(const uint8_t *row, uint32_t x) {
 }
 
 static std::string devnodeForMajMin(uint32_t maj, uint32_t min) {
-    char target[32];
-    snprintf(target, sizeof(target), "%u:%u", maj, min);
-
-    DIR *dir = opendir("/sys/class/video4linux");
-    if (!dir)
-        return {};
-
-    std::string result;
-    struct dirent *de;
-    while ((de = readdir(dir)) != nullptr) {
-        if (de->d_name[0] == '.')
-            continue;
-        std::string devfile = std::string("/sys/class/video4linux/") + de->d_name + "/dev";
-        std::ifstream ifs(devfile);
-        std::string val;
-        if (ifs && std::getline(ifs, val) && val == target) {
-            result = std::string("/dev/") + de->d_name;
-            break;
+    // Avoid /sys/class/video4linux (denied by SELinux for hal_camera_default).
+    // Stat known V4L2 device node paths directly instead.
+    const char *prefixes[] = { "/dev/v4l-subdev", "/dev/video" };
+    char path[64];
+    struct stat st;
+    for (const char *prefix : prefixes) {
+        for (int i = 0; i < 64; i++) {
+            snprintf(path, sizeof(path), "%s%d", prefix, i);
+            if (stat(path, &st) == 0 && S_ISCHR(st.st_mode) &&
+                major(st.st_rdev) == maj && minor(st.st_rdev) == min) {
+                return path;
+            }
         }
     }
-    closedir(dir);
-    return result;
+    return {};
 }
 
 CamssPipeline::CamssPipeline() {
