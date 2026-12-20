@@ -437,7 +437,7 @@ void CamssPipeline::convertRawToYCbCr(const uint8_t *raw,
                                       uint8_t *cb_plane, uint8_t *cr_plane,
                                       uint32_t chroma_stride, uint32_t chroma_step,
                                       uint32_t dst_w, uint32_t dst_h) const {
-    if (width_ < 2 || height_ < 2 || dst_w == 0 || dst_h == 0)
+    if (!raw || !y_plane || width_ < 2 || height_ < 2 || dst_w == 0 || dst_h == 0)
         return;
 
     const float rg = ae_gain_ * r_gain_;

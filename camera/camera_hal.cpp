@@ -490,7 +490,16 @@ private:
                 if (fmt == HAL_PIXEL_FORMAT_YCbCr_420_888) {
                     android_ycbcr ycbcr;
                     memset(&ycbcr, 0, sizeof(ycbcr));
-                    if (mapper.lockYCbCr(*sb.buffer, GRALLOC_USAGE_SW_WRITE_OFTEN, bounds, &ycbcr) == 0) {
+                    android::status_t lret = mapper.lockYCbCr(
+                        *sb.buffer, GRALLOC_USAGE_SW_WRITE_OFTEN, bounds, &ycbcr);
+                    if (lret == 0 && ycbcr.y != nullptr) {
+                        static bool logged_ycbcr = false;
+                        if (!logged_ycbcr) {
+                            ALOGI("YCbCr locked: %ux%u y=%p cb=%p cr=%p ys=%zu cs=%zu step=%zu",
+                                  w, h, ycbcr.y, ycbcr.cb, ycbcr.cr,
+                                  ycbcr.ystride, ycbcr.cstride, ycbcr.chroma_step);
+                            logged_ycbcr = true;
+                        }
                         pipeline_.convertRawToYCbCr(
                             raw.data(),
                             static_cast<uint8_t *>(ycbcr.y), ycbcr.ystride,
@@ -499,6 +508,27 @@ private:
                             ycbcr.cstride, ycbcr.chroma_step, w, h);
                         mapper.unlock(*sb.buffer);
                         sb.status = CAMERA3_BUFFER_STATUS_OK;
+                    } else {
+                        if (lret == 0) {
+                            mapper.unlock(*sb.buffer);
+                        }
+                        static bool logged_fb = false;
+                        if (!logged_fb) {
+                            ALOGW("lockYCbCr unusable (ret=%d y=%p), falling back to RGBA lock",
+                                  lret, ycbcr.y);
+                            logged_fb = true;
+                        }
+                        auto locked = mapper.lock(
+                            *sb.buffer, static_cast<int64_t>(GRALLOC_USAGE_SW_WRITE_OFTEN), bounds);
+                        if (locked.has_value() && locked->address) {
+                            uint32_t stride_bytes = (locked->bytesPerStride > 0)
+                                                        ? static_cast<uint32_t>(locked->bytesPerStride)
+                                                        : (w * 4);
+                            pipeline_.convertRawToRgba(
+                                raw.data(), static_cast<uint8_t *>(locked->address), stride_bytes, w, h);
+                            mapper.unlock(*sb.buffer);
+                            sb.status = CAMERA3_BUFFER_STATUS_OK;
+                        }
                     }
                 } else if (fmt == HAL_PIXEL_FORMAT_RGBA_8888) {
                     auto locked = mapper.lock(
