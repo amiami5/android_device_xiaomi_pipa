@@ -78,3 +78,4 @@ ro.vendor.v4l2_codec2.encoder.supported.h264=true
 ro.vendor.v4l2_codec2.encoder.supported.vp8=true
 ro.vendor.v4l2_codec2.decode_concurrent_instances=8
 ro.vendor.v4l2_codec2.encode_concurrent_instances=8
+debug.stagefright.c2-poolmask=0xf50000
