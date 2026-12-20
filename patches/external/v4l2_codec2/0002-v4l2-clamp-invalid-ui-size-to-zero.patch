@@ -7,7 +7,7 @@ index 09799eb..a588a1c 100644
  
      // Setup the input format.
 -    auto format = mInputQueue->setFormat(inputPixelFormat, ui::Size(), inputBufferSize, 0);
-+    auto format = mInputQueue->setFormat(inputPixelFormat, ui::Size(0, 0), inputBufferSize, 0);
++    auto format = mInputQueue->setFormat(inputPixelFormat, ui::Size(1280, 720), inputBufferSize, 0);
      if (!format) {
          ALOGE("Failed to call IOCTL to set input format.");
          return false;
