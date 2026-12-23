@@ -7,7 +7,7 @@ ro.miui.region=US
 
 # Debug / Logcat (develop bring-up)
 persist.logd.logpersistd=logcatd
-persist.logd.size=4M
+persist.logd.size=256M
 persist.service.adb.enable=1
 persist.service.debuggable=1
 persist.sys.usb.config=adb
