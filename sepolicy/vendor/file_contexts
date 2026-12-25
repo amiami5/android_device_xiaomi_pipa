@@ -15,3 +15,6 @@
 
 # V4L2 Codec2 HAL (6.18 mainline Venus)
 /vendor/bin/hw/android\.hardware\.media\.c2-service-v4l2	u:object_r:mediacodec_exec:s0
+
+# UFS LUN async SCSI probe order on 6.18 (bootcontrolhal GPT update)
+/dev/block/sdf				u:object_r:boot_block_device:s0
