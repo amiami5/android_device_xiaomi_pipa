@@ -86,6 +86,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/camera/camera_hal.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/camera_hal.yaml \
+    $(LOCAL_PATH)/camera/ov13b10.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/ov13b10.yaml \
+    $(LOCAL_PATH)/camera/hi846.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/hi846.yaml \
     external/libcamera-upstream/src/ipa/softisp/data/uncalibrated.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/uncalibrated.yaml
 
 # Media (Mainline Venus V4L2 Codec2)
