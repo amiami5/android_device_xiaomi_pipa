@@ -66,8 +66,8 @@ persist.sys.perf.scroll_opt=true
 # 2 - Treat all apps as heavy for performance
 persist.sys.perf.scroll_opt.heavy_app=2
 
-# Camera (6.18 mainline CAMSS Camera3 HAL)
-ro.hardware.camera=pipa
+# Camera (6.18 mainline libcamera SimplePipeline + SoftwareISP Camera3 HAL)
+ro.hardware.camera=pipa_libcamera
 
 # Media (6.18 mainline Venus V4L2 Codec2)
 media.c2.hal.selection=aidl

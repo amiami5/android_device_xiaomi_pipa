@@ -32,8 +32,6 @@ PRODUCT_PACKAGES += \
     libmodemenhance_aidl_client \
     libpiex_shim
 
-$(call inherit-product-if-exists, device/xiaomi/camera/miuicamera.mk)
-
 # Input
 PRODUCT_PACKAGES += \
     Xiaomi_Smart_Pen_Keyboard.kl
@@ -77,7 +75,20 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
-    external/v4l2_codec2
+    external/v4l2_codec2 \
+    external/libcamera-upstream
+
+# libcamera (upstream SimplePipeline + SoftwareISP)
+PRODUCT_PACKAGES += \
+    camera.pipa_libcamera \
+    ipa_softisp \
+    softisp_ipa_proxy
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/camera/camera_hal.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/camera_hal.yaml \
+    $(LOCAL_PATH)/camera/ov13b10.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/ov13b10.yaml \
+    $(LOCAL_PATH)/camera/hi846.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/hi846.yaml \
+    external/libcamera-upstream/src/ipa/softisp/data/uncalibrated.yaml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/libcamera/ipa/softisp/uncalibrated.yaml
 
 # Media (Mainline Venus V4L2 Codec2)
 PRODUCT_PACKAGES += \

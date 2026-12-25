@@ -1,0 +1,940 @@
+diff --git a/Android.bp b/Android.bp
+new file mode 100644
+index 0000000..188f394
+--- /dev/null
++++ b/Android.bp
+@@ -0,0 +1,616 @@
++soong_namespace {}
++
++// -----------------------------------------------------------------------------
++// Generated headers and sources
++// -----------------------------------------------------------------------------
++
++genrule {
++    name: "libcamera_up_formats_gen_h",
++    srcs: [
++        "src/libcamera/formats.yaml",
++        "include/libcamera/formats.h.in",
++        "include/linux/drm_fourcc.h",
++    ],
++    tools: ["libcamera_up_format_gen_host"],
++    cmd: "$(location libcamera_up_format_gen_host)" +
++        " -o $(genDir)/include/libcamera/formats.h" +
++        " $(location src/libcamera/formats.yaml)" +
++        " $(location include/libcamera/formats.h.in)" +
++        " $(location include/linux/drm_fourcc.h)",
++    out: ["include/libcamera/formats.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_tracepoints_gen_h",
++    srcs: [
++        "include/libcamera/internal/tracepoints.h.in",
++    ],
++    tools: ["libcamera_up_tracepoint_gen_host"],
++    cmd: "mkdir -p $(genDir)/include/libcamera/internal && " +
++        "$(location libcamera_up_tracepoint_gen_host)" +
++        " $$(cd $(genDir)/include && pwd)" +
++        " $(genDir)/include/libcamera/internal/tracepoints.h" +
++        " $(location include/libcamera/internal/tracepoints.h.in)",
++    out: ["include/libcamera/internal/tracepoints.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_controls_gen_h",
++    srcs: [
++        "src/libcamera/control_ids_core.yaml",
++        "src/libcamera/control_ids_debug.yaml",
++        "src/libcamera/control_ids_draft.yaml",
++        "src/libcamera/control_ids_rpi.yaml",
++        "src/libcamera/control_ranges.yaml",
++        "include/libcamera/control_ids.h.in",
++    ],
++    tools: ["libcamera_up_controls_script_host"],
++    cmd: "$(location libcamera_up_controls_script_host)" +
++        " -o $(genDir)/include/libcamera/control_ids.h" +
++        " --mode controls" +
++        " -t $(location include/libcamera/control_ids.h.in)" +
++        " -r $(location src/libcamera/control_ranges.yaml)" +
++        " $(location src/libcamera/control_ids_core.yaml)" +
++        " $(location src/libcamera/control_ids_debug.yaml)" +
++        " $(location src/libcamera/control_ids_draft.yaml)" +
++        " $(location src/libcamera/control_ids_rpi.yaml)",
++    out: ["include/libcamera/control_ids.h"],
++    export_include_dirs: [
++        "include",
++        "include/libcamera",
++    ],
++}
++
++genrule {
++    name: "libcamera_up_controls_gen_src",
++    srcs: [
++        "src/libcamera/control_ids_core.yaml",
++        "src/libcamera/control_ids_debug.yaml",
++        "src/libcamera/control_ids_draft.yaml",
++        "src/libcamera/control_ids_rpi.yaml",
++        "src/libcamera/control_ranges.yaml",
++        "src/libcamera/control_ids.cpp.in",
++    ],
++    tools: ["libcamera_up_controls_script_host"],
++    cmd: "$(location libcamera_up_controls_script_host)" +
++        " -o $(genDir)/src/libcamera/control_ids.cpp" +
++        " --mode controls" +
++        " -t $(location src/libcamera/control_ids.cpp.in)" +
++        " -r $(location src/libcamera/control_ranges.yaml)" +
++        " $(location src/libcamera/control_ids_core.yaml)" +
++        " $(location src/libcamera/control_ids_debug.yaml)" +
++        " $(location src/libcamera/control_ids_draft.yaml)" +
++        " $(location src/libcamera/control_ids_rpi.yaml)",
++    out: ["src/libcamera/control_ids.cpp"],
++}
++
++genrule {
++    name: "libcamera_up_properties_gen_h",
++    srcs: [
++        "src/libcamera/property_ids_core.yaml",
++        "src/libcamera/property_ids_draft.yaml",
++        "src/libcamera/control_ranges.yaml",
++        "include/libcamera/control_ids.h.in",
++    ],
++    tools: ["libcamera_up_controls_script_host"],
++    cmd: "$(location libcamera_up_controls_script_host)" +
++        " -o $(genDir)/include/libcamera/property_ids.h" +
++        " --mode properties" +
++        " -t $(location include/libcamera/control_ids.h.in)" +
++        " -r $(location src/libcamera/control_ranges.yaml)" +
++        " $(location src/libcamera/property_ids_core.yaml)" +
++        " $(location src/libcamera/property_ids_draft.yaml)",
++    out: ["include/libcamera/property_ids.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_properties_gen_src",
++    srcs: [
++        "src/libcamera/property_ids_core.yaml",
++        "src/libcamera/property_ids_draft.yaml",
++        "src/libcamera/control_ranges.yaml",
++        "src/libcamera/control_ids.cpp.in",
++    ],
++    tools: ["libcamera_up_controls_script_host"],
++    cmd: "$(location libcamera_up_controls_script_host)" +
++        " -o $(genDir)/src/libcamera/property_ids.cpp" +
++        " --mode properties" +
++        " -t $(location src/libcamera/control_ids.cpp.in)" +
++        " -r $(location src/libcamera/control_ranges.yaml)" +
++        " $(location src/libcamera/property_ids_core.yaml)" +
++        " $(location src/libcamera/property_ids_draft.yaml)",
++    out: ["src/libcamera/property_ids.cpp"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_templates",
++    srcs: [
++        "utils/codegen/ipc/generators/libcamera_templates/core_ipa_interface.h.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/core_ipa_serializer.h.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/definition_functions.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/module_ipa_interface.h.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/module_ipa_proxy.cpp.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/module_ipa_proxy.h.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/module_ipa_proxy_worker.cpp.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/module_ipa_serializer.h.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/proxy_functions.tmpl",
++        "utils/codegen/ipc/generators/libcamera_templates/serializer.tmpl",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "mkdir -p $(genDir)/utils/codegen/ipc && " +
++        "$(location libcamera_up_ipc_generate_host)" +
++        " precompile" +
++        " --sample_precompile_template $(location utils/codegen/ipc/generators/libcamera_templates/core_ipa_interface.h.tmpl)" +
++        " --output_file $(genDir)/utils/codegen/ipc/libcamera_templates.zip",
++    out: ["utils/codegen/ipc/libcamera_templates.zip"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_core_ipa_module",
++    srcs: ["include/libcamera/ipa/core.mojom"],
++    tools: ["libcamera_up_ipc_parser_host"],
++    cmd: "$(location libcamera_up_ipc_parser_host)" +
++        " --output-root $(genDir)" +
++        " --input-root ." +
++        " --mojoms $(location include/libcamera/ipa/core.mojom)",
++    out: ["external/libcamera-upstream/include/libcamera/ipa/core.mojom-module"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_core_ipa_interface_h",
++    srcs: [
++        ":libcamera_up_mojom_core_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_core_header" +
++        " --libcamera_output_path=$(genDir)/include/libcamera/ipa/core_ipa_interface.h" +
++        " $(location :libcamera_up_mojom_core_ipa_module)",
++    out: ["include/libcamera/ipa/core_ipa_interface.h"],
++    export_include_dirs: [
++        "include",
++        "include/libcamera/ipa",
++    ],
++}
++
++genrule {
++    name: "libcamera_up_mojom_core_ipa_serializer_h",
++    srcs: [
++        ":libcamera_up_mojom_core_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_core_serializer" +
++        " --libcamera_output_path=$(genDir)/include/libcamera/ipa/core_ipa_serializer.h" +
++        " $(location :libcamera_up_mojom_core_ipa_module)",
++    out: ["include/libcamera/ipa/core_ipa_serializer.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_softisp_ipa_module",
++    srcs: [
++        "include/libcamera/ipa/core.mojom",
++        "include/libcamera/ipa/softisp.mojom",
++    ],
++    tools: ["libcamera_up_ipc_parser_host"],
++    cmd: "$(location libcamera_up_ipc_parser_host)" +
++        " --output-root $(genDir)" +
++        " --input-root ./external/libcamera-upstream" +
++        " --mojoms $(location include/libcamera/ipa/core.mojom) $(location include/libcamera/ipa/softisp.mojom)",
++    out: ["include/libcamera/ipa/softisp.mojom-module"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_softisp_ipa_interface_h",
++    srcs: [
++        ":libcamera_up_mojom_softisp_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_header" +
++        " --libcamera_output_path=$(out)" +
++        " $(location :libcamera_up_mojom_softisp_ipa_module)",
++    out: ["include/libcamera/ipa/softisp_ipa_interface.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_softisp_ipa_serializer_h",
++    srcs: [
++        ":libcamera_up_mojom_softisp_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_serializer" +
++        " --libcamera_output_path=$(out)" +
++        " $(location :libcamera_up_mojom_softisp_ipa_module)",
++    out: ["include/libcamera/ipa/softisp_ipa_serializer.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_softisp_ipa_proxy_h",
++    srcs: [
++        ":libcamera_up_mojom_softisp_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_proxy_h" +
++        " --libcamera_output_path=$(out)" +
++        " $(location :libcamera_up_mojom_softisp_ipa_module)",
++    out: ["include/libcamera/ipa/softisp_ipa_proxy.h"],
++    export_include_dirs: ["include"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_softisp_ipa_proxy_cpp",
++    srcs: [
++        ":libcamera_up_mojom_softisp_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_proxy_cpp" +
++        " --libcamera_output_path=$(out)" +
++        " $(location :libcamera_up_mojom_softisp_ipa_module)",
++    out: ["softisp_ipa_proxy.cpp"],
++}
++
++genrule {
++    name: "libcamera_up_mojom_softisp_ipa_proxy_worker_cpp",
++    srcs: [
++        ":libcamera_up_mojom_softisp_ipa_module",
++        ":libcamera_up_mojom_templates",
++    ],
++    tools: ["libcamera_up_ipc_generate_host"],
++    cmd: "$(location libcamera_up_ipc_generate_host)" +
++        " generate -g libcamera" +
++        " --bytecode_path $(location :libcamera_up_mojom_templates)" +
++        " --libcamera_generate_proxy_worker" +
++        " --libcamera_output_path=$(out)" +
++        " $(location :libcamera_up_mojom_softisp_ipa_module)",
++    out: ["softisp_ipa_proxy_worker.cpp"],
++}
++
++// -----------------------------------------------------------------------------
++// Common defaults
++// -----------------------------------------------------------------------------
++
++cc_defaults {
++    name: "libcamera_up_common_defaults",
++    vendor: true,
++    compile_multilib: "64",
++    cpp_std: "c++20",
++    rtti: true,
++    cflags: [
++        "-DLIBCAMERA_BASE_PRIVATE",
++        "-DHAVE_ANDROID_OS=1",
++        "-DHAVE_FILE_SEALS=1",
++        "-DHAVE_LOCALE_T=1",
++        "-DHAVE_MEMFD_CREATE=1",
++        "-DHAVE_POSIX_IO=1",
++        "-DIPA_CONFIG_DIR=\"/vendor/etc/camera/libcamera/ipa\"",
++        "-DIPA_MODULE_DIR=\"/vendor/lib64/libcamera/ipa\"",
++        "-DIPA_PROXY_DIR=\"/vendor/bin/libcamera/proxy\"",
++        "-DLIBCAMERA_DATA_DIR=\"/vendor/etc/camera/libcamera\"",
++        "-DLIBCAMERA_SYSCONF_DIR=\"/vendor/etc/camera/libcamera\"",
++        "-Wno-unused-parameter",
++        "-Wno-unused-variable",
++        "-Wno-unused-but-set-variable",
++        "-Wno-sign-compare",
++        "-Wno-missing-field-initializers",
++        "-Wno-deprecated-declarations",
++        "-Wno-shadow",
++        "-Wno-c99-designator",
++    ],
++    include_dirs: [
++        "external/libcamera-upstream",
++        "external/libcamera-upstream/include",
++        "external/libcamera-upstream/android_config/include",
++        "external/libcamera-upstream/src/libcamera",
++        "external/libcamera-upstream/src/ipa",
++    ],
++    generated_headers: [
++        "libcamera_up_formats_gen_h",
++        "libcamera_up_tracepoints_gen_h",
++        "libcamera_up_controls_gen_h",
++        "libcamera_up_properties_gen_h",
++        "libcamera_up_mojom_core_ipa_interface_h",
++        "libcamera_up_mojom_core_ipa_serializer_h",
++        "libcamera_up_mojom_softisp_ipa_interface_h",
++        "libcamera_up_mojom_softisp_ipa_serializer_h",
++        "libcamera_up_mojom_softisp_ipa_proxy_h",
++    ],
++    export_generated_headers: [
++        "libcamera_up_formats_gen_h",
++        "libcamera_up_tracepoints_gen_h",
++        "libcamera_up_controls_gen_h",
++        "libcamera_up_properties_gen_h",
++        "libcamera_up_mojom_core_ipa_interface_h",
++        "libcamera_up_mojom_core_ipa_serializer_h",
++        "libcamera_up_mojom_softisp_ipa_interface_h",
++        "libcamera_up_mojom_softisp_ipa_serializer_h",
++        "libcamera_up_mojom_softisp_ipa_proxy_h",
++    ],
++}
++
++// -----------------------------------------------------------------------------
++// libcamera-base
++// -----------------------------------------------------------------------------
++
++cc_library_shared {
++    name: "libcamera_up_base",
++    defaults: ["libcamera_up_common_defaults"],
++    srcs: [
++        "src/libcamera/base/bound_method.cpp",
++        "src/libcamera/base/class.cpp",
++        "src/libcamera/base/flags.cpp",
++        "src/libcamera/base/object.cpp",
++        "src/libcamera/base/shared_fd.cpp",
++        "src/libcamera/base/signal.cpp",
++        "src/libcamera/base/unique_fd.cpp",
++        "src/libcamera/base/backtrace.cpp",
++        "src/libcamera/base/event_dispatcher.cpp",
++        "src/libcamera/base/event_dispatcher_poll.cpp",
++        "src/libcamera/base/event_notifier.cpp",
++        "src/libcamera/base/file.cpp",
++        "src/libcamera/base/log.cpp",
++        "src/libcamera/base/memfd.cpp",
++        "src/libcamera/base/message.cpp",
++        "src/libcamera/base/mutex.cpp",
++        "src/libcamera/base/semaphore.cpp",
++        "src/libcamera/base/thread.cpp",
++        "src/libcamera/base/timer.cpp",
++        "src/libcamera/base/utils.cpp",
++    ],
++}
++
++// -----------------------------------------------------------------------------
++// libcamera (with SimplePipeline + CPU SoftwareISP)
++// -----------------------------------------------------------------------------
++
++cc_library_shared {
++    name: "libcamera_up",
++    defaults: ["libcamera_up_common_defaults"],
++    static_libs: [
++        "libyaml",
++        "libyuv_static",
++    ],
++    shared_libs: [
++        "libcamera_up_base",
++    ],
++    srcs: [
++        // Public sources
++        "src/libcamera/camera.cpp",
++        "src/libcamera/camera_manager.cpp",
++        "src/libcamera/color_space.cpp",
++        "src/libcamera/controls.cpp",
++        "src/libcamera/fence.cpp",
++        "src/libcamera/framebuffer.cpp",
++        "src/libcamera/framebuffer_allocator.cpp",
++        "src/libcamera/geometry.cpp",
++        "src/libcamera/orientation.cpp",
++        "src/libcamera/pixel_format.cpp",
++        "src/libcamera/request.cpp",
++        "src/libcamera/stream.cpp",
++        "src/libcamera/transform.cpp",
++        ":libcamera_up_controls_gen_src",
++        ":libcamera_up_properties_gen_src",
++        "android_config/src/version.cpp",
++        "android_config/src/ipa_pub_key.cpp",
++
++        // Internal sources
++        "src/libcamera/bayer_format.cpp",
++        "src/libcamera/byte_stream_buffer.cpp",
++        "src/libcamera/camera_controls.cpp",
++        "src/libcamera/camera_lens.cpp",
++        "src/libcamera/clock_recovery.cpp",
++        "src/libcamera/control_serializer.cpp",
++        "src/libcamera/control_validator.cpp",
++        "src/libcamera/converter.cpp",
++        "src/libcamera/debug_controls.cpp",
++        "src/libcamera/delayed_controls.cpp",
++        "src/libcamera/device_enumerator.cpp",
++        "src/libcamera/device_enumerator_sysfs.cpp",
++        "src/libcamera/dma_buf_allocator.cpp",
++        "src/libcamera/formats.cpp",
++        "src/libcamera/global_configuration.cpp",
++        "src/libcamera/ipa_controls.cpp",
++        "src/libcamera/ipa_data_serializer.cpp",
++        "src/libcamera/ipa_interface.cpp",
++        "src/libcamera/ipa_manager.cpp",
++        "src/libcamera/ipa_module.cpp",
++        "src/libcamera/ipa_proxy.cpp",
++        "src/libcamera/ipc_pipe.cpp",
++        "src/libcamera/ipc_pipe_unixsocket.cpp",
++        "src/libcamera/ipc_unixsocket.cpp",
++        "src/libcamera/mapped_framebuffer.cpp",
++        "src/libcamera/matrix.cpp",
++        "src/libcamera/media_device.cpp",
++        "src/libcamera/media_object.cpp",
++        "src/libcamera/media_pipeline.cpp",
++        "src/libcamera/pipeline_handler.cpp",
++        "src/libcamera/process.cpp",
++        "src/libcamera/pub_key.cpp",
++        "src/libcamera/shared_mem_object.cpp",
++        "src/libcamera/source_paths.cpp",
++        "src/libcamera/sysfs.cpp",
++        "src/libcamera/v4l2_device.cpp",
++        "src/libcamera/v4l2_pixelformat.cpp",
++        "src/libcamera/v4l2_request.cpp",
++        "src/libcamera/v4l2_subdevice.cpp",
++        "src/libcamera/v4l2_videodevice.cpp",
++        "src/libcamera/value_node.cpp",
++        "src/libcamera/vector.cpp",
++        "src/libcamera/yaml_parser.cpp",
++
++        // Sensors
++        "src/libcamera/sensor/camera_sensor.cpp",
++        "src/libcamera/sensor/camera_sensor_legacy.cpp",
++        "src/libcamera/sensor/camera_sensor_properties.cpp",
++        "src/libcamera/sensor/camera_sensor_raw.cpp",
++
++        // Converters
++        "src/libcamera/converter/converter_dw100.cpp",
++        "src/libcamera/converter/converter_dw100_vertexmap.cpp",
++        "src/libcamera/converter/converter_v4l2_m2m.cpp",
++
++        // SimplePipeline + SoftwareISP (CPU)
++        "src/libcamera/pipeline/simple/simple.cpp",
++        "src/libcamera/software_isp/benchmark.cpp",
++        "src/libcamera/software_isp/debayer.cpp",
++        "src/libcamera/software_isp/debayer_cpu.cpp",
++        "src/libcamera/software_isp/software_isp.cpp",
++        "src/libcamera/software_isp/swstats_cpu.cpp",
++
++        // SoftISP IPA proxy
++        ":libcamera_up_mojom_softisp_ipa_proxy_cpp",
++    ],
++}
++
++// -----------------------------------------------------------------------------
++// SoftISP IPA module + proxy worker
++// -----------------------------------------------------------------------------
++
++cc_library_static {
++    name: "libcamera_up_ipa",
++    defaults: ["libcamera_up_common_defaults"],
++    srcs: [
++        "src/ipa/libipa/agc.cpp",
++        "src/ipa/libipa/agc_mean_luminance.cpp",
++        "src/ipa/libipa/agc_msv.cpp",
++        "src/ipa/libipa/algorithm.cpp",
++        "src/ipa/libipa/awb_bayes.cpp",
++        "src/ipa/libipa/awb_grey.cpp",
++        "src/ipa/libipa/awb.cpp",
++        "src/ipa/libipa/camera_sensor_helper.cpp",
++        "src/ipa/libipa/ccm.cpp",
++        "src/ipa/libipa/colours.cpp",
++        "src/ipa/libipa/exposure_mode_helper.cpp",
++        "src/ipa/libipa/fc_queue.cpp",
++        "src/ipa/libipa/fixedpoint.cpp",
++        "src/ipa/libipa/gamma.cpp",
++        "src/ipa/libipa/histogram.cpp",
++        "src/ipa/libipa/interpolator.cpp",
++        "src/ipa/libipa/lsc.cpp",
++        "src/ipa/libipa/lsc_base.cpp",
++        "src/ipa/libipa/lsc_polynomial.cpp",
++        "src/ipa/libipa/lsc_table.cpp",
++        "src/ipa/libipa/lux.cpp",
++        "src/ipa/libipa/module.cpp",
++        "src/ipa/libipa/pwl.cpp",
++        "src/ipa/libipa/quantized.cpp",
++        "src/ipa/libipa/v4l2_params.cpp",
++        "src/ipa/libipa/v4l2_stats.cpp",
++    ],
++}
++
++cc_library_shared {
++    name: "ipa_softisp",
++    defaults: ["libcamera_up_common_defaults"],
++    relative_install_path: "libcamera/ipa",
++    include_dirs: [
++        "external/libcamera-upstream/src/ipa/softisp",
++    ],
++    static_libs: [
++        "libcamera_up_ipa",
++        "libyaml",
++    ],
++    shared_libs: [
++        "libcamera_up_base",
++        "libcamera_up",
++    ],
++    srcs: [
++        "src/ipa/softisp/ipa_context.cpp",
++        "src/ipa/softisp/softisp.cpp",
++        "src/ipa/softisp/algorithms/adjust.cpp",
++        "src/ipa/softisp/algorithms/awb.cpp",
++        "src/ipa/softisp/algorithms/agc.cpp",
++        "src/ipa/softisp/algorithms/blc.cpp",
++        "src/ipa/softisp/algorithms/ccm.cpp",
++        "src/ipa/softisp/algorithms/lsc.cpp",
++    ],
++}
++
++cc_binary {
++    name: "softisp_ipa_proxy",
++    defaults: ["libcamera_up_common_defaults"],
++    relative_install_path: "libcamera/proxy",
++    shared_libs: [
++        "libcamera_up_base",
++        "libcamera_up",
++    ],
++    srcs: [
++        ":libcamera_up_mojom_softisp_ipa_proxy_worker_cpp",
++    ],
++}
++
++// -----------------------------------------------------------------------------
++// Android Camera3 HAL (camera.pipa_libcamera)
++// -----------------------------------------------------------------------------
++
++cc_library_shared {
++    name: "camera.pipa_libcamera",
++    defaults: ["libcamera_up_common_defaults"],
++    relative_install_path: "hw",
++    include_dirs: [
++        "external/libcamera-upstream/src/android",
++    ],
++    header_libs: [
++        "libhardware_headers",
++    ],
++    static_libs: [
++        "libyuv_static",
++    ],
++    shared_libs: [
++        "libcamera_up_base",
++        "libcamera_up",
++        "libcamera_metadata",
++        "libcutils",
++        "libexif",
++        "libjpeg",
++        "liblog",
++        "libui",
++        "libutils",
++    ],
++    srcs: [
++        "src/android/camera3_hal.cpp",
++        "src/android/camera_capabilities.cpp",
++        "src/android/camera_device.cpp",
++        "src/android/camera_hal_config.cpp",
++        "src/android/camera_hal_manager.cpp",
++        "src/android/camera_metadata.cpp",
++        "src/android/camera_ops.cpp",
++        "src/android/camera_request.cpp",
++        "src/android/camera_stream.cpp",
++        "src/android/hal_framebuffer.cpp",
++        "src/android/jpeg/encoder_libjpeg.cpp",
++        "src/android/jpeg/exif.cpp",
++        "src/android/jpeg/post_processor_jpeg.cpp",
++        "src/android/jpeg/thumbnailer.cpp",
++        "src/android/yuv/post_processor_yuv.cpp",
++        "src/android/mm/generic_camera_buffer.cpp",
++        "android_config/src/android_frame_buffer_allocator.cpp",
++    ],
++}
+diff --git a/android_config/config.h b/android_config/config.h
+new file mode 100644
+index 0000000..6a61d24
+--- /dev/null
++++ b/android_config/config.h
+@@ -0,0 +1,14 @@
++/* Auto-generated Android Soong config header for libcamera v0.8.0 */
++#pragma once
++
++#define HAVE_ANDROID_OS 1
++#define HAVE_LOCALE_T 1
++#define HAVE_MEMFD_CREATE 1
++#define HAVE_POSIX_IO 1
++#define HAVE_SECURE_GETENV 1
++
++#define IPA_CONFIG_DIR "/vendor/etc/camera/libcamera/ipa"
++#define IPA_MODULE_DIR "/vendor/lib64/libcamera/ipa"
++#define IPA_PROXY_DIR "/vendor/bin/libcamera/proxy"
++#define LIBCAMERA_DATA_DIR "/vendor/etc/camera/libcamera"
++#define LIBCAMERA_SYSCONF_DIR "/vendor/etc/camera/libcamera"
+diff --git a/android_config/include/libcamera/version.h b/android_config/include/libcamera/version.h
+new file mode 100644
+index 0000000..d0a2171
+--- /dev/null
++++ b/android_config/include/libcamera/version.h
+@@ -0,0 +1,6 @@
++/* SPDX-License-Identifier: LGPL-2.1-or-later */
++#pragma once
++
++#define LIBCAMERA_VERSION_MAJOR		0
++#define LIBCAMERA_VERSION_MINOR		8
++#define LIBCAMERA_VERSION_PATCH		0
+diff --git a/android_config/src/android_frame_buffer_allocator.cpp b/android_config/src/android_frame_buffer_allocator.cpp
+new file mode 100644
+index 0000000..401cfea
+--- /dev/null
++++ b/android_config/src/android_frame_buffer_allocator.cpp
+@@ -0,0 +1,107 @@
++/* SPDX-License-Identifier: LGPL-2.1-or-later */
++/*
++ * Allocate FrameBuffer using Android libui GraphicBufferAllocator
++ * (compatible with HIDL/AIDL gralloc on Android 14-16).
++ */
++
++#include <memory>
++#include <vector>
++
++#include <libcamera/base/log.h>
++#include <libcamera/base/shared_fd.h>
++
++#include "libcamera/internal/formats.h"
++#include "libcamera/internal/framebuffer.h"
++
++#include <ui/GraphicBufferAllocator.h>
++
++#include "camera_device.h"
++#include "frame_buffer_allocator.h"
++#include "hal_framebuffer.h"
++
++using namespace libcamera;
++
++LOG_DECLARE_CATEGORY(HAL)
++
++namespace {
++
++class GraphicBufferFrameBufferData : public FrameBuffer::Private
++{
++	LIBCAMERA_DECLARE_PUBLIC(FrameBuffer)
++
++public:
++	GraphicBufferFrameBufferData(buffer_handle_t handle,
++				     std::span<const FrameBuffer::Plane> planes)
++		: FrameBuffer::Private(planes), handle_(handle)
++	{
++		ASSERT(handle_);
++	}
++
++	~GraphicBufferFrameBufferData() override
++	{
++		android::GraphicBufferAllocator::get().free(handle_);
++	}
++
++private:
++	const buffer_handle_t handle_;
++};
++
++} /* namespace */
++
++class PlatformFrameBufferAllocator::Private : public Extensible::Private
++{
++	LIBCAMERA_DECLARE_PUBLIC(PlatformFrameBufferAllocator)
++
++public:
++	Private(CameraDevice *const cameraDevice)
++		: cameraDevice_(cameraDevice)
++	{
++	}
++
++	~Private() override = default;
++
++	std::unique_ptr<HALFrameBuffer>
++	allocate(int halPixelFormat, const libcamera::Size &size, uint32_t usage);
++
++private:
++	const CameraDevice *const cameraDevice_;
++};
++
++std::unique_ptr<HALFrameBuffer>
++PlatformFrameBufferAllocator::Private::allocate(int halPixelFormat,
++						const libcamera::Size &size,
++						uint32_t usage)
++{
++	uint32_t stride = 0;
++	buffer_handle_t handle = nullptr;
++	android::status_t status = android::GraphicBufferAllocator::get().allocate(
++		size.width, size.height, halPixelFormat, 1 /* layerCount */,
++		usage, &handle, &stride, "libcamera_hal");
++	if (status != android::OK || !handle) {
++		LOG(HAL, Error) << "GraphicBufferAllocator::allocate() failed: "
++				<< status;
++		return nullptr;
++	}
++
++	const libcamera::PixelFormat pixelFormat =
++		cameraDevice_->capabilities()->toPixelFormat(halPixelFormat);
++	const auto &info = PixelFormatInfo::info(pixelFormat);
++	std::vector<FrameBuffer::Plane> planes(info.numPlanes());
++
++	SharedFD fd{ handle->data[0] };
++	size_t offset = 0;
++	for (auto [i, plane] : utils::enumerate(planes)) {
++		const size_t planeSize = info.planeSize(size.height, i, stride);
++
++		plane.fd = fd;
++		plane.offset = offset;
++		plane.length = planeSize;
++		offset += planeSize;
++	}
++
++	return std::make_unique<HALFrameBuffer>(
++		std::make_unique<GraphicBufferFrameBufferData>(handle, planes),
++		handle);
++}
++
++PUBLIC_FRAME_BUFFER_ALLOCATOR_IMPLEMENTATION
+diff --git a/android_config/src/ipa_pub_key.cpp b/android_config/src/ipa_pub_key.cpp
+new file mode 100644
+index 0000000..b4db0b5
+--- /dev/null
++++ b/android_config/src/ipa_pub_key.cpp
+@@ -0,0 +1,11 @@
++/* SPDX-License-Identifier: LGPL-2.1-or-later */
++#include "libcamera/internal/ipa_manager.h"
++
++namespace libcamera {
++
++#if HAVE_IPA_PUBKEY
++const uint8_t IPAManager::publicKeyData_[] = {};
++const PubKey IPAManager::pubKey_{ { IPAManager::publicKeyData_ } };
++#endif
++
++} /* namespace libcamera */
+diff --git a/android_config/src/version.cpp b/android_config/src/version.cpp
+new file mode 100644
+index 0000000..2e3ed99
+--- /dev/null
++++ b/android_config/src/version.cpp
+@@ -0,0 +1,8 @@
++/* SPDX-License-Identifier: LGPL-2.1-or-later */
++#include <libcamera/camera_manager.h>
++
++namespace libcamera {
++
++const std::string CameraManager::version_("v0.8.0");
++
++} /* namespace libcamera */
+diff --git a/utils/codegen/Android.bp b/utils/codegen/Android.bp
+new file mode 100644
+index 0000000..b8e6f3b
+--- /dev/null
++++ b/utils/codegen/Android.bp
+@@ -0,0 +1,42 @@
++python_library_host {
++    name: "libcamera_up_controls_lib",
++    srcs: [
++        "controls.py",
++    ],
++}
++
++python_binary_host {
++    name: "libcamera_up_controls_script_host",
++    srcs: [
++        "gen-controls.py",
++    ],
++    main: "gen-controls.py",
++    libs: [
++        "libcamera_up_controls_lib",
++        "pyyaml",
++        "py-jinja",
++    ],
++}
++
++python_binary_host {
++    name: "libcamera_up_format_gen_host",
++    srcs: [
++        "gen-formats.py",
++    ],
++    main: "gen-formats.py",
++    libs: [
++        "pyyaml",
++        "py-jinja",
++    ],
++}
++
++python_binary_host {
++    name: "libcamera_up_tracepoint_gen_host",
++    srcs: [
++        "gen-tp-header.py",
++    ],
++    main: "gen-tp-header.py",
++    libs: [
++        "py-jinja",
++    ],
++}
+diff --git a/utils/codegen/ipc/Android.bp b/utils/codegen/ipc/Android.bp
+new file mode 100644
+index 0000000..610689f
+--- /dev/null
++++ b/utils/codegen/ipc/Android.bp
+@@ -0,0 +1,21 @@
++python_binary_host {
++    name: "libcamera_up_ipc_parser_host",
++    srcs: [
++        "parser.py",
++    ],
++    main: "parser.py",
++    libs: [
++        "libcamera_up_mojom_parser_host",
++    ],
++}
++
++python_binary_host {
++    name: "libcamera_up_ipc_generate_host",
++    srcs: [
++        "generate.py",
++    ],
++    main: "generate.py",
++    libs: [
++        "libcamera_up_mojom_bindings_generator_host",
++    ],
++}
+diff --git a/utils/codegen/ipc/generators/Android.bp b/utils/codegen/ipc/generators/Android.bp
+new file mode 100644
+index 0000000..9614abe
+--- /dev/null
++++ b/utils/codegen/ipc/generators/Android.bp
+@@ -0,0 +1,9 @@
++python_library_host {
++    name: "libcamera_up_mojom_libcamera_generator",
++    srcs: [
++        "mojom_libcamera_generator.py",
++    ],
++    libs: [
++        "libcamera_up_mojom_lib",
++    ],
++}
+diff --git a/utils/codegen/ipc/mojo/public/tools/bindings/Android.bp b/utils/codegen/ipc/mojo/public/tools/bindings/Android.bp
+new file mode 100644
+index 0000000..b3869ac
+--- /dev/null
++++ b/utils/codegen/ipc/mojo/public/tools/bindings/Android.bp
+@@ -0,0 +1,9 @@
++python_library_host {
++    name: "libcamera_up_mojom_bindings_generator_host",
++    srcs: [
++        "mojom_bindings_generator.py",
++    ],
++    libs: [
++        "libcamera_up_mojom_libcamera_generator",
++    ],
++}
+diff --git a/utils/codegen/ipc/mojo/public/tools/mojom/Android.bp b/utils/codegen/ipc/mojo/public/tools/mojom/Android.bp
+new file mode 100644
+index 0000000..cd41a91
+--- /dev/null
++++ b/utils/codegen/ipc/mojo/public/tools/mojom/Android.bp
+@@ -0,0 +1,31 @@
++python_library_host {
++    name: "libcamera_up_mojom_lib",
++    srcs: [
++        "mojom/parse/ast.py",
++        "mojom/parse/conditional_features.py",
++        "mojom/parse/lexer.py",
++        "mojom/parse/parser.py",
++        "mojom/error.py",
++        "mojom/fileutil.py",
++        "mojom/generate/check.py",
++        "mojom/generate/generator.py",
++        "mojom/generate/module.py",
++        "mojom/generate/pack.py",
++        "mojom/generate/template_expander.py",
++        "mojom/generate/translate.py",
++    ],
++    libs: [
++        "py-jinja",
++        "py-ply",
++    ],
++}
++
++python_library_host {
++    name: "libcamera_up_mojom_parser_host",
++    srcs: [
++        "mojom_parser.py",
++    ],
++    libs: [
++        "libcamera_up_mojom_lib",
++    ],
++}
