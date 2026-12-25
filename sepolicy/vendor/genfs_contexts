@@ -30,6 +30,11 @@ genfscon proc /sys/kernel/sched_downmigrate       u:object_r:pipa_sched_proc:s0
 genfscon proc /sys/kernel/sched_group_upmigrate   u:object_r:pipa_sched_proc:s0
 genfscon proc /sys/kernel/sched_group_downmigrate u:object_r:pipa_sched_proc:s0
 
+# 6.18 Remoteproc subsys (SSR)
+genfscon sysfs /devices/platform/soc/17300000.remoteproc/subsys                                    u:object_r:vendor_sysfs_ssr:s0
+genfscon sysfs /devices/platform/soc/5c00000.remoteproc/subsys                                     u:object_r:vendor_sysfs_ssr:s0
+genfscon sysfs /devices/platform/soc/8300000.remoteproc/subsys                                     u:object_r:vendor_sysfs_ssr:s0
+
 # system_suspend wakeup stats
 genfscon sysfs /devices/platform/soc/988000.i2c/i2c-1/1-004c/wakeup                                 u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/a80000.i2c/i2c-3/3-0041/wakeup                                 u:object_r:sysfs_wakeup:s0
@@ -43,10 +48,14 @@ genfscon sysfs /devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:0
 genfscon sysfs /devices/platform/soc/5c00000.remoteproc/wakeup                                      u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/8300000.remoteproc/wakeup                                      u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/9c0000.geniqup/990000.spi/spi_master/spi4/spi4.0/wakeup        u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/9c0000.geniqup/998000.serial/wakeup                            u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/a6f8800.usb/a600000.usb/wakeup                                 u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/a6f8800.usb/wakeup                                             u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:pon@800/c440000.spmi:pmic@0:pon@800:pwrkey/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:rtc@6000/rtc/rtc0/alarmtimer.0.auto/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:rtc@6000/wakeup   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-02/c440000.spmi:pmic@2:fuel-gauge@4000/power_supply/battery/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-02/c440000.spmi:pmic@2:fuel-gauge@4000/power_supply/usb/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-02/c440000.spmi:pmic@2:fuel-gauge@4000/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/c440000.spmi/spmi-0/0-02/c440000.spmi:pmic@2:typec@1500/power_supply/tcpm-source-psy-c440000.spmi:pmic@2:typec@1500/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/xiaomi_keyboard/wakeup                                             u:object_r:sysfs_wakeup:s0
