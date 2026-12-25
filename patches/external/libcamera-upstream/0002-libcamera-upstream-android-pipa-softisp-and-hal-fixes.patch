@@ -1122,10 +1122,10 @@ index e2d4eac..baac094 100644
  private:
  	LIBCAMERA_DISABLE_COPY_AND_MOVE(CameraHalManager)
 diff --git a/src/android/camera_stream.cpp b/src/android/camera_stream.cpp
-index 7da01dc..93b5da2 100644
+index 7da01dc..3c24eac 100644
 --- a/src/android/camera_stream.cpp
 +++ b/src/android/camera_stream.cpp
-@@ -182,9 +182,11 @@ int CameraStream::process(Camera3RequestDescriptor::StreamBuffer *streamBuffer)
+@@ -182,16 +182,21 @@ int CameraStream::process(Camera3RequestDescriptor::StreamBuffer *streamBuffer)
  		streamBuffer->fence.reset();
  	}
  
@@ -1139,6 +1139,69 @@ index 7da01dc..93b5da2 100644
  		PROT_READ | PROT_WRITE);
  	if (!streamBuffer->dstBuffer->isValid()) {
  		LOG(HAL, Error) << "Failed to create destination buffer";
+ 		return -EINVAL;
+ 	}
+ 
+-	worker_->queueRequest(streamBuffer);
++	if (!worker_->queueRequest(streamBuffer)) {
++		LOG(HAL, Warning) << "PostProcessorWorker is not running, aborting buffer";
++		return -ECANCELED;
++	}
+ 
+ 	return 0;
+ }
+@@ -283,15 +288,17 @@ void CameraStream::PostProcessorWorker::start()
+ 	Thread::start();
+ }
+ 
+-void CameraStream::PostProcessorWorker::queueRequest(Camera3RequestDescriptor::StreamBuffer *dest)
++bool CameraStream::PostProcessorWorker::queueRequest(Camera3RequestDescriptor::StreamBuffer *dest)
+ {
+ 	{
+ 		MutexLocker lock(mutex_);
+-		ASSERT(state_ == State::Running);
++		if (state_ != State::Running)
++			return false;
+ 		requests_.push(dest);
+ 	}
+ 
+ 	cv_.notify_one();
++	return true;
+ }
+ 
+ void CameraStream::PostProcessorWorker::run()
+@@ -315,7 +322,7 @@ void CameraStream::PostProcessorWorker::run()
+ 		locker.lock();
+ 	}
+ 
+-	if (state_ == State::Flushing) {
++	if (!requests_.empty()) {
+ 		std::queue<Camera3RequestDescriptor::StreamBuffer *> requests =
+ 			std::move(requests_);
+ 		locker.unlock();
+@@ -327,8 +334,8 @@ void CameraStream::PostProcessorWorker::run()
+ 		}
+ 
+ 		locker.lock();
+-		state_ = State::Stopped;
+ 	}
++	state_ = State::Stopped;
+ }
+ 
+ void CameraStream::PostProcessorWorker::flush()
+diff --git a/src/android/camera_stream.h b/src/android/camera_stream.h
+index 395552d..bafcd79 100644
+--- a/src/android/camera_stream.h
++++ b/src/android/camera_stream.h
+@@ -146,7 +146,7 @@ private:
+ 		~PostProcessorWorker();
+ 
+ 		void start();
+-		void queueRequest(Camera3RequestDescriptor::StreamBuffer *request);
++		bool queueRequest(Camera3RequestDescriptor::StreamBuffer *request);
+ 		void flush();
+ 
+ 	protected:
 diff --git a/src/android/jpeg/post_processor_jpeg.cpp b/src/android/jpeg/post_processor_jpeg.cpp
 index 222fcdb..1dfb895 100644
 --- a/src/android/jpeg/post_processor_jpeg.cpp
