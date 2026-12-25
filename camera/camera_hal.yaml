@@ -10,4 +10,4 @@ cameras:
   # Front camera: SK hynix hi846 on cci1_i2c1 (0x20)
   "/base/soc@0/cci@ac50000/i2c-bus@1/camera@20":
     location: front
-    rotation: 270
+    rotation: 90
