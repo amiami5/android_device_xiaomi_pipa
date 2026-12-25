@@ -8,4 +8,8 @@ algorithms:
   - Awb:
   - Adjust:
   - Agc:
+      AeExposureMode:
+        Normal:
+          exposureTime: [ 100, 10000, 33000, 50000, 80000 ]
+          gain:         [ 1.0,  1.5,   2.0,   6.0,  12.0  ]
 ...
