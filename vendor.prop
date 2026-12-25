@@ -72,6 +72,8 @@ ro.hardware.camera=pipa_libcamera
 # Media (6.18 mainline Venus V4L2 Codec2)
 media.c2.hal.selection=aidl
 debug.c2.use_dmabufheaps=1
+# Enable BLOB (1<<19) alongside ION (1<<16) and BUFFERQUEUE (1<<18) for secure linear input buffers
+debug.stagefright.c2-poolmask=851968
 ro.vendor.v4l2_codec2.decoder.supported.h264=true
 ro.vendor.v4l2_codec2.decoder.supported.hevc=true
 ro.vendor.v4l2_codec2.decoder.supported.vp8=true
