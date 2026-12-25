@@ -1,0 +1,33 @@
+diff --git a/packages/SystemUI/src/com/android/systemui/shade/NotificationPanelViewController.java b/packages/SystemUI/src/com/android/systemui/shade/NotificationPanelViewController.java
+--- a/packages/SystemUI/src/com/android/systemui/shade/NotificationPanelViewController.java
++++ b/packages/SystemUI/src/com/android/systemui/shade/NotificationPanelViewController.java
+@@ -1983,7 +1983,8 @@ public final class NotificationPanelViewController implements
+         boolean qsShouldExpandWithHeadsUp = !mSplitShadeEnabled
+                 || (!mHeadsUpManager.isTrackingHeadsUp().getValue()
+                 || expandedHeight > mHeadsUpStartHeight);
+-        if (goingBetweenClosedShadeAndExpandedQs && qsShouldExpandWithHeadsUp) {
++        if (goingBetweenClosedShadeAndExpandedQs && qsShouldExpandWithHeadsUp
++                && !(mSplitShadeEnabled && isKeyguardShowing())) {
+             float qsExpansionFraction;
+             if (mSplitShadeEnabled) {
+                 qsExpansionFraction = 1;
+@@ -3698,7 +3699,8 @@ public final class NotificationPanelViewController implements
+ 
+             boolean fromShadeToKeyguard = statusBarState == KEYGUARD
+                     && (oldState == SHADE || oldState == SHADE_LOCKED);
+-            if (mSplitShadeEnabled && fromShadeToKeyguard) {
++            if (mSplitShadeEnabled && (fromShadeToKeyguard
++                    || (keyguardShowing && mQsController.getExpanded()))) {
+                 // user can go to keyguard from different shade states and closing animation
+                 // may not fully run - we always want to make sure we close QS when that happens
+                 // as we never need QS open in fresh keyguard state
+@@ -3911,7 +3913,8 @@ public final class NotificationPanelViewController implements
+             // we need to ignore it on keyguard as this is a false alarm - transition from unlocked
+             // to locked will trigger this event and we're not actually in the process of opening
+             // the shade, lockscreen is just always expanded
+-            if (mSplitShadeEnabled && !isKeyguardShowing()) {
++            if (mSplitShadeEnabled && !isKeyguardShowing()
++                    && !mKeyguardStateController.isShowing()) {
+                 mQsController.setExpandImmediate(true);
+             }
+             if (mOpenCloseListener != null) {
