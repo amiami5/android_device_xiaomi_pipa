@@ -18,9 +18,6 @@ on boot
     setprop ro.boot.wificountrycode US
     # Persist targeted ath11k debug mask (BOOT|QMI = 0x60, no IRQ/RSSI spam) for sleep/wake investigation
     write /sys/module/ath11k/parameters/debug_mask 0x60
-    # Disable PCIe ASPM on ath11k (QCA6390) to align PCI core state and avoid Wi-Fi stalls
-    write /sys/bus/pci/devices/0000:01:00.0/link/l0s_aspm 0
-    write /sys/bus/pci/devices/0000:01:00.0/link/l1_aspm 0
 
     chown system system /dev/xiaomi-touch
     chmod 0664 /dev/xiaomi-touch
