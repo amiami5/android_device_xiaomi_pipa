@@ -294,10 +294,12 @@ setup_llvm_clang
 apply_tablet_patch
 apply_repo_patches "frameworks/base"
 apply_repo_patches "hardware/google/pixel"
+apply_repo_patches "hardware/qcom-caf/sm8250/display"
 apply_repo_patches "packages/apps/AxionParts"
 apply_repo_patches "axion_sdk"
 apply_repo_patches "vendor/xiaomi/camera"
 apply_repo_patches "external/v4l2_codec2"
+apply_repo_patches "external/drm_hwcomposer"
 apply_repo_patches "external/libyaml"
 clone_if_missing "https://gitlab.freedesktop.org/camera/libcamera.git" "v0.8.0" "external/libcamera-upstream"
 apply_repo_patches "external/libcamera-upstream"
