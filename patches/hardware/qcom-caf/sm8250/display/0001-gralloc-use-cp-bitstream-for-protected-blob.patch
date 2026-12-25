@@ -1,0 +1,18 @@
+diff --git a/gralloc/gr_allocator.cpp b/gralloc/gr_allocator.cpp
+index f2350f38b4..7b99508f7c 100644
+--- a/gralloc/gr_allocator.cpp
++++ b/gralloc/gr_allocator.cpp
+@@ -117,6 +117,13 @@ int Allocator::AllocateMem(AllocData *alloc_data, uint64_t usage, int format) {
+   // After this point we should have the right heap set, there is no fallback
+   GetIonHeapInfo(usage, &alloc_data->heap_id, &alloc_data->alloc_type, &alloc_data->flags);
+ 
++  // Encrypted linear bitstream buffers (Codec2 SECURE_LINEAR -> HAL_PIXEL_FORMAT_BLOB)
++  // must be assigned to VMID_CP_BITSTREAM for QCE (/dev/qce) and Venus bitstream CB.
++  if ((usage & GRALLOC_USAGE_PROTECTED) && format == HAL_PIXEL_FORMAT_BLOB) {
++    alloc_data->flags &= ~UINT(ION_FLAG_CP_PIXEL);
++    alloc_data->flags |= UINT(ION_FLAG_CP_BITSTREAM);
++  }
++
+   ret = ion_allocator_->AllocBuffer(alloc_data);
+   if (ret >= 0) {
+     alloc_data->alloc_type |= private_handle_t::PRIV_FLAGS_USES_ION;
