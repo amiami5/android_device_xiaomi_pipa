@@ -1,0 +1,47 @@
+diff --git a/backend/Backend.cpp b/backend/Backend.cpp
+index 7d93476c..89d7db01 100644
+--- a/backend/Backend.cpp
++++ b/backend/Backend.cpp
+@@ -55,10 +55,16 @@ std::pair<uint32_t, uint32_t> GetDisplaySize(const HwcDisplay *display) {
+ auto Backend::ValidateDisplay(HwcDisplay* display) -> ValidatedComposition {
+   auto layers = display->GetOrderLayersByZPos();
+ 
++  bool has_protected = std::any_of(
++      layers.begin(), layers.end(), [](const HwcLayer* layer) {
++        const auto& bi = layer->GetLayerData().bi;
++        return bi.has_value() && bi->is_protected;
++      });
++
+   auto flatcon = display->GetFlatCon();
+   if (flatcon) {
+     bool should_flatten = false;
+-    if (layers.size() <= 1)
++    if (layers.size() <= 1 || has_protected)
+       flatcon->Disable();
+     else
+       should_flatten = flatcon->NewFrame();
+diff --git a/bufferinfo/BufferInfo.h b/bufferinfo/BufferInfo.h
+index db4c53e3..ef2b9f34 100644
+--- a/bufferinfo/BufferInfo.h
++++ b/bufferinfo/BufferInfo.h
+@@ -60,6 +60,7 @@ struct BufferInfo {
+   BufferColorSpace color_space;
+   BufferSampleRange sample_range;
+   BufferBlendMode blend_mode;
++  bool is_protected = false;
+ 
+   /* prime_fds field require valid file descriptors. While their lifecycle is
+    * managed elsewhere. The shared_ptr is used to ensure that the fds are not
+diff --git a/bufferinfo/BufferInfoMapperMetadata.cpp b/bufferinfo/BufferInfoMapperMetadata.cpp
+index 2b92b024..76a298fb 100644
+--- a/bufferinfo/BufferInfoMapperMetadata.cpp
++++ b/bufferinfo/BufferInfoMapperMetadata.cpp
+@@ -158,6 +158,8 @@ auto BufferInfoMapperMetadata::GetBoInfo(buffer_handle_t handle)
+     return {};
+   }
+ 
++  bi.is_protected = (usage & GRALLOC_USAGE_PROTECTED) != 0;
++
+   if ((usage & GRALLOC_USAGE_CURSOR) != 0) {
+     if (layouts.size() > 1) {
+       ALOGW("Multiplanar format buffer alignment not supported");
