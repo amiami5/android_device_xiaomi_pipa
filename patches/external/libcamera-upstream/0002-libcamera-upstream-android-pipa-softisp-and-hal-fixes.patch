@@ -1,0 +1,1118 @@
+diff --git a/src/android/camera3_hal.cpp b/src/android/camera3_hal.cpp
+index a5ad237..05798ab 100644
+--- a/src/android/camera3_hal.cpp
++++ b/src/android/camera3_hal.cpp
+@@ -45,10 +45,9 @@ static int hal_open_legacy([[maybe_unused]] const struct hw_module_t *module,
+ 	return -ENOSYS;
+ }
+ 
+-static int hal_set_torch_mode([[maybe_unused]] const char *camera_id,
+-			      [[maybe_unused]] bool enabled)
++static int hal_set_torch_mode(const char *camera_id, bool enabled)
+ {
+-	return -ENOSYS;
++	return CameraHalManager::instance()->setTorchMode(camera_id, enabled);
+ }
+ 
+ /*
+diff --git a/src/android/camera_buffer.h b/src/android/camera_buffer.h
+index 88946bd..c512118 100644
+--- a/src/android/camera_buffer.h
++++ b/src/android/camera_buffer.h
+@@ -36,6 +36,8 @@ public:
+ 	unsigned int offset(unsigned int plane) const;
+ 	unsigned int size(unsigned int plane) const;
+ 
++	bool isNv21() const;
++
+ 	size_t jpegBufferSize(size_t maxJpegBufferSize) const;
+ };
+ 
+@@ -79,6 +81,10 @@ unsigned int CameraBuffer::size(unsigned int plane) const		\
+ {									\
+ 	return _d()->size(plane);					\
+ }									\
++bool CameraBuffer::isNv21() const					\
++{									\
++	return _d()->isNv21();						\
++}									\
+ size_t CameraBuffer::jpegBufferSize(size_t maxJpegBufferSize) const	\
+ {									\
+ 	return _d()->jpegBufferSize(maxJpegBufferSize);			\
+diff --git a/src/android/camera_capabilities.cpp b/src/android/camera_capabilities.cpp
+index 00976f9..1f74489 100644
+--- a/src/android/camera_capabilities.cpp
++++ b/src/android/camera_capabilities.cpp
+@@ -948,6 +948,10 @@ int CameraCapabilities::initializeStaticMetadata()
+ 	std::vector<uint8_t> aeAvailableModes = {
+ 		ANDROID_CONTROL_AE_MODE_ON,
+ 	};
++	if (facing_ == CAMERA_FACING_BACK) {
++		aeAvailableModes.push_back(ANDROID_CONTROL_AE_MODE_ON_AUTO_FLASH);
++		aeAvailableModes.push_back(ANDROID_CONTROL_AE_MODE_ON_ALWAYS_FLASH);
++	}
+ 	staticMetadata_->addEntry(ANDROID_CONTROL_AE_AVAILABLE_MODES,
+ 				  aeAvailableModes);
+ 
+@@ -1243,13 +1247,15 @@ int CameraCapabilities::initializeStaticMetadata()
+ 		    ANDROID_SYNC_MAX_LATENCY_UNKNOWN);
+ 
+ 	/* Flash static metadata. */
+-	char flashAvailable = ANDROID_FLASH_INFO_AVAILABLE_FALSE;
++	char flashAvailable = (facing_ == CAMERA_FACING_BACK)
++				      ? ANDROID_FLASH_INFO_AVAILABLE_TRUE
++				      : ANDROID_FLASH_INFO_AVAILABLE_FALSE;
+ 	staticMetadata_->addEntry(ANDROID_FLASH_INFO_AVAILABLE,
+ 				  flashAvailable);
+ 
+ 	/* Lens static metadata. */
+ 	std::vector<float> lensApertures = {
+-		2.53 / 100,
++		2.2f,
+ 	};
+ 	staticMetadata_->addEntry(ANDROID_LENS_INFO_AVAILABLE_APERTURES,
+ 				  lensApertures);
+@@ -1270,7 +1276,7 @@ int CameraCapabilities::initializeStaticMetadata()
+ 	staticMetadata_->addEntry(ANDROID_LENS_FACING, lensFacing);
+ 
+ 	std::vector<float> lensFocalLengths = {
+-		1,
++		(facing_ == CAMERA_FACING_BACK) ? 3.4f : 2.3f,
+ 	};
+ 	staticMetadata_->addEntry(ANDROID_LENS_INFO_AVAILABLE_FOCAL_LENGTHS,
+ 				  lensFocalLengths);
+@@ -1349,9 +1355,16 @@ int CameraCapabilities::initializeStaticMetadata()
+ 		unsigned int fps =
+ 			static_cast<unsigned int>(floor(1e9 / entry.minFrameDurationNsec));
+ 
+-		if (entry.androidFormat != HAL_PIXEL_FORMAT_BLOB && fps < 30)
++		if (entry.androidFormat != HAL_PIXEL_FORMAT_BLOB && fps < 1)
+ 			continue;
+ 
++		int64_t reportedDuration = entry.minFrameDurationNsec;
++		if (entry.androidFormat != HAL_PIXEL_FORMAT_BLOB &&
++		    reportedDuration > 33333333) {
++			reportedDuration = 33333333;
++			fps = 30;
++		}
++
+ 		/*
+ 		 * Collect the FPS of the maximum YUV output size to populate
+ 		 * AE_AVAILABLE_TARGET_FPS_RANGE
+@@ -1373,7 +1386,7 @@ int CameraCapabilities::initializeStaticMetadata()
+ 		minFrameDurations.push_back(entry.androidFormat);
+ 		minFrameDurations.push_back(entry.resolution.width);
+ 		minFrameDurations.push_back(entry.resolution.height);
+-		minFrameDurations.push_back(entry.minFrameDurationNsec);
++		minFrameDurations.push_back(reportedDuration);
+ 
+ 		LOG(HAL, Debug)
+ 			<< "Output Stream: " << utils::hex(entry.androidFormat)
+diff --git a/src/android/camera_device.cpp b/src/android/camera_device.cpp
+index 74981af..81ade10 100644
+--- a/src/android/camera_device.cpp
++++ b/src/android/camera_device.cpp
+@@ -8,10 +8,15 @@
+ #include "camera_device.h"
+ 
+ #include <algorithm>
++#include <errno.h>
++#include <fcntl.h>
+ #include <fstream>
+ #include <set>
+ #include <sys/mman.h>
++#include <string.h>
+ #include <unistd.h>
++
++#include <log/log.h>
+ #include <vector>
+ 
+ #include <libcamera/base/log.h>
+@@ -358,21 +363,10 @@ int CameraDevice::initialize(const CameraConfigData *cameraConfigData)
+ 	 * metadata.
+ 	 */
+ 	const auto &rotation = properties.get(properties::Rotation);
+-	if (rotation) {
+-		orientation_ = (360 - *rotation) % 360;
+-		if (cameraConfigData && cameraConfigData->rotation != -1 &&
+-		    orientation_ != cameraConfigData->rotation) {
+-			LOG(HAL, Warning)
+-				<< "Camera orientation does not match"
+-				<< " configuration file. Using " << orientation_;
+-		}
+-	} else if (cameraConfigData) {
+-		if (cameraConfigData->rotation == -1) {
+-			LOG(HAL, Error)
+-				<< "Camera rotation not in configuration file";
+-			return -EINVAL;
+-		}
++	if (cameraConfigData && cameraConfigData->rotation != -1) {
+ 		orientation_ = cameraConfigData->rotation;
++	} else if (rotation) {
++		orientation_ = (360 - *rotation) % 360;
+ 	} else {
+ 		orientation_ = 0;
+ 	}
+@@ -427,16 +421,55 @@ void CameraDevice::flush()
+ 
+ 	camera_->stop();
+ 
++	for (CameraStream &stream : streams_)
++		stream.flush();
++
+ 	MutexLocker stateLock(stateMutex_);
+ 	state_ = State::Stopped;
+ }
+ 
++namespace {
++
++void setCameraTorchLevel(int level)
++{
++	static constexpr const char *kTorchBrightnessPath =
++		"/sys/class/leds/white:flash/brightness";
++	int fd = ::open(kTorchBrightnessPath, O_WRONLY);
++	if (fd < 0) {
++		ALOGE("pipa_libcamera torch open failed: %s", strerror(errno));
++		return;
++	}
++	char val[8];
++	int len = snprintf(val, sizeof(val), "%d", std::clamp(level, 0, 255));
++	ssize_t written = ::write(fd, val, len);
++	if (written < 0)
++		ALOGE("pipa_libcamera torch write failed: %s", strerror(errno));
++	::close(fd);
++}
++
++void setCameraTorchEnabled(bool enabled)
++{
++	setCameraTorchLevel(enabled ? 128 : 0);
++}
++
++} /* namespace */
++
+ void CameraDevice::stop()
+ {
+ 	MutexLocker stateLock(stateMutex_);
+ 
++	if (facing_ == CAMERA_FACING_BACK &&
++	    (flashMode_ != ANDROID_FLASH_MODE_OFF || singleFlashActive_)) {
++		setCameraTorchEnabled(false);
++		flashMode_ = ANDROID_FLASH_MODE_OFF;
++		singleFlashActive_ = false;
++	}
++
+ 	camera_->stop();
+ 
++	for (CameraStream &stream : streams_)
++		stream.flush();
++
+ 	{
+ 		MutexLocker descriptorsLock(descriptorsMutex_);
+ 		descriptors_ = {};
+@@ -615,6 +648,12 @@ int CameraDevice::configureStreams(camera3_stream_configuration_t *stream_list)
+ 		 * streams that will be produced in software.
+ 		 */
+ 		stream->usage |= GRALLOC_USAGE_HW_CAMERA_WRITE;
++		/*
++		 * SoftwareISP (DebayerCpu) writes output buffers from the CPU.
++		 * Request SW_WRITE_OFTEN so Qualcomm gralloc allocates a linear,
++		 * CPU-mappable format instead of UBWC.
++		 */
++		stream->usage |= GRALLOC_USAGE_SW_WRITE_OFTEN;
+ 
+ 		/*
+ 		 * If a CameraStream with the same size and format as the
+@@ -626,6 +665,19 @@ int CameraDevice::configureStreams(camera3_stream_configuration_t *stream_list)
+ 				return streamConfig.config.size == size &&
+ 				       streamConfig.config.pixelFormat == format;
+ 			});
++		/*
++		 * SimplePipeline + SoftwareISP supports a single output stream.
++		 * For video mode (Preview + VideoCapture with different sizes),
++		 * map additional NV12 streams onto the existing NV12 stream via
++		 * PostProcessorYuv so configureStreams() succeeds.
++		 */
++		if (iter == streamConfigs.end() && format == formats::NV12) {
++			iter = std::find_if(
++				streamConfigs.begin(), streamConfigs.end(),
++				[](const Camera3StreamConfig &streamConfig) {
++					return streamConfig.config.pixelFormat == formats::NV12;
++				});
++		}
+ 		if (iter != streamConfigs.end()) {
+ 			/* Add usage to copy the buffer in streams[0] to stream. */
+ 			iter->streams[0].stream->usage |= GRALLOC_USAGE_SW_READ_OFTEN;
+@@ -635,9 +687,24 @@ int CameraDevice::configureStreams(camera3_stream_configuration_t *stream_list)
+ 		}
+ 
+ 		Camera3StreamConfig streamConfig;
+-		streamConfig.streams = { { stream, CameraStream::Type::Direct } };
+-		streamConfig.config.size = size;
+-		streamConfig.config.pixelFormat = format;
++		/*
++		 * DebayerCpu crops instead of downscaling. For small NV12 streams
++		 * (e.g. 640x480 used by Face Unlock / Camera1), capture at full FOV
++		 * (1600x1200 for 4:3, 1280x720 for 16:9) into an Internal buffer and
++		 * downscale via PostProcessorYuv so the full field of view is kept.
++		 */
++		if (format == formats::NV12 &&
++		    size.width <= 800 && size.height <= 600) {
++			const bool is16x9 = (size.width * 9 == size.height * 16);
++			streamConfig.config.size = is16x9 ? Size(1280, 720) : Size(1600, 1200);
++			streamConfig.config.pixelFormat = format;
++			stream->usage |= GRALLOC_USAGE_SW_WRITE_OFTEN;
++			streamConfig.streams = { { stream, CameraStream::Type::Internal } };
++		} else {
++			streamConfig.streams = { { stream, CameraStream::Type::Direct } };
++			streamConfig.config.size = size;
++			streamConfig.config.pixelFormat = format;
++		}
+ 		streamConfigs.push_back(std::move(streamConfig));
+ 	}
+ 
+@@ -723,7 +790,9 @@ int CameraDevice::configureStreams(camera3_stream_configuration_t *stream_list)
+ 			 * be used when constructing the subsequent mapped
+ 			 * streams.
+ 			 */
+-			if (stream.type == CameraStream::Type::Direct)
++			if (!sourceStream &&
++			    (stream.type == CameraStream::Type::Direct ||
++			     stream.type == CameraStream::Type::Internal))
+ 				sourceStream = &streams_.back();
+ 		}
+ 	}
+@@ -737,7 +806,7 @@ int CameraDevice::configureStreams(camera3_stream_configuration_t *stream_list)
+ 		for (const StreamConfiguration &cfg : *config)
+ 			LOG(HAL, Info) << " - " << cfg.toString();
+ 
+-		return -EINVAL;
++		break;
+ 	case CameraConfiguration::Invalid:
+ 		LOG(HAL, Info) << "Camera configuration invalid";
+ 		return -EINVAL;
+@@ -783,7 +852,7 @@ CameraDevice::createFrameBuffer(const buffer_handle_t camera3buffer,
+ 
+ 	std::vector<FrameBuffer::Plane> planes(buf.numPlanes());
+ 	for (size_t i = 0; i < buf.numPlanes(); ++i) {
+-		SharedFD fd{ camera3buffer->data[i] };
++		SharedFD fd{ camera3buffer->data[0] };
+ 		if (!fd.isValid()) {
+ 			LOG(HAL, Fatal) << "No valid fd";
+ 			return nullptr;
+@@ -819,6 +888,58 @@ int CameraDevice::processControls(Camera3RequestDescriptor *descriptor)
+ 		controls.set(controls::draft::FaceDetectMode, data[0]);
+ 	}
+ 
++	if (facing_ == CAMERA_FACING_BACK) {
++		if (settings.getEntry(ANDROID_CONTROL_AE_MODE, &entry))
++			aeMode_ = *entry.data.u8;
++
++		uint8_t requestedFlash = ANDROID_FLASH_MODE_OFF;
++		if (settings.getEntry(ANDROID_FLASH_MODE, &entry))
++			requestedFlash = *entry.data.u8;
++
++		uint8_t captureIntent = ANDROID_CONTROL_CAPTURE_INTENT_PREVIEW;
++		if (settings.getEntry(ANDROID_CONTROL_CAPTURE_INTENT, &entry))
++			captureIntent = *entry.data.u8;
++
++		bool isStillCapture =
++			(captureIntent == ANDROID_CONTROL_CAPTURE_INTENT_STILL_CAPTURE);
++		if (!isStillCapture) {
++			for (const auto &buf : descriptor->buffers_) {
++				if (buf.stream &&
++				    buf.stream->camera3Stream()->format == HAL_PIXEL_FORMAT_BLOB) {
++					isStillCapture = true;
++					break;
++				}
++			}
++		}
++
++		if (requestedFlash == ANDROID_FLASH_MODE_TORCH) {
++			if (flashMode_ != ANDROID_FLASH_MODE_TORCH) {
++				setCameraTorchEnabled(true);
++				flashMode_ = ANDROID_FLASH_MODE_TORCH;
++			}
++			singleFlashActive_ = false;
++		} else {
++			if (flashMode_ == ANDROID_FLASH_MODE_TORCH) {
++				setCameraTorchEnabled(false);
++				flashMode_ = ANDROID_FLASH_MODE_OFF;
++			}
++			const bool wantSingleFlash =
++				isStillCapture &&
++				(requestedFlash == ANDROID_FLASH_MODE_SINGLE ||
++				 aeMode_ == ANDROID_CONTROL_AE_MODE_ON_ALWAYS_FLASH ||
++				 aeMode_ == ANDROID_CONTROL_AE_MODE_ON_AUTO_FLASH);
++			if (wantSingleFlash) {
++				setCameraTorchLevel(255);
++				flashMode_ = ANDROID_FLASH_MODE_SINGLE;
++				singleFlashActive_ = true;
++			} else if (singleFlashActive_) {
++				setCameraTorchEnabled(false);
++				flashMode_ = ANDROID_FLASH_MODE_OFF;
++				singleFlashActive_ = false;
++			}
++		}
++	}
++
+ 	if (settings.getEntry(ANDROID_SENSOR_TEST_PATTERN_MODE, &entry)) {
+ 		const int32_t data = *entry.data.i32;
+ 		int32_t testPatternMode = controls::draft::TestPatternModeOff;
+@@ -1115,7 +1236,15 @@ int CameraDevice::processCaptureRequest(camera3_capture_request_t *camera3Reques
+ 		lastSettings_ = {};
+ 
+ 		ret = camera_->start();
++		for (int attempt = 0; ret && attempt < 3; ++attempt) {
++			ALOGW("pipa_libcamera camera_->start() failed (%d) on id=%u, retrying (%d/3)",
++			      ret, id_, attempt + 1);
++			usleep(200000);
++			ret = camera_->start();
++		}
+ 		if (ret) {
++			ALOGE("pipa_libcamera camera_->start() failed (%d) on id=%u",
++			      ret, id_);
+ 			LOG(HAL, Error) << "Failed to start camera";
+ 			return ret;
+ 		}
+@@ -1190,6 +1319,12 @@ void CameraDevice::requestComplete(Request *request)
+ 	uint64_t sensorTimestamp = static_cast<uint64_t>(request->metadata()
+ 								 .get(controls::SensorTimestamp)
+ 								 .value_or(0));
++	if (sensorTimestamp == 0) {
++		struct timespec ts{};
++		clock_gettime(CLOCK_MONOTONIC, &ts);
++		sensorTimestamp = static_cast<uint64_t>(ts.tv_sec) * 1000000000ULL +
++				  static_cast<uint64_t>(ts.tv_nsec);
++	}
+ 	notifyShutter(descriptor->frameNumber_, sensorTimestamp);
+ 
+ 	LOG(HAL, Debug) << "Request " << request->cookie() << " completed with "
+@@ -1212,6 +1347,10 @@ void CameraDevice::requestComplete(Request *request)
+ 		 * correctly.
+ 		 */
+ 		descriptor->resultMetadata_ = std::make_unique<CameraMetadata>(0, 0);
++	} else {
++		descriptor->resultMetadata_->updateEntry(
++			ANDROID_SENSOR_TIMESTAMP,
++			static_cast<int64_t>(sensorTimestamp));
+ 	}
+ 
+ 	/* Handle post-processing. */
+@@ -1253,6 +1392,22 @@ void CameraDevice::requestComplete(Request *request)
+ 		}
+ 	}
+ 
++	if (facing_ == CAMERA_FACING_BACK && singleFlashActive_) {
++		bool isStillReq = false;
++		for (const auto &buf : descriptor->buffers_) {
++			if (buf.stream &&
++			    buf.stream->camera3Stream()->format == HAL_PIXEL_FORMAT_BLOB) {
++				isStillReq = true;
++				break;
++			}
++		}
++		if (isStillReq && flashMode_ != ANDROID_FLASH_MODE_TORCH) {
++			setCameraTorchEnabled(false);
++			flashMode_ = ANDROID_FLASH_MODE_OFF;
++			singleFlashActive_ = false;
++		}
++	}
++
+ 	if (descriptor->pendingStreamsToProcess_.empty()) {
+ 		locker.unlock();
+ 		completeDescriptor(descriptor);
+@@ -1328,7 +1483,7 @@ void CameraDevice::sendCaptureResults()
+ 		captureResult.num_output_buffers = resultBuffers.size();
+ 		captureResult.output_buffers = resultBuffers.data();
+ 
+-		if (descriptor->status_ == Camera3RequestDescriptor::Status::Success)
++		if (captureResult.result)
+ 			captureResult.partial_result = 1;
+ 
+ 		callbacks_->process_capture_result(callbacks_, &captureResult);
+@@ -1471,7 +1626,7 @@ CameraDevice::getResultMetadata(const Camera3RequestDescriptor &descriptor) cons
+ 	value = ANDROID_CONTROL_AE_LOCK_OFF;
+ 	resultMetadata->addEntry(ANDROID_CONTROL_AE_LOCK, value);
+ 
+-	value = ANDROID_CONTROL_AE_MODE_ON;
++	value = aeMode_;
+ 	resultMetadata->addEntry(ANDROID_CONTROL_AE_MODE, value);
+ 
+ 	if (settings.getEntry(ANDROID_CONTROL_AE_TARGET_FPS_RANGE, &entry))
+@@ -1524,16 +1679,22 @@ CameraDevice::getResultMetadata(const Camera3RequestDescriptor &descriptor) cons
+ 	value = ANDROID_CONTROL_VIDEO_STABILIZATION_MODE_OFF;
+ 	resultMetadata->addEntry(ANDROID_CONTROL_VIDEO_STABILIZATION_MODE, value);
+ 
+-	value = ANDROID_FLASH_MODE_OFF;
++	value = flashMode_;
+ 	resultMetadata->addEntry(ANDROID_FLASH_MODE, value);
+ 
+-	value = ANDROID_FLASH_STATE_UNAVAILABLE;
++	if (facing_ == CAMERA_FACING_BACK)
++		value = (flashMode_ == ANDROID_FLASH_MODE_TORCH ||
++			 flashMode_ == ANDROID_FLASH_MODE_SINGLE)
++				? ANDROID_FLASH_STATE_FIRED
++				: ANDROID_FLASH_STATE_READY;
++	else
++		value = ANDROID_FLASH_STATE_UNAVAILABLE;
+ 	resultMetadata->addEntry(ANDROID_FLASH_STATE, value);
+ 
+ 	if (settings.getEntry(ANDROID_LENS_APERTURE, &entry))
+ 		resultMetadata->addEntry(ANDROID_LENS_APERTURE, entry.data.f, 1);
+ 
+-	float focal_length = 1.0;
++	float focal_length = (facing_ == CAMERA_FACING_BACK) ? 3.4f : 2.3f;
+ 	resultMetadata->addEntry(ANDROID_LENS_FOCAL_LENGTH, focal_length);
+ 
+ 	value = ANDROID_LENS_STATE_STATIONARY;
+diff --git a/src/android/camera_device.h b/src/android/camera_device.h
+index 194ca30..a766ac2 100644
+--- a/src/android/camera_device.h
++++ b/src/android/camera_device.h
+@@ -126,6 +126,9 @@ private:
+ 
+ 	int facing_;
+ 	int orientation_;
++	uint8_t aeMode_ = ANDROID_CONTROL_AE_MODE_ON;
++	uint8_t flashMode_ = ANDROID_FLASH_MODE_OFF;
++	bool singleFlashActive_ = false;
+ 
+ 	CameraMetadata lastSettings_;
+ };
+diff --git a/src/android/camera_hal_manager.cpp b/src/android/camera_hal_manager.cpp
+index 03d1710..cd3723f 100644
+--- a/src/android/camera_hal_manager.cpp
++++ b/src/android/camera_hal_manager.cpp
+@@ -7,6 +7,14 @@
+ 
+ #include "camera_hal_manager.h"
+ 
++#include <errno.h>
++#include <fcntl.h>
++#include <stdlib.h>
++#include <string.h>
++#include <unistd.h>
++
++#include <log/log.h>
++
+ #include <libcamera/base/log.h>
+ 
+ #include <libcamera/camera.h>
+@@ -287,5 +295,65 @@ void CameraHalManager::setCallbacks(const camera_module_callbacks_t *callbacks)
+ 		if (id >= firstExternalCameraId_)
+ 			callbacks_->camera_device_status_change(callbacks_, id,
+ 								CAMERA_DEVICE_STATUS_PRESENT);
++		if (camera->facing() == CAMERA_FACING_BACK &&
++		    callbacks_->torch_mode_status_change) {
++			std::string idStr = std::to_string(id);
++			callbacks_->torch_mode_status_change(
++				callbacks_, idStr.c_str(),
++				TORCH_MODE_STATUS_AVAILABLE_OFF);
++		}
+ 	}
+ }
++
++int CameraHalManager::setTorchMode(const char *cameraId, bool enabled)
++{
++	ALOGI("pipa_libcamera setTorchMode id=%s enabled=%d",
++	      cameraId ? cameraId : "(null)", enabled ? 1 : 0);
++	if (!cameraId)
++		return -EINVAL;
++
++	char *end = nullptr;
++	unsigned long id = strtoul(cameraId, &end, 10);
++	if (end == cameraId || *end != '\0')
++		return -EINVAL;
++
++	{
++		MutexLocker locker(mutex_);
++		CameraDevice *camera = cameraDeviceFromHalId(static_cast<unsigned int>(id));
++		if (!camera) {
++			ALOGE("pipa_libcamera setTorchMode invalid id=%lu", id);
++			return -EINVAL;
++		}
++		if (camera->facing() != CAMERA_FACING_BACK)
++			return -ENOSYS;
++	}
++
++	static constexpr const char *kTorchBrightnessPath =
++		"/sys/class/leds/white:flash/brightness";
++	int fd = ::open(kTorchBrightnessPath, O_WRONLY);
++	if (fd < 0) {
++		int err = -errno;
++		ALOGE("pipa_libcamera open(%s) failed: %s", kTorchBrightnessPath, strerror(-err));
++		return err;
++	}
++
++	const char *val = enabled ? "128" : "0";
++	ssize_t written = ::write(fd, val, strlen(val));
++	int err = (written < 0) ? -errno : 0;
++	::close(fd);
++	if (err) {
++		ALOGE("pipa_libcamera write(%s, %s) failed: %s", kTorchBrightnessPath, val, strerror(-err));
++		return err;
++	}
++
++	ALOGI("pipa_libcamera setTorchMode ok id=%s val=%s", cameraId, val);
++
++	if (callbacks_ && callbacks_->torch_mode_status_change) {
++		callbacks_->torch_mode_status_change(
++			callbacks_, cameraId,
++			enabled ? TORCH_MODE_STATUS_AVAILABLE_ON
++				: TORCH_MODE_STATUS_AVAILABLE_OFF);
++	}
++
++	return 0;
++}
+diff --git a/src/android/camera_hal_manager.h b/src/android/camera_hal_manager.h
+index e2d4eac..baac094 100644
+--- a/src/android/camera_hal_manager.h
++++ b/src/android/camera_hal_manager.h
+@@ -40,6 +40,7 @@ public:
+ 	unsigned int numCameras() const;
+ 	int getCameraInfo(unsigned int id, struct camera_info *info);
+ 	void setCallbacks(const camera_module_callbacks_t *callbacks);
++	int setTorchMode(const char *cameraId, bool enabled);
+ 
+ private:
+ 	LIBCAMERA_DISABLE_COPY_AND_MOVE(CameraHalManager)
+diff --git a/src/android/camera_stream.cpp b/src/android/camera_stream.cpp
+index 7da01dc..93b5da2 100644
+--- a/src/android/camera_stream.cpp
++++ b/src/android/camera_stream.cpp
+@@ -182,9 +182,11 @@ int CameraStream::process(Camera3RequestDescriptor::StreamBuffer *streamBuffer)
+ 		streamBuffer->fence.reset();
+ 	}
+ 
+-	const StreamConfiguration &output = configuration();
++	const PixelFormat outFormat =
++		cameraDevice_->capabilities()->toPixelFormat(camera3Stream_->format);
++	const Size outSize(camera3Stream_->width, camera3Stream_->height);
+ 	streamBuffer->dstBuffer = std::make_unique<CameraBuffer>(
+-		*streamBuffer->camera3Buffer, output.pixelFormat, output.size,
++		*streamBuffer->camera3Buffer, outFormat, outSize,
+ 		PROT_READ | PROT_WRITE);
+ 	if (!streamBuffer->dstBuffer->isValid()) {
+ 		LOG(HAL, Error) << "Failed to create destination buffer";
+diff --git a/src/android/mm/generic_camera_buffer.cpp b/src/android/mm/generic_camera_buffer.cpp
+index 4aeb254..833711a 100644
+--- a/src/android/mm/generic_camera_buffer.cpp
++++ b/src/android/mm/generic_camera_buffer.cpp
+@@ -10,7 +10,13 @@
+ #include <sys/mman.h>
+ #include <unistd.h>
+ 
++#include <hardware/gralloc.h>
++#include <log/log.h>
++#include <ui/GraphicBufferMapper.h>
++#include <ui/Rect.h>
++
+ #include <libcamera/base/log.h>
++#include <libcamera/formats.h>
+ 
+ #include "libcamera/internal/formats.h"
+ #include "libcamera/internal/mapped_framebuffer.h"
+@@ -36,6 +42,7 @@ public:
+ 	unsigned int stride(unsigned int plane) const;
+ 	unsigned int offset(unsigned int plane) const;
+ 	unsigned int size(unsigned int plane) const;
++	bool isNv21() const { return isNv21_; }
+ 
+ 	size_t jpegBufferSize(size_t maxJpegBufferSize) const;
+ 
+@@ -52,6 +59,7 @@ private:
+ 	int flags_;
+ 	off_t bufferLength_;
+ 	bool mapped_;
++	bool isNv21_ = false;
+ 	std::vector<PlaneInfo> planeInfo_;
+ };
+ 
+@@ -75,18 +83,13 @@ CameraBuffer::Private::Private([[maybe_unused]] CameraBuffer *cameraBuffer,
+ 	 * now that the buffer is backed by a single dmabuf, with planes being
+ 	 * stored contiguously.
+ 	 */
+-	for (int i = 0; i < camera3Buffer->numFds; i++) {
+-		if (camera3Buffer->data[i] == -1 || camera3Buffer->data[i] == fd_)
+-			continue;
+-
+-		if (fd_ != -1) {
+-			error_ = -EINVAL;
+-			LOG(HAL, Error) << "Discontiguous planes are not supported";
+-			return;
+-		}
+-
+-		fd_ = camera3Buffer->data[i];
+-	}
++	/*
++	 * On Qualcomm gralloc, data[0] is the pixel buffer dmabuf fd and
++	 * data[1] is the gralloc metadata fd. Use only data[0] so contiguous
++	 * Y/UV planes work cleanly.
++	 */
++	if (camera3Buffer->numFds > 0 && camera3Buffer->data[0] >= 0)
++		fd_ = camera3Buffer->data[0];
+ 
+ 	if (fd_ == -1) {
+ 		error_ = -EINVAL;
+@@ -122,6 +125,52 @@ CameraBuffer::Private::Private([[maybe_unused]] CameraBuffer *cameraBuffer,
+ 
+ 		offset += planeSize;
+ 	}
++
++	if (pixelFormat == formats::NV12 && numPlanes == 2) {
++		android_ycbcr ycbcr{};
++		const android::Rect bounds(size.width, size.height);
++		auto &mapper = android::GraphicBufferMapper::get();
++		android::status_t lret = mapper.lockYCbCr(
++			camera3Buffer, GRALLOC_USAGE_SW_WRITE_OFTEN, bounds, &ycbcr);
++		static uint32_t lastLoggedW = 0;
++		static uint32_t lastLoggedH = 0;
++		if (lret == 0 && ycbcr.y != nullptr) {
++			const uintptr_t yAddr = reinterpret_cast<uintptr_t>(ycbcr.y);
++			const uintptr_t cbAddr = reinterpret_cast<uintptr_t>(ycbcr.cb);
++			const uintptr_t crAddr = reinterpret_cast<uintptr_t>(ycbcr.cr);
++			const ptrdiff_t cbOff = (cbAddr > yAddr) ? static_cast<ptrdiff_t>(cbAddr - yAddr) : -1;
++			const ptrdiff_t crOff = (crAddr > yAddr) ? static_cast<ptrdiff_t>(crAddr - yAddr) : -1;
++			const ptrdiff_t uvOff = (cbOff > 0 && crOff > 0) ? std::min(cbOff, crOff) : cbOff;
++			isNv21_ = (cbOff > 0 && crOff > 0 && crOff < cbOff);
++			if (size.width != lastLoggedW || size.height != lastLoggedH) {
++				ALOGI("pipa_libcamera lockYCbCr %ux%u len=%ld ystride=%zu cstride=%zu step=%zu cb-y=%td cr-y=%td numFds=%d",
++				      size.width, size.height, static_cast<long>(bufferLength_),
++				      ycbcr.ystride, ycbcr.cstride, ycbcr.chroma_step,
++				      cbOff, crOff,
++				      camera3Buffer->numFds);
++				lastLoggedW = size.width;
++				lastLoggedH = size.height;
++			}
++			if (uvOff > 0 && static_cast<off_t>(uvOff) < bufferLength_) {
++				planeInfo_[0].stride = static_cast<unsigned int>(ycbcr.ystride);
++				planeInfo_[0].offset = 0;
++				planeInfo_[0].size = static_cast<unsigned int>(uvOff);
++				planeInfo_[1].stride = static_cast<unsigned int>(ycbcr.cstride);
++				planeInfo_[1].offset = static_cast<unsigned int>(uvOff);
++				const unsigned int uvSize = static_cast<unsigned int>(ycbcr.cstride) *
++							    ((size.height + 1) / 2);
++				const unsigned int maxUvSize = static_cast<unsigned int>(bufferLength_ - uvOff);
++				planeInfo_[1].size = std::min(uvSize, maxUvSize);
++			}
++			mapper.unlock(camera3Buffer);
++		} else if (size.width != lastLoggedW || size.height != lastLoggedH) {
++			ALOGW("pipa_libcamera lockYCbCr failed ret=%d %ux%u len=%ld y=%p numFds=%d",
++			      lret, size.width, size.height, static_cast<long>(bufferLength_),
++			      ycbcr.y, camera3Buffer->numFds);
++			lastLoggedW = size.width;
++			lastLoggedH = size.height;
++		}
++	}
+ }
+ 
+ CameraBuffer::Private::~Private()
+diff --git a/src/android/yuv/post_processor_yuv.cpp b/src/android/yuv/post_processor_yuv.cpp
+index c998807..baac10a 100644
+--- a/src/android/yuv/post_processor_yuv.cpp
++++ b/src/android/yuv/post_processor_yuv.cpp
+@@ -32,13 +32,6 @@ int PostProcessorYuv::configure(const StreamConfiguration &inCfg,
+ 		return -EINVAL;
+ 	}
+ 
+-	if (inCfg.size < outCfg.size) {
+-		LOG(YUV, Error) << "Up-scaling is not supported"
+-				<< " (from " << inCfg.size
+-				<< " to " << outCfg.size << ")";
+-		return -EINVAL;
+-	}
+-
+ 	if (inCfg.pixelFormat != formats::NV12) {
+ 		LOG(YUV, Error) << "Unsupported format " << inCfg.pixelFormat
+ 				<< " (only NV12 is supported)";
+@@ -66,15 +59,33 @@ void PostProcessorYuv::process(Camera3RequestDescriptor::StreamBuffer *streamBuf
+ 		return;
+ 	}
+ 
++	unsigned int srcYStride = sourceStride_[0];
++	unsigned int srcUVStride = sourceStride_[1];
++	const unsigned int srcUvHeight = (sourceSize_.height + 1) / 2;
++	if (srcUvHeight > 0 && source.planes().size() > 1) {
++		const unsigned int actualStride =
++			static_cast<unsigned int>(source.planes()[1].length / srcUvHeight);
++		if (actualStride >= sourceSize_.width && (actualStride & 1) == 0 &&
++		    static_cast<size_t>(actualStride) * sourceSize_.height <= source.planes()[0].length) {
++			srcYStride = actualStride;
++			srcUVStride = actualStride;
++		}
++	}
++
++	const unsigned int dstYStride =
++		destination->stride(0) ? destination->stride(0) : destinationStride_[0];
++	const unsigned int dstUVStride =
++		destination->stride(1) ? destination->stride(1) : destinationStride_[1];
++
+ 	int ret = libyuv::NV12Scale(sourceMapped.planes()[0].data(),
+-				    sourceStride_[0],
++				    srcYStride,
+ 				    sourceMapped.planes()[1].data(),
+-				    sourceStride_[1],
++				    srcUVStride,
+ 				    sourceSize_.width, sourceSize_.height,
+ 				    destination->plane(0).data(),
+-				    destinationStride_[0],
++				    dstYStride,
+ 				    destination->plane(1).data(),
+-				    destinationStride_[1],
++				    dstUVStride,
+ 				    destinationSize_.width,
+ 				    destinationSize_.height,
+ 				    libyuv::FilterMode::kFilterBilinear);
+@@ -84,6 +95,17 @@ void PostProcessorYuv::process(Camera3RequestDescriptor::StreamBuffer *streamBuf
+ 		return;
+ 	}
+ 
++	if (destination->isNv21()) {
++		uint8_t *uv = destination->plane(1).data();
++		const unsigned int uvHeight = (destinationSize_.height + 1) / 2;
++		const unsigned int uvRowBytes = destinationSize_.width & ~1u;
++		for (unsigned int y = 0; y < uvHeight; ++y) {
++			uint8_t *row = uv + y * dstUVStride;
++			for (unsigned int x = 0; x < uvRowBytes; x += 2)
++				std::swap(row[x], row[x + 1]);
++		}
++	}
++
+ 	processComplete.emit(streamBuffer, PostProcessor::Status::Success);
+ }
+ 
+diff --git a/src/ipa/libipa/camera_sensor_helper.cpp b/src/ipa/libipa/camera_sensor_helper.cpp
+index 359040e..3eeb4eb 100644
+--- a/src/ipa/libipa/camera_sensor_helper.cpp
++++ b/src/ipa/libipa/camera_sensor_helper.cpp
+@@ -887,6 +887,28 @@ public:
+ };
+ REGISTER_CAMERA_SENSOR_HELPER("ov13858", CameraSensorHelperOv13858)
+ 
++class CameraSensorHelperOv13b10 : public CameraSensorHelper
++{
++public:
++	CameraSensorHelperOv13b10()
++	{
++		blackLevel_ = 4096;
++		gain_ = AnalogueGainLinear{ 1, 0, 0, 128 };
++	}
++};
++REGISTER_CAMERA_SENSOR_HELPER("ov13b10", CameraSensorHelperOv13b10)
++
++class CameraSensorHelperHi846 : public CameraSensorHelper
++{
++public:
++	CameraSensorHelperHi846()
++	{
++		blackLevel_ = 4096;
++		gain_ = AnalogueGainLinear{ 1, 16, 0, 16 };
++	}
++};
++REGISTER_CAMERA_SENSOR_HELPER("hi846", CameraSensorHelperHi846)
++
+ class CameraSensorHelperVd55g1 : public CameraSensorHelper
+ {
+ public:
+diff --git a/src/ipa/softisp/algorithms/awb.cpp b/src/ipa/softisp/algorithms/awb.cpp
+index fb9bcb0..3f32718 100644
+--- a/src/ipa/softisp/algorithms/awb.cpp
++++ b/src/ipa/softisp/algorithms/awb.cpp
+@@ -58,7 +58,7 @@ public:
+ 	bool valid() const override
+ 	{
+ 		/* Minimum mean value below which AWB can't operate. */
+-		constexpr double minValue = 0.2;
++		constexpr double minValue = 0.02;
+ 
+ 		return rgbMeans_.r() > minValue || rgbMeans_.g() > minValue ||
+ 		       rgbMeans_.b() > minValue;
+diff --git a/src/libcamera/ipa_manager.cpp b/src/libcamera/ipa_manager.cpp
+index 0fd17e5..c1c42a3 100644
+--- a/src/libcamera/ipa_manager.cpp
++++ b/src/libcamera/ipa_manager.cpp
+@@ -311,6 +311,12 @@ bool IPAManager::isSignatureValid([[maybe_unused]] IPAModule *ipa) const
+ 		<< (valid ? "valid" : "not valid");
+ 
+ 	return valid;
++#elif defined(HAVE_ANDROID_OS)
++	/*
++	 * Android blocks CLONE_NEWUSER/CLONE_NEWNET in clone3(); load open-source
++	 * vendor IPA modules (ipa_softisp.so) in-process.
++	 */
++	return true;
+ #else
+ 	return false;
+ #endif
+diff --git a/src/libcamera/sensor/camera_sensor_properties.cpp b/src/libcamera/sensor/camera_sensor_properties.cpp
+index 20cfd0b..3a87d80 100644
+--- a/src/libcamera/sensor/camera_sensor_properties.cpp
++++ b/src/libcamera/sensor/camera_sensor_properties.cpp
+@@ -571,6 +571,14 @@ const CameraSensorProperties *CameraSensorProperties::get(const std::string &sen
+ 			},
+ 			.sensorDelays = { },
+ 		} },
++		{ "ov13b10", {
++			.unitCellSize = { 1120, 1120 },
++			.testPatternModes = {
++				{ controls::draft::TestPatternModeOff, 0 },
++				{ controls::draft::TestPatternModeColorBars, 1 },
++			},
++			.sensorDelays = { },
++		} },
+ 		{ "vd55g1", {
+ 			.unitCellSize = { 2160, 2160 },
+ 			.testPatternModes = {
+diff --git a/src/libcamera/software_isp/debayer_cpu.cpp b/src/libcamera/software_isp/debayer_cpu.cpp
+index 91867ba..df2bb70 100644
+--- a/src/libcamera/software_isp/debayer_cpu.cpp
++++ b/src/libcamera/software_isp/debayer_cpu.cpp
+@@ -17,6 +17,7 @@
+ #include <utility>
+ 
+ #include <linux/dma-buf.h>
++#include <libyuv/convert_from_argb.h>
+ 
+ #include <libcamera/base/thread.h>
+ 
+@@ -433,7 +434,8 @@ int DebayerCpu::getInputConfig(PixelFormat inputFormat, DebayerInputConfig &conf
+ {
+ 	BayerFormat bayerFormat =
+ 		BayerFormat::fromPixelFormat(inputFormat);
+-	std::vector<PixelFormat> outputFormats = { formats::RGB888,
++	std::vector<PixelFormat> outputFormats = { formats::NV12,
++						   formats::RGB888,
+ 						   formats::XRGB8888,
+ 						   formats::ARGB8888,
+ 						   formats::BGR888,
+@@ -667,12 +669,25 @@ int DebayerCpu::configure(const StreamConfiguration &inputCfg,
+ 		return -EINVAL;
+ 	}
+ 
++	nv12Output_ = (outputCfg.pixelFormat == formats::NV12);
++	PixelFormat debayerOutFormat = nv12Output_ ? formats::ARGB8888 : outputCfg.pixelFormat;
+ 	int ret = setDebayerFunctions(inputCfg.pixelFormat,
+-				      outputCfg.pixelFormat,
++				      debayerOutFormat,
+ 				      ccmEnabled);
+ 	if (ret != 0)
+ 		return -EINVAL;
+ 
++	if (nv12Output_) {
++		nv12YStride_ = outputConfig_.stride;
++		const PixelFormatInfo &argbInfo = PixelFormatInfo::info(formats::ARGB8888);
++		nv12ScratchStride_ = argbInfo.stride(outputCfg.size.width, 0, 8);
++		nv12Scratch_.resize(nv12ScratchStride_ * outputCfg.size.height);
++	} else {
++		nv12YStride_ = 0;
++		nv12ScratchStride_ = 0;
++		nv12Scratch_.clear();
++	}
++
+ 	ccmEnabled_ = ccmEnabled;
+ 
+ 	/*
+@@ -1076,10 +1091,17 @@ void DebayerCpu::process(uint32_t frame, FrameBuffer *input, FrameBuffer *output
+ 	workPending_ = (1 << threads_.size()) - 1;
+ 	workPendingMutex_.unlock();
+ 
++	const unsigned int savedOutputStride = outputConfig_.stride;
++	uint8_t *dstPtr = out.planes()[0].data();
++	if (nv12Output_) {
++		outputConfig_.stride = nv12ScratchStride_;
++		dstPtr = nv12Scratch_.data();
++	}
++
+ 	for (auto &thread : threads_)
+ 		thread->invokeMethod(&DebayerCpuThread::process,
+ 				     ConnectionTypeQueued, frame,
+-				     in.planes()[0].data(), out.planes()[0].data());
++				     in.planes()[0].data(), dstPtr);
+ 
+ 	{
+ 		MutexLocker locker(workPendingMutex_);
+@@ -1088,7 +1110,37 @@ void DebayerCpu::process(uint32_t frame, FrameBuffer *input, FrameBuffer *output
+ 		});
+ 	}
+ 
+-	metadata.planes()[0].bytesused = out.planes()[0].size();
++	if (nv12Output_) {
++		outputConfig_.stride = savedOutputStride;
++		uint8_t *outY = out.planes()[0].data();
++		uint8_t *outUV = (out.planes().size() > 1)
++					 ? out.planes()[1].data()
++					 : (outY + nv12YStride_ * window_.height);
++		unsigned int dstYStride = nv12YStride_;
++		unsigned int dstUVStride = nv12YStride_;
++		if (out.planes().size() > 1) {
++			const size_t yPlaneSize = out.planes()[0].size();
++			const unsigned int uvHeight = (window_.height + 1) / 2;
++			if (yPlaneSize >= static_cast<size_t>(nv12YStride_) * window_.height && uvHeight > 0) {
++				const unsigned int uvRowStride =
++					static_cast<unsigned int>(out.planes()[1].size() / uvHeight);
++				if (uvRowStride >= window_.width && (uvRowStride & 1) == 0 &&
++				    static_cast<size_t>(uvRowStride) * window_.height <= yPlaneSize) {
++					dstYStride = uvRowStride;
++					dstUVStride = uvRowStride;
++				}
++			}
++		}
++		libyuv::ARGBToNV12(nv12Scratch_.data(), nv12ScratchStride_,
++				   outY, dstYStride,
++				   outUV, dstUVStride,
++				   window_.width, window_.height);
++		metadata.planes()[0].bytesused = dstYStride * window_.height;
++		if (metadata.planes().size() > 1)
++			metadata.planes()[1].bytesused = dstUVStride * ((window_.height + 1) / 2);
++	} else {
++		metadata.planes()[0].bytesused = out.planes()[0].size();
++	}
+ 
+ 	dmaSyncers.clear();
+ 
+diff --git a/src/libcamera/software_isp/debayer_cpu.h b/src/libcamera/software_isp/debayer_cpu.h
+index ae57089..c5acf0c 100644
+--- a/src/libcamera/software_isp/debayer_cpu.h
++++ b/src/libcamera/software_isp/debayer_cpu.h
+@@ -159,12 +159,17 @@ private:
+ 
+ 	static constexpr unsigned int kMinThreads = 1;
+ 	static constexpr unsigned int kMaxThreads = 8;
+-	static constexpr unsigned int kDefaultThreads = 2;
++	static constexpr unsigned int kDefaultThreads = 6;
+ 
+ 	unsigned int workPending_ LIBCAMERA_TSA_GUARDED_BY(workPendingMutex_);
+ 	Mutex workPendingMutex_;
+ 	ConditionVariable workPendingCv_;
+ 	std::vector<std::unique_ptr<DebayerCpuThread>> threads_;
++
++	bool nv12Output_ = false;
++	unsigned int nv12YStride_ = 0;
++	unsigned int nv12ScratchStride_ = 0;
++	std::vector<uint8_t> nv12Scratch_;
+ };
+ 
+ } /* namespace libcamera */
+diff --git a/utils/codegen/ipc/generate.py b/utils/codegen/ipc/generate.py
+index dfbe659..77f9d1c 100755
+--- a/utils/codegen/ipc/generate.py
++++ b/utils/codegen/ipc/generate.py
+@@ -9,9 +9,7 @@
+ import os
+ import sys
+ 
+-sys.path.insert(0, f'{os.path.dirname(__file__)}/mojo/public/tools/bindings')
+-
+-import mojo.public.tools.bindings.mojom_bindings_generator as generator
++import mojom_bindings_generator as generator
+ 
+ def _GetModulePath(path, output_dir):
+     return os.path.join(output_dir, path.relative_path())
+@@ -22,7 +20,7 @@ def _GetModulePath(path, output_dir):
+ # utils/ipc/mojo/public/tools/bindings/checks/mojom_attributes_check.py, but
+ # we're trying hard to use the upstream mojom as-is.
+ if hasattr(generator, '_BUILTIN_CHECKS'):
+-    del generator._BUILTIN_CHECKS['attributes']
++    generator._BUILTIN_CHECKS = {}
+ 
+ # Override the mojo code generator's generator list to only contain our
+ # libcamera generator
+diff --git a/utils/codegen/ipc/mojo/public/tools/bindings/mojom_bindings_generator.py b/utils/codegen/ipc/mojo/public/tools/bindings/mojom_bindings_generator.py
+index 8c641c2..230ed94 100755
+--- a/utils/codegen/ipc/mojo/public/tools/bindings/mojom_bindings_generator.py
++++ b/utils/codegen/ipc/mojo/public/tools/bindings/mojom_bindings_generator.py
+@@ -44,9 +44,9 @@ from mojom.generate import template_expander
+ from mojom.generate import translate
+ from mojom.generate.generator import WriteFile
+ 
+-sys.path.append(
+-    os.path.join(_GetDirAbove("mojo"), "tools", "diagnosis"))
+-import crbug_1001171
++# sys.path.append(
++#     os.path.join(_GetDirAbove("mojo"), "tools", "diagnosis"))
++# import crbug_1001171
+ 
+ 
+ _BUILTIN_GENERATORS = {
+@@ -76,7 +76,7 @@ def LoadGenerators(generators_string):
+       print("Unknown generator name %s" % generator_name)
+       sys.exit(1)
+     generator_module = importlib.import_module(
+-        "generators.%s" % _BUILTIN_GENERATORS[language])
++        "%s" % _BUILTIN_GENERATORS[language])
+     generators[language] = generator_module
+   return generators
+ 
+@@ -282,7 +282,7 @@ def _Generate(args, remaining_args):
+ def _Precompile(args, _):
+   generator_modules = LoadGenerators(",".join(_BUILTIN_GENERATORS.keys()))
+ 
+-  template_expander.PrecompileTemplates(generator_modules, args.output_dir)
++  template_expander.PrecompileTemplates(generator_modules, args.output_file, args.sample_precompile_template)
+   return 0
+ 
+ 
+@@ -407,6 +407,12 @@ def main():
+ 
+   precompile_parser = subparsers.add_parser("precompile",
+       description="Precompile templates for the mojom bindings generator.")
++  precompile_parser.add_argument(
++      "--sample_precompile_template",
++      help="Only used in Android.bp: directory to precompile templates from.")
++  precompile_parser.add_argument(
++      "--output_file",
++      help="Only used in Android.bp: output path of the precompiled zip file.")
+   precompile_parser.set_defaults(func=_Precompile)
+ 
+   args, remaining_args = parser.parse_known_args()
+diff --git a/utils/codegen/ipc/mojo/public/tools/mojom/mojom/generate/template_expander.py b/utils/codegen/ipc/mojo/public/tools/mojom/mojom/generate/template_expander.py
+index 807e2a4..924cc69 100644
+--- a/utils/codegen/ipc/mojo/public/tools/mojom/mojom/generate/template_expander.py
++++ b/utils/codegen/ipc/mojo/public/tools/mojom/mojom/generate/template_expander.py
+@@ -14,9 +14,7 @@ import jinja2
+ 
+ 
+ def ApplyTemplate(mojo_generator, path_to_template, params, **kwargs):
+-  loader = jinja2.ModuleLoader(
+-      os.path.join(mojo_generator.bytecode_path,
+-                   "%s.zip" % mojo_generator.GetTemplatePrefix()))
++  loader = jinja2.ModuleLoader(mojo_generator.bytecode_path)
+   final_kwargs = dict(mojo_generator.GetJinjaParameters())
+   final_kwargs.update(kwargs)
+ 
+@@ -66,17 +64,16 @@ def UseJinjaForImportedTemplate(func):
+   return wrapper
+ 
+ 
+-def PrecompileTemplates(generator_modules, output_dir):
++def PrecompileTemplates(generator_modules, output_file, sample_precompile_template):
+   for module in generator_modules.values():
+     generator = module.Generator(None)
+     jinja_env = jinja2.Environment(
+         loader=jinja2.FileSystemLoader([
+             os.path.join(
+-                os.path.dirname(module.__file__), generator.GetTemplatePrefix())
++                os.path.dirname(sample_precompile_template))
+         ]))
+     jinja_env.filters.update(generator.GetFilters())
+-    jinja_env.compile_templates(os.path.join(
+-        output_dir, "%s.zip" % generator.GetTemplatePrefix()),
++    jinja_env.compile_templates(output_file,
+                                 extensions=["tmpl"],
+                                 zip="stored",
+                                 ignore_errors=False)
+diff --git a/utils/codegen/ipc/parser.py b/utils/codegen/ipc/parser.py
+index 8e70322..f923a2b 100755
+--- a/utils/codegen/ipc/parser.py
++++ b/utils/codegen/ipc/parser.py
+@@ -9,9 +9,6 @@
+ import os
+ import sys
+ 
+-# Make sure that mojom_parser.py can import mojom
+-sys.path.insert(0, f'{os.path.dirname(__file__)}/mojo/public/tools/mojom')
+-
+-import mojo.public.tools.mojom.mojom_parser as parser
++import mojom_parser as parser
+ 
+ parser.Run(sys.argv[1:])
