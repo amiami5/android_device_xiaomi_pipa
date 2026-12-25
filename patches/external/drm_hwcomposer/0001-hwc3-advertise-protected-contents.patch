@@ -1,0 +1,12 @@
+diff --git a/hwc3/ComposerClient.cpp b/hwc3/ComposerClient.cpp
+index eeb45739..8d21c3b0 100644
+--- a/hwc3/ComposerClient.cpp
++++ b/hwc3/ComposerClient.cpp
+@@ -935,6 +935,7 @@ ndk::ScopedAStatus ComposerClient::getDisplayCapabilities(
+       ::android::CtmHandling::kDrmOrIgnore) {
+     caps->emplace_back(DisplayCapability::SKIP_CLIENT_COLOR_TRANSFORM);
+   }
++  caps->emplace_back(DisplayCapability::PROTECTED_CONTENTS);
+   return ndk::ScopedAStatus::ok();
+ }
+ 
