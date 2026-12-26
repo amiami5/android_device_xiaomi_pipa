@@ -1,0 +1,81 @@
+From e04666dd7eb7e049fcf58136bca7a396da05e5b8 Mon Sep 17 00:00:00 2001
+From: ami <6044888+amiami5@users.noreply.github.com>
+Date: Sun, 27 Dec 2026 00:33:36 +0900
+Subject: [PATCH] ScanManager: suspend LE scans when screen is off
+
+When bluetooth.power.suspend.stop_le_scan.enabled is true, suspend non-opportunistic filtered LE scans (e.g. Nearby/FastPair) while the screen is off and resume them on screen-on, and prevent screen-off scan mode upgrades. This reduces idle hal_bluetooth_lock wakeups on devices without adapter_suspend_mgmt enabled.
+
+Change-Id: I33a25dc900c50eb0863710a351c5aa49bca1c8b2
+---
+ .../bluetooth/le_scan/ScanManager.java        | 24 ++++++++++++++-----
+ 1 file changed, 18 insertions(+), 6 deletions(-)
+
+diff --git a/android/app/src/com/android/bluetooth/le_scan/ScanManager.java b/android/app/src/com/android/bluetooth/le_scan/ScanManager.java
+index 15477a0031..6b48e0a712 100644
+--- a/android/app/src/com/android/bluetooth/le_scan/ScanManager.java
++++ b/android/app/src/com/android/bluetooth/le_scan/ScanManager.java
+@@ -165,6 +165,18 @@ class ScanManager {
+     @VisibleForTesting
+     static final String MSFT_HCI_EXT_ENABLED = "bluetooth.core.le.use_msft_hci_ext";
+ 
++    private static final String STOP_LE_SCAN_ON_SUSPEND_PROPERTY =
++            "bluetooth.power.suspend.stop_le_scan.enabled";
++
++    private static boolean stopLeScanOnScreenOffEnabled() {
++        return SystemProperties.getBoolean(STOP_LE_SCAN_ON_SUSPEND_PROPERTY, false);
++    }
++
++    private static boolean shouldSuspendOnScreenOff(ScanClient client) {
++        return requiresScreenOn(client)
++                || (stopLeScanOnScreenOffEnabled() && !isOpportunisticScanClient(client));
++    }
++
+     // Hardcoded min number of hardware adv monitor slots for MSFT-enabled controllers
+     private static final int MIN_NUM_MSFT_MONITOR_SLOTS = 20;
+ 
+@@ -611,10 +623,10 @@ class ScanManager {
+             return;
+         }
+ 
+-        if (requiresScreenOn(client) && !mScreenOn) {
++        if (shouldSuspendOnScreenOff(client) && !mScreenOn) {
+             Log.w(
+                     TAG,
+-                    "Cannot start unfiltered scan in screen-off."
++                    "Cannot start scan in screen-off."
+                             + (" This scan will be resumed later for " + client));
+             mSuspendedScanClients.add(client);
+             client.getAppScanStats()
+@@ -846,9 +858,9 @@ class ScanManager {
+     @VisibleForTesting
+     void handleSuspendScans() {
+         for (ScanClient client : mRegularScanClients) {
+-            if ((requiresScreenOn(client) && !mScreenOn)
++            if ((shouldSuspendOnScreenOff(client) && !mScreenOn)
+                     || (requiresLocationOn(client) && !mLocationManager.isLocationEnabled())) {
+-                // Suspend unfiltered scans
++                // Suspend scans that should not run while screen or location is off
+                 client.getAppScanStats()
+                         .ifPresent(stats -> stats.recordScanSuspend(client.getScannerId()));
+                 Log.d(TAG, "suspend scan " + client);
+@@ -970,7 +982,7 @@ class ScanManager {
+         if (!isAppForeground(client) || isBatchClient(client)) {
+             return false;
+         }
+-        if (Flags.upgradeLeScanOnlyScreenOn() && !mScreenOn) {
++        if ((Flags.upgradeLeScanOnlyScreenOn() || stopLeScanOnScreenOffEnabled()) && !mScreenOn) {
+             return false;
+         }
+ 
+@@ -1131,7 +1143,7 @@ class ScanManager {
+         Iterator<ScanClient> iterator = mSuspendedScanClients.iterator();
+         while (iterator.hasNext()) {
+             ScanClient client = iterator.next();
+-            if ((!requiresScreenOn(client) || mScreenOn)
++            if ((!shouldSuspendOnScreenOff(client) || mScreenOn)
+                     && (!requiresLocationOn(client) || mLocationManager.isLocationEnabled())) {
+                 client.getAppScanStats()
+                         .ifPresent(stats -> stats.recordScanResume(client.getScannerId()));
+-- 
+2.53.0
+

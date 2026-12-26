@@ -304,6 +304,7 @@ apply_repo_patches "external/libyaml"
 clone_if_missing "https://gitlab.freedesktop.org/camera/libcamera.git" "v0.8.0" "external/libcamera-upstream"
 apply_repo_patches "external/libcamera-upstream"
 apply_repo_patches "packages/apps/Aperture"
+apply_repo_patches "packages/modules/Bluetooth"
 apply_repo_patches "packages/modules/DnsResolver"
 
 echo "-------------------------------------"
