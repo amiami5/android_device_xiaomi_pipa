@@ -1,0 +1,98 @@
+From: ami <6044888+amiami5@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 18:25:00 +0900
+Subject: [PATCH] DnsTlsSocket: handle suspend idle timeout and half-open DoT sockets
+
+- Track last socket activity using CLOCK_BOOTTIME so idle time includes
+  system suspend (poll() uses CLOCK_MONOTONIC, which pauses during s2idle).
+  On new queries after waking from suspend, immediately disconnect sockets
+  idle past kIdleTimeout (20s) so DnsTlsTransport reconnects and retries.
+- Set TCP_USER_TIMEOUT to 3000ms to abort half-open connections promptly
+  when transmitted data goes unacked.
+---
+ DnsTlsSocket.cpp | 31 +++++++++++++++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+
+diff --git a/DnsTlsSocket.cpp b/DnsTlsSocket.cpp
+index 2d1eeb85..755eddec 100644
+--- a/DnsTlsSocket.cpp
++++ b/DnsTlsSocket.cpp
+@@ -26,6 +26,7 @@
+ #include <openssl/sha.h>
+ #include <sys/eventfd.h>
+ #include <sys/poll.h>
++#include <time.h>
+ #include <unistd.h>
+ #include <algorithm>
+ 
+@@ -55,6 +56,15 @@ namespace {
+ 
+ constexpr const char kCaCertDir[] = "/system/etc/security/cacerts";
+ 
++// Return CLOCK_BOOTTIME in milliseconds so idle time includes system suspend.
++int64_t bootTimeMs() {
++    struct timespec ts;
++    if (clock_gettime(CLOCK_BOOTTIME, &ts) != 0) {
++        return 0;
++    }
++    return static_cast<int64_t>(ts.tv_sec) * 1000 + ts.tv_nsec / 1000000;
++}
++
+ int waitForReading(int fd, int timeoutMs = -1) {
+     pollfd fds = {.fd = fd, .events = POLLIN};
+     return TEMP_FAILURE_RETRY(poll(&fds, 1, timeoutMs));
+@@ -104,6 +114,14 @@ Status DnsTlsSocket::tcpConnect() {
+     // Send 5 keepalives, 3 seconds apart, after 15 seconds of inactivity.
+     enableTcpKeepAlives(mSslFd.get(), 15U, 5U, 3U).ignoreError();
+ 
++    // Abort half-open connections promptly if transmitted data goes unacked.
++    const unsigned int userTimeoutMs = 3000;
++    if (setsockopt(mSslFd.get(), SOL_TCP, TCP_USER_TIMEOUT, &userTimeoutMs,
++                   sizeof(userTimeoutMs))) {
++        const int err = errno;
++        LOG(WARNING) << "Failed to set TCP_USER_TIMEOUT, errno=" << err;
++    }
++
+     if (connect(mSslFd.get(), reinterpret_cast<const struct sockaddr *>(&mServer.ss),
+                 sizeof(mServer.ss)) != 0 &&
+             errno != EINPROGRESS) {
+@@ -418,6 +436,7 @@ void DnsTlsSocket::loop() {
+     }
+ 
+     transitionState(State::CONNECTING, State::CONNECTED);
++    int64_t lastActivityMs = bootTimeMs();
+ 
+     while (true) {
+         // poll() ignores negative fds
+@@ -465,6 +484,7 @@ void DnsTlsSocket::loop() {
+             if (readFailed) {
+                 break;
+             }
++            lastActivityMs = bootTimeMs();
+         }
+         if (fds[EVENTFD].revents & (POLLIN | POLLERR)) {
+             int64_t num_queries;
+@@ -482,6 +502,16 @@ void DnsTlsSocket::loop() {
+                 LOG(DEBUG) << "Negative eventfd read indicates destructor-initiated shutdown";
+                 break;
+             }
++            // poll() uses CLOCK_MONOTONIC, which pauses during suspend. If the
++            // connection has been idle past kIdleTimeout in wall/boot time, the
++            // remote server may have already closed it while the host slept.
++            // Disconnect now so DnsTlsTransport immediately reconnects and retries.
++            const int64_t nowMs = bootTimeMs();
++            if (lastActivityMs > 0 && nowMs - lastActivityMs >= timeout_msecs) {
++                LOG(INFO) << "Boot-time idle timeout (" << (nowMs - lastActivityMs)
++                          << " ms); reconnecting";
++                break;
++            }
+             // Take ownership of all pending queries.  (q is always empty here.)
+             mQueue.swap(q);
+         } else if (fds[SSLFD].revents & POLLOUT) {
+@@ -493,6 +523,7 @@ void DnsTlsSocket::loop() {
+             if (!sendQuery(q.front())) {
+                 break;
+             }
++            lastActivityMs = bootTimeMs();
+             q.pop_front();
+         }
+     }
