@@ -1,0 +1,25 @@
+diff --git a/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipTransition.java b/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipTransition.java
+index 3071f3c69fff..02ed5155d729 100644
+--- a/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipTransition.java
++++ b/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipTransition.java
+@@ -922,6 +922,20 @@ public class PipTransition extends PipTransitionController implements
+             }
+         }
+ 
++        if (!mPipTransitionState.isInSwipePipToHomeTransition()) {
++            // The cached PiP display layout can hold a stale rotation (e.g. left over from a
++            // previous session); resync it to the real display layout before computing the
++            // entry bounds, otherwise PiP is placed using the wrong orientation.
++            final DisplayLayout curLayout = mDisplayController.getDisplayLayout(
++                    mPipDisplayLayoutState.getDisplayId());
++            if (curLayout != null && curLayout.rotation() != mPipDisplayLayoutState.getRotation()) {
++                android.util.Log.w("PipTransition", "Stale PiP layout rotation="
++                        + mPipDisplayLayoutState.getRotation() + " display=" + curLayout.rotation());
++                mPipDisplayLayoutState.setDisplayLayout(curLayout);
++                mPipDisplayLayoutState.rotateTo(curLayout.rotation());
++            }
++        }
++
+         if (!mPipTransitionState.isInSwipePipToHomeTransition()) {
+             // Update the size spec in case aspect ratio is invariant, but display has changed
+             // since the last PiP session, or this is the first PiP session altogether.
