@@ -545,4 +545,9 @@
 
     <!-- Limit for the number of fingerprint templates per user -->
     <integer name="config_fingerprintMaxTemplatesPerUser">0</integer>
+
+    <!-- drm_hwcomposer only exposes ColorMode::NATIVE; disable sm8250-common vendor color modes -->
+    <integer-array name="config_availableColorModes" />
+    <integer name="config_accessibilityColorMode">-1</integer>
+    <bool name="config_enableWcgMode">false</bool>
 </resources>
