@@ -285,12 +285,37 @@ setup_llvm_clang() {
 }
 
 # ──────────────────────────────────────────────────────────────
+# Setup kernel submodules (e.g. KernelSU)
+# ──────────────────────────────────────────────────────────────
+setup_kernel_submodules() {
+    local kernel_dir="$ROOT_DIR/kernel/xiaomi/pipa-6.18"
+
+    [ -e "$kernel_dir/.git" ] && [ -f "$kernel_dir/.gitmodules" ] || {
+        warn "kernel/xiaomi/pipa-6.18 or .gitmodules not found, skipping submodules."
+        return 0
+    }
+
+    if ! git -C "$kernel_dir" submodule status --recursive 2>/dev/null | grep -q '^[-+]'; then
+        return 0
+    fi
+
+    info "Initializing kernel submodules in kernel/xiaomi/pipa-6.18..."
+    if git -C "$kernel_dir" submodule update --init --recursive; then
+        success "Kernel submodules initialized."
+    else
+        error "Failed to initialize kernel submodules."
+        return 1
+    fi
+}
+
+# ──────────────────────────────────────────────────────────────
 # Run Patch Setup
 # ──────────────────────────────────────────────────────────────
 DEVICE_PATH="${ROOT_DIR}/device/xiaomi/pipa"
 mkdir -p "$DEVICE_PATH/patches"
 
 setup_llvm_clang
+setup_kernel_submodules
 apply_tablet_patch
 apply_repo_patches "frameworks/base"
 apply_repo_patches "hardware/google/pixel"
