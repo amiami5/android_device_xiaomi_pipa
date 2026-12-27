@@ -12,6 +12,9 @@ on post-fs-data
     write /sys/class/remoteproc/remoteproc0/state start
     # Bind Venus after firmware_class search paths are configured
     write /sys/bus/platform/drivers/qcom-venus/bind aa00000.video-codec
+    # Clear stale persist.sys.sf.native_mode (e.g. 258 from prior builds) on dirty flash;
+    # drm_hwcomposer only exposes ColorMode::NATIVE, so use kUnmanaged (1).
+    setprop persist.sys.sf.native_mode 1
 
 on boot
     # WiFi country code
