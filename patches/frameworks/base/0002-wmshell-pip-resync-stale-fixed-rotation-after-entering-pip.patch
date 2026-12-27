@@ -1,0 +1,54 @@
+diff --git a/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipController.java b/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipController.java
+index 534ecf11e602..852cf42bd103 100644
+--- a/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipController.java
++++ b/libs/WindowManager/Shell/src/com/android/wm/shell/pip2/phone/PipController.java
+@@ -550,6 +550,36 @@ public class PipController implements ConfigurationChangeListener,
+         mPipDisplayLayoutState.setDisplayLayout(layout);
+     }
+ 
++    /**
++     * If the fixed rotation flag is still set after entering PiP and no display change has
++     * cleared it, resync PiP with the real display layout and move it back on screen.
++     */
++    private void resyncStaleFixedRotation() {
++        if (!mPipTransitionState.isInPip() || !mPipTransitionState.isInFixedRotation()) {
++            return;
++        }
++        final DisplayLayout layout = mDisplayController.getDisplayLayout(
++                mPipDisplayLayoutState.getDisplayId());
++        if (layout == null) {
++            return;
++        }
++        final int pipRotation = mPipDisplayLayoutState.getRotation();
++        Log.w(TAG, "Stale fixed rotation: pipRotation=" + pipRotation
++                + " displayRotation=" + layout.rotation()
++                + " bounds=" + mPipBoundsState.getBounds());
++        mPipTransitionState.setInFixedRotation(false);
++        if (layout.rotation() == pipRotation) {
++            return;
++        }
++        setDisplayLayout(layout);
++        mPipDisplayLayoutState.rotateTo(layout.rotation());
++        mPipBoundsState.updateMinMaxSize(mPipBoundsState.getAspectRatio());
++        final Rect newBounds = mPipBoundsAlgorithm.getEntryDestinationBounds();
++        mPipBoundsState.setBounds(newBounds);
++        mPipTouchHandler.updateMovementBounds();
++        mPipScheduler.scheduleAnimateResizePip(newBounds);
++    }
++
+     //
+     // IPip Binder stub helpers
+     //
+@@ -679,6 +709,12 @@ public class PipController implements ConfigurationChangeListener,
+                 for (Consumer<Boolean> listener : mOnIsInPipStateChangedListeners) {
+                     listener.accept(true /* inPip */);
+                 }
++                if (mPipTransitionState.isInFixedRotation()) {
++                    // On devices whose panel is natively portrait and rotated to landscape, the
++                    // fixed rotation PiP entry may never be followed by a display change, which
++                    // leaves PiP stuck with a stale display layout and off-screen bounds.
++                    mMainExecutor.executeDelayed(this::resyncStaleFixedRotation, 1000);
++                }
+                 break;
+             case PipTransitionState.EXITED_PIP:
+                 mPipAppOpsListener.onActivityUnpinned();
