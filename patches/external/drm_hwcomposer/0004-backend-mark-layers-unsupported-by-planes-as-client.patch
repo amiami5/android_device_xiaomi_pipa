@@ -1,0 +1,34 @@
+diff --git a/backend/Backend.cpp b/backend/Backend.cpp
+--- a/backend/Backend.cpp
++++ b/backend/Backend.cpp
+@@ -156,10 +156,26 @@ std::tuple<size_t, size_t> Backend::GetClientLayers(
+ }
+ 
+ bool Backend::IsClientLayer(const HwcDisplay* display, const HwcLayer* layer) {
+-  return !HardwareSupportsLayerType(layer->GetSfType()) ||
+-         !layer->IsLayerUsableAsDevice() || display->CtmByGpu() ||
+-         (layer->GetLayerData().pi.RequireScalingOrPhasing() &&
+-          display->ForcedScalingWithGpu());
++  if (!HardwareSupportsLayerType(layer->GetSfType()) ||
++      !layer->IsLayerUsableAsDevice() || display->CtmByGpu() ||
++      (layer->GetLayerData().pi.RequireScalingOrPhasing() &&
++       display->ForcedScalingWithGpu())) {
++    return true;
++  }
++
++  if (display->IsInHeadlessMode()) {
++    return false;
++  }
++
++  const auto& [planes, cursor_plane] = display->GetPipe().GetUsablePlanes();
++  bool any_plane_valid =
++      std::any_of(planes.begin(), planes.end(), [layer](const auto& plane) {
++        return plane->Get()->IsValidForLayer(&layer->GetLayerData());
++      }) ||
++      (cursor_plane != nullptr &&
++       layer->GetSfType() == CompositionType::kCursor &&
++       cursor_plane->Get()->IsValidForLayer(&layer->GetLayerData()));
++  return !any_plane_valid;
+ }
+ 
+ bool Backend::HardwareSupportsLayerType(CompositionType comp_type) {
