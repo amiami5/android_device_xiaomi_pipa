@@ -1,0 +1,94 @@
+diff --git a/backend/Backend.cpp b/backend/Backend.cpp
+--- a/backend/Backend.cpp
++++ b/backend/Backend.cpp
+@@ -50,6 +50,19 @@
+                         config->mode.GetRawMode().vdisplay);
+ }
+ 
++bool IsLayerSupportedByPlanes(const HwcLayer* layer,
++                              const UsablePlanes& usable_planes) {
++  const auto& [planes, cursor_plane] = usable_planes;
++  return std::any_of(planes.begin(), planes.end(),
++                     [layer](const auto& plane) {
++                       return plane->Get()->IsValidForLayer(
++                           &layer->GetLayerData());
++                     }) ||
++         (cursor_plane != nullptr &&
++          layer->GetSfType() == CompositionType::kCursor &&
++          cursor_plane->Get()->IsValidForLayer(&layer->GetLayerData()));
++}
++
+ }  // namespace
+ 
+ auto Backend::ValidateDisplay(HwcDisplay* display) -> ValidatedComposition {
+@@ -141,9 +154,15 @@
+     bool use_cursor_plane) {
+   size_t client_start = 0;
+   size_t client_size = 0;
++  const bool headless = display->IsInHeadlessMode();
++  const UsablePlanes usable_planes = headless
++                                         ? UsablePlanes{}
++                                         : display->GetPipe().GetUsablePlanes();
+ 
+   for (size_t z_order = 0; z_order < layers.size(); ++z_order) {
+-    if (IsClientLayer(display, layers[z_order])) {
++    if (IsClientLayer(display, layers[z_order]) ||
++        (!headless &&
++         !IsLayerSupportedByPlanes(layers[z_order], usable_planes))) {
+       if (client_size == 0) {
+         client_start = z_order;
+       }
+@@ -156,26 +175,10 @@
+ }
+ 
+ bool Backend::IsClientLayer(const HwcDisplay* display, const HwcLayer* layer) {
+-  if (!HardwareSupportsLayerType(layer->GetSfType()) ||
+-      !layer->IsLayerUsableAsDevice() || display->CtmByGpu() ||
+-      (layer->GetLayerData().pi.RequireScalingOrPhasing() &&
+-       display->ForcedScalingWithGpu())) {
+-    return true;
+-  }
+-
+-  if (display->IsInHeadlessMode()) {
+-    return false;
+-  }
+-
+-  const auto& [planes, cursor_plane] = display->GetPipe().GetUsablePlanes();
+-  bool any_plane_valid =
+-      std::any_of(planes.begin(), planes.end(), [layer](const auto& plane) {
+-        return plane->Get()->IsValidForLayer(&layer->GetLayerData());
+-      }) ||
+-      (cursor_plane != nullptr &&
+-       layer->GetSfType() == CompositionType::kCursor &&
+-       cursor_plane->Get()->IsValidForLayer(&layer->GetLayerData()));
+-  return !any_plane_valid;
++  return !HardwareSupportsLayerType(layer->GetSfType()) ||
++         !layer->IsLayerUsableAsDevice() || display->CtmByGpu() ||
++         (layer->GetLayerData().pi.RequireScalingOrPhasing() &&
++          display->ForcedScalingWithGpu());
+ }
+ 
+ bool Backend::HardwareSupportsLayerType(CompositionType comp_type) {
+diff --git a/drm/DrmDisplayPipeline.cpp b/drm/DrmDisplayPipeline.cpp
+index 0bf6205b..dc06bf6a 100644
+--- a/drm/DrmDisplayPipeline.cpp
++++ b/drm/DrmDisplayPipeline.cpp
+@@ -177,10 +177,14 @@ auto DrmDisplayPipeline::GetUsablePlanes() const -> UsablePlanes {
+         }
+       } else if (plane->GetType() == DRM_PLANE_TYPE_CURSOR) {
+         if (cursor) {
+-          ALOGW(
+-              "Encountered multiple cursor planes for CRTC %d. Ignoring "
+-              "plane %d",
+-              crtc->Get()->GetId(), plane->GetId());
++          static bool warned_multiple_cursor_planes = false;
++          if (!warned_multiple_cursor_planes) {
++            warned_multiple_cursor_planes = true;
++            ALOGW(
++                "Encountered multiple cursor planes for CRTC %d. Ignoring "
++                "plane %d",
++                crtc->Get()->GetId(), plane->GetId());
++          }
+         } else {
+           cursor = plane->BindPipeline(this, true);
+         }
