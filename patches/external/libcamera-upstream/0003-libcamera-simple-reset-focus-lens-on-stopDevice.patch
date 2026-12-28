@@ -1,0 +1,12 @@
+diff --git a/src/libcamera/pipeline/simple/simple.cpp b/src/libcamera/pipeline/simple/simple.cpp
+--- a/src/libcamera/pipeline/simple/simple.cpp
++++ b/src/libcamera/pipeline/simple/simple.cpp
+@@ -1804,6 +1804,8 @@ void SimplePipelineHandler::stopDevice(Camera *camera)
+ 	data->frameInfo_.clear();
+ 	data->clearIncompleteRequests();
+ 	data->conversionBuffers_.clear();
++	if (CameraLens *lens = data->sensor_->focusLens())
++		lens->setFocusPosition(0);
+ 	data->lensPosition_ = -1;
+ 
+ 	releasePipeline(data);
