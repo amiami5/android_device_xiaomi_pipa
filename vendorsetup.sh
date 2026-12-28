@@ -125,14 +125,15 @@ apply_tablet_patch() {
 
 # ──────────────────────────────────────────────────────────────
 # Apply repo patches (patches/<project path>/*.patch via git apply)
-# The patches are applied to the working tree only, so a repo sync can reset
-# them; they are put back the next time envsetup runs.
+# Checked against the current working tree via a temporary index so
+# non-overlapping patches from other device trees (e.g. cepheus) can coexist.
 # ──────────────────────────────────────────────────────────────
 apply_repo_patches() {
     local project=$1
     local repo_dir="$ROOT_DIR/$project"
     local patch_dir="$DEVICE_PATH/patches/$project"
-    local tmp_index tree patch
+    local tmp_base tmp_work patch path i j n k ok split=-1
+    local -a patches
 
     [ -d "$patch_dir" ] || return 0
     [ -e "$repo_dir/.git" ] || {
@@ -140,42 +141,70 @@ apply_repo_patches() {
         return 0
     }
 
-    tmp_index="$(mktemp)"
-    rm -f "$tmp_index"
-    if ! GIT_INDEX_FILE="$tmp_index" git -C "$repo_dir" read-tree HEAD; then
-        rm -f "$tmp_index"
+    patches=()
+    for patch in "$patch_dir"/*.patch; do
+        [ -f "$patch" ] && patches+=("$patch")
+    done
+    n=${#patches[@]}
+    [ "$n" -gt 0 ] || return 0
+
+    tmp_base="$(mktemp)"
+    tmp_work="$(mktemp)"
+    rm -f "$tmp_base"
+
+    if ! GIT_INDEX_FILE="$tmp_base" git -C "$repo_dir" read-tree HEAD || \
+       ! GIT_INDEX_FILE="$tmp_base" git -C "$repo_dir" add -u; then
+        rm -f "$tmp_base" "$tmp_work"
         return 0
     fi
 
-    for patch in "$patch_dir"/*.patch; do
-        [ -f "$patch" ] || continue
-        if ! GIT_INDEX_FILE="$tmp_index" git -C "$repo_dir" apply --cached "$patch" 2>/dev/null; then
-            if git -C "$repo_dir" apply --reverse --check "$patch" >/dev/null 2>&1; then
-                continue
-            fi
-            error "Failed to apply $(basename "$patch") to $project; check if upstream changed."
-            rm -f "$tmp_index"
-            return 0
+    while IFS= read -r path; do
+        if [ -n "$path" ] && [ -e "$repo_dir/$path" ]; then
+            GIT_INDEX_FILE="$tmp_base" git -C "$repo_dir" add -f -- "$path" 2>/dev/null || true
+        fi
+    done < <(for patch in "${patches[@]}"; do git apply --numstat "$patch" 2>/dev/null | cut -f3; done | sort -u)
+
+    for ((k = n; k >= 0; k--)); do
+        ok=1
+        if [ "$k" -gt 0 ]; then
+            cp -f "$tmp_base" "$tmp_work"
+            for ((j = k - 1; j >= 0; j--)); do
+                if ! GIT_INDEX_FILE="$tmp_work" git -C "$repo_dir" apply --cached --reverse "${patches[$j]}" 2>/dev/null; then
+                    ok=0
+                    break
+                fi
+            done
+        fi
+        if [ "$ok" -eq 1 ] && [ "$k" -lt "$n" ]; then
+            cp -f "$tmp_base" "$tmp_work"
+            for ((i = k; i < n; i++)); do
+                if ! GIT_INDEX_FILE="$tmp_work" git -C "$repo_dir" apply --cached "${patches[$i]}" 2>/dev/null; then
+                    ok=0
+                    break
+                fi
+            done
+        fi
+        if [ "$ok" -eq 1 ]; then
+            split="$k"
+            break
         fi
     done
 
-    tree="$(GIT_INDEX_FILE="$tmp_index" git -C "$repo_dir" write-tree)"
-    rm -f "$tmp_index"
+    rm -f "$tmp_base" "$tmp_work"
 
-    if git -C "$repo_dir" diff --quiet "$tree" --; then
+    if [ "$split" -eq "$n" ]; then
         warn "Patches for $project already applied; skipping."
         return 0
     fi
 
-    if ! git -C "$repo_dir" diff --quiet HEAD --; then
-        warn "$project has local changes, not applying patches."
+    if [ "$split" -lt 0 ]; then
+        error "Failed to apply patches to $project; check for conflicting local changes or upstream updates."
         return 0
     fi
 
-    for patch in "$patch_dir"/*.patch; do
-        [ -f "$patch" ] || continue
-        if ! git -C "$repo_dir" apply "$patch"; then
-            error "Failed to apply $(basename "$patch") to $project."
+    for ((i = split; i < n; i++)); do
+        if ! git -C "$repo_dir" apply "${patches[$i]}"; then
+            error "Failed to apply $(basename "${patches[$i]}") to $project."
             return 1
         fi
     done
