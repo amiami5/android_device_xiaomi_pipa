@@ -1,0 +1,77 @@
+diff --git a/bufferinfo/BufferInfoMapperMetadata.cpp b/bufferinfo/BufferInfoMapperMetadata.cpp
+index 76a298f..b99803b 100644
+--- a/bufferinfo/BufferInfoMapperMetadata.cpp
++++ b/bufferinfo/BufferInfoMapperMetadata.cpp
+@@ -144,13 +144,31 @@ auto BufferInfoMapperMetadata::GetBoInfo(buffer_handle_t handle)
+     return {};
+   }
+ 
+-  for (uint32_t i = 0; i < layouts.size(); i++) {
++  const bool is_qcom_nv12_ubwc =
++      bi.format == DRM_FORMAT_NV12 &&
++      bi.modifiers[0] == DRM_FORMAT_MOD_QCOM_COMPRESSED;
++  const uint32_t plane_count =
++      is_qcom_nv12_ubwc
++          ? std::min<uint32_t>(layouts.size(), 2)
++          : std::min<uint32_t>(layouts.size(), kBufferMaxPlanes);
++
++  for (uint32_t i = 0; i < plane_count; i++) {
+     bi.modifiers[i] = bi.modifiers[0];
+     bi.pitches[i] = layouts[i].strideInBytes;
+     bi.offsets[i] = layouts[i].offsetInBytes;
+     bi.sizes[i] = layouts[i].totalSizeInBytes;
+   }
+ 
++  /*
++   * QTI Gralloc reports Y bitstream offset after Y metadata and appends
++   * metadata planes as planes 2 and 3. Mainline MSM DPU computes all 4 UBWC
++   * plane addresses from plane 0 base (offset 0) and DRM core expects 2
++   * planes for DRM_FORMAT_NV12.
++   */
++  if (is_qcom_nv12_ubwc && plane_count > 0) {
++    bi.offsets[0] = 0;
++  }
++
+   uint64_t usage = 0;
+   err = mapper.getUsage(handle, &usage);
+   if (err != 0) {
+diff --git a/drm/DrmPlane.cpp b/drm/DrmPlane.cpp
+index 9976d54..8f0afd5 100644
+--- a/drm/DrmPlane.cpp
++++ b/drm/DrmPlane.cpp
+@@ -18,6 +18,8 @@
+ 
+ #include "DrmPlane.h"
+ 
++#include <drm/drm_fourcc.h>
++
+ #include <algorithm>
+ #include <cerrno>
+ #include <cinttypes>
+@@ -224,6 +226,26 @@ bool DrmPlane::IsValidForLayer(const LayerData *layer) {
+     return false;
+   }
+ 
++  if ((drm_rotation & (DRM_MODE_ROTATE_90 | DRM_MODE_ROTATE_270)) != 0) {
++    constexpr float kInlineRotMaxHeight = 1088.0F;
++    if (format != DRM_FORMAT_NV12 ||
++        layer->bi->modifiers[0] != DRM_FORMAT_MOD_QCOM_COMPRESSED) {
++      ALOGV("Plane %d inline rotation requires NV12 UBWC", GetId());
++      return false;
++    }
++
++    float src_height = static_cast<float>(layer->bi->height);
++    if (layer->pi.source_crop.f_rect) {
++      const auto &src = layer->pi.source_crop.f_rect.value();
++      src_height = src.bottom - src.top;
++    }
++    if (src_height > kInlineRotMaxHeight) {
++      ALOGV("Plane %d inline rotation height %.1f exceeds max %.1f", GetId(),
++            src_height, kInlineRotMaxHeight);
++      return false;
++    }
++  }
++
+   return true;
+ }
+ 

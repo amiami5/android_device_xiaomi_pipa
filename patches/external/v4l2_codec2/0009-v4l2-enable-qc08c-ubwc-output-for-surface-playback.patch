@@ -1,0 +1,295 @@
+diff --git a/common/Fourcc.cpp b/common/Fourcc.cpp
+index 9f93b7d..53e9cb2 100644
+--- a/common/Fourcc.cpp
++++ b/common/Fourcc.cpp
+@@ -39,6 +39,7 @@ std::optional<Fourcc> Fourcc::fromUint32(uint32_t fourcc) {
+     case MT21:
+     case MM21:
+     case P010:
++    case Q08C:
+         return Fourcc(static_cast<Value>(fourcc));
+     }
+     ALOGV("Unmapped fourcc: %s", fourccToString(fourcc).c_str());
+@@ -183,6 +184,7 @@ VideoPixelFormat Fourcc::toVideoPixelFormat() const {
+     // similar to V4L2_PIX_FMT_MT21C but is not compressed ; thus it can also
+     // be mapped to PIXEL_FORMAT_NV12.
+     case MM21:
++    case Q08C:
+         return VideoPixelFormat::NV12;
+     case P010:
+         return VideoPixelFormat::P010;
+@@ -219,6 +221,7 @@ std::optional<Fourcc> Fourcc::toSinglePlanar() const {
+     case NV12:
+     case NV21:
+     case P010:
++    case Q08C:
+         return Fourcc(mValue);
+     case YM12:
+         return Fourcc(YU12);
+@@ -253,6 +256,7 @@ bool Fourcc::isMultiPlanar() const {
+     case NV12:
+     case NV21:
+     case P010:
++    case Q08C:
+         return false;
+     case YM12:
+     case YM21:
+diff --git a/common/VideoTypes.cpp b/common/VideoTypes.cpp
+index d9f40a9..0552c27 100644
+--- a/common/VideoTypes.cpp
++++ b/common/VideoTypes.cpp
+@@ -99,6 +99,8 @@ const char* HalPixelFormatToString(HalPixelFormat format) {
+         return "YV12";
+     case HalPixelFormat::NV12:
+         return "NV12";
++    case HalPixelFormat::NV12_UBWC:
++        return "NV12_UBWC";
+     }
+ }
+ 
+diff --git a/common/include/v4l2_codec2/common/Fourcc.h b/common/include/v4l2_codec2/common/Fourcc.h
+index 1b853a8..a00a555 100644
+--- a/common/include/v4l2_codec2/common/Fourcc.h
++++ b/common/include/v4l2_codec2/common/Fourcc.h
+@@ -113,6 +113,9 @@ public:
+         // P010 single-planar format.
+         // https://linuxtv.org/downloads/v4l-dvb-apis/userspace-api/v4l/pixfmt-yuv-planar.html
+         P010 = composeFourcc('P', '0', '1', '0'),
++
++        // Qualcomm 8-bit NV12 UBWC compressed format (V4L2_PIX_FMT_QC08C).
++        Q08C = composeFourcc('Q', '0', '8', 'C'),
+     };
+ 
+     explicit Fourcc(Fourcc::Value fourcc);
+diff --git a/common/include/v4l2_codec2/common/VideoTypes.h b/common/include/v4l2_codec2/common/VideoTypes.h
+index 22ea0bc..b99e8d7 100644
+--- a/common/include/v4l2_codec2/common/VideoTypes.h
++++ b/common/include/v4l2_codec2/common/VideoTypes.h
+@@ -39,6 +39,8 @@ enum class HalPixelFormat : int32_t {
+     YCBCR_P010 = static_cast<int32_t>(HPixelFormat::YCBCR_P010),
+     // NV12 is not defined at PixelFormat, follow the convention to use fourcc value.
+     NV12 = 0x3231564e,
++    // HAL_PIXEL_FORMAT_YCbCr_420_SP_VENUS_UBWC
++    NV12_UBWC = 0x7fa30c06,
+ };
+ const char* HalPixelFormatToString(HalPixelFormat format);
+ 
+diff --git a/components/DecodeComponent.cpp b/components/DecodeComponent.cpp
+index 1e2b55a..7616513 100644
+--- a/components/DecodeComponent.cpp
++++ b/components/DecodeComponent.cpp
+@@ -209,6 +209,20 @@ std::unique_ptr<VideoFramePool> DecodeComponent::getVideoFramePool(const ui::Siz
+                                   mDecoderTaskRunner);
+ }
+ 
++bool DecodeComponent::isBufferQueueOutput() {
++    auto sharedThis = weak_from_this().lock();
++    if (sharedThis == nullptr) {
++        return false;
++    }
++
++    auto poolId = mIntfImpl->getBlockPoolId();
++    std::shared_ptr<C2BlockPool> blockPool;
++    if (GetCodec2BlockPool(poolId, std::move(sharedThis), &blockPool) != C2_OK || !blockPool) {
++        return false;
++    }
++    return blockPool->getAllocatorId() == C2PlatformAllocatorStore::BUFFERQUEUE;
++}
++
+ c2_status_t DecodeComponent::stop() {
+     ALOGV("%s()", __func__);
+     std::lock_guard<std::mutex> lock(mStartStopLock);
+diff --git a/components/VideoFramePool.cpp b/components/VideoFramePool.cpp
+index c8874f4..1d49f36 100644
+--- a/components/VideoFramePool.cpp
++++ b/components/VideoFramePool.cpp
+@@ -102,7 +102,8 @@ std::unique_ptr<VideoFramePool> VideoFramePool::Create(
+                      static_cast<uint64_t>(BufferUsage::VIDEO_ENCODER);
+     if (isSecure) {
+         usage |= C2MemoryUsage::READ_PROTECTED;
+-    } else if (blockPool->getAllocatorId() == C2PlatformAllocatorStore::GRALLOC) {
++    } else if (pixelFormat != HalPixelFormat::NV12_UBWC &&
++               blockPool->getAllocatorId() == C2PlatformAllocatorStore::GRALLOC) {
+         // CPU access to buffers is only required in byte buffer mode.
+         usage |= C2MemoryUsage::CPU_READ;
+     }
+diff --git a/components/include/v4l2_codec2/components/DecodeComponent.h b/components/include/v4l2_codec2/components/DecodeComponent.h
+index 27905c7..d6f5cad 100644
+--- a/components/include/v4l2_codec2/components/DecodeComponent.h
++++ b/components/include/v4l2_codec2/components/DecodeComponent.h
+@@ -73,6 +73,7 @@ protected:
+     std::unique_ptr<VideoFramePool> getVideoFramePool(const ui::Size& size,
+                                                       HalPixelFormat pixelFormat,
+                                                       size_t numBuffers);
++    bool isBufferQueueOutput();
+     // Detect and report works with no-show frame, only used at VP8 and VP9.
+     void detectNoShowFrameWorksAndReportIfFinished(const C2WorkOrdinalStruct& currOrdinal);
+ 
+diff --git a/v4l2/V4L2DecodeComponent.cpp b/v4l2/V4L2DecodeComponent.cpp
+index 284b094..cf2fc22 100644
+--- a/v4l2/V4L2DecodeComponent.cpp
++++ b/v4l2/V4L2DecodeComponent.cpp
+@@ -106,7 +106,9 @@ void V4L2DecodeComponent::startTask(c2_status_t* status, ::base::WaitableEvent*
+                                                          ::base::Unretained(this)),
+                                    ::base::BindRepeating(&V4L2DecodeComponent::reportError,
+                                                          ::base::Unretained(this), C2_CORRUPTED),
+-                                   mDecoderTaskRunner, mIsSecure);
++                                   mDecoderTaskRunner, mIsSecure,
++                                   ::base::BindRepeating(&V4L2DecodeComponent::isBufferQueueOutput,
++                                                         ::base::Unretained(this)));
+     if (!mDecoder) {
+         ALOGE("Failed to create V4L2Decoder for %s", VideoCodecToString(*codec));
+         return;
+diff --git a/v4l2/V4L2Decoder.cpp b/v4l2/V4L2Decoder.cpp
+index 8192905..72ff764 100644
+--- a/v4l2/V4L2Decoder.cpp
++++ b/v4l2/V4L2Decoder.cpp
+@@ -70,11 +70,13 @@ bool waitForDRC(const C2ConstLinearBlock& input, std::optional<VideoCodec> codec
+ std::unique_ptr<VideoDecoder> V4L2Decoder::Create(
+         uint32_t debugStreamId, const VideoCodec& codec, const size_t inputBufferSize,
+         const size_t minNumOutputBuffers, GetPoolCB getPoolCb, OutputCB outputCb, ErrorCB errorCb,
+-        scoped_refptr<::base::SequencedTaskRunner> taskRunner, bool isSecure) {
++        scoped_refptr<::base::SequencedTaskRunner> taskRunner, bool isSecure,
++        IsSurfaceOutputCB isSurfaceOutputCb) {
+     std::unique_ptr<V4L2Decoder> decoder =
+             ::base::WrapUnique<V4L2Decoder>(new V4L2Decoder(debugStreamId, taskRunner));
+     if (!decoder->start(codec, inputBufferSize, minNumOutputBuffers, std::move(getPoolCb),
+-                        std::move(outputCb), std::move(errorCb), isSecure)) {
++                        std::move(outputCb), std::move(errorCb), isSecure,
++                        std::move(isSurfaceOutputCb))) {
+         return nullptr;
+     }
+     return decoder;
+@@ -116,7 +118,7 @@ V4L2Decoder::~V4L2Decoder() {
+ 
+ bool V4L2Decoder::start(const VideoCodec& codec, const size_t inputBufferSize,
+                         const size_t minNumOutputBuffers, GetPoolCB getPoolCb, OutputCB outputCb,
+-                        ErrorCB errorCb, bool isSecure) {
++                        ErrorCB errorCb, bool isSecure, IsSurfaceOutputCB isSurfaceOutputCb) {
+     ATRACE_CALL();
+     ALOGV("%s(codec=%s, inputBufferSize=%zu, minNumOutputBuffers=%zu)", __func__,
+           VideoCodecToString(codec), inputBufferSize, minNumOutputBuffers);
+@@ -126,6 +128,7 @@ bool V4L2Decoder::start(const VideoCodec& codec, const size_t inputBufferSize,
+     mGetPoolCb = std::move(getPoolCb);
+     mOutputCb = std::move(outputCb);
+     mErrorCb = std::move(errorCb);
++    mIsSurfaceOutputCb = std::move(isSurfaceOutputCb);
+     mCodec = codec;
+     mIsSecure = isSecure;
+ 
+@@ -299,7 +302,8 @@ bool V4L2Decoder::setupMinimalOutputFormat() {
+     return false;
+ }
+ 
+-bool V4L2Decoder::startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memory memory) {
++bool V4L2Decoder::startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memory memory,
++                                   bool preferUbwc) {
+     ALOGV("%s()", __func__);
+     ALOG_ASSERT(mTaskRunner->RunsTasksInCurrentSequence());
+ 
+@@ -318,7 +322,11 @@ bool V4L2Decoder::startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memor
+     }
+ 
+     const ui::Size codedSize(format->fmt.pix_mp.width, format->fmt.pix_mp.height);
+-    if (!setupOutputFormat(codedSize, format->fmt.pix_mp.pixelformat)) {
++    uint32_t requestedPixFmt = format->fmt.pix_mp.pixelformat;
++    if (preferUbwc && (requestedPixFmt == V4L2_PIX_FMT_NV12 || requestedPixFmt == Fourcc::Q08C)) {
++        requestedPixFmt = Fourcc::Q08C;
++    }
++    if (!setupOutputFormat(codedSize, requestedPixFmt)) {
+         return false;
+     }
+ 
+@@ -755,7 +763,8 @@ bool V4L2Decoder::changeResolution() {
+         mInitialEosBuffer = nullptr;
+     }
+ 
+-    if (!startOutputQueue(mMinNumOutputBuffers, V4L2_MEMORY_DMABUF)) {
++    const bool preferUbwc = !mIsSecure && mIsSurfaceOutputCb && mIsSurfaceOutputCb.Run();
++    if (!startOutputQueue(mMinNumOutputBuffers, V4L2_MEMORY_DMABUF, preferUbwc)) {
+         ALOGE("Failed to start output queue during DRC.");
+         return false;
+     }
+@@ -771,10 +780,15 @@ bool V4L2Decoder::changeResolution() {
+     // Release the previous VideoFramePool before getting a new one to guarantee only one pool
+     // exists at the same time.
+     mVideoFramePool.reset();
+-    // Use flexible pixel 420 format YCBCR_420_888 for 8-bit and P010 for 10-bit.
++    // Use flexible pixel 420 format YCBCR_420_888 for 8-bit linear, NV12_UBWC for Q08C,
++    // and P010 for 10-bit.
+     const std::optional<struct v4l2_format> format = getFormatInfo();
+-    HalPixelFormat outputFormat = format->fmt.pix_mp.pixelformat == V4L2_PIX_FMT_P010 ?
+-            HalPixelFormat::YCBCR_P010 : HalPixelFormat::YCBCR_420_888;
++    HalPixelFormat outputFormat = HalPixelFormat::YCBCR_420_888;
++    if (format->fmt.pix_mp.pixelformat == V4L2_PIX_FMT_P010) {
++        outputFormat = HalPixelFormat::YCBCR_P010;
++    } else if (format->fmt.pix_mp.pixelformat == Fourcc::Q08C) {
++        outputFormat = HalPixelFormat::NV12_UBWC;
++    }
+     mVideoFramePool = mGetPoolCb.Run(mCodedSize, outputFormat,
+                                      mOutputQueue->allocatedBuffersCount());
+     if (!mVideoFramePool) {
+diff --git a/v4l2/V4L2Device.cpp b/v4l2/V4L2Device.cpp
+index e323325..a3e70eb 100644
+--- a/v4l2/V4L2Device.cpp
++++ b/v4l2/V4L2Device.cpp
+@@ -2121,6 +2121,7 @@ std::optional<VideoFrameLayout> V4L2Device::v4L2FormatToVideoFrameLayout(
+         const size_t yStrideAbs = static_cast<size_t>(yStride);
+         switch (pixFmt) {
+         case V4L2_PIX_FMT_NV12:
++        case Fourcc::Q08C:
+             // The stride of UV is the same as Y in NV12. The height is half of Y plane.
+             planes.push_back(VideoFramePlane{yStride, yStrideAbs * pixMp.height,
+                                              yStrideAbs * pixMp.height / 2});
+diff --git a/v4l2/include/v4l2_codec2/v4l2/V4L2Decoder.h b/v4l2/include/v4l2_codec2/v4l2/V4L2Decoder.h
+index c825f74..1c28071 100644
+--- a/v4l2/include/v4l2_codec2/v4l2/V4L2Decoder.h
++++ b/v4l2/include/v4l2_codec2/v4l2/V4L2Decoder.h
+@@ -33,15 +33,18 @@ namespace android {
+ constexpr std::initializer_list<uint32_t> kSupportedOutputFourccs = {
+         Fourcc::YU12, Fourcc::YV12, Fourcc::YM12, Fourcc::YM21,
+         Fourcc::NV12, Fourcc::NV21, Fourcc::NM12, Fourcc::NM21,
+-        Fourcc::P010,
++        Fourcc::P010, Fourcc::Q08C,
+ };
+ 
+ class V4L2Decoder : public VideoDecoder {
+ public:
++    using IsSurfaceOutputCB = ::base::RepeatingCallback<bool()>;
++
+     static std::unique_ptr<VideoDecoder> Create(
+             uint32_t debugStreamId, const VideoCodec& codec, const size_t inputBufferSize,
+             const size_t minNumOutputBuffers, GetPoolCB getPoolCB, OutputCB outputCb,
+-            ErrorCB errorCb, scoped_refptr<::base::SequencedTaskRunner> taskRunner, bool isSecure);
++            ErrorCB errorCb, scoped_refptr<::base::SequencedTaskRunner> taskRunner, bool isSecure,
++            IsSurfaceOutputCB isSurfaceOutputCb = {});
+     ~V4L2Decoder() override;
+ 
+     void decode(std::unique_ptr<ConstBitstreamBuffer> buffer, DecodeCB decodeCb) override;
+@@ -72,7 +75,7 @@ private:
+     V4L2Decoder(uint32_t debugStreamId, scoped_refptr<::base::SequencedTaskRunner> taskRunner);
+     bool start(const VideoCodec& codec, const size_t inputBufferSize,
+                const size_t minNumOutputBuffers, GetPoolCB getPoolCb, OutputCB outputCb,
+-               ErrorCB errorCb, bool isSecure);
++               ErrorCB errorCb, bool isSecure, IsSurfaceOutputCB isSurfaceOutputCb);
+     bool setupInputFormat(const uint32_t inputPixelFormat, const size_t inputBufferSize);
+ 
+     // Sets minimal resolution and allocates minimal amount of output buffers for
+@@ -81,7 +84,8 @@ private:
+     // Find the first output format and sets output to its minimal resolution.
+     bool setupMinimalOutputFormat();
+     // Allocates the at least |minOutputBuffersCount| of output buffers using set format
+-    bool startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memory memory);
++    bool startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memory memory,
++                          bool preferUbwc = false);
+ 
+     void pumpDecodeRequest();
+ 
+@@ -136,6 +140,7 @@ private:
+     OutputCB mOutputCb;
+     DecodeCB mDrainCb;
+     ErrorCB mErrorCb;
++    IsSurfaceOutputCB mIsSurfaceOutputCb;
+ 
+     ui::Size mCodedSize;
+     Rect mVisibleRect;
