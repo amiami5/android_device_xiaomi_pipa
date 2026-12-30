@@ -75,10 +75,10 @@ index 22ea0bc..b99e8d7 100644
  const char* HalPixelFormatToString(HalPixelFormat format);
  
 diff --git a/components/DecodeComponent.cpp b/components/DecodeComponent.cpp
-index 1e2b55a..7616513 100644
+index 1e2b55a..ff729d9 100644
 --- a/components/DecodeComponent.cpp
 +++ b/components/DecodeComponent.cpp
-@@ -209,6 +209,20 @@ std::unique_ptr<VideoFramePool> DecodeComponent::getVideoFramePool(const ui::Siz
+@@ -209,6 +209,27 @@ std::unique_ptr<VideoFramePool> DecodeComponent::getVideoFramePool(const ui::Siz
                                    mDecoderTaskRunner);
  }
  
@@ -90,10 +90,17 @@ index 1e2b55a..7616513 100644
 +
 +    auto poolId = mIntfImpl->getBlockPoolId();
 +    std::shared_ptr<C2BlockPool> blockPool;
-+    if (GetCodec2BlockPool(poolId, std::move(sharedThis), &blockPool) != C2_OK || !blockPool) {
++    auto status = GetCodec2BlockPool(poolId, std::move(sharedThis), &blockPool);
++    if (status != C2_OK || !blockPool) {
++        ALOGW("isBufferQueueOutput: GetCodec2BlockPool(%" PRIu64 ") failed (%d)", poolId, status);
 +        return false;
 +    }
-+    return blockPool->getAllocatorId() == C2PlatformAllocatorStore::BUFFERQUEUE;
++    const auto allocId = blockPool->getAllocatorId();
++    const bool isSurface = allocId == C2PlatformAllocatorStore::BUFFERQUEUE ||
++                           allocId == C2PlatformAllocatorStore::IGBA;
++    ALOGI("isBufferQueueOutput: poolId=%" PRIu64 " allocatorId=%u -> %d", poolId, allocId,
++          isSurface);
++    return isSurface;
 +}
 +
  c2_status_t DecodeComponent::stop() {
@@ -141,7 +148,7 @@ index 284b094..cf2fc22 100644
          ALOGE("Failed to create V4L2Decoder for %s", VideoCodecToString(*codec));
          return;
 diff --git a/v4l2/V4L2Decoder.cpp b/v4l2/V4L2Decoder.cpp
-index 8192905..72ff764 100644
+index 8192905..80dc013 100644
 --- a/v4l2/V4L2Decoder.cpp
 +++ b/v4l2/V4L2Decoder.cpp
 @@ -70,11 +70,13 @@ bool waitForDRC(const C2ConstLinearBlock& input, std::optional<VideoCodec> codec
@@ -187,12 +194,13 @@ index 8192905..72ff764 100644
      ALOGV("%s()", __func__);
      ALOG_ASSERT(mTaskRunner->RunsTasksInCurrentSequence());
  
-@@ -318,7 +322,11 @@ bool V4L2Decoder::startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memor
+@@ -318,7 +322,12 @@ bool V4L2Decoder::startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memor
      }
  
      const ui::Size codedSize(format->fmt.pix_mp.width, format->fmt.pix_mp.height);
 -    if (!setupOutputFormat(codedSize, format->fmt.pix_mp.pixelformat)) {
-+    uint32_t requestedPixFmt = format->fmt.pix_mp.pixelformat;
++    const uint32_t origPixFmt = format->fmt.pix_mp.pixelformat;
++    uint32_t requestedPixFmt = origPixFmt;
 +    if (preferUbwc && (requestedPixFmt == V4L2_PIX_FMT_NV12 || requestedPixFmt == Fourcc::Q08C)) {
 +        requestedPixFmt = Fourcc::Q08C;
 +    }
@@ -200,7 +208,17 @@ index 8192905..72ff764 100644
          return false;
      }
  
-@@ -755,7 +763,8 @@ bool V4L2Decoder::changeResolution() {
+@@ -326,6 +335,9 @@ bool V4L2Decoder::startOutputQueue(size_t minOutputBuffersCount, enum v4l2_memor
+     if (!adjustedFormat) {
+         return false;
+     }
++    ALOGI("Output format configured: preferUbwc=%d orig=%s req=%s actual=%s", preferUbwc,
++          fourccToString(origPixFmt).c_str(), fourccToString(requestedPixFmt).c_str(),
++          fourccToString(adjustedFormat->fmt.pix_mp.pixelformat).c_str());
+     mCodedSize.set(adjustedFormat->fmt.pix_mp.width, adjustedFormat->fmt.pix_mp.height);
+     mVisibleRect = getVisibleRect(mCodedSize);
+ 
+@@ -755,7 +767,8 @@ bool V4L2Decoder::changeResolution() {
          mInitialEosBuffer = nullptr;
      }
  
@@ -210,7 +228,7 @@ index 8192905..72ff764 100644
          ALOGE("Failed to start output queue during DRC.");
          return false;
      }
-@@ -771,10 +780,15 @@ bool V4L2Decoder::changeResolution() {
+@@ -771,10 +784,15 @@ bool V4L2Decoder::changeResolution() {
      // Release the previous VideoFramePool before getting a new one to guarantee only one pool
      // exists at the same time.
      mVideoFramePool.reset();
