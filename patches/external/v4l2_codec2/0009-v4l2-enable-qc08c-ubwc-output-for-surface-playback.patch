@@ -148,7 +148,7 @@ index 284b094..cf2fc22 100644
          ALOGE("Failed to create V4L2Decoder for %s", VideoCodecToString(*codec));
          return;
 diff --git a/v4l2/V4L2Decoder.cpp b/v4l2/V4L2Decoder.cpp
-index 8192905..80dc013 100644
+index 8192905..9084689 100644
 --- a/v4l2/V4L2Decoder.cpp
 +++ b/v4l2/V4L2Decoder.cpp
 @@ -70,11 +70,13 @@ bool waitForDRC(const C2ConstLinearBlock& input, std::optional<VideoCodec> codec
@@ -223,7 +223,7 @@ index 8192905..80dc013 100644
      }
  
 -    if (!startOutputQueue(mMinNumOutputBuffers, V4L2_MEMORY_DMABUF)) {
-+    const bool preferUbwc = !mIsSecure && mIsSurfaceOutputCb && mIsSurfaceOutputCb.Run();
++    const bool preferUbwc = mIsSurfaceOutputCb && mIsSurfaceOutputCb.Run();
 +    if (!startOutputQueue(mMinNumOutputBuffers, V4L2_MEMORY_DMABUF, preferUbwc)) {
          ALOGE("Failed to start output queue during DRC.");
          return false;
