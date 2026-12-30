@@ -1,0 +1,18 @@
+diff --git a/drm/DrmPlane.cpp b/drm/DrmPlane.cpp
+index 57ec5cf9..9976d542 100644
+--- a/drm/DrmPlane.cpp
++++ b/drm/DrmPlane.cpp
+@@ -176,11 +176,8 @@ static uint64_t ToDrmRotation(LayerTransform transform) {
+   /* DRM/KMS uses counter-clockwise rotations, while HWC API uses
+    * clockwise. That's why 90 and 270 are swapped here.
+    */
+-  uint64_t rotation = DRM_MODE_ROTATE_0;
+-
+-  if (transform.rotate90) {
+-    rotation |= DRM_MODE_ROTATE_270;
+-  }
++  uint64_t rotation = transform.rotate90 ? DRM_MODE_ROTATE_270
++                                         : DRM_MODE_ROTATE_0;
+ 
+   if (transform.hflip) {
+     rotation |= DRM_MODE_REFLECT_X;
