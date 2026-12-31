@@ -1,0 +1,78 @@
+diff --git a/drm/VSyncWorker.cpp b/drm/VSyncWorker.cpp
+index f27e381..3150342 100644
+--- a/drm/VSyncWorker.cpp
++++ b/drm/VSyncWorker.cpp
+@@ -79,7 +79,7 @@ void VSyncWorker::SetVsyncTimestampTracking(bool enabled) {
+   UpdateVSyncControl();
+ }
+ 
+-uint32_t VSyncWorker::GetLastVsyncTimestamp() {
++int64_t VSyncWorker::GetLastVsyncTimestamp() {
+   const std::lock_guard<std::mutex> lock(mutex_);
+   return last_timestamp_is_fresh_ ? last_timestamp_.value_or(0) : 0;
+ }
+diff --git a/drm/VSyncWorker.h b/drm/VSyncWorker.h
+index cdeae21..b263a8d 100644
+--- a/drm/VSyncWorker.h
++++ b/drm/VSyncWorker.h
+@@ -49,7 +49,7 @@ class VSyncWorker {
+   // vsync tracking is disabled, or if no vsync has happened since it was
+   // enabled.
+   void SetVsyncTimestampTracking(bool enabled);
+-  uint32_t GetLastVsyncTimestamp();
++  int64_t GetLastVsyncTimestamp();
+ 
+   // Get the next predicted vsync timestamp after |time|, based on the last
+   // recorded vsync timestamp and the current vsync period.
+diff --git a/hwc/HwcDisplay.cpp b/hwc/HwcDisplay.cpp
+index 89c43c0..270fbfc 100644
+--- a/hwc/HwcDisplay.cpp
++++ b/hwc/HwcDisplay.cpp
+@@ -946,7 +946,7 @@ void HwcDisplay::ApplyCommitChanges(const AtomicCommitArgs &a_args) {
+     // Get the vsync period before updating active_config_id.
+     uint32_t prev_vperiod_ns = GetCurrentVsyncPeriodNs();
+     vsync_worker_->SetVsyncTimestampTracking(false);
+-    uint32_t last_vsync_ts = vsync_worker_->GetLastVsyncTimestamp();
++    int64_t last_vsync_ts = vsync_worker_->GetLastVsyncTimestamp();
+     if (last_vsync_ts != 0) {
+       hwc_->SendVsyncPeriodTimingChangedEventToClient(handle_,
+                                                       last_vsync_ts +
+diff --git a/hwc3/ComposerClient.cpp b/hwc3/ComposerClient.cpp
+index 8d21c3b..780989e 100644
+--- a/hwc3/ComposerClient.cpp
++++ b/hwc3/ComposerClient.cpp
+@@ -1239,10 +1239,6 @@ ndk::ScopedAStatus ComposerClient::setActiveConfigWithConstraints(
+     return ToBinderStatus(hwc3::Error::kBadDisplay);
+   }
+ 
+-  if (constraints.seamlessRequired) {
+-    return ToBinderStatus(hwc3::Error::kSeamlessNotAllowed);
+-  }
+-
+   const HwcDisplayConfig* current_config = display->GetCurrentConfig();
+   const HwcDisplayConfig* next_config = display->GetConfig(config);
+   const bool same_resolution = current_config != nullptr &&
+@@ -1260,7 +1256,7 @@ ndk::ScopedAStatus ComposerClient::setActiveConfigWithConstraints(
+   }
+ 
+   // Always try to queue a seamless commit to reduce jank and flicker artifacts.
+-  // Fall-back to a full blocking commit otherwise.
++  // Fall-back to a full blocking commit otherwise when seamless is not required.
+   QueuedConfigTiming timing{};
+   auto error = display->QueueConfig(config, constraints.desiredTimeNanos,
+                                     &timing);
+@@ -1268,12 +1264,8 @@ ndk::ScopedAStatus ComposerClient::setActiveConfigWithConstraints(
+     timeline->newVsyncAppliedTimeNanos = timing.new_vsync_time_ns;
+     timeline->refreshTimeNanos = timing.refresh_time_ns;
+     timeline->refreshRequired = true;
+-  } else if (error == HwcDisplay::kSeamlessNotAllowed) {
+-    ALOGE_IF(constraints.seamlessRequired,
+-             "Seamless modeset not possible with requested config=%d. Falling "
+-             "back to a blocking full modeset.",
+-             config);
+-
++  } else if (error == HwcDisplay::kSeamlessNotAllowed &&
++             !constraints.seamlessRequired) {
+     error = display->SetConfig(config);
+     timeline->newVsyncAppliedTimeNanos = ::android::ResourceManager::
+         GetTimeMonotonicNs();
